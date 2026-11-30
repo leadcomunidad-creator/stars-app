@@ -3056,7 +3056,7 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
         if(!window.__STARS_REDISENO && new URLSearchParams(location.search).get('app') !== 'actual'){
           window.__STARS_REDISENO = true;
           const rd = document.createElement('script');
-          rd.src = '/rediseno/rediseno.js?v=3';
+          rd.src = '/rediseno/rediseno.js?v=4';
           document.head.appendChild(rd);
         }
       }
@@ -3124,7 +3124,7 @@ try{
     var rdCss=document.createElement('style');rdCss.id='rd-pre-css';
     rdCss.textContent='html.rd-on #app-root,html.rd-on #login-screen{display:none!important}html.rd-on,html.rd-on body{background:#12110f}';
     document.head.appendChild(rdCss);document.documentElement.classList.add('rd-on');
-    var rdS=document.createElement('script');rdS.src='/rediseno/rediseno.js?v=3';
+    var rdS=document.createElement('script');rdS.src='/rediseno/rediseno.js?v=4';
     rdS.onerror=function(){document.documentElement.classList.remove('rd-on');};
     document.head.appendChild(rdS);
   }
@@ -4675,7 +4675,7 @@ window.addEventListener('DOMContentLoaded', ()=>{
   </section>
 </div>
 
-<div class="novedades-modal" id="novedades-modal" aria-hidden="true">
+<div class="novedades-modal" id="novedades-modal" aria-hidden="true" data-portada="rediseno/img/novedades/v13.svg" data-fechas="30 de noviembre al 6 de diciembre" data-serie="Serie Recuperar · Salmo 42">
   <div class="novedades-modal-bg"></div>
   <section class="novedades-sheet" role="dialog" aria-modal="true" aria-labelledby="novedades-title">
     <div class="novedades-handle" aria-hidden="true"></div>
@@ -4709,7 +4709,7 @@ window.addEventListener('DOMContentLoaded', ()=>{
       </div>
       <div>
         <div class="novedades-item-title">¿Sabías que…? Puedes volver a ver cómo funciona la app</div>
-        <p class="novedades-item-copy">En Ajustes → «Ver cómo funciona» está el video que recorre la app. Míralo cuando quieras o muéstraselo a alguien que apenas empieza.</p>
+        <p class="novedades-item-copy">En Configuración → «Ver cómo funciona» está el video que recorre la app. Míralo cuando quieras o muéstraselo a alguien que apenas empieza.</p>
       </div>
     </div>
 

@@ -1123,7 +1123,7 @@
       refTexto: g(() => window.FB.getReflexion(key), ''), semTexto: g(() => window.FB.getSembrar(key), ''),
       fontBtns: [0, 1, 2, 3, 4].map((i) => ({ cls: i === fuenteIdx() ? 'on' : '', l: ['Muy pequeña', 'Pequeña', 'Normal', 'Grande', 'Muy grande'][i], pick: () => cambiarFuente(i) })),
       fontMenos: () => cambiarFuente(fuenteIdx() - 1), fontMas: () => cambiarFuente(fuenteIdx() + 1),
-      nov: novedades(() => { if (d.destino) abrirCapitulo(d.destino.libro, d.destino.capitulo); }),
+      nov: novedades(() => { if (d.destino) abrirCapitulo(d.destino.libro, d.destino.capitulo); }, go.video),
       rifa: rifa()
     }, pp);
   }
@@ -1190,18 +1190,26 @@
   }
 
   /* ── Novedades: el mismo texto semanal que ya tiene la app (#novedades-modal) ── */
-  function novedades(destinoCap) {
+  function novedades(destinoCap, verVideo) {
     const modal = document.getElementById('novedades-modal');
     const txt = (sel, el) => ((el || modal) && (el || modal).querySelector(sel) ? (el || modal).querySelector(sel).textContent.replace(/\s+/g, ' ').trim() : '');
     const items = modal ? Array.from(modal.querySelectorAll('.novedades-item')).map((it, i) => {
       const t = txt('.novedades-item-title', it);
       const p = txt('.novedades-item-copy', it);
-      let pick = () => {};
-      if (/problemas con la app|soporte/i.test(t)) pick = () => abrir(SOPORTE);
-      else if (/^Profundiza en/i.test(t)) pick = destinoCap;
-      return { t: t, p: p, n: String(i + 1).padStart(2, '0'), cc: CC[(i + 3) % 5], sz: i === 0 ? 'tall' : (i === 2 ? 'wide' : ''), na: 'n' + Math.min(i + 1, 4), pick: pick };
+      // Cada aviso según su título: pregunta, estudio, video o soporte (los tres últimos con botón).
+      let pick = () => {}; let btn = ''; let wa = false;
+      const preg = /^Pregunta/i.test(t);
+      const cap = /^Profundiza en (.+)$/i.exec(t);
+      if (/problemas con la app|soporte/i.test(t)) { pick = () => abrir(SOPORTE); wa = true; }
+      else if (cap) { pick = destinoCap; btn = 'Estudiar ' + cap[1]; }
+      else if (/cómo funciona/i.test(t + ' ' + p)) { pick = verVideo; btn = 'Ver cómo funciona'; }
+      return { t: t, p: p, n: String(i + 1).padStart(2, '0'), cc: CC[(i + 3) % 5], sz: i === 0 ? 'tall' : (i === 2 ? 'wide' : ''), na: 'n' + Math.min(i + 1, 4), pick: pick,
+        preg: preg, card: !preg, btn: btn, wa: wa };
     }) : [];
-    return { t: txt('.novedades-title'), intro: txt('.novedades-intro'), items: items };
+    const dato = (n) => (modal && modal.getAttribute('data-' + n)) || '';
+    return { t: txt('.novedades-title'), intro: txt('.novedades-intro'), items: items,
+      portada: dato('portada'), hayPortada: Boolean(dato('portada')), fechas: dato('fechas'), serie: dato('serie'),
+      soporte: () => abrir(SOPORTE) };
   }
 
   /* ── Aviso de rifa (lo escribe el servidor en la cuenta) ── */

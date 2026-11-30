@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="560" viewBox="0 0 390 560">
+<defs>
+<linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0b08"/><stop offset="0.45" stop-color="#241a10"/><stop offset="0.68" stop-color="#8a5f27"/><stop offset="0.76" stop-color="#e9bd6a"/></linearGradient>
+<radialGradient id="sol" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff0c4" stop-opacity="0.95"/><stop offset="0.35" stop-color="#f0c871" stop-opacity="0.5"/><stop offset="1" stop-color="#f0c871" stop-opacity="0"/></radialGradient>
+<linearGradient id="agua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1c9"/><stop offset="0.5" stop-color="#c9a84c"/><stop offset="1" stop-color="#4a3a17"/></linearGradient>
+<linearGradient id="fundido" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0b08" stop-opacity="0"/><stop offset="1" stop-color="#0d0b08"/></linearGradient>
+</defs>
+<rect width="390" height="560" fill="url(#cielo)"/>
+<ellipse cx="206" cy="392" rx="190" ry="120" fill="url(#sol)"/>
+<path d="M0 402 L48 372 L86 388 L132 350 L178 392 L206 404 L238 386 L284 344 L326 378 L356 362 L390 384 L390 560 L0 560 Z" fill="#4b341c"/>
+<path d="M0 432 C40 404 80 398 120 412 C150 422 172 420 196 414 L214 414 C250 424 296 392 330 400 C356 406 376 416 390 424 L390 560 L0 560 Z" fill="#2a1e11"/>
+<path d="M0 468 C60 440 120 450 168 436 C186 430 198 422 205 414 C212 424 232 432 262 440 C310 452 356 442 390 458 L390 560 L0 560 Z" fill="#17110a"/>
+<path d="M204 413 C210 424 232 432 226 446 C218 464 160 468 162 490 C164 512 236 522 232 560 L112 560 C150 530 100 516 104 492 C110 462 196 458 204 442 C210 432 198 422 204 413 Z" fill="url(#agua)" opacity="0.9"/>
+<rect x="0" y="470" width="390" height="90" fill="url(#fundido)"/>
+</svg>
