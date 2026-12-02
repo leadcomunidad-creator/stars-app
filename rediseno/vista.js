@@ -376,13 +376,39 @@
   }
 
   /* ── Escuchar (voz del teléfono, español latino primero) ── */
+  // Los textos largos (estudios, Profundizar) se leen por frases: algunos navegadores
+  // cortan la voz si se le entrega todo de una vez.
+  function trozosVoz(txt) {
+    const limpio = String(txt || '').replace(/[«»“”*_|]/g, '').replace(/([.!?])\./g, '$1').replace(/\s+/g, ' ').trim();
+    const frases = limpio.split(/(?<=[.!?;:])\s+/);
+    const out = [];
+    let cur = '';
+    frases.forEach((f) => {
+      while (f.length > 220) {
+        let corte = f.lastIndexOf(', ', 220);
+        if (corte < 60) corte = f.lastIndexOf(' ', 220);
+        if (corte < 1) corte = 220;
+        if (cur) { out.push(cur); cur = ''; }
+        out.push(f.slice(0, corte + 1).trim());
+        f = f.slice(corte + 1).trim();
+      }
+      if (cur && (cur + ' ' + f).length > 220) { out.push(cur); cur = f; } else cur = cur ? cur + ' ' + f : f;
+    });
+    if (cur) out.push(cur);
+    return out.filter(Boolean);
+  }
+  function callarVoz() {
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+    st.speak = '';
+  }
   function hablar(clave, textoFn) {
     return () => {
       const ss = window.speechSynthesis;
       if (!ss) { aviso('Tu navegador no puede leer en voz alta'); return; }
-      if (st.speak === clave) { ss.cancel(); st.speak = ''; pintar(); return; }
+      if (st.speak === clave) { callarVoz(); pintar(); return; }
       ss.cancel();
-      const u = new SpeechSynthesisUtterance(String(textoFn()).replace(/[«»]/g, ''));
+      const partes = trozosVoz(textoFn());
+      if (!partes.length) { aviso('Todavía no hay texto para escuchar'); return; }
       const vs = ss.getVoices();
       let voz = null;
       for (const p of ['es-419', 'es-mx', 'es-us', 'es-co', 'es-ar', 'es-cl', 'es-pe']) {
@@ -390,11 +416,14 @@
         if (voz) break;
       }
       if (!voz) voz = vs.find((x) => (x.lang || '').toLowerCase().indexOf('es') === 0);
-      if (voz) u.voice = voz;
-      u.lang = voz ? voz.lang : 'es-419';
-      u.rate = 0.95;
-      u.onend = () => { if (st.speak === clave) { st.speak = ''; pintar(); } };
-      ss.speak(u);
+      partes.forEach((t, i) => {
+        const u = new SpeechSynthesisUtterance(t);
+        if (voz) u.voice = voz;
+        u.lang = voz ? voz.lang : 'es-419';
+        u.rate = 0.95;
+        if (i === partes.length - 1) u.onend = () => { if (st.speak === clave) { st.speak = ''; pintar(); } };
+        ss.speak(u);
+      });
       st.speak = clave;
       pintar();
     };
@@ -1016,6 +1045,41 @@
 
     const pp = datosProfundo(screen, d);
 
+    /* Escuchar en Profundizar, estudio de 10 estaciones, lectura por capítulo y por versículo.
+       La clave incluye lo que se está viendo: al cambiar de estación, capítulo o versión, la voz se detiene. */
+    // En «Joyas del texto» el título trae la palabra en inglés: para la voz basta la referencia.
+    const refVoz = (r) => String(r || '').split(' · ')[0].replace(/^\(|\)$/g, '').replace(/^vv\.\s*/i, 'Versículos ').replace(/^v\.\s*/i, 'Versículo ').replace(/\s*[–-]\s*/g, ' al ');
+    const unir = (arr) => arr.map((x) => String(x || '').replace(/[«»“”]/g, '').trim()).filter(Boolean).map((x) => (/[.!?:;]$/.test(x) ? x : x + '.')).join(' ');
+    let oirClave = '';
+    let oirTexto = () => '';
+    let oirQue = 'el estudio';
+    if (mainId === 'profundizar') {
+      oirClave = 'pf|' + key;
+      oirQue = 'Profundizar';
+      oirTexto = () => unir([d.ref, 'En pocas palabras', d.breve, 'Palabra por palabra']
+        .concat(notasA.flatMap((n) => [refVoz(n.ref), n.es, n.exp])));
+    } else if (mainId === 'lector' && pp.lect.t) {
+      oirClave = 'lect|' + pp.lect.t + '|' + st.ver;
+      oirQue = 'el capítulo';
+      oirTexto = () => unir([pp.lect.t].concat(pp.lect.v.map((b) => b.t)));
+    } else if (mainId === 'estaciones' && pp.cap.titulo) {
+      oirClave = 'est|' + pp.cap.titulo + '|' + pp.st.n + '|' + st.ver;
+      oirQue = 'la estación';
+      oirTexto = () => unir([pp.cap.titulo, 'Estación ' + pp.st.n + ': ' + pp.st.l]
+        .concat(pp.st.items.flatMap((it) => (pp.st.isTexto ? [it.p] : [refVoz(it.h), it.p]))));
+    } else if (mainId === 'verRes' && pp.vr.listo) {
+      oirClave = 'ver|' + pp.vr.ref;
+      oirQue = 'la explicación';
+      oirTexto = () => unir([pp.vr.ref, pp.vr.nbla, 'Explicación'].concat(pp.vr.exp.map((x) => x.t)));
+    }
+    const claveActual = oirClave || ((mainId === 'texto' || mainId === 'analisis') ? mainId : '');
+    if (st.speak && st.speak !== claveActual) callarVoz();
+    const oyendo = Boolean(oirClave) && st.speak === oirClave;
+    const oir = {
+      hay: Boolean(oirClave), go: hablar(oirClave, oirTexto), on: oyendo ? 'on' : '',
+      ico: oyendo ? '❚❚' : '▶', aria: oyendo ? 'Detener la lectura' : 'Escuchar ' + oirQue
+    };
+
     return Object.assign({
       /* marco */
       frameCls: 'frame ' + (isA ? 'a ' : 'b ') + dev, theme: theme, tema: isA ? tema : '',
@@ -1067,6 +1131,7 @@
       semPasos: d.sembrarPasos, semLink: d.sembrarLink, semVarios: d.sembrarPasos.length > 1 ? 'varios' : 'uno',
       brv: partirBreve(d.breve),
       notasA: notasA,
+      oir: oir,
       canc: { hay: st.canciones.length > 0, abierta: st.canciones.length > 0 && st.cancAbierta, cls: st.cancAbierta ? 'on' : '', txt: st.cancAbierta ? 'Cerrar la lista de canciones' : 'Elegir canción',
         prev: () => controlMusica('prev'), next: () => controlMusica('next'), pp: () => controlMusica('pp'), pausa: st.ytPausa, suena: !st.ytPausa, ppTxt: st.ytPausa ? 'Reanudar' : 'Pausar',
         tA: minSeg(st.ytT), tT: minSeg(st.ytD), w: 'width: ' + (st.ytD ? Math.min(100, st.ytT / st.ytD * 100) : 0).toFixed(1) + '%', seek: (e) => controlMusica('seek', e),

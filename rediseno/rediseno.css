@@ -2149,3 +2149,16 @@
 .nv-go{display:block;margin-top:10px;font:600 14px/20px var(--f-ui)}
 .mx-in > .nv2-wa{margin-top:16px}
 .nv2-ok.b{margin-top:12px;background:var(--ink) !important;color:var(--surface) !important}
+
+/* ═════════ v105 · Escuchar en Profundizar, estudios por capítulo, 10 estaciones y versículo:
+   el mismo círculo con ▶ del paso Texto, a la derecha del título ═════════ */
+.oirrow{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.oirrow > :first-child{min-width:0}
+.speak.oir{width:52px !important;height:52px !important;font-size:16px !important;flex:none}
+.speak.oir.on{box-shadow:0 0 0 3px var(--accent-tint)}
+.oirrow.cen{width:100%}
+.oirrow.cen > .label{flex:1;min-width:0;text-align:center}
+.oir-sp{width:52px;flex:none}
+.frame.b .speak.oir{background:var(--on-accent) !important;color:var(--c,var(--accent))}
+.frame.b .speak.oir.on{box-shadow:0 0 0 3px color-mix(in srgb,var(--on-accent) 45%,transparent)}
+.frame.b .es-c .speak.oir{background:var(--step-texto) !important;color:#12110f}
