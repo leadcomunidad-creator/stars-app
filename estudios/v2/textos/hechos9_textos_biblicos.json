@@ -1,0 +1,844 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "«Cazar» deja ver la sevicia: rastrear, acorralar, atrapar. El cazador creía perseguir a una secta equivocada y estaba tras el Señor de la gloria.",
+      "id": "hechos9-joya-01",
+      "msg": {
+        "en": "\"I am Jesus, the One you’re hunting down.\"",
+        "es": "\"Yo soy Jesús, al que estás cazando.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos9-nbla-05b"
+          ],
+          "verseId": "hechos9-nbla-05"
+        }
+      ],
+      "order": 1,
+      "range": "5-6"
+    },
+    {
+      "explanation": "La primera palabra que el ciego oye de un cristiano es «hermano». Ananías la dice antes de ver ningún fruto, confiando en lo que Jesús le contó.",
+      "id": "hechos9-joya-02",
+      "msg": {
+        "en": "\"Brother Saul, the Master sent me\"",
+        "es": "\"Hermano Saulo, me envió el Señor\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos9-nbla-17b"
+          ],
+          "verseId": "hechos9-nbla-17"
+        }
+      ],
+      "order": 2,
+      "range": "17-19"
+    },
+    {
+      "explanation": "El ala protege mientras otro todavía no puede volar solo en confianza. Bernabé arriesga su buen nombre para que el recién llegado tenga lugar.",
+      "id": "hechos9-joya-03",
+      "msg": {
+        "en": "\"Then Barnabas took him under his wing.\"",
+        "es": "\"Entonces Bernabé lo acogió bajo su ala.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos9-nbla-27a"
+          ],
+          "verseId": "hechos9-nbla-27"
+        }
+      ],
+      "order": 3,
+      "range": "26-27"
+    },
+    {
+      "explanation": "Lo que impregna llega hasta la fibra, como el olor en la ropa. La paz no volvió descuidada a la iglesia. La usó para andar más atenta a Dios.",
+      "id": "hechos9-joya-04",
+      "msg": {
+        "en": "\"They were permeated with a deep sense of reverence for God.\"",
+        "es": "\"Estaban impregnados de un hondo sentido de reverencia a Dios.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos9-nbla-31b"
+          ],
+          "verseId": "hechos9-nbla-31"
+        }
+      ],
+      "order": 4,
+      "range": "31"
+    },
+    {
+      "explanation": "Tender la cama es de lo más corriente que hay. Después de ocho años acostado en ella, Eneas la arregla con sus propias manos y esa tarea se vuelve testimonio.",
+      "id": "hechos9-joya-05",
+      "msg": {
+        "en": "\"Get up and make your bed!\"",
+        "es": "\"¡Levántate y tiende tu cama!\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos9-nbla-34b"
+          ],
+          "verseId": "hechos9-nbla-34"
+        }
+      ],
+      "order": 5,
+      "range": "32-35"
+    }
+  ],
+  "meta": {
+    "book": "Hechos",
+    "bookId": "hechos",
+    "chapter": 9,
+    "studyId": "hechos-9"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "hechos9-msg-01",
+      "msg": {
+        "en": "All this time Saul was breathing down the necks of the Master’s disciples, out for the kill. He went to the Chief Priest and got arrest warrants to take to the meeting places in Damascus so that if he found anyone there belonging to the Way, whether men or women, he could arrest them and bring them to Jerusalem.",
+        "es": "Durante todo ese tiempo Saulo les respiraba en la nuca a los discípulos del Señor, decidido a matar. Fue donde el jefe de los sacerdotes y consiguió órdenes de arresto para llevarlas a los lugares de reunión en Damasco, de modo que si encontraba allí a alguien que perteneciera al Camino, fuera hombre o mujer, pudiera arrestarlo y llevarlo a Jerusalén."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "3-4",
+      "id": "hechos9-msg-02",
+      "msg": {
+        "en": "He set off. When he got to the outskirts of Damascus, he was suddenly dazed by a blinding flash of light. As he fell to the ground, he heard a voice: “Saul, Saul, why are you out to get me?”",
+        "es": "Se puso en marcha. Cuando llegó a las afueras de Damasco, de repente lo aturdió un destello de luz que lo cegó. Al caer al suelo oyó una voz: «Saulo, Saulo, ¿por qué andas tras de mí?»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-03"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-04"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "5-6",
+      "id": "hechos9-msg-03",
+      "msg": {
+        "en": "He said, “Who are you, Master?”\n“I am Jesus, the One you’re hunting down. I want you to get up and enter the city. In the city you’ll be told what to do next.”",
+        "es": "Él dijo: «¿Quién eres, Señor?».\n«Yo soy Jesús, al que estás cazando. Quiero que te levantes y entres en la ciudad. En la ciudad te dirán lo que tienes que hacer»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-06"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "7-9",
+      "id": "hechos9-msg-04",
+      "msg": {
+        "en": "His companions stood there dumbstruck—they could hear the sound, but couldn’t see anyone—while Saul, picking himself up off the ground, found himself stone-blind. They had to take him by the hand and lead him into Damascus. He continued blind for three days. He ate nothing, drank nothing.",
+        "es": "Sus compañeros se quedaron allí, mudos del asombro: oían el sonido, pero no veían a nadie. Saulo, levantándose del suelo, se encontró completamente ciego. Tuvieron que tomarlo de la mano y llevarlo hasta Damasco. Siguió ciego tres días. No comió nada ni bebió nada."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-09"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "10",
+      "id": "hechos9-msg-05",
+      "msg": {
+        "en": "There was a disciple in Damascus by the name of Ananias. The Master spoke to him in a vision: “Ananias.”\n“Yes, Master?” he answered.",
+        "es": "Había en Damasco un discípulo llamado Ananías. El Señor le habló en una visión: «Ananías».\n«¿Sí, Señor?», contestó."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-10"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "11-12",
+      "id": "hechos9-msg-06",
+      "msg": {
+        "en": "“Get up and go over to Straight Avenue. Ask at the house of Judas for a man from Tarsus. His name is Saul. He’s there praying. He has just had a dream in which he saw a man named Ananias enter the house and lay hands on him so he could see again.”",
+        "es": "«Levántate y ve a la avenida Derecha. Pregunta en la casa de Judas por un hombre de Tarso. Se llama Saulo. Está allí orando. Acaba de tener un sueño en el que vio a un hombre llamado Ananías entrar en la casa e imponerle las manos para que pudiera volver a ver»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-11"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-12"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "13-14",
+      "id": "hechos9-msg-07",
+      "msg": {
+        "en": "Ananias protested, “Master, you can’t be serious. Everybody’s talking about this man and the terrible things he’s been doing, his reign of terror against your people in Jerusalem! And now he’s shown up here with papers from the Chief Priest that give him license to do the same to us.”",
+        "es": "Ananías protestó: «Señor, no puede ser en serio. Todo el mundo habla de ese hombre y de las cosas terribles que ha estado haciendo, ¡su reinado de terror contra tu pueblo en Jerusalén! Y ahora se ha aparecido aquí con papeles del jefe de los sacerdotes que le dan licencia para hacernos lo mismo»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-14"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "15-16",
+      "id": "hechos9-msg-08",
+      "msg": {
+        "en": "But the Master said, “Don’t argue. Go! I have picked him as my personal representative to non-Jews and kings and Jews. And now I’m about to show him what he’s in for—the hard suffering that goes with this job.”",
+        "es": "Pero el Señor dijo: «No discutas. ¡Ve! Lo he escogido como mi representante personal ante los que no son judíos, ante reyes y ante judíos. Y ahora le voy a mostrar lo que le espera: el duro sufrimiento que viene con este trabajo»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-16"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "17-19",
+      "id": "hechos9-msg-09",
+      "msg": {
+        "en": "So Ananias went and found the house, placed his hands on blind Saul, and said, “Brother Saul, the Master sent me, the same Jesus you saw on your way here. He sent me so you could see again and be filled with the Holy Spirit.” No sooner were the words out of his mouth than something like scales fell from Saul’s eyes—he could see again! He got to his feet, was baptized, and sat down with them to a hearty meal.",
+        "es": "Así que Ananías fue, encontró la casa, le impuso las manos al ciego Saulo y dijo: «Hermano Saulo, me envió el Señor, el mismo Jesús que viste cuando venías para acá. Me envió para que puedas volver a ver y seas lleno del Espíritu Santo». Apenas habían salido las palabras de su boca cuando algo como escamas cayó de los ojos de Saulo: ¡podía ver otra vez! Se puso de pie, fue bautizado y se sentó con ellos a comer con ganas."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-17"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-18"
+        },
+        {
+          "clauseIds": [
+            "hechos9-nbla-19a"
+          ],
+          "verseId": "hechos9-nbla-19"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "19-21",
+      "id": "hechos9-msg-10",
+      "msg": {
+        "en": "Saul spent a few days getting acquainted with the Damascus disciples, but then went right to work, wasting no time, preaching in the meeting places that this Jesus was the Son of God. They were caught off guard by this and, not at all sure they could trust him, they kept saying, “Isn’t this the man who wreaked havoc in Jerusalem among the believers? And didn’t he come here to do the same thing—arrest us and drag us off to jail in Jerusalem for sentencing by the high priests?”",
+        "es": "Saulo pasó unos días conociendo a los discípulos de Damasco, pero enseguida se puso a trabajar, sin perder tiempo, predicando en los lugares de reunión que ese Jesús era el Hijo de Dios. Esto los tomó por sorpresa y, nada seguros de poder confiar en él, repetían: «¿No es este el hombre que causaba estragos entre los creyentes en Jerusalén? ¿Y no vino aquí a hacer lo mismo: arrestarnos y arrastrarnos a la cárcel de Jerusalén para que nos sentencien los jefes de los sacerdotes?»."
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos9-nbla-19b"
+          ],
+          "verseId": "hechos9-nbla-19"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-21"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "22",
+      "id": "hechos9-msg-11",
+      "msg": {
+        "en": "But their suspicions didn’t slow Saul down for even a minute. His momentum was up now and he plowed straight into the opposition, disarming the Damascus Jews and trying to show them that this Jesus was the Messiah.",
+        "es": "Pero las sospechas de ellos no frenaron a Saulo ni un minuto. Ya había tomado impulso y se metió de frente en la oposición, desarmando a los judíos de Damasco y tratando de mostrarles que ese Jesús era el Mesías."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-22"
+        }
+      ],
+      "order": 11
+    },
+    {
+      "editorialRange": "23-25",
+      "id": "hechos9-msg-12",
+      "msg": {
+        "en": "After this had gone on quite a long time, some Jews conspired to kill him, but Saul got wind of it. They were watching the city gates around the clock so they could kill him. Then one night the disciples engineered his escape by lowering him over the wall in a basket.",
+        "es": "Después de que esto siguió bastante tiempo, algunos judíos se confabularon para matarlo, pero Saulo se enteró. Vigilaban las puertas de la ciudad día y noche para matarlo. Entonces una noche los discípulos tramaron su escape bajándolo por la muralla en una canasta."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-23"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-24"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-25"
+        }
+      ],
+      "order": 12
+    },
+    {
+      "editorialRange": "26-27",
+      "id": "hechos9-msg-13",
+      "msg": {
+        "en": "Back in Jerusalem he tried to join the disciples, but they were all afraid of him. They didn’t trust him one bit. Then Barnabas took him under his wing. He introduced him to the apostles and stood up for him, told them how Saul had seen and spoken to the Master on the Damascus Road and how in Damascus itself he had laid his life on the line with his bold preaching in Jesus’ name.",
+        "es": "De regreso en Jerusalén, trató de unirse a los discípulos, pero todos le tenían miedo. No confiaban en él ni un poquito. Entonces Bernabé lo acogió bajo su ala. Lo presentó a los apóstoles y dio la cara por él; les contó cómo Saulo había visto al Señor y le había hablado en el camino a Damasco, y cómo en la misma Damasco se había jugado la vida predicando con valentía en el nombre de Jesús."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-26"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-27"
+        }
+      ],
+      "order": 13
+    },
+    {
+      "editorialRange": "28-30",
+      "id": "hechos9-msg-14",
+      "msg": {
+        "en": "After that he was accepted as one of them, going in and out of Jerusalem with no questions asked, uninhibited as he preached in the Master’s name. But then he ran afoul of a group called Hellenists—he had been engaged in a running argument with them—who plotted his murder. When his friends learned of the plot, they got him out of town, took him to Caesarea, and then shipped him off to Tarsus.",
+        "es": "Después de eso lo aceptaron como uno de ellos; entraba y salía de Jerusalén sin que nadie le hiciera preguntas, predicando sin reservas en el nombre del Señor. Pero luego chocó con un grupo llamado los helenistas —venía sosteniendo con ellos una discusión constante—, que tramaron asesinarlo. Cuando sus amigos supieron del plan, lo sacaron de la ciudad, lo llevaron a Cesarea y de allí lo embarcaron para Tarso."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-28"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-29"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-30"
+        }
+      ],
+      "order": 14
+    },
+    {
+      "editorialRange": "31",
+      "id": "hechos9-msg-15",
+      "msg": {
+        "en": "Things calmed down after that and the church had smooth sailing for a while. All over the country—Judea, Samaria, Galilee—the church grew. They were permeated with a deep sense of reverence for God. The Holy Spirit was with them, strengthening them. They prospered wonderfully.",
+        "es": "Después de eso las cosas se calmaron y la iglesia navegó tranquila por un tiempo. En todo el país —Judea, Samaria, Galilea— la iglesia creció. Estaban impregnados de un hondo sentido de reverencia a Dios. El Espíritu Santo estaba con ellos, fortaleciéndolos. Prosperaron de manera admirable."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-31"
+        }
+      ],
+      "order": 15
+    },
+    {
+      "editorialRange": "32-35",
+      "id": "hechos9-msg-16",
+      "msg": {
+        "en": "Peter went off on a mission to visit all the churches. In the course of his travels he arrived in Lydda and met with the believers there. He came across a man—his name was Aeneas—who had been in bed eight years paralyzed. Peter said, “Aeneas, Jesus Christ heals you. Get up and make your bed!” And he did it—jumped right out of bed. Everybody who lived in Lydda and Sharon saw him walking around and woke up to the fact that God was alive and active among them.",
+        "es": "Pedro salió en una misión para visitar todas las iglesias. En el curso de sus viajes llegó a Lida y se reunió con los creyentes de allí. Encontró a un hombre —se llamaba Eneas— que llevaba ocho años en cama, paralítico. Pedro dijo: «Eneas, Jesucristo te sana. ¡Levántate y tiende tu cama!». Y lo hizo: ¡saltó de la cama! Todos los que vivían en Lida y en Sarón lo vieron caminando por ahí y despertaron al hecho de que Dios estaba vivo y activo en medio de ellos."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-32"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-33"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-34"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-35"
+        }
+      ],
+      "order": 16
+    },
+    {
+      "editorialRange": "36-37",
+      "id": "hechos9-msg-17",
+      "msg": {
+        "en": "Down the road a way in Joppa there was a disciple named Tabitha, “Gazelle” in our language. She was well-known for doing good and helping out. During the time Peter was in the area she became sick and died. Her friends prepared her body for burial and put her in a cool room.",
+        "es": "Un poco más adelante, en Jope, había una discípula llamada Tabita, «Gacela» en nuestro idioma. Era muy conocida por hacer el bien y ayudar. Durante el tiempo en que Pedro estaba por la región, ella enfermó y murió. Sus amigas prepararon el cuerpo para el entierro y lo pusieron en un cuarto fresco."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-36"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-37"
+        }
+      ],
+      "order": 17
+    },
+    {
+      "editorialRange": "38-40",
+      "id": "hechos9-msg-18",
+      "msg": {
+        "en": "Some of the disciples had heard that Peter was visiting in nearby Lydda and sent two men to ask if he would be so kind as to come over. Peter got right up and went with them. They took him into the room where Tabitha’s body was laid out. Her old friends, most of them widows, were in the room mourning. They showed Peter pieces of clothing the Gazelle had made while she was with them. Peter put the widows all out of the room. He knelt and prayed. Then he spoke directly to the body: “Tabitha, get up.”",
+        "es": "Algunos discípulos habían oído que Pedro estaba de visita en la cercana Lida y enviaron dos hombres a preguntarle si tendría la bondad de ir. Pedro se levantó enseguida y se fue con ellos. Lo llevaron al cuarto donde estaba tendido el cuerpo de Tabita. Sus viejas amigas, la mayoría viudas, estaban en el cuarto llorando. Le mostraban a Pedro prendas de ropa que la Gacela había hecho mientras estaba con ellas. Pedro sacó a todas las viudas del cuarto. Se arrodilló y oró. Luego le habló directamente al cuerpo: «Tabita, levántate»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-38"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-39"
+        },
+        {
+          "clauseIds": [
+            "hechos9-nbla-40a"
+          ],
+          "verseId": "hechos9-nbla-40"
+        }
+      ],
+      "order": 18
+    },
+    {
+      "editorialRange": "40-41",
+      "id": "hechos9-msg-19",
+      "msg": {
+        "en": "She opened her eyes. When she saw Peter, she sat up. He took her hand and helped her up. Then he called in the believers and widows, and presented her to them alive.",
+        "es": "Ella abrió los ojos. Cuando vio a Pedro, se sentó. Él la tomó de la mano y la ayudó a ponerse de pie. Después llamó a los creyentes y a las viudas, y se la presentó viva."
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos9-nbla-40b"
+          ],
+          "verseId": "hechos9-nbla-40"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-41"
+        }
+      ],
+      "order": 19
+    },
+    {
+      "editorialRange": "42-43",
+      "id": "hechos9-msg-20",
+      "msg": {
+        "en": "When this became known all over Joppa, many put their trust in the Master. Peter stayed on a long time in Joppa as a guest of Simon the Tanner.",
+        "es": "Cuando esto se supo por todo Jope, muchos pusieron su confianza en el Señor. Pedro se quedó un buen tiempo en Jope, hospedado donde Simón el curtidor."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-42"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos9-nbla-43"
+        }
+      ],
+      "order": 20
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "hechos9-nbla-01",
+      "number": 1,
+      "text": "Saulo, respirando todavía amenazas y muerte contra los discípulos del Señor, fue al sumo sacerdote,"
+    },
+    {
+      "id": "hechos9-nbla-02",
+      "number": 2,
+      "text": "y le pidió cartas para las sinagogas de Damasco, para que si encontraba algunos que pertenecieran al Camino, tanto hombres como mujeres, los pudiera llevar atados a Jerusalén."
+    },
+    {
+      "id": "hechos9-nbla-03",
+      "number": 3,
+      "text": "Y mientras viajaba, al acercarse a Damasco, de repente resplandeció a su alrededor una luz del cielo."
+    },
+    {
+      "id": "hechos9-nbla-04",
+      "number": 4,
+      "text": "Al caer a tierra, oyó una voz que le decía: «Saulo, Saulo, ¿por qué me persigues?»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos9-nbla-05a",
+          "order": 1,
+          "text": "«¿Quién eres, Señor?», preguntó Saulo. El Señor respondió: «"
+        },
+        {
+          "id": "hechos9-nbla-05b",
+          "order": 2,
+          "text": "Yo soy Jesús a quien tú persigues;"
+        }
+      ],
+      "id": "hechos9-nbla-05",
+      "number": 5
+    },
+    {
+      "id": "hechos9-nbla-06",
+      "number": 6,
+      "text": "levántate, entra en la ciudad, y se te dirá lo que debes hacer»."
+    },
+    {
+      "id": "hechos9-nbla-07",
+      "number": 7,
+      "text": "Los hombres que iban con él se detuvieron atónitos, oyendo la voz, pero sin ver a nadie."
+    },
+    {
+      "id": "hechos9-nbla-08",
+      "number": 8,
+      "text": "Saulo se levantó del suelo, y aunque sus ojos estaban abiertos, no veía nada; y llevándolo por la mano, lo trajeron a Damasco."
+    },
+    {
+      "id": "hechos9-nbla-09",
+      "number": 9,
+      "text": "Estuvo tres días sin ver, y no comió ni bebió."
+    },
+    {
+      "id": "hechos9-nbla-10",
+      "number": 10,
+      "text": "Había en Damasco cierto discípulo llamado Ananías; y el Señor le dijo en una visión: «Ananías». «Aquí estoy, Señor», contestó él."
+    },
+    {
+      "id": "hechos9-nbla-11",
+      "number": 11,
+      "text": "El Señor le dijo: «Levántate y ve a la calle que se llama Derecha, y pregunta en la casa de Judas por un hombre de Tarso llamado Saulo, porque él está orando,"
+    },
+    {
+      "id": "hechos9-nbla-12",
+      "number": 12,
+      "text": "y ha visto en una visión a un hombre llamado Ananías, que entra y pone las manos sobre él para que recobre la vista»."
+    },
+    {
+      "id": "hechos9-nbla-13",
+      "number": 13,
+      "text": "Pero Ananías respondió: «Señor, he oído de muchos acerca de este hombre, cuánto mal ha hecho a Tus santos en Jerusalén,"
+    },
+    {
+      "id": "hechos9-nbla-14",
+      "number": 14,
+      "text": "y aquí tiene autoridad de los principales sacerdotes para prender a todos los que invocan Tu nombre»."
+    },
+    {
+      "id": "hechos9-nbla-15",
+      "number": 15,
+      "text": "Pero el Señor le dijo: «Ve, porque él es Mi instrumento escogido, para llevar Mi nombre en presencia de los gentiles, de los reyes y de los israelitas;"
+    },
+    {
+      "id": "hechos9-nbla-16",
+      "number": 16,
+      "text": "porque Yo le mostraré cuánto debe padecer por Mi nombre»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos9-nbla-17a",
+          "order": 1,
+          "text": "Ananías fue y entró en la casa, y después de poner las manos sobre él, dijo: «"
+        },
+        {
+          "id": "hechos9-nbla-17b",
+          "order": 2,
+          "text": "Hermano Saulo, el Señor Jesús"
+        },
+        {
+          "id": "hechos9-nbla-17c",
+          "order": 3,
+          "text": ", que se te apareció en el camino por donde venías, me ha enviado para que recobres la vista y seas lleno del Espíritu Santo»."
+        }
+      ],
+      "id": "hechos9-nbla-17",
+      "number": 17
+    },
+    {
+      "id": "hechos9-nbla-18",
+      "number": 18,
+      "text": "Al instante cayeron de sus ojos como unas escamas, y recobró la vista; y se levantó y fue bautizado."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos9-nbla-19a",
+          "order": 1,
+          "text": "Tomó alimentos y cobró fuerzas."
+        },
+        {
+          "id": "hechos9-nbla-19b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Y por varios días estuvo con los discípulos que estaban en Damasco."
+        }
+      ],
+      "id": "hechos9-nbla-19",
+      "number": 19
+    },
+    {
+      "id": "hechos9-nbla-20",
+      "number": 20,
+      "text": "Enseguida se puso a predicar de Jesús en las sinagogas, diciendo: «Él es el Hijo de Dios»."
+    },
+    {
+      "id": "hechos9-nbla-21",
+      "number": 21,
+      "text": "Y todos los que lo escuchaban estaban asombrados y decían: «¿No es este el que en Jerusalén destruía a los que invocaban este nombre, y el que había venido aquí con este propósito: para llevarlos atados ante los principales sacerdotes?»."
+    },
+    {
+      "id": "hechos9-nbla-22",
+      "number": 22,
+      "text": "Pero Saulo seguía fortaleciéndose y confundiendo a los judíos que habitaban en Damasco, demostrando que este Jesús es el Cristo."
+    },
+    {
+      "id": "hechos9-nbla-23",
+      "number": 23,
+      "text": "Después de muchos días, los judíos tramaron deshacerse de él,"
+    },
+    {
+      "id": "hechos9-nbla-24",
+      "number": 24,
+      "text": "pero su plan llegó al conocimiento de Saulo. Y aun vigilaban las puertas día y noche con el intento de matarlo;"
+    },
+    {
+      "id": "hechos9-nbla-25",
+      "number": 25,
+      "text": "pero sus discípulos lo tomaron de noche y lo sacaron por una abertura en la muralla, bajándolo en una canasta."
+    },
+    {
+      "id": "hechos9-nbla-26",
+      "number": 26,
+      "text": "Cuando Saulo llegó a Jerusalén, trataba de juntarse con los discípulos; pero todos le temían, no creyendo que era discípulo."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos9-nbla-27a",
+          "order": 1,
+          "text": "Pero Bernabé lo tomó y lo presentó a los apóstoles"
+        },
+        {
+          "id": "hechos9-nbla-27b",
+          "order": 2,
+          "text": ", y les contó cómo Saulo había visto al Señor en el camino, y que Él le había hablado, y cómo en Damasco había hablado con valor en el nombre de Jesús."
+        }
+      ],
+      "id": "hechos9-nbla-27",
+      "number": 27
+    },
+    {
+      "id": "hechos9-nbla-28",
+      "number": 28,
+      "text": "Y estaba con ellos moviéndose libremente en Jerusalén, hablando con valor en el nombre del Señor."
+    },
+    {
+      "id": "hechos9-nbla-29",
+      "number": 29,
+      "text": "También hablaba y discutía con los judíos helenistas; pero estos intentaban matarlo."
+    },
+    {
+      "id": "hechos9-nbla-30",
+      "number": 30,
+      "text": "Pero cuando los hermanos lo supieron, lo llevaron a Cesarea, y de allí lo enviaron a Tarso."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos9-nbla-31a",
+          "order": 1,
+          "text": "Entretanto la iglesia gozaba de paz por toda Judea, Galilea y Samaria, y era edificada;"
+        },
+        {
+          "id": "hechos9-nbla-31b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "y andando en el temor del Señor"
+        },
+        {
+          "id": "hechos9-nbla-31c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "y en la fortaleza del Espíritu Santo, seguía creciendo."
+        }
+      ],
+      "id": "hechos9-nbla-31",
+      "number": 31
+    },
+    {
+      "id": "hechos9-nbla-32",
+      "number": 32,
+      "text": "Mientras Pedro viajaba por todas aquellas regiones, vino también a los santos que vivían en Lida."
+    },
+    {
+      "id": "hechos9-nbla-33",
+      "number": 33,
+      "text": "Allí encontró a un hombre llamado Eneas, que había estado postrado en cama por ocho años, porque estaba paralítico."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos9-nbla-34a",
+          "order": 1,
+          "text": "Y Pedro le dijo: «Eneas, Jesucristo te sana;"
+        },
+        {
+          "id": "hechos9-nbla-34b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "levántate y haz tu cama"
+        },
+        {
+          "id": "hechos9-nbla-34c",
+          "order": 3,
+          "text": "». Y al instante se levantó."
+        }
+      ],
+      "id": "hechos9-nbla-34",
+      "number": 34
+    },
+    {
+      "id": "hechos9-nbla-35",
+      "number": 35,
+      "text": "Todos los que vivían en Lida y en Sarón lo vieron, y se convirtieron al Señor."
+    },
+    {
+      "id": "hechos9-nbla-36",
+      "number": 36,
+      "text": "Había entonces en Jope una discípula llamada Tabita, que traducido al griego es Dorcas; esta mujer era rica en obras buenas y de caridad que hacía continuamente."
+    },
+    {
+      "id": "hechos9-nbla-37",
+      "number": 37,
+      "text": "Y sucedió que en aquellos días se enfermó y murió; y lavado su cuerpo, lo pusieron en un aposento alto."
+    },
+    {
+      "id": "hechos9-nbla-38",
+      "number": 38,
+      "text": "Como Lida estaba cerca de Jope, los discípulos, al oír que Pedro estaba allí, le enviaron dos hombres, rogándole: «No tarde usted en venir a nosotros»."
+    },
+    {
+      "id": "hechos9-nbla-39",
+      "number": 39,
+      "text": "Entonces Pedro se levantó y fue con ellos. Cuando llegó lo llevaron al aposento alto, y todas las viudas lo rodearon llorando, mostrando todas las túnicas y ropas que Dorcas solía hacer cuando estaba con ellas."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos9-nbla-40a",
+          "order": 1,
+          "text": "Pero Pedro, haciendo salir a todos, se arrodilló y oró, y volviéndose al cadáver, dijo: «Tabita, levántate»."
+        },
+        {
+          "id": "hechos9-nbla-40b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Ella abrió los ojos, y al ver a Pedro, se incorporó."
+        }
+      ],
+      "id": "hechos9-nbla-40",
+      "number": 40
+    },
+    {
+      "id": "hechos9-nbla-41",
+      "number": 41,
+      "text": "Él le dio la mano y la levantó; y llamando a los santos y a las viudas, la presentó viva."
+    },
+    {
+      "id": "hechos9-nbla-42",
+      "number": 42,
+      "text": "Esto se supo en todo Jope, y muchos creyeron en el Señor."
+    },
+    {
+      "id": "hechos9-nbla-43",
+      "number": 43,
+      "text": "Pedro se quedó en Jope muchos días con un tal Simón, que era curtidor."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

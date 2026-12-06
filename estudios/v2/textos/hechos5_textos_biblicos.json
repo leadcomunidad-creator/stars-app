@@ -1,0 +1,737 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "Las dos versiones son casi idénticas, y la frase corta como un bisturí. Ananías calculó cómo quedaría ante la gente y olvidó quién estaba escuchando.",
+      "id": "hechos5-joya-01",
+      "msg": {
+        "en": "\"You didn’t lie to men but to God.\"",
+        "es": "\"No le mentiste a los hombres sino a Dios\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos5-nbla-04b"
+          ],
+          "verseId": "hechos5-nbla-04"
+        }
+      ],
+      "order": 1,
+      "range": "3-4"
+    },
+    {
+      "explanation": "El ángel llama al mensaje «Vida», con mayúscula en ambas. Lo que se anuncia es más que una doctrina que aprender: es una vida que se recibe y se estrena.",
+      "id": "hechos5-joya-02",
+      "msg": {
+        "en": "\"Tell the people everything there is to say about this Life.\"",
+        "es": "\"Díganle a la gente todo lo que hay que decir sobre esta Vida\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos5-nbla-20b"
+          ],
+          "verseId": "hechos5-nbla-20"
+        }
+      ],
+      "order": 2,
+      "range": "17-20"
+    },
+    {
+      "explanation": "Una habla de necesidad y la otra de deber. Para los apóstoles la decisión ya estaba tomada antes de entrar al salón.",
+      "id": "hechos5-joya-03",
+      "msg": {
+        "en": "\"It’s necessary to obey God rather than men.\"",
+        "es": "\"Es necesario obedecer a Dios antes que a los hombres.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos5-nbla-29b"
+          ],
+          "verseId": "hechos5-nbla-29"
+        }
+      ],
+      "order": 3,
+      "range": "29-32"
+    },
+    {
+      "explanation": "La advertencia sirve para cualquiera. Se puede creer que uno defiende a Dios mientras resiste lo que Dios está haciendo.",
+      "id": "hechos5-joya-04",
+      "msg": {
+        "en": "\"you better not be found fighting against God!\"",
+        "es": "\"más vale que no los encuentren peleando contra Dios\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos5-nbla-39b"
+          ],
+          "verseId": "hechos5-nbla-39"
+        }
+      ],
+      "order": 4,
+      "range": "38-39"
+    },
+    {
+      "explanation": "El juego de palabras de MSG, honor de ser deshonrados, voltea la escala de valores. En una cultura donde la vergüenza pública pesaba tanto como el dolor, ellos la recibieron como distinción.\nSi se leen en fila, las joyas hacen un recorrido: dejar de mentir, anunciar la Vida, decidir a quién se obedece, cuidarse de resistir a Dios y recibir con alegría el costo. Es un buen plan para cinco días de lectura personal, una frase por día, preguntando en oración dónde toca cada una y anotando la respuesta antes de empezar la jornada.",
+      "id": "hechos5-joya-05",
+      "msg": {
+        "en": "\"they had been given the honor of being dishonored on account of the Name\"",
+        "es": "\"se les había dado el honor de ser deshonrados por causa del Nombre\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos5-nbla-41b"
+          ],
+          "verseId": "hechos5-nbla-41"
+        }
+      ],
+      "order": 5,
+      "range": "40-42"
+    }
+  ],
+  "meta": {
+    "book": "Hechos",
+    "bookId": "hechos",
+    "chapter": 5,
+    "studyId": "hechos-5"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "hechos5-msg-01",
+      "msg": {
+        "en": "But a man named Ananias—his wife, Sapphira, conniving in this with him—sold a piece of land, secretly kept part of the price for himself, and then brought the rest to the apostles and made an offering of it.",
+        "es": "Pero un hombre llamado Ananías —con la complicidad de su esposa, Safira— vendió un terreno, se guardó en secreto parte del precio para sí, y luego llevó el resto a los apóstoles y lo entregó como ofrenda."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "3-4",
+      "id": "hechos5-msg-02",
+      "msg": {
+        "en": "Peter said, “Ananias, how did Satan get you to lie to the Holy Spirit and secretly keep back part of the price of the field? Before you sold it, it was all yours, and after you sold it, the money was yours to do with as you wished. So what got into you to pull a trick like this? You didn’t lie to men but to God.”",
+        "es": "Pedro dijo: «Ananías, ¿cómo logró Satanás que le mintieras al Espíritu Santo y te guardaras en secreto parte del precio del campo? Antes de venderlo, era todo tuyo, y después de venderlo, la plata era tuya para hacer con ella lo que quisieras. Entonces, ¿qué se te metió para armar una trampa así? No le mentiste a los hombres sino a Dios»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-03"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-04"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "5-6",
+      "id": "hechos5-msg-03",
+      "msg": {
+        "en": "Ananias, when he heard those words, fell down dead. That put the fear of God into everyone who heard of it. The younger men went right to work and wrapped him up, then carried him out and buried him.",
+        "es": "Cuando Ananías oyó esas palabras, cayó muerto. Eso les metió el temor de Dios a todos los que lo supieron. Los hombres más jóvenes se pusieron enseguida a la tarea, lo envolvieron, lo sacaron y lo enterraron."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-06"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "7-8",
+      "id": "hechos5-msg-04",
+      "msg": {
+        "en": "Not more than three hours later, his wife, knowing nothing of what had happened, came in. Peter said, “Tell me, were you given this price for your field?”\n\"Yes,” she said, “that price.”",
+        "es": "No habían pasado más de tres horas cuando entró su esposa, sin saber nada de lo ocurrido. Pedro le dijo: «Dime, ¿les dieron este precio por su campo?».\n«Sí —dijo ella—, ese precio»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-08"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "9-10",
+      "id": "hechos5-msg-05",
+      "msg": {
+        "en": "Peter responded, “What’s going on here that you connived to conspire against the Spirit of the Master? The men who buried your husband are at the door, and you’re next.” No sooner were the words out of his mouth than she also fell down, dead. When the young men returned they found her body. They carried her out and buried her beside her husband.",
+        "es": "Pedro respondió: «¿Qué es esto de ponerse de acuerdo para conspirar contra el Espíritu del Señor? Los hombres que enterraron a tu esposo están en la puerta, y sigues tú». No habían terminado de salir las palabras de su boca cuando ella también cayó muerta. Al regresar los jóvenes encontraron su cuerpo. La sacaron y la enterraron junto a su esposo."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-10"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "11",
+      "id": "hechos5-msg-06",
+      "msg": {
+        "en": "By this time the whole church and, in fact, everyone who heard of these things had a healthy respect for God. They knew God was not to be trifled with.",
+        "es": "Para entonces toda la iglesia y, en realidad, todos los que oyeron estas cosas tenían un sano respeto por Dios. Sabían que con Dios no se juega."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-11"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "12-16",
+      "id": "hechos5-msg-07",
+      "msg": {
+        "en": "Through the work of the apostles, many God-signs were set up among the people, many wonderful things done. They all met regularly and in remarkable harmony on the Temple porch named after Solomon. But even though people admired them a lot, outsiders were wary about joining them. On the other hand, those who put their trust in the Master were added right and left, men and women both. They even carried the sick out into the streets and laid them on stretchers and bedrolls, hoping they would be touched by Peter’s shadow when he walked by. They came from the villages surrounding Jerusalem, throngs of them, bringing the sick and bedeviled. And they all were healed.",
+        "es": "Por medio del trabajo de los apóstoles se levantaron entre el pueblo muchas señales de Dios, se hicieron muchas cosas maravillosas. Todos se reunían con regularidad y en notable armonía en el pórtico del templo que lleva el nombre de Salomón. Pero aunque la gente los admiraba mucho, los de afuera tenían recelo de unirse a ellos. Por otro lado, los que ponían su confianza en el Señor eran añadidos a diestra y siniestra, hombres y mujeres por igual. Hasta sacaban a los enfermos a las calles y los acostaban en camillas y esteras, con la esperanza de que los tocara la sombra de Pedro cuando pasara. Llegaban de los pueblos alrededor de Jerusalén, multitudes de ellos, trayendo a los enfermos y atormentados. Y todos eran sanados."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-12"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-14"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-16"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "17-20",
+      "id": "hechos5-msg-08",
+      "msg": {
+        "en": "Provoked mightily by all this, the Chief Priest and those on his side, mainly the sect of Sadducees, went into action, arrested the apostles and put them in the town jail. But during the night an angel of God opened the jailhouse door and led them out. He said, “Go to the Temple and take your stand. Tell the people everything there is to say about this Life.”\nPromptly obedient, they entered the Temple at daybreak and went on with their teaching.",
+        "es": "Muy provocados por todo esto, el sumo sacerdote y los de su lado, principalmente la secta de los saduceos, entraron en acción, arrestaron a los apóstoles y los metieron en la cárcel del pueblo. Pero durante la noche un ángel de Dios abrió la puerta de la cárcel y los sacó. Les dijo: «Vayan al templo y planten posición. Díganle a la gente todo lo que hay que decir sobre esta Vida».\nObedientes de inmediato, entraron al templo al amanecer y siguieron con su enseñanza."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-17"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-18"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-19"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-20"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "21-23",
+      "id": "hechos5-msg-09",
+      "msg": {
+        "en": "Meanwhile, the Chief Priest and his cronies convened the High Council, Israel’s senate, and sent to the jail to have the prisoners brought in. When the police got there, they couldn’t find them anywhere in the jail. They went back and reported, “We found the jail locked tight as a drum and the guards posted at the doors, but when we went inside we didn’t find a soul.”",
+        "es": "Mientras tanto, el sumo sacerdote y sus compinches convocaron al Concilio Supremo, el senado de Israel, y mandaron a la cárcel a que trajeran a los presos. Cuando la policía llegó, no los encontró por ningún lado en la cárcel. Regresaron e informaron: «Encontramos la cárcel cerrada a piedra y lodo y los guardias apostados en las puertas, pero cuando entramos no hallamos ni un alma»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-21"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-22"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-23"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "24",
+      "id": "hechos5-msg-10",
+      "msg": {
+        "en": "The chief of the Temple police and the high priests were puzzled. “What’s going on here anyway?”",
+        "es": "El jefe de la policía del templo y los sumos sacerdotes quedaron desconcertados. «¿Pero qué está pasando aquí?»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-24"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "25-26",
+      "id": "hechos5-msg-11",
+      "msg": {
+        "en": "Just then someone showed up and said, “Did you know that the men you put in jail are back in the Temple teaching the people?” The chief and his police went and got them, but they handled them gently, fearful that the people would riot and turn on them.",
+        "es": "En ese momento apareció alguien y dijo: «¿Sabían que los hombres que metieron a la cárcel están otra vez en el templo enseñando a la gente?». El jefe y su policía fueron por ellos, pero los trataron con suavidad, por miedo a que el pueblo se alborotara y se les viniera encima."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-25"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-26"
+        }
+      ],
+      "order": 11
+    },
+    {
+      "editorialRange": "27-28",
+      "id": "hechos5-msg-12",
+      "msg": {
+        "en": "Bringing them back, they stood them before the High Council. The Chief Priest said, “Didn’t we give you strict orders not to teach in Jesus’ name? And here you have filled Jerusalem with your teaching and are trying your best to blame us for the death of this man.”",
+        "es": "Los trajeron de vuelta y los pararon ante el Concilio Supremo. El sumo sacerdote dijo: «¿No les dimos órdenes estrictas de no enseñar en el nombre de Jesús? Y aquí han llenado a Jerusalén con su enseñanza y hacen todo lo posible por echarnos la culpa de la muerte de este hombre»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-27"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-28"
+        }
+      ],
+      "order": 12
+    },
+    {
+      "editorialRange": "29-32",
+      "id": "hechos5-msg-13",
+      "msg": {
+        "en": "Peter and the apostles answered, “It’s necessary to obey God rather than men. The God of our ancestors raised up Jesus, the One you killed by hanging him on a cross. God set him on high at his side, Prince and Savior, to give Israel the gift of a changed life and sins forgiven. And we are witnesses to these things. The Holy Spirit, whom God gives to those who obey him, corroborates every detail.”",
+        "es": "Pedro y los apóstoles respondieron: «Es necesario obedecer a Dios antes que a los hombres. El Dios de nuestros antepasados levantó a Jesús, el que ustedes mataron colgándolo en una cruz. Dios lo puso en lo alto, a su lado, como Príncipe y Salvador, para darle a Israel el regalo de una vida cambiada y de pecados perdonados. Y nosotros somos testigos de estas cosas. El Espíritu Santo, que Dios da a los que le obedecen, confirma cada detalle»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-29"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-30"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-31"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-32"
+        }
+      ],
+      "order": 13
+    },
+    {
+      "editorialRange": "33-37",
+      "id": "hechos5-msg-14",
+      "msg": {
+        "en": "When they heard that, they were furious and wanted to kill them on the spot. But one of the council members stood up, a Pharisee by the name of Gamaliel, a teacher of God’s Law who was honored by everyone. He ordered the men taken out of the room for a short time, then said, “Fellow Israelites, be careful what you do to these men. Not long ago Theudas made something of a splash, claiming to be somebody, and got about four hundred men to join him. He was killed, his followers dispersed, and nothing came of it. A little later, at the time of the census, Judas the Galilean appeared and acquired a following. He also fizzled out and the people following him were scattered to the four winds.",
+        "es": "Cuando oyeron eso, se enfurecieron y querían matarlos ahí mismo. Pero uno de los miembros del concilio se puso de pie, un fariseo llamado Gamaliel, maestro de la Ley de Dios, honrado por todos. Ordenó que sacaran a los hombres del salón por un momento y dijo: «Compatriotas israelitas, cuidado con lo que les hacen a estos hombres. No hace mucho Teudas armó cierto revuelo, diciendo que era alguien, y consiguió que unos cuatrocientos hombres se le unieran. Lo mataron, sus seguidores se dispersaron y todo quedó en nada. Un poco después, en tiempos del censo, apareció Judas el Galileo y se hizo a unos seguidores. También se desinfló, y la gente que lo seguía se regó a los cuatro vientos."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-33"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-34"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-35"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-36"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-37"
+        }
+      ],
+      "order": 14
+    },
+    {
+      "editorialRange": "38-39",
+      "id": "hechos5-msg-15",
+      "msg": {
+        "en": "“So I am telling you: Hands off these men! Let them alone. If this program or this work is merely human, it will fall apart, but if it is of God, there is nothing you can do about it—and you better not be found fighting against God!”",
+        "es": "»Así que les digo: ¡No les pongan la mano a estos hombres! Déjenlos quietos. Si este programa o esta obra es apenas humana, se va a desbaratar, pero si es de Dios, no hay nada que puedan hacer, ¡y más vale que no los encuentren peleando contra Dios!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-38"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-39"
+        }
+      ],
+      "order": 15
+    },
+    {
+      "editorialRange": "40-42",
+      "id": "hechos5-msg-16",
+      "msg": {
+        "en": "That convinced them. They called the apostles back in. After giving them a thorough whipping, they warned them not to speak in Jesus’ name and sent them off. The apostles went out of the High Council overjoyed because they had been given the honor of being dishonored on account of the Name. Every day they were in the Temple and homes, teaching and preaching Christ Jesus, not letting up for a minute.",
+        "es": "Eso los convenció. Volvieron a llamar a los apóstoles. Después de darles una buena azotaina, les advirtieron que no hablaran en el nombre de Jesús y los despacharon. Los apóstoles salieron del Concilio Supremo felices porque se les había dado el honor de ser deshonrados por causa del Nombre. Cada día estaban en el templo y en las casas, enseñando y predicando a Cristo Jesús, sin aflojar ni un minuto."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-40"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-41"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos5-nbla-42"
+        }
+      ],
+      "order": 16
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "hechos5-nbla-01",
+      "number": 1,
+      "text": "Pero cierto hombre llamado Ananías, con Safira su mujer, vendió una propiedad,"
+    },
+    {
+      "id": "hechos5-nbla-02",
+      "number": 2,
+      "text": "y se quedó con parte del precio, sabiéndolo también su mujer; y trayendo la otra parte, la puso a los pies de los apóstoles."
+    },
+    {
+      "id": "hechos5-nbla-03",
+      "number": 3,
+      "text": "Pero Pedro dijo: «Ananías, ¿por qué ha llenado Satanás tu corazón para mentir al Espíritu Santo, y quedarte con parte del precio del terreno?"
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos5-nbla-04a",
+          "order": 1,
+          "text": "Mientras estaba sin venderse, ¿no te pertenecía? Y después de vendida, ¿no estaba bajo tu poder? ¿Por qué concebiste este asunto en tu corazón?"
+        },
+        {
+          "id": "hechos5-nbla-04b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "No has mentido a los hombres sino a Dios»."
+        }
+      ],
+      "id": "hechos5-nbla-04",
+      "number": 4
+    },
+    {
+      "id": "hechos5-nbla-05",
+      "number": 5,
+      "text": "Al oír Ananías estas palabras, cayó y expiró; y vino un gran temor sobre todos los que lo supieron."
+    },
+    {
+      "id": "hechos5-nbla-06",
+      "number": 6,
+      "text": "Entonces los jóvenes se levantaron y lo cubrieron, y sacándolo, le dieron sepultura."
+    },
+    {
+      "id": "hechos5-nbla-07",
+      "number": 7,
+      "text": "Como tres horas después entró su mujer, no sabiendo lo que había sucedido."
+    },
+    {
+      "id": "hechos5-nbla-08",
+      "number": 8,
+      "text": "Y Pedro le preguntó: «Dime, ¿vendieron el terreno en tal precio?». «Sí, ese fue el precio», dijo ella."
+    },
+    {
+      "id": "hechos5-nbla-09",
+      "number": 9,
+      "text": "Entonces Pedro le dijo: «¿Por qué se pusieron de acuerdo para poner a prueba al Espíritu del Señor? Mira, los pies de los hombres que sepultaron a tu marido están a la puerta, y te sacarán también a ti»."
+    },
+    {
+      "id": "hechos5-nbla-10",
+      "number": 10,
+      "text": "Al instante ella cayó a los pies de él, y expiró. Al entrar los jóvenes, la hallaron muerta; entonces la sacaron y le dieron sepultura junto a su marido."
+    },
+    {
+      "id": "hechos5-nbla-11",
+      "number": 11,
+      "text": "Y vino un gran temor sobre toda la iglesia y sobre todos los que supieron estas cosas."
+    },
+    {
+      "id": "hechos5-nbla-12",
+      "number": 12,
+      "text": "Por mano de los apóstoles se realizaban muchas señales y prodigios entre el pueblo; y acostumbraban a estar todos de común acuerdo en el pórtico de Salomón."
+    },
+    {
+      "id": "hechos5-nbla-13",
+      "number": 13,
+      "text": "Pero ninguno de los demás se atrevía a juntarse con ellos; sin embargo, el pueblo los tenía en gran estima."
+    },
+    {
+      "id": "hechos5-nbla-14",
+      "number": 14,
+      "text": "Y más y más creyentes en el Señor, multitud de hombres y de mujeres, se añadían constantemente al número de ellos,"
+    },
+    {
+      "id": "hechos5-nbla-15",
+      "number": 15,
+      "text": "a tal punto que aun sacaban a los enfermos a las calles y los tendían en lechos y camillas, para que al pasar Pedro, siquiera su sombra cayera sobre alguno de ellos."
+    },
+    {
+      "id": "hechos5-nbla-16",
+      "number": 16,
+      "text": "También la gente de las ciudades en los alrededores de Jerusalén acudía trayendo enfermos y atormentados por espíritus inmundos, y todos eran sanados."
+    },
+    {
+      "id": "hechos5-nbla-17",
+      "number": 17,
+      "text": "Pero levantándose el sumo sacerdote, y todos los que estaban con él, (es decir, la secta de los saduceos), se llenaron de celo."
+    },
+    {
+      "id": "hechos5-nbla-18",
+      "number": 18,
+      "text": "Entonces echaron mano a los apóstoles y los pusieron en una cárcel pública."
+    },
+    {
+      "id": "hechos5-nbla-19",
+      "number": 19,
+      "text": "Pero durante la noche, un ángel del Señor, abrió las puertas de la cárcel y sacándolos, les dijo:"
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos5-nbla-20a",
+          "order": 1,
+          "text": "«Vayan, preséntense en el templo, y"
+        },
+        {
+          "id": "hechos5-nbla-20b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "hablen al pueblo todo el mensaje de esta Vida»."
+        }
+      ],
+      "id": "hechos5-nbla-20",
+      "number": 20
+    },
+    {
+      "id": "hechos5-nbla-21",
+      "number": 21,
+      "text": "Habiendo oído esto, al amanecer entraron en el templo y enseñaban. Cuando llegaron el sumo sacerdote y los que estaban con él, convocaron al Concilio, es decir, a todo el Senado de los israelitas. Y mandaron traer de la cárcel a los apóstoles."
+    },
+    {
+      "id": "hechos5-nbla-22",
+      "number": 22,
+      "text": "Pero los guardias que fueron no los encontraron en la cárcel; volvieron, pues, y les informaron:"
+    },
+    {
+      "id": "hechos5-nbla-23",
+      "number": 23,
+      "text": "«Encontramos la cárcel cerrada con toda seguridad y los guardias de pie a las puertas; pero cuando abrimos, a nadie hallamos dentro»."
+    },
+    {
+      "id": "hechos5-nbla-24",
+      "number": 24,
+      "text": "Cuando oyeron estas palabras el capitán de la guardia del templo y los principales sacerdotes, se quedaron muy perplejos a causa de ellas, pensando en qué terminaría aquello."
+    },
+    {
+      "id": "hechos5-nbla-25",
+      "number": 25,
+      "text": "Pero alguien se presentó y les informó: «Miren, los hombres que pusieron en la cárcel están en el templo enseñando al pueblo»."
+    },
+    {
+      "id": "hechos5-nbla-26",
+      "number": 26,
+      "text": "Entonces el capitán fue con los guardias y los trajo sin violencia porque temían al pueblo, no fuera que los apedrearan."
+    },
+    {
+      "id": "hechos5-nbla-27",
+      "number": 27,
+      "text": "Cuando los trajeron, los pusieron ante el Concilio, y el sumo sacerdote los interrogó:"
+    },
+    {
+      "id": "hechos5-nbla-28",
+      "number": 28,
+      "text": "«Les dimos órdenes estrictas de no continuar enseñando en este Nombre, y han llenado a Jerusalén con sus enseñanzas, y quieren traer sobre nosotros la sangre de este Hombre»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos5-nbla-29a",
+          "order": 1,
+          "text": "Pero Pedro y los apóstoles respondieron: «"
+        },
+        {
+          "id": "hechos5-nbla-29b",
+          "order": 2,
+          "text": "Debemos obedecer a Dios en vez de obedecer a los hombres."
+        }
+      ],
+      "id": "hechos5-nbla-29",
+      "number": 29
+    },
+    {
+      "id": "hechos5-nbla-30",
+      "number": 30,
+      "text": "El Dios de nuestros padres resucitó a Jesús, a quien ustedes mataron y colgaron en una cruz."
+    },
+    {
+      "id": "hechos5-nbla-31",
+      "number": 31,
+      "text": "A Él Dios lo exaltó a Su diestra como Príncipe y Salvador, para dar arrepentimiento a Israel, y perdón de pecados."
+    },
+    {
+      "id": "hechos5-nbla-32",
+      "number": 32,
+      "text": "Y nosotros somos testigos de estas cosas; y también el Espíritu Santo, el cual Dios ha dado a los que le obedecen»."
+    },
+    {
+      "id": "hechos5-nbla-33",
+      "number": 33,
+      "text": "Cuando ellos oyeron esto, se sintieron profundamente ofendidos y querían matarlos."
+    },
+    {
+      "id": "hechos5-nbla-34",
+      "number": 34,
+      "text": "Pero cierto fariseo llamado Gamaliel, maestro de la ley, respetado por todo el pueblo, se levantó en el Concilio y ordenó que sacaran fuera a los apóstoles por un momento."
+    },
+    {
+      "id": "hechos5-nbla-35",
+      "number": 35,
+      "text": "Entonces les dijo: «Hombres de Israel, tengan cuidado de lo que van a hacer con estos hombres."
+    },
+    {
+      "id": "hechos5-nbla-36",
+      "number": 36,
+      "text": "Porque hace algún tiempo Teudas se levantó pretendiendo ser alguien; y un grupo como de 400 hombres se unió a él. Y fue muerto, y todos los que lo seguían fueron dispersos y reducidos a nada."
+    },
+    {
+      "id": "hechos5-nbla-37",
+      "number": 37,
+      "text": "Después de él, se levantó Judas de Galilea en los días del censo, y llevó mucha gente tras sí; él también pereció, y todos los que lo seguían se dispersaron."
+    },
+    {
+      "id": "hechos5-nbla-38",
+      "number": 38,
+      "text": "»Por tanto, en este caso les digo que no tengan nada que ver con estos hombres y déjenlos en paz, porque si este plan o acción es de los hombres, perecerá;"
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos5-nbla-39a",
+          "order": 1,
+          "text": "pero si es de Dios, no podrán destruirlos;"
+        },
+        {
+          "id": "hechos5-nbla-39b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "no sea que se hallen luchando contra Dios»."
+        }
+      ],
+      "id": "hechos5-nbla-39",
+      "number": 39
+    },
+    {
+      "id": "hechos5-nbla-40",
+      "number": 40,
+      "text": "Ellos aceptaron su consejo, y después de llamar a los apóstoles, los azotaron y les ordenaron que no hablaran más en el nombre de Jesús y los soltaron."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos5-nbla-41a",
+          "order": 1,
+          "text": "Los apóstoles, pues, salieron de la presencia del Concilio, regocijándose de que"
+        },
+        {
+          "id": "hechos5-nbla-41b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "hubieran sido considerados dignos de sufrir afrenta por Su Nombre."
+        }
+      ],
+      "id": "hechos5-nbla-41",
+      "number": 41
+    },
+    {
+      "id": "hechos5-nbla-42",
+      "number": 42,
+      "text": "Y todos los días, en el templo y de casa en casa, no cesaban de enseñar y proclamar el evangelio de Jesús como el Cristo."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

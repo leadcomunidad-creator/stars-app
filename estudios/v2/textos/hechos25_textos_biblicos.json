@@ -1,0 +1,604 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "Una defensa sin adornos. Quien no tiene qué esconder puede ser breve y dejar que los hechos hablen.",
+      "id": "hechos25-joya-01",
+      "msg": {
+        "en": "\"Period.\"",
+        "es": "\"Punto.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos25-nbla-08b"
+          ],
+          "verseId": "hechos25-nbla-08"
+        }
+      ],
+      "order": 1,
+      "range": "8"
+    },
+    {
+      "explanation": "Tres palabras cambian el rumbo de su vida. Con ellas cierra la puerta de la emboscada y abre la del mar hacia Roma.",
+      "id": "hechos25-joya-02",
+      "msg": {
+        "en": "\"I appeal to Caesar.\"",
+        "es": "\"Apelo al César\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos25-nbla-11b"
+          ],
+          "verseId": "hechos25-nbla-11"
+        }
+      ],
+      "order": 2,
+      "range": "10-11"
+    },
+    {
+      "explanation": "Festo presume de un principio justo. La escena anterior muestra que estuvo cerca de sacrificarlo para quedar bien.",
+      "id": "hechos25-joya-03",
+      "msg": {
+        "en": "\"Just because a man is accused, we don’t throw him out to the dogs.\"",
+        "es": "\"No porque acusen a un hombre lo vamos a echar a los perros\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos25-nbla-16b"
+          ],
+          "verseId": "hechos25-nbla-16"
+        }
+      ],
+      "order": 3,
+      "range": "13-17"
+    },
+    {
+      "explanation": "Dicho con indiferencia, es el resumen más exacto del evangelio que sale de un despacho. Todo depende de si está vivo.",
+      "id": "hechos25-joya-04",
+      "msg": {
+        "en": "\"a dead man named Jesus, who the prisoner claimed was alive\"",
+        "es": "\"un muerto llamado Jesús, que según el preso estaba vivo\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos25-nbla-19b"
+          ],
+          "verseId": "hechos25-nbla-19"
+        }
+      ],
+      "order": 4,
+      "range": "18-21"
+    },
+    {
+      "explanation": "La sala está llena de gente que importa según el mundo. Entra un hombre preso, y es él quien tiene la noticia que importa.",
+      "id": "hechos25-joya-05",
+      "msg": {
+        "en": "\"everybody who was anybody in Caesarea\"",
+        "es": "\"todo el que era alguien en Cesarea\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos25-nbla-23b"
+          ],
+          "verseId": "hechos25-nbla-23"
+        }
+      ],
+      "order": 5,
+      "range": "23"
+    }
+  ],
+  "meta": {
+    "book": "Hechos",
+    "bookId": "hechos",
+    "chapter": 25,
+    "studyId": "hechos-25"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-3",
+      "id": "hechos25-msg-01",
+      "msg": {
+        "en": "Three days after Festus arrived in Caesarea to take up his duties as governor, he went up to Jerusalem. The high priests and top leaders renewed their vendetta against Paul. They asked Festus if he wouldn’t please do them a favor by sending Paul to Jerusalem to respond to their charges. A lie, of course—they had revived their old plot to set an ambush and kill him along the way.",
+        "es": "Tres días después de llegar a Cesarea a asumir sus funciones como gobernador, Festo subió a Jerusalén. Los jefes de los sacerdotes y los principales líderes renovaron su campaña contra Pablo. Le pidieron a Festo que si no tendría la bondad de hacerles el favor de enviar a Pablo a Jerusalén para responder a sus cargos. Una mentira, por supuesto: habían revivido su viejo plan de tender una emboscada y matarlo en el camino."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-02"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-03"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "4-5",
+      "id": "hechos25-msg-02",
+      "msg": {
+        "en": "Festus answered that Caesarea was the proper jurisdiction for Paul, and that he himself was going back there in a few days. “You’re perfectly welcome,” he said, “to go back with me then and accuse him of whatever you think he’s done wrong.”",
+        "es": "Festo contestó que Cesarea era la jurisdicción que le correspondía a Pablo, y que él mismo volvería allá en pocos días. «Con todo gusto», dijo, «pueden regresar entonces conmigo y acusarlo de lo que crean que ha hecho mal»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-04"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-05"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "6-7",
+      "id": "hechos25-msg-03",
+      "msg": {
+        "en": "About eight or ten days later, Festus returned to Caesarea. The next morning he took his place in the courtroom and had Paul brought in. The minute he walked in, the Jews who had come down from Jerusalem were all over him, hurling the most extreme accusations, none of which they could prove.",
+        "es": "Unos ocho o diez días después, Festo regresó a Cesarea. A la mañana siguiente ocupó su lugar en la sala del tribunal e hizo traer a Pablo. Apenas entró, los judíos que habían bajado de Jerusalén se le fueron encima, lanzando las acusaciones más extremas, ninguna de las cuales podían probar."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-07"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "8",
+      "id": "hechos25-msg-04",
+      "msg": {
+        "en": "Then Paul took the stand and said simply, “I’ve done nothing wrong against the Jewish religion, or the Temple, or Caesar. Period.”",
+        "es": "Entonces Pablo subió al estrado y dijo con sencillez: «No he hecho nada malo contra la religión judía, ni contra el Templo, ni contra el César. Punto»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-08"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "9",
+      "id": "hechos25-msg-05",
+      "msg": {
+        "en": "Festus, though, wanted to get on the good side of the Jews and so said, “How would you like to go up to Jerusalem, and let me conduct your trial there?”",
+        "es": "Festo, sin embargo, quería quedar bien con los judíos, así que dijo: «¿Qué te parecería subir a Jerusalén y dejarme llevar allá tu juicio?»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-09"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "10-11",
+      "id": "hechos25-msg-06",
+      "msg": {
+        "en": "Paul answered, “I’m standing at this moment before Caesar’s bar of justice, where I have a perfect right to stand. And I’m going to keep standing here. I’ve done nothing wrong to the Jews, and you know it as well as I do. If I’ve committed a crime and deserve death, name the day. I can face it. But if there’s nothing to their accusations—and you know there isn’t—nobody can force me to go along with their nonsense. We’ve fooled around here long enough. I appeal to Caesar.”",
+        "es": "Pablo contestó: «En este momento estoy ante el tribunal de justicia del César, donde tengo pleno derecho de estar. Y aquí me voy a quedar. No les he hecho ningún mal a los judíos, y usted lo sabe tan bien como yo. Si he cometido un delito y merezco la muerte, fije el día. Puedo afrontarlo. Pero si no hay nada en sus acusaciones —y usted sabe que no lo hay—, nadie puede obligarme a seguirles la corriente en sus tonterías. Ya hemos perdido bastante tiempo aquí. Apelo al César»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-11"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "12",
+      "id": "hechos25-msg-07",
+      "msg": {
+        "en": "Festus huddled with his advisors briefly and then gave his verdict: “You’ve appealed to Caesar; you’ll go to Caesar!”",
+        "es": "Festo deliberó brevemente con sus consejeros y luego dio su veredicto: «Has apelado al César; ¡al César irás!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-12"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "13-17",
+      "id": "hechos25-msg-08",
+      "msg": {
+        "en": "A few days later King Agrippa and his wife, Bernice, visited Caesarea to welcome Festus to his new post. After several days, Festus brought up Paul’s case to the king. “I have a man on my hands here, a prisoner left by Felix. When I was in Jerusalem, the high priests and Jewish leaders brought a bunch of accusations against him and wanted me to sentence him to death. I told them that wasn’t the way we Romans did things. Just because a man is accused, we don’t throw him out to the dogs. We make sure the accused has a chance to face his accusers and defend himself of the charges. So when they came down here I got right on the case. I took my place in the courtroom and put the man on the stand.",
+        "es": "Unos días después el rey Agripa y su esposa, Berenice, visitaron Cesarea para darle la bienvenida a Festo en su nuevo cargo. Pasados varios días, Festo le planteó al rey el caso de Pablo. «Tengo entre manos a un hombre, un preso que dejó Félix. Cuando estuve en Jerusalén, los jefes de los sacerdotes y los líderes judíos trajeron un montón de acusaciones contra él y querían que lo sentenciara a muerte. Les dije que así no hacíamos las cosas los romanos. No porque acusen a un hombre lo vamos a echar a los perros. Nos aseguramos de que el acusado tenga ocasión de enfrentar a sus acusadores y defenderse de los cargos. Así que cuando bajaron aquí me puse enseguida con el caso. Ocupé mi lugar en la sala y puse al hombre en el estrado."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-14"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-16"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-17"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "18-21",
+      "id": "hechos25-msg-09",
+      "msg": {
+        "en": "“The accusers came at him from all sides, but their accusations turned out to be nothing more than arguments about their religion and a dead man named Jesus, who the prisoner claimed was alive. Since I’m a newcomer here and don’t understand everything involved in cases like this, I asked if he’d be willing to go to Jerusalem and be tried there. Paul refused and demanded a hearing before His Majesty in our highest court. So I ordered him returned to custody until I could send him to Caesar in Rome.”",
+        "es": "»Los acusadores se le fueron encima por todos lados, pero sus acusaciones resultaron no ser más que discusiones sobre su religión y sobre un muerto llamado Jesús, que según el preso estaba vivo. Como soy nuevo aquí y no entiendo todo lo que implican casos como este, le pregunté si estaría dispuesto a ir a Jerusalén y ser juzgado allá. Pablo se negó y exigió ser oído por Su Majestad en nuestro tribunal más alto. Así que ordené devolverlo a custodia hasta que pueda enviarlo al César, en Roma»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-18"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-19"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-21"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "22",
+      "id": "hechos25-msg-10",
+      "msg": {
+        "en": "Agrippa said, “I’d like to see this man and hear his story.”\n“Good,” said Festus. “We’ll bring him in first thing in the morning and you’ll hear it for yourself.”",
+        "es": "Agripa dijo: «Me gustaría ver a ese hombre y oír su historia».\n«Muy bien», dijo Festo. «Mañana a primera hora lo traemos y lo oirás tú mismo»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-22"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "23",
+      "id": "hechos25-msg-11",
+      "msg": {
+        "en": "The next day everybody who was anybody in Caesarea found his way to the Great Hall, along with the top military brass. Agrippa and Bernice made a flourishing grand entrance and took their places. Festus then ordered Paul brought in.",
+        "es": "Al día siguiente todo el que era alguien en Cesarea se abrió camino hasta el Gran Salón, junto con la plana mayor militar. Agripa y Berenice hicieron una entrada triunfal y ocuparon sus puestos. Entonces Festo ordenó que trajeran a Pablo."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-23"
+        }
+      ],
+      "order": 11
+    },
+    {
+      "editorialRange": "24-26",
+      "id": "hechos25-msg-12",
+      "msg": {
+        "en": "Festus said, “King Agrippa and distinguished guests, take a good look at this man. A bunch of Jews petitioned me first in Jerusalem, and later here, to do away with him. They have been most vehement in demanding his execution. I looked into it and decided that he had committed no crime. He requested a trial before Caesar and I agreed to send him to Rome. But what am I going to write to my master, Caesar? All the charges made by the Jews were fabrications, and I’ve uncovered nothing else.",
+        "es": "Festo dijo: «Rey Agripa y distinguidos invitados, miren bien a este hombre. Un grupo de judíos me pidió, primero en Jerusalén y después aquí, que acabara con él. Han exigido con la mayor vehemencia su ejecución. Lo investigué y concluí que no había cometido ningún delito. Él pidió un juicio ante el César y acepté enviarlo a Roma. Pero ¿qué le voy a escribir a mi señor, el César? Todos los cargos que hicieron los judíos eran inventos, y no he descubierto nada más."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-24"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-25"
+        },
+        {
+          "clauseIds": [
+            "hechos25-nbla-26a"
+          ],
+          "verseId": "hechos25-nbla-26"
+        }
+      ],
+      "order": 12
+    },
+    {
+      "editorialRange": "26-27",
+      "id": "hechos25-msg-13",
+      "msg": {
+        "en": "“That’s why I’ve brought him before this company, and especially you, King Agrippa: so we can come up with something in the nature of a charge that will hold water. For it seems to me silly to send a prisoner all that way for a trial and not be able to document what he did wrong.”",
+        "es": "»Por eso lo he traído ante esta concurrencia, y especialmente ante usted, rey Agripa: para que podamos sacar algo parecido a un cargo que se sostenga. Porque me parece una tontería enviar a un preso tan lejos para un juicio y no poder documentar qué hizo mal»."
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos25-nbla-26b"
+          ],
+          "verseId": "hechos25-nbla-26"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos25-nbla-27"
+        }
+      ],
+      "order": 13
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "hechos25-nbla-01",
+      "number": 1,
+      "text": "Festo, entonces, tres días después de haber llegado a la provincia, subió a Jerusalén desde Cesarea."
+    },
+    {
+      "id": "hechos25-nbla-02",
+      "number": 2,
+      "text": "Y los principales sacerdotes y los judíos más influyentes le presentaron acusaciones contra Pablo, e insistían con Festo,"
+    },
+    {
+      "id": "hechos25-nbla-03",
+      "number": 3,
+      "text": "pidiéndole, el favor de que hiciera traer a Pablo a Jerusalén, preparando ellos, al mismo tiempo, una emboscada para matarlo en el camino."
+    },
+    {
+      "id": "hechos25-nbla-04",
+      "number": 4,
+      "text": "Pero Festo respondió que Pablo estaba bajo custodia en Cesarea, y que en breve él mismo saldría para allá."
+    },
+    {
+      "id": "hechos25-nbla-05",
+      "number": 5,
+      "text": "Por tanto dijo*: «Que los más influyentes de ustedes vayan allá conmigo, y si hay algo malo en el hombre, que lo acusen»."
+    },
+    {
+      "id": "hechos25-nbla-06",
+      "number": 6,
+      "text": "Después de haberse quedado no más de ocho o diez días entre ellos, descendió a Cesarea, y al día siguiente se sentó en el tribunal y ordenó que trajeran a Pablo."
+    },
+    {
+      "id": "hechos25-nbla-07",
+      "number": 7,
+      "text": "Cuando este llegó, lo rodearon los judíos que habían descendido de Jerusalén, presentando contra él muchas y graves acusaciones que no podían probar,"
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos25-nbla-08a",
+          "order": 1,
+          "text": "mientras Pablo decía en defensa propia: «"
+        },
+        {
+          "id": "hechos25-nbla-08b",
+          "order": 2,
+          "text": "No he cometido ningún delito"
+        },
+        {
+          "id": "hechos25-nbla-08c",
+          "order": 3,
+          "text": ", ni contra la ley de los judíos, ni contra el templo, ni contra César»."
+        }
+      ],
+      "id": "hechos25-nbla-08",
+      "number": 8
+    },
+    {
+      "id": "hechos25-nbla-09",
+      "number": 9,
+      "text": "Pero Festo, queriendo hacer un favor a los judíos, respondió a Pablo, y dijo: «¿Estás dispuesto a subir a Jerusalén y a ser juzgado delante de mí por estas acusaciones?»."
+    },
+    {
+      "id": "hechos25-nbla-10",
+      "number": 10,
+      "text": "Entonces Pablo respondió: «Ante el tribunal de César estoy, que es donde debo ser juzgado. Ningún agravio he hecho a los judíos, como también usted muy bien sabe."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos25-nbla-11a",
+          "order": 1,
+          "text": "Si soy, pues, un malhechor y he hecho algo digno de muerte, no rehúso morir. Pero si ninguna de esas cosas de que estos me acusan es verdad, nadie puede entregarme a ellos."
+        },
+        {
+          "id": "hechos25-nbla-11b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Apelo a César»."
+        }
+      ],
+      "id": "hechos25-nbla-11",
+      "number": 11
+    },
+    {
+      "id": "hechos25-nbla-12",
+      "number": 12,
+      "text": "Entonces Festo, habiendo deliberado con el consejo, respondió: «A César has apelado, a César irás»."
+    },
+    {
+      "id": "hechos25-nbla-13",
+      "number": 13,
+      "text": "Pasados varios días, el rey Herodes Agripa II y Berenice llegaron a Cesarea y fueron a saludar a Festo."
+    },
+    {
+      "id": "hechos25-nbla-14",
+      "number": 14,
+      "text": "Como estuvieron allí muchos días, Festo presentó el caso de Pablo ante el rey, diciendo: «Hay un hombre que Félix dejó preso,"
+    },
+    {
+      "id": "hechos25-nbla-15",
+      "number": 15,
+      "text": "acerca del cual, estando yo en Jerusalén, los principales sacerdotes y los ancianos de los judíos presentaron acusaciones contra él, pidiendo sentencia condenatoria contra él."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos25-nbla-16a",
+          "order": 1,
+          "text": "Yo les respondí que"
+        },
+        {
+          "id": "hechos25-nbla-16b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "no es costumbre de los romanos entregar a un hombre sin que antes el acusado confronte a sus acusadores"
+        },
+        {
+          "id": "hechos25-nbla-16c",
+          "order": 3,
+          "text": ", y tenga la oportunidad de defenderse de los cargos."
+        }
+      ],
+      "id": "hechos25-nbla-16",
+      "number": 16
+    },
+    {
+      "id": "hechos25-nbla-17",
+      "number": 17,
+      "text": "»Así que cuando se reunieron aquí, sin ninguna demora, al día siguiente me senté en el tribunal y ordené traer al hombre."
+    },
+    {
+      "id": "hechos25-nbla-18",
+      "number": 18,
+      "text": "Levantándose los acusadores, presentaban acusaciones contra él, pero no de la clase de crímenes que yo suponía,"
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos25-nbla-19a",
+          "order": 1,
+          "text": "sino que simplemente tenían contra él ciertas cuestiones sobre su propia religión, y"
+        },
+        {
+          "id": "hechos25-nbla-19b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "sobre cierto Jesús, ya muerto, de quien Pablo afirmaba que estaba vivo."
+        }
+      ],
+      "id": "hechos25-nbla-19",
+      "number": 19
+    },
+    {
+      "id": "hechos25-nbla-20",
+      "number": 20,
+      "text": "»Pero estando yo perplejo cómo investigar estas cuestiones, le pregunté si estaba dispuesto a ir a Jerusalén y ser juzgado de estas cosas allá."
+    },
+    {
+      "id": "hechos25-nbla-21",
+      "number": 21,
+      "text": "Pero como Pablo apeló que se le tuviera bajo custodia para que el emperador Nerón diera el fallo, ordené que continuara bajo custodia hasta que yo lo enviara a César»."
+    },
+    {
+      "id": "hechos25-nbla-22",
+      "number": 22,
+      "text": "Entonces Agripa II dijo a Festo: «A mí también me gustaría oír al hombre». «Mañana lo oirás», dijo* Festo."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos25-nbla-23a",
+          "order": 1,
+          "text": "Así que al día siguiente, cuando Agripa II y Berenice entraron al auditorio en medio de gran pompa,"
+        },
+        {
+          "id": "hechos25-nbla-23b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "acompañados por los comandantes y los hombres importantes de la ciudad"
+        },
+        {
+          "id": "hechos25-nbla-23c",
+          "order": 3,
+          "text": ", por orden de Festo, fue traído Pablo."
+        }
+      ],
+      "id": "hechos25-nbla-23",
+      "number": 23
+    },
+    {
+      "id": "hechos25-nbla-24",
+      "number": 24,
+      "text": "Y Festo dijo*: «Rey Agripa y todos los demás aquí presentes con nosotros; este es el hombre acerca del cual los judíos, tanto en Jerusalén como aquí, me hicieron una petición declarando a gritos que no debe vivir más."
+    },
+    {
+      "id": "hechos25-nbla-25",
+      "number": 25,
+      "text": "»Pero a mí me parece que no ha hecho nada digno de muerte, pero como él mismo apeló al emperador, he decidido enviarlo a Roma."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos25-nbla-26a",
+          "order": 1,
+          "text": "Sin embargo, no tengo nada definido sobre él para escribirle a mi señor."
+        },
+        {
+          "id": "hechos25-nbla-26b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Por eso lo he traído ante ustedes, y especialmente ante ti, rey Agripa, para que después de que se le interrogue, yo tenga algo que escribir."
+        }
+      ],
+      "id": "hechos25-nbla-26",
+      "number": 26
+    },
+    {
+      "id": "hechos25-nbla-27",
+      "number": 27,
+      "text": "Porque me parece absurdo, al enviar un preso, no informar también de los cargos en su contra»."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

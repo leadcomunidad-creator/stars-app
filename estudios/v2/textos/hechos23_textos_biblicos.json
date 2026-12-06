@@ -1,0 +1,690 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "La incoherencia queda desnuda en una sola frase. El juez rompe la norma con la que pretende medir.",
+      "id": "hechos23-joya-01",
+      "msg": {
+        "en": "\"You sit there and judge me by the Law and then break the Law\"",
+        "es": "\"¡Se sienta ahí a juzgarme según la Ley y luego quebranta la Ley\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos23-nbla-03b"
+          ],
+          "verseId": "hechos23-nbla-03"
+        }
+      ],
+      "order": 1,
+      "range": "1-3"
+    },
+    {
+      "explanation": "Peterson deja oír una duda saludable en medio de la pelea. Es una pregunta que cualquier bando debería hacerse.",
+      "id": "hechos23-joya-02",
+      "msg": {
+        "en": "\"What if it turns out we’re fighting against God?\"",
+        "es": "\"¿Y si resulta que estamos peleando contra Dios?\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos23-nbla-09b"
+          ],
+          "verseId": "hechos23-nbla-09"
+        }
+      ],
+      "order": 2,
+      "range": "7-9"
+    },
+    {
+      "explanation": "Palabras sencillas, como las que se dicen a quien no puede dormir. El ánimo viene con una razón: todavía queda camino y el Señor lo conoce.",
+      "id": "hechos23-joya-03",
+      "msg": {
+        "en": "\"It’s going to be all right.\"",
+        "es": "\"Todo va a estar bien.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos23-nbla-11b"
+          ],
+          "verseId": "hechos23-nbla-11"
+        }
+      ],
+      "order": 3,
+      "range": "11"
+    },
+    {
+      "explanation": "Pablo confía en la voz de un joven y logra que la oigan arriba. Lo importante puede venir de quien menos autoridad tiene.",
+      "id": "hechos23-joya-04",
+      "msg": {
+        "en": "\"He has something important to tell him.\"",
+        "es": "\"Tiene algo importante que decirle\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos23-nbla-17b"
+          ],
+          "verseId": "hechos23-nbla-17"
+        }
+      ],
+      "order": 4,
+      "range": "16-17"
+    },
+    {
+      "explanation": "Un funcionario romano deja por escrito la inocencia del preso. Lucas conserva ese tipo de testimonios una y otra vez.",
+      "id": "hechos23-joya-05",
+      "msg": {
+        "en": "\"nothing remotely criminal\"",
+        "es": "\"nada ni remotamente criminal\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos23-nbla-29b"
+          ],
+          "verseId": "hechos23-nbla-29"
+        }
+      ],
+      "order": 5,
+      "range": "25-30"
+    }
+  ],
+  "meta": {
+    "book": "Hechos",
+    "bookId": "hechos",
+    "chapter": 23,
+    "studyId": "hechos-23"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-3",
+      "id": "hechos23-msg-01",
+      "msg": {
+        "en": "Paul surveyed the members of the council with a steady gaze, and then said his piece: “Friends, I’ve lived with a clear conscience before God all my life, up to this very moment.” That set the Chief Priest Ananias off. He ordered his aides to slap Paul in the face. Paul shot back, “God will slap you down! What a fake you are! You sit there and judge me by the Law and then break the Law by ordering me slapped around!”",
+        "es": "Pablo recorrió con mirada firme a los miembros del concilio y luego dijo lo suyo: «Amigos, he vivido toda mi vida con la conciencia limpia delante de Dios, hasta este mismo momento». Eso encendió al jefe de los sacerdotes, Ananías. Ordenó a sus ayudantes que le dieran una bofetada a Pablo. Pablo le replicó: «¡Dios lo va a abofetear a usted! ¡Qué farsante es! ¡Se sienta ahí a juzgarme según la Ley y luego quebranta la Ley al mandar que me golpeen!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-02"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-03"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "4",
+      "id": "hechos23-msg-02",
+      "msg": {
+        "en": "The aides were scandalized: “How dare you talk to God’s Chief Priest like that!”",
+        "es": "Los ayudantes quedaron escandalizados: «¡Cómo se atreve a hablarle así al jefe de los sacerdotes de Dios!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-04"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "5",
+      "id": "hechos23-msg-03",
+      "msg": {
+        "en": "Paul acted surprised. “How was I to know he was Chief Priest? He doesn’t act like a Chief Priest. You’re right, the Scripture does say, ‘Don’t speak abusively to a ruler of the people.’ Sorry.”",
+        "es": "Pablo se hizo el sorprendido. «¿Cómo iba a saber que era el jefe de los sacerdotes? No se porta como un jefe de los sacerdotes. Tienen razón, la Escritura sí dice: “No hables con insultos de un gobernante del pueblo”. Perdón»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-05"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "6",
+      "id": "hechos23-msg-04",
+      "msg": {
+        "en": "Paul, knowing some of the council was made up of Sadducees and others of Pharisees and how they hated each other, decided to exploit their antagonism: “Friends, I am a stalwart Pharisee from a long line of Pharisees. It’s because of my Pharisee convictions—the hope and resurrection of the dead—that I’ve been hauled into this court.”",
+        "es": "Pablo, sabiendo que parte del concilio eran saduceos y parte fariseos, y cuánto se detestaban, decidió aprovechar su antagonismo: «Amigos, soy un fariseo acérrimo, de una larga línea de fariseos. Es por mis convicciones de fariseo —la esperanza y la resurrección de los muertos— por lo que me han arrastrado a este tribunal»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-06"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "7-9",
+      "id": "hechos23-msg-05",
+      "msg": {
+        "en": "The moment he said this, the council split right down the middle, Pharisees and Sadducees going at each other in heated argument. Sadducees have nothing to do with a resurrection or angels or even a spirit. If they can’t see it, they don’t believe it. Pharisees believe it all. And so a huge and noisy quarrel broke out. Then some of the religion scholars on the Pharisee side shouted down the others: “We don’t find anything wrong with this man! And what if a spirit has spoken to him? Or maybe an angel? What if it turns out we’re fighting against God?”",
+        "es": "En cuanto dijo esto, el concilio se partió justo por la mitad, fariseos y saduceos atacándose en una discusión acalorada. Los saduceos no quieren saber nada de resurrección, ni de ángeles, ni siquiera de espíritu. Si no lo pueden ver, no lo creen. Los fariseos creen todo eso. Así que estalló una riña enorme y ruidosa. Entonces algunos de los expertos en religión del lado fariseo callaron a gritos a los otros: «¡No encontramos nada malo en este hombre! ¿Y si le ha hablado un espíritu? ¿O tal vez un ángel? ¿Y si resulta que estamos peleando contra Dios?»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-09"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "10",
+      "id": "hechos23-msg-06",
+      "msg": {
+        "en": "That was fuel on the fire. The quarrel flamed up and became so violent the captain was afraid they would tear Paul apart, limb from limb. He ordered the soldiers to get him out of there and escort him back to the safety of the barracks.",
+        "es": "Eso fue echarle leña al fuego. La pelea se avivó y se puso tan violenta que el comandante temió que despedazaran a Pablo miembro por miembro. Ordenó a los soldados que lo sacaran de allí y lo escoltaran de vuelta a la seguridad del cuartel."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-10"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "11",
+      "id": "hechos23-msg-07",
+      "msg": {
+        "en": "That night the Master appeared to Paul: “It’s going to be all right. Everything is going to turn out for the best. You’ve been a good witness for me here in Jerusalem. Now you’re going to be my witness in Rome!”",
+        "es": "Esa noche el Señor se le apareció a Pablo: «Todo va a estar bien. Todo va a resultar para lo mejor. Has sido un buen testigo mío aquí en Jerusalén. ¡Ahora vas a ser mi testigo en Roma!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-11"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "12-15",
+      "id": "hechos23-msg-08",
+      "msg": {
+        "en": "Next day the Jews worked up a plot against Paul. They took a solemn oath that they would neither eat nor drink until they had killed him. Over forty of them ritually bound themselves to this murder pact and presented themselves to the high priests and religious leaders. “We’ve bound ourselves by a solemn oath to eat nothing until we have killed Paul. But we need your help. Send a request from the council to the captain to bring Paul back so that you can investigate the charges in more detail. We’ll do the rest. Before he gets anywhere near you, we’ll have killed him. You won’t be involved.”",
+        "es": "Al día siguiente los judíos armaron un complot contra Pablo. Hicieron un juramento solemne de no comer ni beber hasta matarlo. Más de cuarenta se comprometieron ritualmente con este pacto de muerte y se presentaron ante los jefes de los sacerdotes y líderes religiosos. «Nos hemos comprometido con juramento solemne a no comer nada hasta haber matado a Pablo. Pero necesitamos su ayuda. Manden del concilio una petición al comandante para que vuelva a traer a Pablo y así puedan investigar los cargos con más detalle. Nosotros hacemos el resto. Antes de que se acerque a ustedes, lo habremos matado. Ustedes no quedarán involucrados»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-12"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-14"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-15"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "16-17",
+      "id": "hechos23-msg-09",
+      "msg": {
+        "en": "Paul’s nephew, his sister’s son, overheard them plotting the ambush. He went immediately to the barracks and told Paul. Paul called over one of the centurions and said, “Take this young man to the captain. He has something important to tell him.”",
+        "es": "El sobrino de Pablo, hijo de su hermana, los oyó planeando la emboscada. Fue de inmediato al cuartel y le contó a Pablo. Pablo llamó a uno de los centuriones y le dijo: «Lleve a este joven donde el comandante. Tiene algo importante que decirle»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-16"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-17"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "18",
+      "id": "hechos23-msg-10",
+      "msg": {
+        "en": "The centurion brought him to the captain and said, “The prisoner Paul asked me to bring this young man to you. He said he has something urgent to tell you.”",
+        "es": "El centurión lo llevó ante el comandante y dijo: «El preso Pablo me pidió que le trajera a este joven. Dijo que tiene algo urgente que contarle»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-18"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "19",
+      "id": "hechos23-msg-11",
+      "msg": {
+        "en": "The captain took him by the arm and led him aside privately. “What is it? What do you have to tell me?”",
+        "es": "El comandante lo tomó del brazo y lo llevó aparte, en privado. «¿Qué pasa? ¿Qué tienes que contarme?»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-19"
+        }
+      ],
+      "order": 11
+    },
+    {
+      "editorialRange": "20-21",
+      "id": "hechos23-msg-12",
+      "msg": {
+        "en": "Paul’s nephew said, “The Jews have worked up a plot against Paul. They’re going to ask you to bring Paul to the council first thing in the morning on the pretext that they want to investigate the charges against him in more detail. But it’s a trick to get him out of your safekeeping so they can murder him. Right now there are more than forty men lying in ambush for him. They’ve all taken a vow to neither eat nor drink until they’ve killed him. The ambush is set—all they’re waiting for is for you to send him over.”",
+        "es": "El sobrino de Pablo dijo: «Los judíos han armado un complot contra Pablo. Le van a pedir que lleve a Pablo ante el concilio mañana a primera hora con el pretexto de que quieren investigar con más detalle los cargos en su contra. Pero es una trampa para sacarlo de su custodia y poder asesinarlo. Ahora mismo hay más de cuarenta hombres emboscados esperándolo. Todos han hecho voto de no comer ni beber hasta haberlo matado. La emboscada está lista: lo único que esperan es que usted se lo mande»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-21"
+        }
+      ],
+      "order": 12
+    },
+    {
+      "editorialRange": "22",
+      "id": "hechos23-msg-13",
+      "msg": {
+        "en": "The captain dismissed the nephew with a warning: “Don’t breathe a word of this to a soul.”",
+        "es": "El comandante despidió al sobrino con una advertencia: «No le digas ni una palabra de esto a nadie»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-22"
+        }
+      ],
+      "order": 13
+    },
+    {
+      "editorialRange": "23-24",
+      "id": "hechos23-msg-14",
+      "msg": {
+        "en": "The captain called up two centurions. “Get two hundred soldiers ready to go immediately to Caesarea. Also seventy cavalry and two hundred light infantry. I want them ready to march by nine o’clock tonight. And you’ll need a couple of mules for Paul and his gear. We’re going to present this man safe and sound to Governor Felix.”",
+        "es": "El comandante llamó a dos centuriones. «Alisten doscientos soldados para salir de inmediato a Cesarea. También setenta de caballería y doscientos de infantería ligera. Los quiero listos para marchar a las nueve de la noche. Y van a necesitar un par de mulas para Pablo y su equipaje. Vamos a entregarle este hombre sano y salvo al gobernador Félix»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-23"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-24"
+        }
+      ],
+      "order": 14
+    },
+    {
+      "editorialRange": "25-30",
+      "id": "hechos23-msg-15",
+      "msg": {
+        "en": "Then he wrote this letter:\nFrom Claudius Lysias, to the Most Honorable Governor Felix:\nGreetings!\nI rescued this man from a Jewish mob. They had seized him and were about to kill him when I learned that he was a Roman citizen. So I sent in my soldiers. Wanting to know what he had done wrong, I had him brought before their council. It turned out to be a squabble turned vicious over some of their religious differences, but nothing remotely criminal.\nThe next thing I knew, they had cooked up a plot to murder him. I decided that for his own safety I’d better get him out of here in a hurry. So I’m sending him to you. I’m informing his accusers that he’s now under your jurisdiction.",
+        "es": "Luego escribió esta carta:\nDe Claudio Lisias, al Excelentísimo Gobernador Félix:\n¡Saludos!\nRescaté a este hombre de una turba de judíos. Lo habían agarrado y estaban a punto de matarlo cuando me enteré de que era ciudadano romano. Así que envié a mis soldados. Como quería saber qué había hecho mal, hice que lo llevaran ante su concilio. Resultó ser una riña que se volvió feroz por algunas de sus diferencias religiosas, pero nada ni remotamente criminal.\nLo siguiente que supe fue que habían tramado un complot para asesinarlo. Decidí que, por su propia seguridad, más valía sacarlo de aquí deprisa. Así que se lo envío. Estoy informando a sus acusadores que ahora está bajo su jurisdicción."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-25"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-26"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-27"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-28"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-29"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-30"
+        }
+      ],
+      "order": 15
+    },
+    {
+      "editorialRange": "31-33",
+      "id": "hechos23-msg-16",
+      "msg": {
+        "en": "The soldiers, following orders, took Paul that same night to safety in Antipatris. In the morning the soldiers returned to their barracks in Jerusalem, sending Paul on to Caesarea under guard of the cavalry. The cavalry entered Caesarea and handed Paul and the letter over to the governor.",
+        "es": "Los soldados, siguiendo órdenes, llevaron esa misma noche a Pablo a un lugar seguro en Antípatris. Por la mañana los soldados regresaron a su cuartel en Jerusalén y enviaron a Pablo a Cesarea custodiado por la caballería. La caballería entró en Cesarea y entregó a Pablo y la carta al gobernador."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-31"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-32"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-33"
+        }
+      ],
+      "order": 16
+    },
+    {
+      "editorialRange": "34-35",
+      "id": "hechos23-msg-17",
+      "msg": {
+        "en": "After reading the letter, the governor asked Paul what province he came from and was told “Cilicia.” Then he said, “I’ll take up your case when your accusers show up.” He ordered him locked up for the meantime in King Herod’s official quarters.",
+        "es": "Después de leer la carta, el gobernador le preguntó a Pablo de qué provincia venía y le dijeron: «De Cilicia». Entonces dijo: «Atenderé su caso cuando aparezcan sus acusadores». Mientras tanto ordenó que lo tuvieran encerrado en las dependencias oficiales del rey Herodes."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-34"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos23-nbla-35"
+        }
+      ],
+      "order": 17
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "hechos23-nbla-01",
+      "number": 1,
+      "text": "Entonces Pablo, mirando fijamente al Concilio, dijo: «Hermanos, hasta este día yo he vivido delante de Dios con una conciencia perfectamente limpia»."
+    },
+    {
+      "id": "hechos23-nbla-02",
+      "number": 2,
+      "text": "Y el sumo sacerdote Ananías ordenó a los que estaban junto a él, que lo golpearan en la boca."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos23-nbla-03a",
+          "order": 1,
+          "text": "Entonces Pablo le dijo: «¡Dios lo golpeará a usted, pared blanqueada! ¿Se sienta usted para juzgarme conforme a la ley, y"
+        },
+        {
+          "id": "hechos23-nbla-03b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "viola la ley ordenando que me golpeen?»."
+        }
+      ],
+      "id": "hechos23-nbla-03",
+      "number": 3
+    },
+    {
+      "id": "hechos23-nbla-04",
+      "number": 4,
+      "text": "Los que estaban allí observando, dijeron: «¿Al sumo sacerdote de Dios injurias?»."
+    },
+    {
+      "id": "hechos23-nbla-05",
+      "number": 5,
+      "text": "Y Pablo dijo: «No sabía, hermanos, que él era el sumo sacerdote; porque escrito está: “NO HABLARÁS MAL DE UNA DE LAS AUTORIDADES DE TU PUEBLO”»."
+    },
+    {
+      "id": "hechos23-nbla-06",
+      "number": 6,
+      "text": "Entonces Pablo, dándose cuenta de que una parte eran saduceos y otra fariseos, alzó la voz en el Concilio: «Hermanos, yo soy fariseo, hijo de fariseos. Se me juzga a causa de la esperanza de la resurrección de los muertos»."
+    },
+    {
+      "id": "hechos23-nbla-07",
+      "number": 7,
+      "text": "Cuando dijo esto, se produjo un altercado entre los fariseos y los saduceos, y la asamblea se dividió."
+    },
+    {
+      "id": "hechos23-nbla-08",
+      "number": 8,
+      "text": "Porque los saduceos dicen que no hay resurrección, ni ángel, ni espíritu, pero los fariseos creen todo esto."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos23-nbla-09a",
+          "order": 1,
+          "text": "Se produjo entonces un gran alboroto. Y levantándose algunos de los escribas del grupo de los fariseos, discutían enérgicamente, diciendo: «No encontramos nada malo en este hombre; pero"
+        },
+        {
+          "id": "hechos23-nbla-09b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "¿y si un espíritu o un ángel le ha hablado?»."
+        }
+      ],
+      "id": "hechos23-nbla-09",
+      "number": 9
+    },
+    {
+      "id": "hechos23-nbla-10",
+      "number": 10,
+      "text": "Al surgir un gran altercado, el comandante tuvo temor de que Pablo fuera despedazado por ellos, y ordenó que las tropas descendieran, lo sacaran de entre ellos a la fuerza y lo llevaran al cuartel."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos23-nbla-11a",
+          "order": 1,
+          "text": "A la noche siguiente el Señor se le apareció a Pablo y le dijo: «"
+        },
+        {
+          "id": "hechos23-nbla-11b",
+          "order": 2,
+          "text": "Ten ánimo"
+        },
+        {
+          "id": "hechos23-nbla-11c",
+          "order": 3,
+          "text": ", porque como has testificado fielmente de Mi causa en Jerusalén, así has de testificar también en Roma»."
+        }
+      ],
+      "id": "hechos23-nbla-11",
+      "number": 11
+    },
+    {
+      "id": "hechos23-nbla-12",
+      "number": 12,
+      "text": "Cuando se hizo de día, los judíos tramaron una conspiración y se comprometieron bajo juramento, diciendo que no comerían ni beberían hasta que hubieran matado a Pablo."
+    },
+    {
+      "id": "hechos23-nbla-13",
+      "number": 13,
+      "text": "Los que tramaron este plan eran más de cuarenta hombres,"
+    },
+    {
+      "id": "hechos23-nbla-14",
+      "number": 14,
+      "text": "los cuales fueron a los principales sacerdotes y a los ancianos y dijeron: «Nos hemos comprometido bajo solemne juramento a no probar nada hasta que hayamos matado a Pablo."
+    },
+    {
+      "id": "hechos23-nbla-15",
+      "number": 15,
+      "text": "Ahora pues, ustedes y el Concilio, avisen al comandante para que lo haga comparecer ante ustedes, como si quisieran hacer una investigación más minuciosa para resolver su caso. Nosotros por nuestra parte estamos listos para matarlo antes de que llegue»."
+    },
+    {
+      "id": "hechos23-nbla-16",
+      "number": 16,
+      "text": "Pero el hijo de la hermana de Pablo se enteró de la emboscada, y fue y entró al cuartel y dio aviso a Pablo."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos23-nbla-17a",
+          "order": 1,
+          "text": "Pablo, llamando a uno de los centuriones, dijo: «Lleva a este joven al comandante, porque"
+        },
+        {
+          "id": "hechos23-nbla-17b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "tiene algo que informarle»."
+        }
+      ],
+      "id": "hechos23-nbla-17",
+      "number": 17
+    },
+    {
+      "id": "hechos23-nbla-18",
+      "number": 18,
+      "text": "Él entonces, tomándolo consigo, lo condujo al comandante, y le dijo*: «Pablo, el preso, me llamó y me pidió que te trajera a este joven, pues tiene algo que decirte»."
+    },
+    {
+      "id": "hechos23-nbla-19",
+      "number": 19,
+      "text": "El comandante, tomándolo de la mano, y llevándolo aparte, le preguntó: «¿Qué es lo que tienes que informarme?»."
+    },
+    {
+      "id": "hechos23-nbla-20",
+      "number": 20,
+      "text": "Y el joven respondió: «Los judíos se han puesto de acuerdo en pedirle que mañana lleve a Pablo al Concilio con el pretexto de hacer una indagación más a fondo sobre él."
+    },
+    {
+      "id": "hechos23-nbla-21",
+      "number": 21,
+      "text": "Pero no les preste atención, porque más de cuarenta hombres de ellos, que se han comprometido bajo juramento a no comer ni beber hasta que lo hayan matado, esperan emboscados. Ellos ya están listos esperando promesa de parte suya»."
+    },
+    {
+      "id": "hechos23-nbla-22",
+      "number": 22,
+      "text": "Entonces el comandante dejó ir al joven, encomendándole: «No digas a nadie que me has informado de estas cosas»."
+    },
+    {
+      "id": "hechos23-nbla-23",
+      "number": 23,
+      "text": "Y llamando a dos de los centuriones, dijo: «Preparen 200 soldados para las nueve de la noche, con setenta jinetes y 200 lanceros, para que vayan a Cesarea»."
+    },
+    {
+      "id": "hechos23-nbla-24",
+      "number": 24,
+      "text": "Debían preparar también cabalgaduras para Pablo y llevarlo a salvo al gobernador Félix."
+    },
+    {
+      "id": "hechos23-nbla-25",
+      "number": 25,
+      "text": "También el comandante escribió una carta en estos términos:"
+    },
+    {
+      "id": "hechos23-nbla-26",
+      "number": 26,
+      "text": "«Claudio Lisias, al excelentísimo gobernador Félix: Salud."
+    },
+    {
+      "id": "hechos23-nbla-27",
+      "number": 27,
+      "text": "Cuando este hombre fue arrestado por los judíos, y estaba a punto de ser muerto por ellos, al saber que era romano, fui con las tropas y lo rescaté."
+    },
+    {
+      "id": "hechos23-nbla-28",
+      "number": 28,
+      "text": "Queriendo cerciorarme de la causa por la cual lo acusaban, lo llevé a su Concilio"
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos23-nbla-29a",
+          "order": 1,
+          "text": "y hallé que lo acusaban sobre cuestiones de su ley, pero"
+        },
+        {
+          "id": "hechos23-nbla-29b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "no de ningún cargo que mereciera muerte o prisión."
+        }
+      ],
+      "id": "hechos23-nbla-29",
+      "number": 29
+    },
+    {
+      "id": "hechos23-nbla-30",
+      "number": 30,
+      "text": "Cuando se me informó de que había un plan en contra del hombre, se lo envié enseguida, instruyendo también a sus acusadores que presenten los cargos contra él delante de usted»."
+    },
+    {
+      "id": "hechos23-nbla-31",
+      "number": 31,
+      "text": "Así que los soldados, de acuerdo con las órdenes que tenían, tomaron a Pablo y lo llevaron de noche a Antípatris."
+    },
+    {
+      "id": "hechos23-nbla-32",
+      "number": 32,
+      "text": "Al día siguiente regresaron al cuartel dejando que los de a caballo siguieran con él,"
+    },
+    {
+      "id": "hechos23-nbla-33",
+      "number": 33,
+      "text": "los cuales, después de llegar a Cesarea y de entregar la carta al gobernador, le presentaron también a Pablo."
+    },
+    {
+      "id": "hechos23-nbla-34",
+      "number": 34,
+      "text": "Cuando el gobernador leyó la carta, preguntó de qué provincia era Pablo. Y al enterarse de que era de Cilicia,"
+    },
+    {
+      "id": "hechos23-nbla-35",
+      "number": 35,
+      "text": "dijo: «Te oiré cuando estén presentes también tus acusadores». Y mandó que lo guardaran en el Pretorio de Herodes."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

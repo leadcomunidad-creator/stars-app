@@ -1,0 +1,759 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "La NBLA subraya la plenitud y que alcanzó a todos. MSG muestra el contagio de un fuego que corre. Nadie en esa casa quedó como espectador.",
+      "id": "hechos2-joya-01",
+      "msg": {
+        "en": "\"like a wildfire, the Holy Spirit spread through their ranks\"",
+        "es": "\"como un incendio en el monte, el Espíritu Santo se extendió entre ellos\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos2-nbla-04a"
+          ],
+          "verseId": "hechos2-nbla-04"
+        }
+      ],
+      "order": 1,
+      "range": "1-4"
+    },
+    {
+      "explanation": "Derramar es el verbo de la abundancia, como la lluvia después del verano seco. Dios no entrega a cuentagotas.",
+      "id": "hechos2-joya-02",
+      "msg": {
+        "en": "\"I will pour out my Spirit\"",
+        "es": "\"derramaré mi Espíritu\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos2-nbla-17b"
+          ],
+          "verseId": "hechos2-nbla-17"
+        }
+      ],
+      "order": 2,
+      "range": "14-21"
+    },
+    {
+      "explanation": "La NBLA habla de una agonía terminada. MSG pinta cuerdas que alguien desata. La muerte amarra con fuerza, y Dios soltó el nudo.",
+      "id": "hechos2-joya-03",
+      "msg": {
+        "en": "\"God untied the death ropes and raised him up.\"",
+        "es": "\"Dios desató las cuerdas de la muerte y lo levantó.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos2-nbla-24b"
+          ],
+          "verseId": "hechos2-nbla-24"
+        }
+      ],
+      "order": 3,
+      "range": "22-28"
+    },
+    {
+      "explanation": "La repetición de MSG deja oír la angustia. Es la pregunta de quien ya no discute los hechos y quiere responder.",
+      "id": "hechos2-joya-04",
+      "msg": {
+        "en": "\"Brothers! Brothers! So now what do we do?\"",
+        "es": "\"¡Hermanos! ¡Hermanos! ¿Y ahora qué hacemos?\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos2-nbla-37b"
+          ],
+          "verseId": "hechos2-nbla-37"
+        }
+      ],
+      "order": 4,
+      "range": "37"
+    },
+    {
+      "explanation": "La NBLA acentúa la continuidad. MSG habla de compromiso y llama a la comunión «vida compartida». La emoción de un día se volvió hábito de cada semana.\nPuestas una tras otra, las joyas cuentan el capítulo: un fuego que alcanza a todos, una promesa de abundancia, una atadura rota, una pregunta honesta y una vida comprometida. Quien enseña puede usar ese orden como mapa para un grupo pequeño, dedicando unos minutos a cada paso y cerrando con el compromiso concreto que cada uno asumirá.",
+      "id": "hechos2-joya-05",
+      "msg": {
+        "en": "\"They committed themselves to the teaching of the apostles, the life together, the common meal, and the prayers.\"",
+        "es": "\"Se comprometieron con la enseñanza de los apóstoles, la vida compartida, la comida en común y las oraciones.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos2-nbla-42b"
+          ],
+          "verseId": "hechos2-nbla-42"
+        }
+      ],
+      "order": 5,
+      "range": "41-42"
+    }
+  ],
+  "meta": {
+    "book": "Hechos",
+    "bookId": "hechos",
+    "chapter": 2,
+    "studyId": "hechos-2"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-4",
+      "id": "hechos2-msg-01",
+      "msg": {
+        "en": "When the Feast of Pentecost came, they were all together in one place. Without warning there was a sound like a strong wind, gale force—no one could tell where it came from. It filled the whole building. Then, like a wildfire, the Holy Spirit spread through their ranks, and they started speaking in a number of different languages as the Spirit prompted them.",
+        "es": "Cuando llegó la fiesta de Pentecostés, estaban todos juntos en un mismo lugar. Sin aviso hubo un ruido como de un viento fuerte, de vendaval; nadie podía saber de dónde venía. Llenó todo el edificio. Entonces, como un incendio en el monte, el Espíritu Santo se extendió entre ellos, y comenzaron a hablar en varios idiomas distintos según el Espíritu los impulsaba."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-02"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-03"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-04"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "5-11",
+      "id": "hechos2-msg-02",
+      "msg": {
+        "en": "There were many Jews staying in Jerusalem just then, devout pilgrims from all over the world. When they heard the sound, they came on the run. Then when they heard, one after another, their own mother tongues being spoken, they were thunderstruck. They couldn’t for the life of them figure out what was going on, and kept saying, “Aren’t these all Galileans? How come we’re hearing them talk in our various mother tongues?\nParthians, Medes, and Elamites;\nVisitors from Mesopotamia, Judea, and Cappadocia,\nPontus and Asia, Phrygia and Pamphylia,\nEgypt and the parts of Libya belonging to Cyrene;\nImmigrants from Rome, both Jews and proselytes;\nEven Cretans and Arabs!\n“They’re speaking our languages, describing God’s mighty works!”",
+        "es": "En ese momento había en Jerusalén muchos judíos, peregrinos devotos de todo el mundo. Cuando oyeron el ruido, llegaron corriendo. Y al oír, uno tras otro, que se hablaban sus propias lenguas maternas, quedaron atónitos. Por más que trataban, no lograban entender qué pasaba, y repetían: «¿No son galileos todos estos? ¿Cómo es que los oímos hablar en nuestras lenguas maternas?\n\nPartos, medos y elamitas;\nvisitantes de Mesopotamia, Judea y Capadocia,\ndel Ponto y de Asia, de Frigia y Panfilia,\nde Egipto y de las partes de Libia que pertenecen a Cirene;\ninmigrantes de Roma, tanto judíos como prosélitos;\n¡hasta cretenses y árabes!\n\n»¡Están hablando nuestros idiomas, contando las obras poderosas de Dios!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-11"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "12",
+      "id": "hechos2-msg-03",
+      "msg": {
+        "en": "Their heads were spinning; they couldn’t make head or tail of any of it. They talked back and forth, confused: “What’s going on here?”",
+        "es": "La cabeza les daba vueltas; no le encontraban ni pies ni cabeza a nada. Hablaban entre ellos, confundidos: «¿Qué está pasando aquí?»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-12"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "13",
+      "id": "hechos2-msg-04",
+      "msg": {
+        "en": "Others joked, “They’re drunk on cheap wine.”",
+        "es": "Otros se burlaban: «Están borrachos de vino barato»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-13"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "14-21",
+      "id": "hechos2-msg-05",
+      "msg": {
+        "en": "That’s when Peter stood up and, backed by the other eleven, spoke out with bold urgency: “Fellow Jews, all of you who are visiting Jerusalem, listen carefully and get this story straight. These people aren’t drunk as some of you suspect. They haven’t had time to get drunk—it’s only nine o’clock in the morning. This is what the prophet Joel announced would happen:\n“In the Last Days,” God says,\n“I will pour out my Spirit\non every kind of people:\nYour sons will prophesy,\nalso your daughters;\nYour young men will see visions,\nyour old men dream dreams.\nWhen the time comes,\nI’ll pour out my Spirit\nOn those who serve me, men and women both,\nand they’ll prophesy.\nI’ll set wonders in the sky above\nand signs on the earth below,\nBlood and fire and billowing smoke,\nthe sun turning black and the moon blood-red,\nBefore the Day of the Lord arrives,\nthe Day tremendous and marvelous;\nAnd whoever calls out for help\nto me, God, will be saved.”",
+        "es": "Fue entonces cuando Pedro se puso de pie y, respaldado por los otros once, habló con urgencia y valentía: «Compatriotas judíos, todos los que visitan Jerusalén, escuchen con atención y entiendan bien esta historia. Esta gente no está borracha como algunos sospechan. No han tenido tiempo de emborracharse: apenas son las nueve de la mañana. Esto es lo que el profeta Joel anunció que pasaría:\n\n“En los últimos días”, dice Dios,\n“derramaré mi Espíritu\nsobre toda clase de personas:\nsus hijos profetizarán,\ntambién sus hijas;\nsus jóvenes verán visiones,\nsus ancianos soñarán sueños.\nCuando llegue el momento,\nderramaré mi Espíritu\nsobre los que me sirven, hombres y mujeres por igual,\ny profetizarán.\nPondré maravillas arriba en el cielo\ny señales abajo en la tierra,\nsangre, fuego y columnas de humo,\nel sol se volverá negro y la luna rojo sangre,\nantes de que llegue el Día del Señor,\nel Día tremendo y maravilloso;\ny todo el que me pida ayuda\na mí, Dios, será salvo”."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-14"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-16"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-17"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-18"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-19"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-21"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "22-28",
+      "id": "hechos2-msg-06",
+      "msg": {
+        "en": "“Fellow Israelites, listen carefully to these words: Jesus the Nazarene, a man thoroughly accredited by God to you—the miracles and wonders and signs that God did through him are common knowledge—this Jesus, following the deliberate and well-thought-out plan of God, was betrayed by men who took the law into their own hands, and was handed over to you. And youpinned him to a cross and killed him. But God untied the death ropes and raised him up. Death was no match for him. David said it all:\nI saw God before me for all time.\nNothing can shake me; he’s right by my side.\nI’m glad from the inside out, ecstatic;\nI’ve pitched my tent in the land of hope.\nI know you’ll never dump me in Hades;\nI’ll never even smell the stench of death.\nYou’ve got my feet on the life-path,\nwith your face shining sun-joy all around.",
+        "es": "»Compatriotas israelitas, escuchen con atención estas palabras: Jesús el Nazareno, un hombre plenamente acreditado por Dios ante ustedes —los milagros, maravillas y señales que Dios hizo por medio de él son de conocimiento común—, este Jesús, siguiendo el plan deliberado y bien pensado de Dios, fue traicionado por hombres que se tomaron la ley por su cuenta y les fue entregado. Y ustedes lo clavaron en una cruz y lo mataron. Pero Dios desató las cuerdas de la muerte y lo levantó. La muerte no pudo con él. David lo dijo todo:\n\nYo veía a Dios delante de mí todo el tiempo.\nNada puede sacudirme; él está justo a mi lado.\nEstoy contento desde adentro, feliz;\nhe armado mi carpa en la tierra de la esperanza.\nSé que nunca me botarás en el Hades;\nni siquiera oleré el hedor de la muerte.\nHas puesto mis pies en el camino de la vida,\ncon tu rostro brillando alrededor con el sol de la alegría."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-22"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-23"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-24"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-25"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-26"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-27"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-28"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "29-36",
+      "id": "hechos2-msg-07",
+      "msg": {
+        "en": "“Dear friends, let me be completely frank with you. Our ancestor David is dead and buried—his tomb is in plain sight today. But being also a prophet and knowing that God had solemnly sworn that a descendant of his would rule his kingdom, seeing far ahead, he talked of the resurrection of the Messiah—‘no trip to Hades, no stench of death.’ This Jesus, God raised up. And every one of us here is a witness to it. Then, raised to the heights at the right hand of God and receiving the promise of the Holy Spirit from the Father, he poured out the Spirit he had just received. That is what you see and hear. For David himself did not ascend to heaven, but he did say,\nGod said to my Master, “Sit at my right hand\nUntil I make your enemies a stool for resting your feet.”\n“All Israel, then, know this: There’s no longer room for doubt—God made him Master and Messiah, this Jesus whom you killed on a cross.”",
+        "es": "»Queridos amigos, permítanme ser completamente franco. Nuestro antepasado David está muerto y sepultado; su tumba está a la vista hoy. Pero como además era profeta y sabía que Dios había jurado solemnemente que un descendiente suyo gobernaría su reino, mirando muy adelante habló de la resurrección del Mesías: “ningún viaje al Hades, ningún hedor de muerte”. A este Jesús lo levantó Dios. Y cada uno de nosotros aquí es testigo de ello. Luego, elevado a lo alto, a la derecha de Dios, y recibiendo del Padre la promesa del Espíritu Santo, derramó el Espíritu que acababa de recibir. Eso es lo que ustedes ven y oyen. Porque David mismo no subió al cielo, pero sí dijo:\n\nDios le dijo a mi Señor: “Siéntate a mi derecha\nhasta que haga de tus enemigos un banco para descansar tus pies”.\n\n»Que todo Israel lo sepa entonces: ya no queda espacio para la duda; Dios lo hizo Señor y Mesías, a este Jesús a quien ustedes mataron en una cruz»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-29"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-30"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-31"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-32"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-33"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-34"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-35"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-36"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "37",
+      "id": "hechos2-msg-08",
+      "msg": {
+        "en": "Cut to the quick, those who were there listening asked Peter and the other apostles, “Brothers! Brothers! So now what do we do?”",
+        "es": "Heridos en lo más hondo, los que estaban escuchando preguntaron a Pedro y a los demás apóstoles: «¡Hermanos! ¡Hermanos! ¿Y ahora qué hacemos?»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-37"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "38-39",
+      "id": "hechos2-msg-09",
+      "msg": {
+        "en": "Peter said, “Change your life. Turn to God and be baptized, each of you, in the name of Jesus Christ, so your sins are forgiven. Receive the gift of the Holy Spirit. The promise is targeted to you and your children, but also to all who are far away—whomever, in fact, our Master God invites.”",
+        "es": "Pedro dijo: «Cambien de vida. Vuélvanse a Dios y bautícense, cada uno de ustedes, en el nombre de Jesucristo, para que sus pecados sean perdonados. Reciban el regalo del Espíritu Santo. La promesa está dirigida a ustedes y a sus hijos, pero también a todos los que están lejos; en realidad, a todo el que nuestro Señor Dios invite»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-38"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-39"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "40",
+      "id": "hechos2-msg-10",
+      "msg": {
+        "en": "He went on in this vein for a long time, urging them over and over, “Get out while you can; get out of this sick and stupid culture!”",
+        "es": "Siguió en esa línea por largo rato, instándolos una y otra vez: «¡Salgan mientras puedan; salgan de esta cultura enferma y necia!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-40"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "41-42",
+      "id": "hechos2-msg-11",
+      "msg": {
+        "en": "That day about three thousand took him at his word, were baptized and were signed up. They committed themselves to the teaching of the apostles, the life together, the common meal, and the prayers.",
+        "es": "Ese día unos tres mil le tomaron la palabra, fueron bautizados y quedaron inscritos. Se comprometieron con la enseñanza de los apóstoles, la vida compartida, la comida en común y las oraciones."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-41"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-42"
+        }
+      ],
+      "order": 11
+    },
+    {
+      "editorialRange": "43-45",
+      "id": "hechos2-msg-12",
+      "msg": {
+        "en": "Everyone around was in awe—all those wonders and signs done through the apostles! And all the believers lived in a wonderful harmony, holding everything in common. They sold whatever they owned and pooled their resources so that each person’s need was met.",
+        "es": "Todos alrededor estaban asombrados: ¡todas esas maravillas y señales hechas por medio de los apóstoles! Y todos los creyentes vivían en una armonía admirable, teniendo todo en común. Vendían lo que poseían y juntaban sus recursos para que la necesidad de cada persona quedara cubierta."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-43"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-44"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-45"
+        }
+      ],
+      "order": 12
+    },
+    {
+      "editorialRange": "46-47",
+      "id": "hechos2-msg-13",
+      "msg": {
+        "en": "They followed a daily discipline of worship in the Temple followed by meals at home, every meal a celebration, exuberant and joyful, as they praised God. People in general liked what they saw. Every day their number grew as God added those who were saved.",
+        "es": "Seguían una disciplina diaria de adoración en el templo seguida de comidas en las casas, cada comida una celebración, desbordante y alegre, mientras alababan a Dios. A la gente en general le gustaba lo que veía. Cada día su número crecía, porque Dios añadía a los que eran salvos."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-46"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos2-nbla-47"
+        }
+      ],
+      "order": 13
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "hechos2-nbla-01",
+      "number": 1,
+      "text": "Cuando llegó el día de Pentecostés, estaban todos juntos en un mismo lugar,"
+    },
+    {
+      "id": "hechos2-nbla-02",
+      "number": 2,
+      "text": "y de repente vino del cielo un ruido como el de una ráfaga de viento impetuoso que llenó toda la casa donde estaban sentados."
+    },
+    {
+      "id": "hechos2-nbla-03",
+      "number": 3,
+      "text": "Se les aparecieron lenguas como de fuego que, repartiéndose, se posaron sobre cada uno de ellos."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos2-nbla-04a",
+          "order": 1,
+          "text": "Todos fueron llenos del Espíritu Santo"
+        },
+        {
+          "id": "hechos2-nbla-04b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "y comenzaron a hablar en otras lenguas, según el Espíritu les daba habilidad para expresarse."
+        }
+      ],
+      "id": "hechos2-nbla-04",
+      "number": 4
+    },
+    {
+      "id": "hechos2-nbla-05",
+      "number": 5,
+      "text": "Había judíos que moraban en Jerusalén, hombres piadosos, procedentes de todas las naciones bajo el cielo."
+    },
+    {
+      "id": "hechos2-nbla-06",
+      "number": 6,
+      "text": "Al ocurrir este estruendo, la multitud se juntó; y estaban desconcertados porque cada uno los oía hablar en su propia lengua."
+    },
+    {
+      "id": "hechos2-nbla-07",
+      "number": 7,
+      "text": "Estaban asombrados y se maravillaban, diciendo: «Miren, ¿no son galileos todos estos que están hablando?"
+    },
+    {
+      "id": "hechos2-nbla-08",
+      "number": 8,
+      "text": "¿Cómo es que cada uno de nosotros los oímos hablar en nuestra lengua en la que hemos nacido?"
+    },
+    {
+      "id": "hechos2-nbla-09",
+      "number": 9,
+      "text": "Partos, medos y elamitas, habitantes de Mesopotamia, Judea y Capadocia, del Ponto y de Asia,"
+    },
+    {
+      "id": "hechos2-nbla-10",
+      "number": 10,
+      "text": "de Frigia y de Panfilia, de Egipto y de las regiones de Libia alrededor de Cirene, viajeros de Roma, tanto judíos como prosélitos,"
+    },
+    {
+      "id": "hechos2-nbla-11",
+      "number": 11,
+      "text": "cretenses y árabes, los oímos hablar en nuestros propios idiomas de las maravillas de Dios»."
+    },
+    {
+      "id": "hechos2-nbla-12",
+      "number": 12,
+      "text": "Todos estaban asombrados y perplejos, diciéndose unos a otros: «¿Qué quiere decir esto?»."
+    },
+    {
+      "id": "hechos2-nbla-13",
+      "number": 13,
+      "text": "Pero otros se burlaban y decían: «Están borrachos»."
+    },
+    {
+      "id": "hechos2-nbla-14",
+      "number": 14,
+      "text": "Entonces Pedro, poniéndose en pie con los once apóstoles, alzó la voz y les declaró: «Hombres de Judea y todos los que viven en Jerusalén, sea esto de su conocimiento y presten atención a mis palabras."
+    },
+    {
+      "id": "hechos2-nbla-15",
+      "number": 15,
+      "text": "Porque estos no están borrachos como ustedes suponen, pues apenas es la hora tercera;"
+    },
+    {
+      "id": "hechos2-nbla-16",
+      "number": 16,
+      "text": "sino que esto es lo que fue dicho por medio del profeta Joel:"
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos2-nbla-17a",
+          "order": 1,
+          "text": "“Y SUCEDERÁ EN LOS ÚLTIMOS DÍAS”, dice Dios,\n“QUE"
+        },
+        {
+          "id": "hechos2-nbla-17b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "DERRAMARÉ DE MI ESPÍRITU SOBRE TODA CARNE"
+        },
+        {
+          "id": "hechos2-nbla-17c",
+          "order": 3,
+          "text": ";\nY SUS HIJOS Y SUS HIJAS PROFETIZARÁN,\nSUS JÓVENES VERÁN VISIONES,\nY SUS ANCIANOS SOÑARÁN SUEÑOS;"
+        }
+      ],
+      "id": "hechos2-nbla-17",
+      "number": 17
+    },
+    {
+      "id": "hechos2-nbla-18",
+      "number": 18,
+      "text": "Y AUN SOBRE MIS SIERVOS Y SOBRE MIS SIERVAS\nDERRAMARÉ DE MI ESPÍRITU EN ESOS DÍAS,\nY profetizarán."
+    },
+    {
+      "id": "hechos2-nbla-19",
+      "number": 19,
+      "text": "Y MOSTRARÉ PRODIGIOS ARRIBA EN EL CIELO\nY SEÑALES ABAJO EN LA TIERRA:\nSANGRE, FUEGO Y COLUMNA DE HUMO."
+    },
+    {
+      "id": "hechos2-nbla-20",
+      "number": 20,
+      "text": "EL SOL SE CONVERTIRÁ EN TINIEBLAS\nY LA LUNA EN SANGRE,\nANTES QUE VENGA EL DÍA GRANDE Y GLORIOSO DEL SEÑOR."
+    },
+    {
+      "id": "hechos2-nbla-21",
+      "number": 21,
+      "text": "Y SUCEDERÁ QUE TODO AQUEL QUE INVOQUE EL NOMBRE DEL SEÑOR SERÁ SALVO”."
+    },
+    {
+      "id": "hechos2-nbla-22",
+      "number": 22,
+      "text": "»Hombres de Israel, escuchen estas palabras: Jesús el Nazareno, varón confirmado por Dios entre ustedes con milagros, prodigios y señales que Dios hizo en medio de ustedes a través de Él, tal como ustedes mismos saben."
+    },
+    {
+      "id": "hechos2-nbla-23",
+      "number": 23,
+      "text": "Este fue entregado por el plan predeterminado y el previo conocimiento de Dios, y ustedes lo clavaron en una cruz por manos de impíos y lo mataron."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos2-nbla-24a",
+          "order": 1,
+          "text": "Pero"
+        },
+        {
+          "id": "hechos2-nbla-24b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Dios lo resucitó, poniendo fin a la agonía de la muerte"
+        },
+        {
+          "id": "hechos2-nbla-24c",
+          "order": 3,
+          "text": ", puesto que no era posible que Él quedara bajo el dominio de ella."
+        }
+      ],
+      "id": "hechos2-nbla-24",
+      "number": 24
+    },
+    {
+      "id": "hechos2-nbla-25",
+      "number": 25,
+      "text": "Porque David dice de Él:\n“VEÍA SIEMPRE AL SEÑOR EN MI PRESENCIA;\nPUES ESTÁ A MI DIESTRA PARA QUE YO NO SEA SACUDIDO."
+    },
+    {
+      "id": "hechos2-nbla-26",
+      "number": 26,
+      "text": "POR LO CUAL MI CORAZÓN SE ALEGRÓ Y MI LENGUA SE REGOCIJÓ;\nY AUN HASTA MI CARNE DESCANSARÁ EN ESPERANZA;"
+    },
+    {
+      "id": "hechos2-nbla-27",
+      "number": 27,
+      "text": "PUES TÚ NO ABANDONARÁS MI ALMA EN EL HADES,\nNI PERMITIRÁS QUE TU SANTO VEA CORRUPCIÓN."
+    },
+    {
+      "id": "hechos2-nbla-28",
+      "number": 28,
+      "text": "ME HAS HECHO CONOCER LOS CAMINOS DE LA VIDA;\nME LLENARÁS DE GOZO CON TU PRESENCIA”."
+    },
+    {
+      "id": "hechos2-nbla-29",
+      "number": 29,
+      "text": "»Hermanos, del patriarca David les puedo decir con franqueza que murió y fue sepultado, y su sepulcro está entre nosotros hasta el día de hoy."
+    },
+    {
+      "id": "hechos2-nbla-30",
+      "number": 30,
+      "text": "Pero siendo profeta, y sabiendo que DIOS LE HABÍA JURADO SENTAR a uno DE SUS DESCENDIENTES EN SU TRONO,"
+    },
+    {
+      "id": "hechos2-nbla-31",
+      "number": 31,
+      "text": "miró hacia el futuro y habló de la resurrección de Cristo, que NI FUE ABANDONADO EN EL HADES, NI Su carne SUFRIÓ CORRUPCIÓN."
+    },
+    {
+      "id": "hechos2-nbla-32",
+      "number": 32,
+      "text": "»A este Jesús resucitó Dios, de lo cual todos nosotros somos testigos."
+    },
+    {
+      "id": "hechos2-nbla-33",
+      "number": 33,
+      "text": "Así que, exaltado a la diestra de Dios, y habiendo recibido del Padre la promesa del Espíritu Santo, ha derramado esto que ustedes ven y oyen."
+    },
+    {
+      "id": "hechos2-nbla-34",
+      "number": 34,
+      "text": "Porque David no ascendió a los cielos, pero él mismo dice:\n“DIJO EL SEÑOR A MI SEÑOR:\n‘SIÉNTATE A MI DIESTRA,"
+    },
+    {
+      "id": "hechos2-nbla-35",
+      "number": 35,
+      "text": "HASTA QUE PONGA A TUS ENEMIGOS POR ESTRADO DE TUS PIES’”."
+    },
+    {
+      "id": "hechos2-nbla-36",
+      "number": 36,
+      "text": "Sepa, pues, con certeza toda la casa de Israel, que a este Jesús a quien ustedes crucificaron, Dios lo ha hecho Señor y Cristo»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos2-nbla-37a",
+          "order": 1,
+          "text": "Al oír esto, conmovidos profundamente, dijeron a Pedro y a los demás apóstoles: «"
+        },
+        {
+          "id": "hechos2-nbla-37b",
+          "order": 2,
+          "text": "Hermanos, ¿qué haremos?»."
+        }
+      ],
+      "id": "hechos2-nbla-37",
+      "number": 37
+    },
+    {
+      "id": "hechos2-nbla-38",
+      "number": 38,
+      "text": "Entonces Pedro les dijo: «Arrepiéntanse y sean bautizados cada uno de ustedes en el nombre de Jesucristo para perdón de sus pecados, y recibirán el don del Espíritu Santo."
+    },
+    {
+      "id": "hechos2-nbla-39",
+      "number": 39,
+      "text": "Porque la promesa es para ustedes y para sus hijos y para todos los que están lejos, para tantos como el Señor nuestro Dios llame»."
+    },
+    {
+      "id": "hechos2-nbla-40",
+      "number": 40,
+      "text": "Y Pedro, con muchas otras palabras testificaba solemnemente y les exhortaba diciendo: «Sean salvos de esta perversa generación»."
+    },
+    {
+      "id": "hechos2-nbla-41",
+      "number": 41,
+      "text": "Entonces los que habían recibido su palabra fueron bautizados; y se añadieron aquel día como 3,000 almas."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos2-nbla-42a",
+          "order": 1,
+          "text": "Y"
+        },
+        {
+          "id": "hechos2-nbla-42b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "se dedicaban continuamente a las enseñanzas de los apóstoles, a la comunión, al partimiento del pan y a la oración."
+        }
+      ],
+      "id": "hechos2-nbla-42",
+      "number": 42
+    },
+    {
+      "id": "hechos2-nbla-43",
+      "number": 43,
+      "text": "Sobrevino temor a toda persona; y muchos prodigios y señales se hacían por los apóstoles."
+    },
+    {
+      "id": "hechos2-nbla-44",
+      "number": 44,
+      "text": "Todos los que habían creído estaban juntos y tenían todas las cosas en común;"
+    },
+    {
+      "id": "hechos2-nbla-45",
+      "number": 45,
+      "text": "vendían todas sus propiedades y sus bienes y los compartían con todos, según la necesidad de cada uno."
+    },
+    {
+      "id": "hechos2-nbla-46",
+      "number": 46,
+      "text": "Día tras día continuaban unánimes en el templo y partiendo el pan en los hogares, comían juntos con alegría y sencillez de corazón,"
+    },
+    {
+      "id": "hechos2-nbla-47",
+      "number": 47,
+      "text": "alabando a Dios y hallando favor con todo el pueblo. Y el Señor añadía cada día al número de ellos los que iban siendo salvos."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

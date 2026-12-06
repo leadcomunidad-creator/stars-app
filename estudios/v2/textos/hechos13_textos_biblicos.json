@@ -1,0 +1,913 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "El círculo habla de gente que se rodea para encargar algo serio. El envío no fue un trámite. Se hizo con el cuerpo, el hambre y las manos.",
+      "id": "hechos13-joya-01",
+      "msg": {
+        "en": "\"In that circle of intensity and obedience\"",
+        "es": "\"En aquel círculo de intensidad y obediencia\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos13-nbla-03b"
+          ],
+          "verseId": "hechos13-nbla-03"
+        }
+      ],
+      "order": 1,
+      "range": "3"
+    },
+    {
+      "explanation": "Dos corazones al mismo compás. David falló y de manera grave; lo que Dios destaca es la disposición a hacer su voluntad y a volver a él.",
+      "id": "hechos13-joya-02",
+      "msg": {
+        "en": "\"He’s a man whose heart beats to my heart\"",
+        "es": "\"Es un hombre cuyo corazón late con el mío\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos13-nbla-22b"
+          ],
+          "verseId": "hechos13-nbla-22"
+        }
+      ],
+      "order": 2,
+      "range": "20-22"
+    },
+    {
+      "explanation": "«Entero» añade la imagen de algo roto que vuelve a estar completo. Es una declaración que Dios pronuncia sobre quien cree, y no una medalla ganada.",
+      "id": "hechos13-joya-03",
+      "msg": {
+        "en": "\"is declared good and right and whole before God\"",
+        "es": "\"es declarado bueno, justo y entero delante de Dios\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos13-nbla-39b"
+          ],
+          "verseId": "hechos13-nbla-39"
+        }
+      ],
+      "order": 3,
+      "range": "36-39"
+    },
+    {
+      "explanation": "Se vive en la gracia como en una casa y de ella como del pan. La exhortación a los recién interesados no es esforzarse por merecer, sino permanecer donde fueron recibidos.",
+      "id": "hechos13-joya-04",
+      "msg": {
+        "en": "\"this living in and by God’s grace\"",
+        "es": "\"este vivir en la gracia de Dios y de la gracia de Dios\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos13-nbla-43b"
+          ],
+          "verseId": "hechos13-nbla-43"
+        }
+      ],
+      "order": 4,
+      "range": "42-43"
+    },
+    {
+      "explanation": "Acaban de echarlos y la imagen es la de un vaso que se derrama de alegría. Lo que llevaban dentro no dependía de la bienvenida del pueblo.",
+      "id": "hechos13-joya-05",
+      "msg": {
+        "en": "\"brimming with joy and the Holy Spirit, two happy disciples\"",
+        "es": "\"rebosando de alegría y del Espíritu Santo, dos discípulos felices\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos13-nbla-52b"
+          ],
+          "verseId": "hechos13-nbla-52"
+        }
+      ],
+      "order": 5,
+      "range": "50-52"
+    }
+  ],
+  "meta": {
+    "book": "Hechos",
+    "bookId": "hechos",
+    "chapter": 13,
+    "studyId": "hechos-13"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "hechos13-msg-01",
+      "msg": {
+        "en": "The congregation in Antioch was blessed with a number of prophetpreachers and teachers:\nBarnabas,\nSimon, nicknamed Niger,\nLucius the Cyrenian,\nManaen, an advisor to the ruler Herod,\nSaul.\nOne day as they were worshiping God—they were also fasting as they waited for guidance—the Holy Spirit spoke: “Take Barnabas and Saul and commission them for the work I have called them to do.”",
+        "es": "La congregación de Antioquía fue bendecida con varios profetas predicadores y maestros:\nBernabé,\nSimón, apodado Niger,\nLucio el cireneo,\nManaén, un consejero del gobernante Herodes,\nSaulo.\nUn día, mientras adoraban a Dios —también ayunaban mientras esperaban dirección—, el Espíritu Santo habló: «Tomen a Bernabé y a Saulo y comisiónenlos para la obra a la que los he llamado»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "3",
+      "id": "hechos13-msg-02",
+      "msg": {
+        "en": "So they commissioned them. In that circle of intensity and obedience, of fasting and praying, they laid hands on their heads and sent them off.",
+        "es": "Así que los comisionaron. En aquel círculo de intensidad y obediencia, de ayuno y oración, les impusieron las manos sobre la cabeza y los enviaron."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-03"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "4-5",
+      "id": "hechos13-msg-03",
+      "msg": {
+        "en": "Sent off on their new assignment by the Holy Spirit, Barnabas and Saul went down to Seleucia and caught a ship for Cyprus. The first thing they did when they put in at Salamis was preach God’s Word in the Jewish meeting places. They had John along to help out as needed.",
+        "es": "Enviados a su nueva misión por el Espíritu Santo, Bernabé y Saulo bajaron a Seleucia y tomaron un barco para Chipre. Lo primero que hicieron al atracar en Salamina fue predicar la Palabra de Dios en los lugares de reunión judíos. Llevaban a Juan para ayudar en lo que se necesitara."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-04"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-05"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "6-7",
+      "id": "hechos13-msg-04",
+      "msg": {
+        "en": "They traveled the length of the island, and at Paphos came upon a Jewish wizard who had worked himself into the confidence of the governor, Sergius Paulus, an intelligent man not easily taken in by charlatans. The wizard’s name was Bar-Jesus. He was as crooked as a corkscrew.",
+        "es": "Recorrieron la isla de punta a punta, y en Pafos se toparon con un mago judío que se había ganado la confianza del gobernador, Sergio Paulo, un hombre inteligente a quien los charlatanes no engañaban fácilmente. El mago se llamaba Barjesús. Era más torcido que un tirabuzón."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-07"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "7-11",
+      "id": "hechos13-msg-05",
+      "msg": {
+        "en": "The governor invited Barnabas and Saul in, wanting to hear God’s Word firsthand from them. But Dr. Know-It-All (that’s the wizard’s name in plain English) stirred up a ruckus, trying to divert the governor from becoming a believer. But Saul (or Paul), full of the Holy Spirit and looking him straight in the eye, said, “You bag of wind, you parody of a devil—why, you stay up nights inventing schemes to cheat people out of God. But now you’ve come up against God himself, and your game is up. You’re about to go blind—no sunlight for you for a good long stretch.” He was plunged immediately into a shadowy mist and stumbled around, begging people to take his hand and show him the way.",
+        "es": "El gobernador invitó a Bernabé y a Saulo, pues quería oír la Palabra de Dios directamente de ellos. Pero el Doctor Sabelotodo (eso significa el nombre del mago en lenguaje sencillo) armó un alboroto, tratando de desviar al gobernador para que no se hiciera creyente. Pero Saulo (o Pablo), lleno del Espíritu Santo y mirándolo fijo a los ojos, le dijo: «Costal de viento, parodia de diablo, ¡si te desvelas inventando artimañas para estafarle Dios a la gente! Pero ahora te has estrellado contra Dios mismo, y se te acabó el juego. Vas a quedarte ciego: nada de luz del sol para ti por un buen tiempo». Al instante se hundió en una niebla sombría y andaba dando tumbos, rogando que alguien lo tomara de la mano y le mostrara el camino."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-11"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "12",
+      "id": "hechos13-msg-06",
+      "msg": {
+        "en": "When the governor saw what happened, he became a believer, full of enthusiasm over what they were saying about the Master.",
+        "es": "Cuando el gobernador vio lo que había pasado, se hizo creyente, lleno de entusiasmo por lo que decían acerca del Señor."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-12"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "13-14",
+      "id": "hechos13-msg-07",
+      "msg": {
+        "en": "From Paphos, Paul and company put out to sea, sailing on to Perga in Pamphylia. That’s where John called it quits and went back to Jerusalem. From Perga the rest of them traveled on to Antioch in Pisidia.",
+        "es": "Desde Pafos, Pablo y su grupo se hicieron a la mar y navegaron hasta Perge de Panfilia. Allí fue donde Juan dijo «hasta aquí» y se regresó a Jerusalén. Desde Perge los demás siguieron viaje a Antioquía de Pisidia."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-13"
+        },
+        {
+          "clauseIds": [
+            "hechos13-nbla-14a"
+          ],
+          "verseId": "hechos13-nbla-14"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "14-15",
+      "id": "hechos13-msg-08",
+      "msg": {
+        "en": "On the Sabbath they went to the meeting place and took their places. After the reading of the Scriptures—God’s Law and the Prophets—the president of the meeting asked them, “Friends, do you have anything you want to say? A word of encouragement, perhaps?”",
+        "es": "El sábado fueron al lugar de reunión y ocuparon sus puestos. Después de la lectura de las Escrituras —la Ley de Dios y los Profetas—, el presidente de la reunión les preguntó: «Amigos, ¿tienen algo que quieran decir? ¿Quizás una palabra de ánimo?»."
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos13-nbla-14b"
+          ],
+          "verseId": "hechos13-nbla-14"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-15"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "16-20",
+      "id": "hechos13-msg-09",
+      "msg": {
+        "en": "Paul stood up, paused and took a deep breath, then said, “Fellow Israelites and friends of God, listen. God took a special interest in our ancestors, pulled our people who were beaten down in Egyptian exile to their feet, and led them out of there in grand style. He took good care of them for nearly forty years in that godforsaken wilderness and then, having wiped out seven enemies who stood in the way, gave them the land of Canaan for their very own—a span in all of about 450 years.",
+        "es": "Pablo se puso de pie, hizo una pausa, respiró hondo y dijo: «Compatriotas israelitas y amigos de Dios, escuchen. Dios se interesó de manera especial en nuestros antepasados, puso de pie a nuestro pueblo, que estaba apaleado en el destierro de Egipto, y lo sacó de allí a lo grande. Los cuidó muy bien durante casi cuarenta años en aquel desierto dejado de la mano de todos, y luego, después de acabar con siete enemigos que estorbaban, les dio la tierra de Canaán como propia: en total, un lapso de unos 450 años."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-16"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-17"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-18"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-19"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "20-22",
+      "id": "hechos13-msg-10",
+      "msg": {
+        "en": "“Up to the time of Samuel the prophet, God provided judges to lead them. But then they asked for a king, and God gave them Saul, son of Kish, out of the tribe of Benjamin. After Saul had ruled forty years, God removed him from office and put King David in his place, with this commendation: ‘I’ve searched the land and found this David, son of Jesse. He’s a man whose heart beats to my heart, a man who will do what I tell him.’",
+        "es": "»Hasta los días del profeta Samuel, Dios proveyó jueces que los guiaran. Pero entonces pidieron un rey, y Dios les dio a Saúl, hijo de Cis, de la tribu de Benjamín. Después de que Saúl gobernara cuarenta años, Dios lo quitó del cargo y puso en su lugar al rey David, con esta recomendación: “He buscado por la tierra y encontré a este David, hijo de Isaí. Es un hombre cuyo corazón late con el mío, un hombre que hará lo que yo le diga”."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-21"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-22"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "23-25",
+      "id": "hechos13-msg-11",
+      "msg": {
+        "en": "“From out of David’s descendants God produced a Savior for Israel, Jesus, exactly as he promised—but only after John had thoroughly alerted the people to his arrival by preparing them for a total life-change. As John was finishing up his work, he said, ‘Did you think I was the One? No, I’m not the One. But the One you’ve been waiting for all these years is just around the corner, about to appear. And I’m about to disappear.’",
+        "es": "»De los descendientes de David, Dios sacó un Salvador para Israel, Jesús, tal como lo había prometido; pero solo después de que Juan hubo alertado a fondo al pueblo de su llegada, preparándolo para un cambio total de vida. Cuando Juan estaba terminando su trabajo, dijo: “¿Pensaron que yo era el que esperaban? No, no soy yo. Pero el que han estado esperando todos estos años está a la vuelta de la esquina, a punto de aparecer. Y yo estoy a punto de desaparecer”."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-23"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-24"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-25"
+        }
+      ],
+      "order": 11
+    },
+    {
+      "editorialRange": "26-29",
+      "id": "hechos13-msg-12",
+      "msg": {
+        "en": "“Dear brothers and sisters, children of Abraham, and friends of God, this message of salvation has been precisely targeted to you. The citizens and rulers in Jerusalem didn’t recognize who he was and condemned him to death. They couldn’t find a good reason, but demanded that Pilate execute him anyway. They did just what the prophets said they would do, but had no idea they were following to the letter the script of the prophets, even though those same prophets are read every Sabbath in their meeting places.",
+        "es": "»Queridos hermanos y hermanas, hijos de Abraham y amigos de Dios, este mensaje de salvación va dirigido precisamente a ustedes. Los habitantes y gobernantes de Jerusalén no reconocieron quién era él y lo condenaron a muerte. No pudieron encontrar una buena razón, pero de todos modos exigieron que Pilato lo ejecutara. Hicieron exactamente lo que los profetas dijeron que harían, sin tener idea de que estaban siguiendo al pie de la letra el libreto de los profetas, aunque a esos mismos profetas los leen cada sábado en sus lugares de reunión."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-26"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-27"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-28"
+        }
+      ],
+      "order": 12
+    },
+    {
+      "editorialRange": "29-31",
+      "id": "hechos13-msg-13",
+      "msg": {
+        "en": "“After they had done everything the prophets said they would do, they took him down from the cross and buried him. And then God raised him from death. There is no disputing that—he appeared over and over again many times and places to those who had known him well in the Galilean years, and these same people continue to give witness that he is alive.",
+        "es": "»Después de haber hecho todo lo que los profetas dijeron que harían, lo bajaron de la cruz y lo enterraron. Y entonces Dios lo levantó de la muerte. Eso no admite discusión: se apareció una y otra vez, en muchos momentos y lugares, a quienes lo habían conocido bien en los años de Galilea, y esas mismas personas siguen dando testimonio de que está vivo."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-29"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-30"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-31"
+        }
+      ],
+      "order": 13
+    },
+    {
+      "editorialRange": "32-35",
+      "id": "hechos13-msg-14",
+      "msg": {
+        "en": "“And we’re here today bringing you good news: the Message that what God promised the fathers has come true for the children—for us! He raised Jesus, exactly as described in the second Psalm:\nMy Son! My very own Son!\nToday I celebrate you!\n“When he raised him from the dead, he did it for good—no going back to that rot and decay for him. That’s why Isaiah said, ‘I’ll give to all of you David’s guaranteed blessings.’ So also the psalmist’s prayer: ‘You’ll never let your Holy One see death’s rot and decay.’",
+        "es": "»Y hoy estamos aquí trayéndoles buenas noticias: el Mensaje de que lo que Dios les prometió a los padres se cumplió para los hijos, ¡para nosotros! Resucitó a Jesús, exactamente como lo describe el Salmo segundo:\n¡Mi Hijo! ¡Mi propio Hijo!\n¡Hoy te celebro!\n»Cuando lo resucitó de los muertos, lo hizo para siempre: para él no hay regreso a esa podredumbre y descomposición. Por eso dijo Isaías: “Les daré a todos ustedes las bendiciones garantizadas de David”. Así también la oración del salmista: “Nunca dejarás que tu Santo vea la podredumbre de la muerte”."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-32"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-33"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-34"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-35"
+        }
+      ],
+      "order": 14
+    },
+    {
+      "editorialRange": "36-39",
+      "id": "hechos13-msg-15",
+      "msg": {
+        "en": "“David, of course, having completed the work God set out for him, has been in the grave, dust and ashes, a long time now. But the One God raised up—no dust and ashes for him! I want you to know, my very dear friends, that it is on account of this resurrected Jesus that the forgiveness of your sins can be promised. He accomplishes, in those who believe, everything that the Law of Moses could never make good on. But everyone who believes in this raised-up Jesus is declared good and right and whole before God.",
+        "es": "»David, desde luego, después de terminar la obra que Dios le encargó, lleva mucho tiempo en la tumba, hecho polvo y ceniza. Pero el que Dios resucitó, ¡para él no hay polvo ni ceniza! Quiero que sepan, mis muy queridos amigos, que gracias a este Jesús resucitado se les puede prometer el perdón de sus pecados. Él logra, en los que creen, todo lo que la Ley de Moisés nunca pudo cumplir. Todo el que cree en este Jesús resucitado es declarado bueno, justo y entero delante de Dios."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-36"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-37"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-38"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-39"
+        }
+      ],
+      "order": 15
+    },
+    {
+      "editorialRange": "40-41",
+      "id": "hechos13-msg-16",
+      "msg": {
+        "en": "“Don’t take this lightly. You don’t want the prophet’s sermon to describe you:\nWatch out, cynics;\nLook hard—watch your world fall to pieces.\nI’m doing something right before your eyes\nThat you won’t believe, though it’s staring you in the face.”",
+        "es": "»No tomen esto a la ligera. No querrán que el sermón del profeta los describa a ustedes:\nCuidado, cínicos;\nmiren bien: vean cómo su mundo se cae a pedazos.\nEstoy haciendo algo delante de sus ojos\nque no van a creer, aunque lo tengan en la cara»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-40"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-41"
+        }
+      ],
+      "order": 16
+    },
+    {
+      "editorialRange": "42-43",
+      "id": "hechos13-msg-17",
+      "msg": {
+        "en": "When the service was over, Paul and Barnabas were invited back to preach again the next Sabbath. As the meeting broke up, a good many Jews and converts to Judaism went along with Paul and Barnabas, who urged them in long conversations to stick with what they’d started, this living in and by God’s grace.",
+        "es": "Cuando terminó el servicio, invitaron a Pablo y a Bernabé a volver a predicar el sábado siguiente. Al disolverse la reunión, bastantes judíos y convertidos al judaísmo se fueron con Pablo y Bernabé, quienes en largas conversaciones los animaron a perseverar en lo que habían comenzado, este vivir en la gracia de Dios y de la gracia de Dios."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-42"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-43"
+        }
+      ],
+      "order": 17
+    },
+    {
+      "editorialRange": "44-45",
+      "id": "hechos13-msg-18",
+      "msg": {
+        "en": "When the next Sabbath came around, practically the whole city showed up to hear the Word of God. Some of the Jews, seeing the crowds, went wild with jealousy and tore into Paul, contradicting everything he was saying, making an ugly scene.",
+        "es": "Cuando llegó el sábado siguiente, prácticamente toda la ciudad se presentó a oír la Palabra de Dios. Algunos de los judíos, al ver las multitudes, se enloquecieron de envidia y arremetieron contra Pablo, contradiciendo todo lo que decía y armando una escena fea."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-44"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-45"
+        }
+      ],
+      "order": 18
+    },
+    {
+      "editorialRange": "46-47",
+      "id": "hechos13-msg-19",
+      "msg": {
+        "en": "But Paul and Barnabas didn’t back down. Standing their ground they said, “It was required that God’s Word be spoken first of all to you, the Jews. But seeing that you want no part of it—you’ve made it quite clear that you have no taste or inclination for eternal life—the door is open to all the outsiders. And we’re on our way through it, following orders, doing what God commanded when he said,\nI’ve set you up\nas light to all nations.\nYou’ll proclaim salvation\nto the four winds and seven seas!”",
+        "es": "Pero Pablo y Bernabé no se echaron atrás. Sin ceder terreno, dijeron: «Se requería que la Palabra de Dios se les hablara primero a ustedes, los judíos. Pero en vista de que no quieren saber nada de ella —han dejado muy claro que no tienen gusto ni inclinación por la vida eterna—, la puerta está abierta para todos los de afuera. Y vamos a pasar por ella, siguiendo órdenes, haciendo lo que Dios mandó cuando dijo:\nTe he puesto\ncomo luz para todas las naciones.\n¡Proclamarás la salvación\na los cuatro vientos y a los siete mares!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-46"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-47"
+        }
+      ],
+      "order": 19
+    },
+    {
+      "editorialRange": "48-49",
+      "id": "hechos13-msg-20",
+      "msg": {
+        "en": "When the non-Jewish outsiders heard this, they could hardly believe their good fortune. All who were marked out for real life put their trust in God—they honored God’s Word by receiving that life. And this Message of salvation spread like wildfire all through the region.",
+        "es": "Cuando los de afuera, los que no eran judíos, oyeron esto, casi no podían creer su buena suerte. Todos los señalados para la vida verdadera pusieron su confianza en Dios: honraron la Palabra de Dios al recibir esa vida. Y este Mensaje de salvación se extendió como pólvora por toda la región."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-48"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-49"
+        }
+      ],
+      "order": 20
+    },
+    {
+      "editorialRange": "50-52",
+      "id": "hechos13-msg-21",
+      "msg": {
+        "en": "Some of the Jews convinced the most respected women and leading men of the town that their precious way of life was about to be destroyed. Alarmed, they turned on Paul and Barnabas and forced them to leave. Paul and Barnabas shrugged their shoulders and went on to the next town, Iconium, brimming with joy and the Holy Spirit, two happy disciples.",
+        "es": "Algunos de los judíos convencieron a las mujeres más respetadas y a los hombres principales del pueblo de que su preciada manera de vivir estaba a punto de ser destruida. Alarmados, se volvieron contra Pablo y Bernabé y los obligaron a irse. Pablo y Bernabé se encogieron de hombros y siguieron al pueblo siguiente, Iconio, rebosando de alegría y del Espíritu Santo, dos discípulos felices."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-50"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-51"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos13-nbla-52"
+        }
+      ],
+      "order": 21
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "hechos13-nbla-01",
+      "number": 1,
+      "text": "En la iglesia que estaba en Antioquía había profetas y maestros: Bernabé, Simón llamado Niger, Lucio de Cirene, Manaén, que se había criado con Herodes el tetrarca, y Saulo."
+    },
+    {
+      "id": "hechos13-nbla-02",
+      "number": 2,
+      "text": "Mientras ministraban al Señor y ayunaban, el Espíritu Santo dijo: «Aparten a Bernabé y a Saulo para la obra a la que los he llamado»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos13-nbla-03a",
+          "order": 1,
+          "text": "Entonces,"
+        },
+        {
+          "id": "hechos13-nbla-03b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "después de ayunar, orar y haber impuesto las manos sobre ellos"
+        },
+        {
+          "id": "hechos13-nbla-03c",
+          "order": 3,
+          "text": ", los enviaron."
+        }
+      ],
+      "id": "hechos13-nbla-03",
+      "number": 3
+    },
+    {
+      "id": "hechos13-nbla-04",
+      "number": 4,
+      "text": "Ellos, pues, enviados por el Espíritu Santo, descendieron a Seleucia y de allí se embarcaron para Chipre."
+    },
+    {
+      "id": "hechos13-nbla-05",
+      "number": 5,
+      "text": "Al llegar a Salamina, proclamaban la palabra de Dios en las sinagogas de los judíos; y tenían también a Juan de ayudante."
+    },
+    {
+      "id": "hechos13-nbla-06",
+      "number": 6,
+      "text": "Después de haber recorrido toda la isla hasta Pafos, encontraron a cierto mago, un falso profeta judío llamado Barjesús,"
+    },
+    {
+      "id": "hechos13-nbla-07",
+      "number": 7,
+      "text": "que estaba con el procónsul Sergio Paulo, hombre inteligente. Este hizo venir a Bernabé y a Saulo, y deseaba oír la palabra de Dios."
+    },
+    {
+      "id": "hechos13-nbla-08",
+      "number": 8,
+      "text": "Pero Elimas, el mago, pues así se traduce su nombre, se les oponía, tratando de desviar de la fe al procónsul."
+    },
+    {
+      "id": "hechos13-nbla-09",
+      "number": 9,
+      "text": "Entonces Saulo, llamado también Pablo, lleno del Espíritu Santo, fijando la mirada en él, dijo:"
+    },
+    {
+      "id": "hechos13-nbla-10",
+      "number": 10,
+      "text": "«Tú, hijo del diablo, que estás lleno de todo engaño y fraude, enemigo de toda justicia, ¿no cesarás de torcer los caminos rectos del Señor?"
+    },
+    {
+      "id": "hechos13-nbla-11",
+      "number": 11,
+      "text": "Ahora, la mano del Señor está sobre ti; te quedarás ciego y no verás el sol por algún tiempo». Al instante niebla y oscuridad cayeron sobre él, e iba buscando quien lo guiara de la mano."
+    },
+    {
+      "id": "hechos13-nbla-12",
+      "number": 12,
+      "text": "Entonces el procónsul, cuando vio lo que había sucedido, creyó, maravillado de la doctrina del Señor."
+    },
+    {
+      "id": "hechos13-nbla-13",
+      "number": 13,
+      "text": "Pablo y sus compañeros navegaron desde Pafos y llegaron a Perge de Panfilia; pero Juan se apartó de ellos y regresó a Jerusalén;"
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos13-nbla-14a",
+          "order": 1,
+          "text": "ellos, saliendo de Perge, llegaron a Antioquía de Pisidia;"
+        },
+        {
+          "id": "hechos13-nbla-14b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "y en el día de reposo entraron a la sinagoga y se sentaron."
+        }
+      ],
+      "id": "hechos13-nbla-14",
+      "number": 14
+    },
+    {
+      "id": "hechos13-nbla-15",
+      "number": 15,
+      "text": "Después de la lectura de la ley y los profetas, los oficiales de la sinagoga les mandaron a decir: «Hermanos, si tienen alguna palabra de exhortación para el pueblo, hablen»."
+    },
+    {
+      "id": "hechos13-nbla-16",
+      "number": 16,
+      "text": "Pablo se levantó, y haciendo señal con la mano, dijo:\n«Hombres de Israel, y los que temen a Dios, escuchen:"
+    },
+    {
+      "id": "hechos13-nbla-17",
+      "number": 17,
+      "text": "El Dios de este pueblo de Israel, escogió a nuestros padres y engrandeció al pueblo durante su estancia en la tierra de Egipto, y con brazo fuerte los sacó de ella."
+    },
+    {
+      "id": "hechos13-nbla-18",
+      "number": 18,
+      "text": "Por un período como de cuarenta años los soportó en el desierto."
+    },
+    {
+      "id": "hechos13-nbla-19",
+      "number": 19,
+      "text": "Después de destruir siete naciones en la tierra de Canaán, repartió sus tierras en herencia; todo esto duró como 450 años."
+    },
+    {
+      "id": "hechos13-nbla-20",
+      "number": 20,
+      "text": "Después de esto, Dios les dio jueces hasta el profeta Samuel."
+    },
+    {
+      "id": "hechos13-nbla-21",
+      "number": 21,
+      "text": "Entonces ellos pidieron un rey, y Dios les dio a Saúl, hijo de Cis, varón de la tribu de Benjamín, durante cuarenta años."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos13-nbla-22a",
+          "order": 1,
+          "text": "»Cuando lo quitó, les levantó por rey a David, del cual Dios también testificó y dijo: “HE HALLADO A DAVID, hijo de Isaí,"
+        },
+        {
+          "id": "hechos13-nbla-22b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "UN HOMBRE CONFORME A MI CORAZÓN"
+        },
+        {
+          "id": "hechos13-nbla-22c",
+          "order": 3,
+          "text": ", que hará toda Mi voluntad”."
+        }
+      ],
+      "id": "hechos13-nbla-22",
+      "number": 22
+    },
+    {
+      "id": "hechos13-nbla-23",
+      "number": 23,
+      "text": "De la descendencia de este, conforme a la promesa, Dios ha dado a Israel un Salvador, Jesús,"
+    },
+    {
+      "id": "hechos13-nbla-24",
+      "number": 24,
+      "text": "después de que Juan predicó, antes de Su venida, un bautismo de arrepentimiento a todo el pueblo de Israel."
+    },
+    {
+      "id": "hechos13-nbla-25",
+      "number": 25,
+      "text": "Cuando Juan estaba a punto de terminar su carrera, decía: “¿Quién piensan ustedes que soy yo? Yo no soy el Cristo; pero miren, viene tras mí uno de quien yo no soy digno de desatar las sandalias de sus pies”."
+    },
+    {
+      "id": "hechos13-nbla-26",
+      "number": 26,
+      "text": "»Hermanos, hijos del linaje de Abraham, y los que entre ustedes temen a Dios, a nosotros nos es enviada la palabra de esta salvación."
+    },
+    {
+      "id": "hechos13-nbla-27",
+      "number": 27,
+      "text": "Pues los que habitan en Jerusalén y sus gobernantes, sin reconocer a Jesús ni las palabras de los profetas que se leen todos los días de reposo, cumplieron estas escrituras, cuando lo condenaron."
+    },
+    {
+      "id": "hechos13-nbla-28",
+      "number": 28,
+      "text": "»Aunque no hallaron causa para dar muerte a Jesús, pidieron a Pilato que lo mandara a matar."
+    },
+    {
+      "id": "hechos13-nbla-29",
+      "number": 29,
+      "text": "Cuando habían cumplido todo lo que estaba escrito acerca de Él, lo bajaron de la cruz y lo pusieron en un sepulcro."
+    },
+    {
+      "id": "hechos13-nbla-30",
+      "number": 30,
+      "text": "Pero Dios lo levantó de entre los muertos;"
+    },
+    {
+      "id": "hechos13-nbla-31",
+      "number": 31,
+      "text": "y por muchos días se apareció a los que habían subido con Él de Galilea a Jerusalén, los cuales ahora son Sus testigos ante el pueblo."
+    },
+    {
+      "id": "hechos13-nbla-32",
+      "number": 32,
+      "text": "»Nosotros les anunciamos las buenas nuevas de que la promesa hecha a los padres,"
+    },
+    {
+      "id": "hechos13-nbla-33",
+      "number": 33,
+      "text": "Dios la ha cumplido a nuestros hijos al resucitar a Jesús, como también está escrito en el Salmo segundo: “HIJO MÍO ERES TÚ; YO TE HE ENGENDRADO HOY”."
+    },
+    {
+      "id": "hechos13-nbla-34",
+      "number": 34,
+      "text": "»Y en cuanto a que lo resucitó de entre los muertos para nunca más volver a corrupción, Dios ha hablado de esta manera: “LES DARÉ LAS misericordias SANTAS y FIELES prometidas A DAVID”."
+    },
+    {
+      "id": "hechos13-nbla-35",
+      "number": 35,
+      "text": "Por tanto dice también en otro salmo: “NO PERMITIRÁS QUE TU SANTO VEA CORRUPCIÓN”."
+    },
+    {
+      "id": "hechos13-nbla-36",
+      "number": 36,
+      "text": "»Porque David, después de haber servido el propósito de Dios en su propia generación, durmió, y fue sepultado con sus padres, y vio corrupción."
+    },
+    {
+      "id": "hechos13-nbla-37",
+      "number": 37,
+      "text": "Pero Aquel a quien Dios resucitó no vio corrupción."
+    },
+    {
+      "id": "hechos13-nbla-38",
+      "number": 38,
+      "text": "»Por tanto, hermanos, sepan que por medio de Él les es anunciado el perdón de los pecados;"
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos13-nbla-39a",
+          "order": 1,
+          "text": "y que de todas las cosas de que no pudieron ser justificados por la ley de Moisés, por medio de Él,"
+        },
+        {
+          "id": "hechos13-nbla-39b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "todo aquel que cree es justificado."
+        }
+      ],
+      "id": "hechos13-nbla-39",
+      "number": 39
+    },
+    {
+      "id": "hechos13-nbla-40",
+      "number": 40,
+      "text": "Tengan, pues, cuidado de que no venga sobre ustedes aquello de que se habla en los profetas:"
+    },
+    {
+      "id": "hechos13-nbla-41",
+      "number": 41,
+      "text": "“MIREN, BURLADORES, MARAVÍLLENSE Y PEREZCAN;\nPORQUE YO HAGO UNA OBRA EN SUS DÍAS,\nUNA OBRA QUE USTEDES NUNCA CREERÍAN AUNQUE ALGUIEN SE LA DESCRIBIERA”»."
+    },
+    {
+      "id": "hechos13-nbla-42",
+      "number": 42,
+      "text": "Al salir Pablo y Bernabé, la gente les rogaba que el siguiente día de reposo les hablaran de estas cosas."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos13-nbla-43a",
+          "order": 1,
+          "text": "Terminada la reunión de la sinagoga, muchos de los judíos y de los prosélitos temerosos de Dios siguieron a Pablo y a Bernabé, quienes, hablándoles,"
+        },
+        {
+          "id": "hechos13-nbla-43b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "les instaban a perseverar en la gracia de Dios."
+        }
+      ],
+      "id": "hechos13-nbla-43",
+      "number": 43
+    },
+    {
+      "id": "hechos13-nbla-44",
+      "number": 44,
+      "text": "El siguiente día de reposo casi toda la ciudad se reunió para oír la palabra del Señor."
+    },
+    {
+      "id": "hechos13-nbla-45",
+      "number": 45,
+      "text": "Pero cuando los judíos vieron la muchedumbre, se llenaron de celo, y blasfemando, contradecían lo que Pablo decía."
+    },
+    {
+      "id": "hechos13-nbla-46",
+      "number": 46,
+      "text": "Entonces Pablo y Bernabé hablaron con valor y dijeron: «Era necesario que la palabra de Dios les fuera predicada primeramente a ustedes; pero ya que la rechazan y no se juzgan dignos de la vida eterna, así que ahora nos volvemos a los gentiles."
+    },
+    {
+      "id": "hechos13-nbla-47",
+      "number": 47,
+      "text": "Porque así nos lo ha mandado el Señor:\n“TE HE PUESTO COMO LUZ PARA LOS GENTILES,\nA FIN DE QUE LLEVES LA SALVACIÓN HASTA LOS CONFINES DE LA TIERRA”»."
+    },
+    {
+      "id": "hechos13-nbla-48",
+      "number": 48,
+      "text": "Oyendo esto los gentiles, se regocijaban y glorificaban la palabra del Señor; y creyeron cuantos estaban ordenados a vida eterna."
+    },
+    {
+      "id": "hechos13-nbla-49",
+      "number": 49,
+      "text": "Y la palabra del Señor se difundía por toda la región."
+    },
+    {
+      "id": "hechos13-nbla-50",
+      "number": 50,
+      "text": "Pero los judíos instigaron a las mujeres piadosas y distinguidas, y a los hombres más prominentes de la ciudad, y provocaron una persecución contra Pablo y Bernabé, y los expulsaron de su región."
+    },
+    {
+      "id": "hechos13-nbla-51",
+      "number": 51,
+      "text": "Entonces estos sacudieron el polvo de sus pies contra ellos y se fueron a Iconio."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos13-nbla-52a",
+          "order": 1,
+          "text": "Y los discípulos estaban continuamente"
+        },
+        {
+          "id": "hechos13-nbla-52b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "llenos de gozo y del Espíritu Santo."
+        }
+      ],
+      "id": "hechos13-nbla-52",
+      "number": 52
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

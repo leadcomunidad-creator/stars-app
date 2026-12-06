@@ -1,0 +1,721 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "Peterson amplía la pregunta para que duela donde debe. Se puede tener datos correctos sobre Dios y guardarlo a distancia.",
+      "id": "hechos19-joya-01",
+      "msg": {
+        "en": "\"Did you take God into your mind only, or did you also embrace him with your heart?\"",
+        "es": "\"¿Recibieron a Dios solo en la mente, o también lo abrazaron con el corazón?\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos19-nbla-02b"
+          ],
+          "verseId": "hechos19-nbla-02"
+        }
+      ],
+      "order": 1,
+      "range": "1-2"
+    },
+    {
+      "explanation": "Suena a taller que abre cada mañana. La transformación de una región pasó por una rutina de enseñanza.",
+      "id": "hechos19-joya-02",
+      "msg": {
+        "en": "\"set up shop in the school of Tyrannus, holding class there daily\"",
+        "es": "\"se instaló en la escuela de Tirano, donde daba clase a diario\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos19-nbla-09b"
+          ],
+          "verseId": "hechos19-nbla-09"
+        }
+      ],
+      "order": 2,
+      "range": "8-10"
+    },
+    {
+      "explanation": "Hablaban de un Jesús de segunda mano, el que predica otro. La pregunta desnuda una fe prestada antes de que les arranquen la ropa.",
+      "id": "hechos19-joya-03",
+      "msg": {
+        "en": "\"I know Jesus and I’ve heard of Paul, but who are you?\"",
+        "es": "\"A Jesús lo conozco y de Pablo he oído, pero ustedes, ¿quiénes son?\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos19-nbla-15b"
+          ],
+          "verseId": "hechos19-nbla-15"
+        }
+      ],
+      "order": 3,
+      "range": "13-16"
+    },
+    {
+      "explanation": "Un corte limpio no deja copias guardadas en el fondo del baúl. Lo secreto sale a la luz para perder su dominio.",
+      "id": "hechos19-joya-04",
+      "msg": {
+        "en": "\"made a clean break with their secret sorceries\"",
+        "es": "\"rompieron limpiamente con sus hechicerías secretas\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos19-nbla-18b"
+          ],
+          "verseId": "hechos19-nbla-18"
+        }
+      ],
+      "order": 4,
+      "range": "17-20"
+    },
+    {
+      "explanation": "Demetrio empieza por la ganancia y solo después habla de la diosa. El discurso religioso cubre un interés muy concreto.",
+      "id": "hechos19-joya-05",
+      "msg": {
+        "en": "\"we have a good thing going here\"",
+        "es": "\"aquí tenemos un buen negocio\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos19-nbla-25b"
+          ],
+          "verseId": "hechos19-nbla-25"
+        }
+      ],
+      "order": 5,
+      "range": "23-26"
+    }
+  ],
+  "meta": {
+    "book": "Hechos",
+    "bookId": "hechos",
+    "chapter": 19,
+    "studyId": "hechos-19"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "hechos19-msg-01",
+      "msg": {
+        "en": "Now, it happened that while Apollos was away in Corinth, Paul made his way down through the mountains, came to Ephesus, and happened on some disciples there. The first thing he said was, “Did you receive the Holy Spirit when you believed? Did you take God into your mind only, or did you also embrace him with your heart? Did he get inside you?”\n“We’ve never even heard of that—a Holy Spirit? God within us?”",
+        "es": "Sucedió que mientras Apolos estaba lejos, en Corinto, Pablo bajó por las montañas, llegó a Éfeso y allí se topó con unos discípulos. Lo primero que les dijo fue: «¿Recibieron el Espíritu Santo cuando creyeron? ¿Recibieron a Dios solo en la mente, o también lo abrazaron con el corazón? ¿Entró él en ustedes?».\n«Ni siquiera hemos oído hablar de eso: ¿un Espíritu Santo? ¿Dios dentro de nosotros?»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "3",
+      "id": "hechos19-msg-02",
+      "msg": {
+        "en": "“How were you baptized, then?” asked Paul.\n“In John’s baptism.”",
+        "es": "«Entonces, ¿cómo fueron bautizados?», preguntó Pablo.\n«En el bautismo de Juan»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-03"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "4",
+      "id": "hechos19-msg-03",
+      "msg": {
+        "en": "“That explains it,” said Paul. “John preached a baptism of radical life-change so that people would be ready to receive the One coming after him, who turned out to be Jesus. If you’ve been baptized in John’s baptism, you’re ready now for the real thing, for Jesus.”",
+        "es": "«Eso lo explica», dijo Pablo. «Juan predicó un bautismo de cambio radical de vida para que la gente estuviera lista para recibir al que venía después de él, que resultó ser Jesús. Si han sido bautizados con el bautismo de Juan, ya están listos para lo verdadero, para Jesús»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-04"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "5-7",
+      "id": "hechos19-msg-04",
+      "msg": {
+        "en": "And they were. As soon as they heard of it, they were baptized in the name of the Master Jesus. Paul put his hands on their heads and the Holy Spirit entered them. From that moment on, they were praising God in tongues and talking about God’s actions. Altogether there were about twelve people there that day.",
+        "es": "Y así fue. Apenas lo oyeron, se bautizaron en el nombre del Señor Jesús. Pablo les puso las manos sobre la cabeza y el Espíritu Santo entró en ellos. Desde ese momento alababan a Dios en lenguas y hablaban de las obras de Dios. En total eran unas doce personas ese día."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-07"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "8-10",
+      "id": "hechos19-msg-05",
+      "msg": {
+        "en": "Paul then went straight to the meeting place. He had the run of the place for three months, doing his best to make the things of the kingdom of God real and convincing to them. But then resistance began to form as some of them began spreading evil rumors through the congregation about the Christian way of life. So Paul left, taking the disciples with him, and set up shop in the school of Tyrannus, holding class there daily. He did this for two years, giving everyone in the province of Asia, Jews as well as Greeks, ample opportunity to hear the Message of the Master.",
+        "es": "Pablo fue entonces derecho al lugar de reunión. Durante tres meses tuvo allí libertad completa, haciendo lo posible por volver reales y convincentes para ellos las cosas del reino de Dios. Pero luego empezó a formarse resistencia, cuando algunos se pusieron a regar rumores malintencionados en la congregación sobre la manera de vivir cristiana. Así que Pablo se fue, llevándose a los discípulos, y se instaló en la escuela de Tirano, donde daba clase a diario. Lo hizo durante dos años, dando a todos en la provincia de Asia, judíos y griegos, amplia oportunidad de oír el Mensaje del Señor."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-10"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "11-12",
+      "id": "hechos19-msg-06",
+      "msg": {
+        "en": "God did powerful things through Paul, things quite out of the ordinary. The word got around and people started taking pieces of clothing—handkerchiefs and scarves and the like—that had touched Paul’s skin and then touching the sick with them. The touch did it—they were healed and whole.",
+        "es": "Dios hacía cosas poderosas por medio de Pablo, cosas muy fuera de lo común. Se corrió la voz y la gente empezó a tomar prendas —pañuelos, bufandas y cosas así— que habían tocado la piel de Pablo y luego tocaban con ellas a los enfermos. El toque funcionaba: quedaban sanos y enteros."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-11"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-12"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "13-16",
+      "id": "hechos19-msg-07",
+      "msg": {
+        "en": "Some itinerant Jewish exorcists who happened to be in town at the time tried their hand at what they assumed to be Paul’s “game.” They pronounced the name of the Master Jesus over victims of evil spirits, saying, “I command you by the Jesus preached by Paul!” The seven sons of a certain Sceva, a Jewish high priest, were trying to do this on a man when the evil spirit talked back: “I know Jesus and I’ve heard of Paul, but who are you?” Then the possessed man went berserk—jumped the exorcists, beat them up, and tore off their clothes. Naked and bloody, they got away as best they could.",
+        "es": "Unos exorcistas judíos ambulantes que por casualidad estaban en la ciudad probaron suerte con lo que suponían era el «truco» de Pablo. Pronunciaban el nombre del Señor Jesús sobre víctimas de espíritus malignos, diciendo: «¡Te ordeno por el Jesús que predica Pablo!». Los siete hijos de un tal Esceva, un sumo sacerdote judío, estaban tratando de hacer esto con un hombre cuando el espíritu maligno les contestó: «A Jesús lo conozco y de Pablo he oído, pero ustedes, ¿quiénes son?». Entonces el poseído se enloqueció: les saltó encima a los exorcistas, los golpeó y les arrancó la ropa. Desnudos y ensangrentados, escaparon como pudieron."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-14"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-16"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "17-20",
+      "id": "hechos19-msg-08",
+      "msg": {
+        "en": "It was soon news all over Ephesus among both Jews and Greeks. The realization spread that God was in and behind this. Curiosity about Paul developed into reverence for the Master Jesus. Many of those who thus believed came out of the closet and made a clean break with their secret sorceries. All kinds of witches and warlocks came out of the woodwork with their books of spells and incantations and made a huge bonfire of them. Someone estimated their worth at fifty thousand silver coins. In such ways it became evident that the Word of the Master was now sovereign and prevailed in Ephesus.",
+        "es": "Pronto fue noticia en todo Éfeso, entre judíos y griegos. Se extendió la comprensión de que Dios estaba en esto y detrás de esto. La curiosidad por Pablo se convirtió en reverencia por el Señor Jesús. Muchos de los que así creyeron salieron del escondite y rompieron limpiamente con sus hechicerías secretas. Brujas y hechiceros de toda clase salieron de la nada con sus libros de conjuros y encantamientos e hicieron con ellos una hoguera enorme. Alguien calculó su valor en cincuenta mil monedas de plata. De maneras así quedó claro que la Palabra del Señor ahora era soberana y prevalecía en Éfeso."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-17"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-18"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-19"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-20"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "21-22",
+      "id": "hechos19-msg-09",
+      "msg": {
+        "en": "After all this had come to a head, Paul decided it was time to move on to Macedonia and Achaia provinces, and from there to Jerusalem. “Then,” he said, “I’m off to Rome. I’ve got to see Rome!” He sent two of his assistants, Timothy and Erastus, on to Macedonia and then stayed for a while and wrapped things up in Asia.",
+        "es": "Cuando todo esto llegó a su punto culminante, Pablo decidió que era hora de seguir a las provincias de Macedonia y Acaya, y de allí a Jerusalén. «Después», dijo, «me voy a Roma. ¡Tengo que ver Roma!». Envió a dos de sus ayudantes, Timoteo y Erasto, a Macedonia, y él se quedó un tiempo y terminó de cerrar las cosas en Asia."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-21"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-22"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "23-26",
+      "id": "hechos19-msg-10",
+      "msg": {
+        "en": "But before he got away, a huge ruckus occurred over what was now being referred to as “the Way.” A certain silversmith, Demetrius, conducted a brisk trade in the manufacture of shrines to the goddess Artemis, employing a number of artisans in his business. He rounded up his workers and others similarly employed and said, “Men, you well know that we have a good thing going here—and you’ve seen how Paul has barged in and discredited what we’re doing by telling people that there’s no such thing as a god made with hands. A lot of people are going along with him, not only here in Ephesus but all through Asia province.",
+        "es": "Pero antes de que se fuera, ocurrió un alboroto enorme por lo que ahora se llamaba «el Camino». Un platero, Demetrio, tenía un negocio próspero de fabricación de santuarios de la diosa Artemisa y empleaba en él a varios artesanos. Reunió a sus obreros y a otros del mismo ramo y dijo: «Señores, ustedes saben bien que aquí tenemos un buen negocio, y han visto cómo Pablo se ha metido a desacreditar lo que hacemos diciéndole a la gente que no existe tal cosa como un dios hecho con las manos. Mucha gente le está siguiendo la corriente, no solo aquí en Éfeso sino en toda la provincia de Asia."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-23"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-24"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-25"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-26"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "27",
+      "id": "hechos19-msg-11",
+      "msg": {
+        "en": "“Not only is our little business in danger of falling apart, but the temple of our famous goddess Artemis will certainly end up a pile of rubble as her glorious reputation fades to nothing. And this is no mere local matter—the whole world worships our Artemis!”",
+        "es": "»No solo nuestro negocito corre peligro de venirse abajo, sino que el templo de nuestra famosa diosa Artemisa terminará seguramente convertido en un montón de escombros mientras su gloriosa reputación se desvanece. Y este no es un asunto meramente local: ¡el mundo entero adora a nuestra Artemisa!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-27"
+        }
+      ],
+      "order": 11
+    },
+    {
+      "editorialRange": "28-31",
+      "id": "hechos19-msg-12",
+      "msg": {
+        "en": "That set them off in a frenzy. They ran into the street yelling, “Great Artemis of the Ephesians! Great Artemis of the Ephesians!” They put the whole city in an uproar, stampeding into the stadium, and grabbing two of Paul’s associates on the way, the Macedonians Gaius and Aristarchus. Paul wanted to go in, too, but the disciples wouldn’t let him. Prominent religious leaders in the city who had become friendly to Paul concurred: “By no means go near that mob!”",
+        "es": "Eso los puso frenéticos. Corrieron a la calle gritando: «¡Grande es Artemisa de los efesios! ¡Grande es Artemisa de los efesios!». Alborotaron toda la ciudad, se fueron en estampida al estadio y de camino agarraron a dos compañeros de Pablo, los macedonios Gayo y Aristarco. Pablo también quería entrar, pero los discípulos no lo dejaron. Dirigentes religiosos prominentes de la ciudad que se habían hecho amigos de Pablo estuvieron de acuerdo: «¡De ninguna manera se acerque a esa turba!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-28"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-29"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-30"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-31"
+        }
+      ],
+      "order": 12
+    },
+    {
+      "editorialRange": "32-34",
+      "id": "hechos19-msg-13",
+      "msg": {
+        "en": "Some were yelling one thing, some another. Most of them had no idea what was going on or why they were there. As the Jews pushed Alexander to the front to try to gain control, different factions clamored to get him on their side. But he brushed them off and quieted the mob with an impressive sweep of his arms. But the moment he opened his mouth and they knew he was a Jew, they shouted him down: “Great Artemis of the Ephesians! Great Artemis of the Ephesians!”—on and on and on, for over two hours.",
+        "es": "Unos gritaban una cosa, otros otra. La mayoría no tenía idea de qué pasaba ni por qué estaban allí. Cuando los judíos empujaron a Alejandro al frente para tratar de tomar el control, distintas facciones clamaban por ponerlo de su lado. Pero él las apartó y calmó a la turba con un amplio y solemne gesto de los brazos. Pero apenas abrió la boca y supieron que era judío, lo callaron a gritos: «¡Grande es Artemisa de los efesios! ¡Grande es Artemisa de los efesios!», y así sin parar, más de dos horas."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-32"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-33"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-34"
+        }
+      ],
+      "order": 13
+    },
+    {
+      "editorialRange": "35-37",
+      "id": "hechos19-msg-14",
+      "msg": {
+        "en": "Finally, the town clerk got the mob quieted down and said, “Fellow citizens, is there anyone anywhere who doesn’t know that our dear city Ephesus is protector of glorious Artemis and her sacred stone image that fell straight out of heaven? Since this is beyond contradiction, you had better get hold of yourselves. This is conduct unworthy of Artemis. These men you’ve dragged in here have done nothing to harm either our temple or our goddess.",
+        "es": "Por fin el secretario de la ciudad logró calmar a la turba y dijo: «Conciudadanos, ¿hay alguien en alguna parte que no sepa que nuestra querida ciudad de Éfeso es la protectora de la gloriosa Artemisa y de su sagrada imagen de piedra que cayó directamente del cielo? Como esto no admite discusión, más vale que se controlen. Esta es una conducta indigna de Artemisa. Estos hombres que han arrastrado hasta aquí no han hecho nada que dañe ni nuestro templo ni a nuestra diosa."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-35"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-36"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-37"
+        }
+      ],
+      "order": 14
+    },
+    {
+      "editorialRange": "38-41",
+      "id": "hechos19-msg-15",
+      "msg": {
+        "en": "“So if Demetrius and his guild of artisans have a complaint, they can take it to court and make all the accusations they want. If anything else is bothering you, bring it to the regularly scheduled town meeting and let it be settled there. There is no excuse for what’s happened today. We’re putting our city in serious danger. Rome, remember, does not look kindly on rioters.” With that, he sent them home.",
+        "es": "»Así que si Demetrio y su gremio de artesanos tienen una queja, pueden llevarla al tribunal y hacer todas las acusaciones que quieran. Si les molesta alguna otra cosa, llévenla a la asamblea del pueblo en su fecha regular y que se resuelva allí. No hay excusa para lo que ha pasado hoy. Estamos poniendo a nuestra ciudad en grave peligro. Roma, recuerden, no ve con buenos ojos a los alborotadores». Con eso los mandó a casa."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-38"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-39"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-40"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos19-nbla-41"
+        }
+      ],
+      "order": 15
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "hechos19-nbla-01",
+      "number": 1,
+      "text": "Mientras Apolos estaba en Corinto, Pablo, después de haber recorrido las regiones superiores, llegó a Éfeso y encontró a algunos discípulos,"
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos19-nbla-02a",
+          "order": 1,
+          "text": "y les preguntó: «"
+        },
+        {
+          "id": "hechos19-nbla-02b",
+          "order": 2,
+          "text": "¿Recibieron el Espíritu Santo cuando creyeron?"
+        },
+        {
+          "id": "hechos19-nbla-02c",
+          "order": 3,
+          "text": "». Ellos le respondieron: «No, ni siquiera hemos oído si hay un Espíritu Santo»."
+        }
+      ],
+      "id": "hechos19-nbla-02",
+      "number": 2
+    },
+    {
+      "id": "hechos19-nbla-03",
+      "number": 3,
+      "text": "Entonces Pablo les preguntó: «¿En qué bautismo, pues, fueron bautizados?». «En el bautismo de Juan», contestaron ellos."
+    },
+    {
+      "id": "hechos19-nbla-04",
+      "number": 4,
+      "text": "Y Pablo les dijo: «Juan bautizó con el bautismo de arrepentimiento, diciendo al pueblo que creyeran en Aquel que vendría después de él, es decir, en Jesús»."
+    },
+    {
+      "id": "hechos19-nbla-05",
+      "number": 5,
+      "text": "Al oír esto, fueron bautizados en el nombre del Señor Jesús."
+    },
+    {
+      "id": "hechos19-nbla-06",
+      "number": 6,
+      "text": "Cuando Pablo les impuso las manos, vino sobre ellos el Espíritu Santo, y hablaban en lenguas y profetizaban."
+    },
+    {
+      "id": "hechos19-nbla-07",
+      "number": 7,
+      "text": "Eran en total unos doce hombres."
+    },
+    {
+      "id": "hechos19-nbla-08",
+      "number": 8,
+      "text": "Pablo entró en la sinagoga, y por tres meses continuó hablando abiertamente, discutiendo y persuadiéndoles acerca del reino de Dios."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos19-nbla-09a",
+          "order": 1,
+          "text": "Pero cuando algunos se endurecieron y se volvieron desobedientes, hablando mal del Camino ante la multitud, Pablo se apartó de ellos llevándose a los discípulos, y"
+        },
+        {
+          "id": "hechos19-nbla-09b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "discutía diariamente en la escuela de Tirano."
+        }
+      ],
+      "id": "hechos19-nbla-09",
+      "number": 9
+    },
+    {
+      "id": "hechos19-nbla-10",
+      "number": 10,
+      "text": "Esto continuó por dos años, de manera que todos los que vivían en Asia oyeron la palabra del Señor, tanto judíos como griegos."
+    },
+    {
+      "id": "hechos19-nbla-11",
+      "number": 11,
+      "text": "Dios hacía milagros extraordinarios por mano de Pablo,"
+    },
+    {
+      "id": "hechos19-nbla-12",
+      "number": 12,
+      "text": "de tal manera que incluso llevaban pañuelos o delantales de su cuerpo a los enfermos, y las enfermedades los dejaban y los malos espíritus se iban de ellos."
+    },
+    {
+      "id": "hechos19-nbla-13",
+      "number": 13,
+      "text": "Pero también algunos de los judíos, exorcistas ambulantes, trataron de invocar el nombre del Señor Jesús sobre los que tenían espíritus malos, diciendo: «Les ordeno que salgan, en el Nombre de Jesús a quien Pablo predica»."
+    },
+    {
+      "id": "hechos19-nbla-14",
+      "number": 14,
+      "text": "Siete hijos de un tal Esceva, uno de los principales sacerdotes judíos, eran los que hacían esto."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos19-nbla-15a",
+          "order": 1,
+          "text": "Pero el espíritu malo les respondió: «"
+        },
+        {
+          "id": "hechos19-nbla-15b",
+          "order": 2,
+          "text": "A Jesús conozco, y sé quién es Pablo, pero ustedes, ¿quiénes son?»."
+        }
+      ],
+      "id": "hechos19-nbla-15",
+      "number": 15
+    },
+    {
+      "id": "hechos19-nbla-16",
+      "number": 16,
+      "text": "Y el hombre en quien estaba el espíritu malo se lanzó sobre ellos, y los dominó y pudo más que ellos, de manera que huyeron de aquella casa desnudos y heridos."
+    },
+    {
+      "id": "hechos19-nbla-17",
+      "number": 17,
+      "text": "Supieron esto todos los habitantes de Éfeso, tanto judíos como griegos. El temor se apoderó de todos ellos, y el nombre del Señor Jesús era exaltado."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos19-nbla-18a",
+          "order": 1,
+          "text": "También muchos de los que habían creído continuaban viniendo,"
+        },
+        {
+          "id": "hechos19-nbla-18b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "confesando y declarando las cosas que practicaban."
+        }
+      ],
+      "id": "hechos19-nbla-18",
+      "number": 18
+    },
+    {
+      "id": "hechos19-nbla-19",
+      "number": 19,
+      "text": "Muchos de los que practicaban la magia, juntando sus libros, los quemaban a la vista de todos. Calcularon su precio y hallaron que llegaba a 50,000 monedas de plata (180 kilogramos)."
+    },
+    {
+      "id": "hechos19-nbla-20",
+      "number": 20,
+      "text": "Así crecía poderosamente y prevalecía la palabra del Señor."
+    },
+    {
+      "id": "hechos19-nbla-21",
+      "number": 21,
+      "text": "Pasadas estas cosas, Pablo decidió en el espíritu ir a Jerusalén después de recorrer Macedonia y Acaya, diciendo: «Después que haya estado allí, debo visitar también Roma»."
+    },
+    {
+      "id": "hechos19-nbla-22",
+      "number": 22,
+      "text": "Y habiendo enviado a Macedonia a dos de sus ayudantes, Timoteo y Erasto, él se quedó en Asia por algún tiempo."
+    },
+    {
+      "id": "hechos19-nbla-23",
+      "number": 23,
+      "text": "Por aquel tiempo se produjo un alboroto no pequeño por motivo del Camino."
+    },
+    {
+      "id": "hechos19-nbla-24",
+      "number": 24,
+      "text": "Porque cierto platero que se llamaba Demetrio, que labraba templecillos de plata de Diana y producía no pocas ganancias a los artífices,"
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos19-nbla-25a",
+          "order": 1,
+          "text": "reunió a estos junto con los obreros de oficios semejantes, y dijo: «Compañeros, ustedes saben que"
+        },
+        {
+          "id": "hechos19-nbla-25b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "nuestra prosperidad depende de este comercio."
+        }
+      ],
+      "id": "hechos19-nbla-25",
+      "number": 25
+    },
+    {
+      "id": "hechos19-nbla-26",
+      "number": 26,
+      "text": "Pueden ver y oír que no solo en Éfeso, sino en casi toda Asia, este Pablo ha persuadido a una gran cantidad de gente, y la ha apartado, diciendo que los dioses hechos con las manos no son dioses verdaderos."
+    },
+    {
+      "id": "hechos19-nbla-27",
+      "number": 27,
+      "text": "Y no solo corremos el peligro de que nuestro oficio caiga en descrédito, sino también de que el templo de la gran diosa Diana se considere sin valor, y que ella, a quien adora toda Asia y el mundo entero, sea despojada de su grandeza»."
+    },
+    {
+      "id": "hechos19-nbla-28",
+      "number": 28,
+      "text": "Cuando oyeron esto, se llenaron de ira, y comenzaron a gritar: «¡Grande es Diana de los efesios!»."
+    },
+    {
+      "id": "hechos19-nbla-29",
+      "number": 29,
+      "text": "La ciudad se llenó de confusión y a una se precipitaron en el teatro, arrastrando consigo a Gayo y a Aristarco, los compañeros de viaje de Pablo, que eran de Macedonia."
+    },
+    {
+      "id": "hechos19-nbla-30",
+      "number": 30,
+      "text": "Cuando Pablo quiso ir a la multitud, los discípulos no se lo permitieron."
+    },
+    {
+      "id": "hechos19-nbla-31",
+      "number": 31,
+      "text": "También algunas de las autoridades de la provincia de Asia, que eran amigos de Pablo, le enviaron mensaje y repetidamente le rogaron que no se aventurara a presentarse en el teatro."
+    },
+    {
+      "id": "hechos19-nbla-32",
+      "number": 32,
+      "text": "Así que unos gritaban una cosa y otros otra, porque había confusión en la asamblea, y la mayoría no sabía por qué razón se habían reunido."
+    },
+    {
+      "id": "hechos19-nbla-33",
+      "number": 33,
+      "text": "Algunos de la multitud pensaron que se trataba de Alejandro, puesto que los judíos lo habían empujado hacia adelante. Entonces Alejandro, haciendo señal de silencio con la mano, quería hacer su defensa ante la asamblea."
+    },
+    {
+      "id": "hechos19-nbla-34",
+      "number": 34,
+      "text": "Pero cuando se dieron cuenta de que era judío, un clamor se levantó de todos ellos, gritando como por dos horas: «¡Grande es Diana de los efesios!»."
+    },
+    {
+      "id": "hechos19-nbla-35",
+      "number": 35,
+      "text": "Entonces el secretario, después de calmar a la multitud, dijo*: «Ciudadanos de Éfeso, ¿hay acaso algún hombre que no sepa que la ciudad de los efesios es guardiana del templo de la gran Diana y de la imagen que descendió del cielo?"
+    },
+    {
+      "id": "hechos19-nbla-36",
+      "number": 36,
+      "text": "Puesto que estos hechos son innegables, deben guardar calma y no hacer nada precipitadamente."
+    },
+    {
+      "id": "hechos19-nbla-37",
+      "number": 37,
+      "text": "Porque han traído a estos hombres que ni roban templos, ni blasfeman a nuestra diosa."
+    },
+    {
+      "id": "hechos19-nbla-38",
+      "number": 38,
+      "text": "»Así pues, si Demetrio y los artífices que están con él tienen queja contra alguien, los tribunales están abiertos y los procónsules dispuestos; presenten sus acusaciones unos contra otros."
+    },
+    {
+      "id": "hechos19-nbla-39",
+      "number": 39,
+      "text": "Pero si demandan algo más que esto, se decidirá en asamblea legítima."
+    },
+    {
+      "id": "hechos19-nbla-40",
+      "number": 40,
+      "text": "Porque ciertamente corremos peligro de ser acusados de crear problemas en relación con lo acontecido hoy, ya que no existe causa justificada para esto, y por ello no podremos explicar este alboroto»."
+    },
+    {
+      "id": "hechos19-nbla-41",
+      "number": 41,
+      "text": "Y habiendo dicho esto, despidió la asamblea."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

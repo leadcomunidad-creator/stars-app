@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="560" viewBox="0 0 390 560">
+<defs>
+<linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0b08"/><stop offset="0.55" stop-color="#1c150d"/><stop offset="0.82" stop-color="#3a2a16"/></linearGradient>
+<radialGradient id="luz" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff0c4" stop-opacity="0.85"/><stop offset="0.4" stop-color="#f0c871" stop-opacity="0.35"/><stop offset="1" stop-color="#f0c871" stop-opacity="0"/></radialGradient>
+<linearGradient id="ventana" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1c9"/><stop offset="1" stop-color="#e9bd6a"/></linearGradient>
+<linearGradient id="camino" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0c871" stop-opacity="0.85"/><stop offset="1" stop-color="#8a5f27" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="fundido" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0b08" stop-opacity="0"/><stop offset="1" stop-color="#0d0b08"/></linearGradient>
+</defs>
+<rect width="390" height="560" fill="url(#cielo)"/>
+<g fill="#f3dca0">
+<circle cx="42" cy="58" r="1.4" opacity="0.8"/><circle cx="96" cy="112" r="1" opacity="0.6"/><circle cx="148" cy="40" r="1.2" opacity="0.7"/>
+<circle cx="214" cy="86" r="0.9" opacity="0.5"/><circle cx="262" cy="34" r="1.5" opacity="0.85"/><circle cx="318" cy="96" r="1.1" opacity="0.6"/>
+<circle cx="356" cy="52" r="1" opacity="0.7"/><circle cx="70" cy="190" r="0.9" opacity="0.45"/><circle cx="300" cy="170" r="1" opacity="0.5"/>
+<circle cx="182" cy="150" r="0.8" opacity="0.4"/><circle cx="24" cy="132" r="0.8" opacity="0.4"/><circle cx="372" cy="214" r="0.9" opacity="0.4"/>
+<circle cx="120" cy="260" r="0.9" opacity="0.4"/><circle cx="330" cy="290" r="0.8" opacity="0.35"/><circle cx="52" cy="320" r="0.9" opacity="0.35"/>
+</g>
+<path d="M0 442 L58 420 L104 432 L150 412 L196 428 L240 416 L290 428 L338 412 L390 426 L390 560 L0 560 Z" fill="#2a1e11"/>
+<ellipse cx="196" cy="440" rx="150" ry="80" fill="url(#luz)"/>
+<path d="M0 470 C60 456 120 460 170 454 C200 451 236 452 270 458 C320 466 360 462 390 468 L390 560 L0 560 Z" fill="#17110a"/>
+<g transform="translate(196 457) scale(0.62) translate(-196 -384)">
+<path d="M150 384 L150 318 L196 282 L242 318 L242 384 Z" fill="#3d2b16"/>
+<path d="M140 322 L196 276 L252 322" fill="none" stroke="#c9a84c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="160" y="326" width="22" height="20" rx="2" fill="url(#ventana)"/>
+<path d="M171 326 V346 M160 336 H182" stroke="#3d2b16" stroke-width="2"/>
+<path d="M206 384 V344 C206 336 212 330 219 330 C226 330 232 336 232 344 V384 Z" fill="url(#ventana)"/>
+</g>
+<path d="M199 457 L210 457 C216 476 236 486 230 504 C224 522 200 534 208 560 L160 560 C172 534 202 520 206 504 C210 486 197 474 199 457 Z" fill="url(#camino)" opacity="0.8"/>
+<rect x="0" y="515" width="390" height="45" fill="url(#fundido)"/>
+</svg>

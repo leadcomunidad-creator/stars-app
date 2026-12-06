@@ -1,0 +1,730 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "Nadie les dio un título. La salida fue forzada y el testimonio brotó en el camino. «Todos» deja sin excusa al que cree que anunciar es tarea de especialistas.",
+      "id": "hechos8-joya-01",
+      "msg": {
+        "en": "\"Forced to leave home base, the followers of Jesus all became missionaries.\"",
+        "es": "\"Obligados a salir de su base, los seguidores de Jesús se volvieron todos misioneros.\""
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-04"
+        }
+      ],
+      "order": 1,
+      "range": "3-8"
+    },
+    {
+      "explanation": "Una sombra va pegada y no por eso cambia por dentro. Simón sigue de cerca, fascinado con los milagros. Lo que venga después mostrará qué estaba mirando.",
+      "id": "hechos8-joya-02",
+      "msg": {
+        "en": "\"he was like Philip’s shadow\"",
+        "es": "\"fue como la sombra de Felipe\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos8-nbla-13b"
+          ],
+          "verseId": "hechos8-nbla-13"
+        }
+      ],
+      "order": 2,
+      "range": "12-13"
+    },
+    {
+      "explanation": "Un regalo que se compra deja de serlo. Pedro defiende el carácter de Dios, que da porque quiere, y no pone sus dones a la venta ni al mejor postor.",
+      "id": "hechos8-joya-03",
+      "msg": {
+        "en": "\"trying to buy God’s gift\"",
+        "es": "\"tratar de comprar el regalo de Dios\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos8-nbla-20b"
+          ],
+          "verseId": "hechos8-nbla-20"
+        }
+      ],
+      "order": 3,
+      "range": "20-23"
+    },
+    {
+      "explanation": "Felipe empieza con una pregunta. No abre con un discurso ni supone lo que el otro sabe. Acompañar a alguien en la Biblia comienza por averiguar dónde está.",
+      "id": "hechos8-joya-04",
+      "msg": {
+        "en": "\"Do you understand what you’re reading?\"",
+        "es": "\"¿Entiende lo que está leyendo?\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos8-nbla-30b"
+          ],
+          "verseId": "hechos8-nbla-30"
+        }
+      ],
+      "order": 4,
+      "range": "29-30"
+    },
+    {
+      "explanation": "El maestro desaparece y la alegría se queda. El gozo del etíope no dependía de Felipe. Ya conocía a quien el profeta anunciaba.\nLas dos escenas se miran de frente. Simón es un hombre admirado que quiere más poder; el etíope es un hombre poderoso que admite que no entiende. Uno ofrece plata para conseguir algo; el otro abre su carruaje para aprender. Puestos juntos, ayudan a examinar con qué actitud llegamos a Dios: con la mano llena para negociar o con la mano abierta para recibir. Y muestran que la fe se acompaña de cerca, porque Felipe no puede ver lo que hay en un corazón hasta que el tiempo lo deja salir.",
+      "id": "hechos8-joya-05",
+      "msg": {
+        "en": "\"went on down the road as happy as he could be\"",
+        "es": "\"siguió su camino más feliz que nunca\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos8-nbla-39b"
+          ],
+          "verseId": "hechos8-nbla-39"
+        }
+      ],
+      "order": 5,
+      "range": "36-39"
+    }
+  ],
+  "meta": {
+    "book": "Hechos",
+    "bookId": "hechos",
+    "chapter": 8,
+    "studyId": "hechos-8"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1",
+      "id": "hechos8-msg-01",
+      "msg": {
+        "en": "Saul was right there, congratulating the killers.",
+        "es": "Saulo estaba allí mismo, felicitando a los asesinos."
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos8-nbla-01a"
+          ],
+          "verseId": "hechos8-nbla-01"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "1-2",
+      "id": "hechos8-msg-02",
+      "msg": {
+        "en": "That set off a terrific persecution of the church in Jerusalem. The believers were all scattered throughout Judea and Samaria. All, that is, but the apostles. Good and brave men buried Stephen, giving him a solemn funeral—not many dry eyes that day!",
+        "es": "Aquello desató una tremenda persecución contra la iglesia en Jerusalén. Todos los creyentes quedaron dispersos por Judea y Samaria. Todos, es decir, menos los apóstoles. Unos hombres buenos y valientes enterraron a Esteban y le hicieron un funeral solemne. ¡No quedaron muchos ojos secos ese día!"
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos8-nbla-01b"
+          ],
+          "verseId": "hechos8-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-02"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "3-8",
+      "id": "hechos8-msg-03",
+      "msg": {
+        "en": "And Saul just went wild, devastating the church, entering house after house after house, dragging men and women off to jail. Forced to leave home base, the followers of Jesus all became missionaries. Wherever they were scattered, they preached the Message about Jesus. Going down to a Samaritan city, Philip proclaimed the Message of the Messiah. When the people heard what he had to say and saw the miracles, the clear signs of God’s action, they hung on his every word. Many who could neither stand nor walk were healed that day. The evil spirits protested loudly as they were sent on their way. And what joy in the city!",
+        "es": "Y Saulo se desató por completo, arrasando la iglesia: entraba casa tras casa tras casa y arrastraba hombres y mujeres a la cárcel. Obligados a salir de su base, los seguidores de Jesús se volvieron todos misioneros. Dondequiera que los dispersaban, predicaban el Mensaje acerca de Jesús. Felipe bajó a una ciudad de Samaria y proclamó el Mensaje del Mesías. Cuando la gente oyó lo que tenía que decir y vio los milagros, las señales claras de la acción de Dios, quedaron pendientes de cada una de sus palabras. Ese día sanaron muchos que no podían ni pararse ni caminar. Los espíritus malignos protestaban a gritos mientras los despachaban. ¡Y qué alegría en la ciudad!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-03"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-04"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-08"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "9-11",
+      "id": "hechos8-msg-04",
+      "msg": {
+        "en": "Previous to Philip’s arrival, a certain Simon had practiced magic in the city, posing as a famous man and dazzling all the Samaritans with his wizardry. He had them all, from little children to old men, eating out of his hand. They all thought he had supernatural powers, and called him “the Great Wizard.” He had been around a long time and everyone was more or less in awe of him.",
+        "es": "Antes de que llegara Felipe, un tal Simón había practicado la magia en la ciudad, haciéndose pasar por un personaje famoso y deslumbrando a todos los samaritanos con sus hechicerías. Los tenía a todos, desde los niños pequeños hasta los ancianos, comiendo de su mano. Todos creían que tenía poderes sobrenaturales y lo llamaban «el Gran Mago». Llevaba mucho tiempo por allí y todos le tenían cierto temor reverente."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-11"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "12-13",
+      "id": "hechos8-msg-05",
+      "msg": {
+        "en": "But when Philip came to town announcing the news of God’s kingdom and proclaiming the name of Jesus Christ, they forgot Simon and were baptized, becoming believers right and left! Even Simon himself believed and was baptized. From that moment he was like Philip’s shadow, so fascinated with all the God-signs and miracles that he wouldn’t leave Philip’s side.",
+        "es": "Pero cuando Felipe llegó al pueblo anunciando la noticia del reino de Dios y proclamando el nombre de Jesucristo, se olvidaron de Simón y se bautizaron, ¡haciéndose creyentes por todos lados! Hasta el mismo Simón creyó y se bautizó. Desde ese momento fue como la sombra de Felipe, tan fascinado con todas las señales y milagros de Dios que no se le despegaba."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-12"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-13"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "14-17",
+      "id": "hechos8-msg-06",
+      "msg": {
+        "en": "When the apostles in Jerusalem received the report that Samaria had accepted God’s Message, they sent Peter and John down to pray for them to receive the Holy Spirit. Up to this point they had only been baptized in the name of the Master Jesus; the Holy Spirit hadn’t yet fallen on them. Then the apostles laid their hands on them and they did receive the Holy Spirit.",
+        "es": "Cuando los apóstoles en Jerusalén recibieron el informe de que Samaria había aceptado el Mensaje de Dios, enviaron a Pedro y a Juan a orar por ellos para que recibieran el Espíritu Santo. Hasta ese momento solo habían sido bautizados en el nombre del Señor Jesús; el Espíritu Santo todavía no había caído sobre ellos. Entonces los apóstoles les impusieron las manos y sí recibieron el Espíritu Santo."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-14"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-16"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-17"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "18-19",
+      "id": "hechos8-msg-07",
+      "msg": {
+        "en": "When Simon saw that the apostles by merely laying on hands conferred the Spirit, he pulled out his money, excited, and said, “Sell me your secret! Show me how you did that! How much do you want? Name your price!”",
+        "es": "Cuando Simón vio que los apóstoles, con solo imponer las manos, daban el Espíritu, sacó su dinero, emocionado, y dijo: «¡Véndanme su secreto! ¡Muéstrenme cómo hicieron eso! ¿Cuánto quieren? ¡Pongan el precio!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-18"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-19"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "20-23",
+      "id": "hechos8-msg-08",
+      "msg": {
+        "en": "Peter said, “To hell with your money! And you along with it. Why, that’s unthinkable—trying to buy God’s gift! You’ll never be part of what God is doing by striking bargains and offering bribes. Change your ways—and now! Ask the Master to forgive you for trying to use God to make money. I can see this is an old habit with you; you reek with money-lust.”",
+        "es": "Pedro dijo: «¡Al infierno con tu dinero! Y tú junto con él. ¡Vaya, es inconcebible: tratar de comprar el regalo de Dios! Nunca vas a ser parte de lo que Dios está haciendo a punta de negocios y sobornos. ¡Cambia tu manera de vivir, y ya! Pídele al Señor que te perdone por tratar de usar a Dios para hacer dinero. Veo que esto es una vieja costumbre en ti; apestas a codicia»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-21"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-22"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-23"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "24",
+      "id": "hechos8-msg-09",
+      "msg": {
+        "en": "“Oh!” said Simon, “pray for me! Pray to the Master that nothing like that will ever happen to me!”",
+        "es": "«¡Ay!», dijo Simón, «¡oren por mí! ¡Pídanle al Señor que nunca me pase nada de eso!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-24"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "25",
+      "id": "hechos8-msg-10",
+      "msg": {
+        "en": "And with that, the apostles were on their way, continuing to witness and spread the Message of God’s salvation, preaching in every Samaritan town they passed through on their return to Jerusalem.",
+        "es": "Y con eso, los apóstoles siguieron su camino, y continuaron dando testimonio y difundiendo el Mensaje de la salvación de Dios, predicando en cada pueblo samaritano por el que pasaban de regreso a Jerusalén."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-25"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "26-28",
+      "id": "hechos8-msg-11",
+      "msg": {
+        "en": "Later God’s angel spoke to Philip: “At noon today I want you to walk over to that desolate road that goes from Jerusalem down to Gaza.” He got up and went. He met an Ethiopian eunuch coming down the road. The eunuch had been on a pilgrimage to Jerusalem and was returning to Ethiopia, where he was minister in charge of all the finances of Candace, queen of the Ethiopians. He was riding in a chariot and reading the prophet Isaiah.",
+        "es": "Más tarde un ángel de Dios le habló a Felipe: «Hoy al mediodía quiero que camines hasta ese camino desolado que baja de Jerusalén a Gaza». Él se levantó y fue. Se encontró con un eunuco etíope que venía por el camino. El eunuco había estado en peregrinación en Jerusalén y regresaba a Etiopía, donde era el ministro encargado de todas las finanzas de la Candace, reina de los etíopes. Iba en un carruaje, leyendo al profeta Isaías."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-26"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-27"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-28"
+        }
+      ],
+      "order": 11
+    },
+    {
+      "editorialRange": "29-30",
+      "id": "hechos8-msg-12",
+      "msg": {
+        "en": "The Spirit told Philip, “Climb into the chariot.” Running up alongside, Philip heard the eunuch reading Isaiah and asked, “Do you understand what you’re reading?”",
+        "es": "El Espíritu le dijo a Felipe: «Súbete a ese carruaje». Corriendo a su lado, Felipe oyó que el eunuco leía a Isaías y le preguntó: «¿Entiende lo que está leyendo?»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-29"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-30"
+        }
+      ],
+      "order": 12
+    },
+    {
+      "editorialRange": "31-33",
+      "id": "hechos8-msg-13",
+      "msg": {
+        "en": "He answered, “How can I without some help?” and invited Philip into the chariot with him. The passage he was reading was this:\nAs a sheep led to slaughter,\nand quiet as a lamb being sheared,\nHe was silent, saying nothing.\nHe was mocked and put down, never got a fair trial.\nBut who now can count his kin\nsince he’s been taken from the earth?",
+        "es": "Él contestó: «¿Cómo voy a entender sin un poco de ayuda?», e invitó a Felipe a subir al carruaje con él. El pasaje que estaba leyendo era este:\nComo oveja llevada al matadero,\ny callado como cordero al que esquilan,\nÉl guardó silencio, sin decir nada.\nSe burlaron de él y lo humillaron, nunca tuvo un juicio justo.\nPero ¿quién puede contar ahora a sus parientes,\nsi lo quitaron de la tierra?"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-31"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-32"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-33"
+        }
+      ],
+      "order": 13
+    },
+    {
+      "editorialRange": "34-35",
+      "id": "hechos8-msg-14",
+      "msg": {
+        "en": "The eunuch said, “Tell me, who is the prophet talking about: himself or some other?” Philip grabbed his chance. Using this passage as his text, he preached Jesus to him.",
+        "es": "El eunuco dijo: «Dígame, ¿de quién habla el profeta: de sí mismo o de algún otro?». Felipe no dejó pasar la oportunidad. Tomando ese pasaje como texto, le predicó a Jesús."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-34"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-35"
+        }
+      ],
+      "order": 14
+    },
+    {
+      "editorialRange": "36-39",
+      "id": "hechos8-msg-15",
+      "msg": {
+        "en": "As they continued down the road, they came to a stream of water. The eunuch said, “Here’s water. Why can’t I be baptized?” He ordered the chariot to stop. They both went down to the water, and Philip baptized him on the spot. When they came up out of the water, the Spirit of God suddenly took Philip off, and that was the last the eunuch saw of him. But he didn’t mind. He had what he’d come for and went on down the road as happy as he could be.",
+        "es": "Mientras seguían por el camino, llegaron a una corriente de agua. El eunuco dijo: «Aquí hay agua. ¿Por qué no puedo bautizarme?». Ordenó que detuvieran el carruaje. Los dos bajaron al agua, y Felipe lo bautizó allí mismo. Cuando salieron del agua, el Espíritu de Dios se llevó de repente a Felipe, y esa fue la última vez que el eunuco lo vio. Pero no le importó. Ya tenía lo que había ido a buscar y siguió su camino más feliz que nunca."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-36"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-37"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-38"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-39"
+        }
+      ],
+      "order": 15
+    },
+    {
+      "editorialRange": "40",
+      "id": "hechos8-msg-16",
+      "msg": {
+        "en": "Philip showed up in Azotus and continued north, preaching the Message in all the villages along that route until he arrived at Caesarea.",
+        "es": "Felipe apareció en Azoto y siguió hacia el norte, predicando el Mensaje en todos los pueblos de esa ruta hasta que llegó a Cesarea."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos8-nbla-40"
+        }
+      ],
+      "order": 16
+    }
+  ],
+  "nblaVerses": [
+    {
+      "clauses": [
+        {
+          "id": "hechos8-nbla-01a",
+          "order": 1,
+          "text": "Y Saulo estaba de completo acuerdo con ellos en su muerte."
+        },
+        {
+          "id": "hechos8-nbla-01b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "En aquel día se desató una gran persecución en contra de la iglesia en Jerusalén, y todos fueron esparcidos por las regiones de Judea y Samaria, excepto los apóstoles."
+        }
+      ],
+      "id": "hechos8-nbla-01",
+      "number": 1
+    },
+    {
+      "id": "hechos8-nbla-02",
+      "number": 2,
+      "text": "Algunos hombres piadosos sepultaron a Esteban y lloraron a gran voz por él."
+    },
+    {
+      "id": "hechos8-nbla-03",
+      "number": 3,
+      "text": "Pero Saulo hacía estragos en la iglesia entrando de casa en casa, y arrastrando a hombres y mujeres, los echaba en la cárcel."
+    },
+    {
+      "id": "hechos8-nbla-04",
+      "number": 4,
+      "text": "Así que los que habían sido esparcidos iban predicando la palabra."
+    },
+    {
+      "id": "hechos8-nbla-05",
+      "number": 5,
+      "text": "Felipe, descendiendo a la ciudad de Samaria, les predicaba a Cristo."
+    },
+    {
+      "id": "hechos8-nbla-06",
+      "number": 6,
+      "text": "Y las multitudes unánimes prestaban atención a lo que Felipe decía, al oír y ver las señales que hacía."
+    },
+    {
+      "id": "hechos8-nbla-07",
+      "number": 7,
+      "text": "Porque de muchos que tenían espíritus inmundos, estos salían de ellos gritando a gran voz; y muchos que habían sido paralíticos y cojos eran sanados."
+    },
+    {
+      "id": "hechos8-nbla-08",
+      "number": 8,
+      "text": "Y había gran regocijo en aquella ciudad."
+    },
+    {
+      "id": "hechos8-nbla-09",
+      "number": 9,
+      "text": "Hacía tiempo que cierto hombre llamado Simón, estaba ejerciendo la magia en la ciudad y asombrando a la gente de Samaria, pretendiendo ser un gran personaje;"
+    },
+    {
+      "id": "hechos8-nbla-10",
+      "number": 10,
+      "text": "y todos, desde el menor hasta el mayor, le prestaban atención, y decían: «Este es el que se llama el Gran Poder de Dios»."
+    },
+    {
+      "id": "hechos8-nbla-11",
+      "number": 11,
+      "text": "Le prestaban atención porque por mucho tiempo los había asombrado con sus artes mágicas."
+    },
+    {
+      "id": "hechos8-nbla-12",
+      "number": 12,
+      "text": "Pero cuando creyeron a Felipe, que anunciaba las buenas nuevas del reino de Dios y el nombre de Cristo Jesús, se bautizaban, tanto hombres como mujeres."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos8-nbla-13a",
+          "order": 1,
+          "text": "Y aun Simón mismo creyó; y después de bautizarse,"
+        },
+        {
+          "id": "hechos8-nbla-13b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "continuó con Felipe"
+        },
+        {
+          "id": "hechos8-nbla-13c",
+          "order": 3,
+          "text": ", y estaba atónito al ver las señales y los grandes milagros que se hacían."
+        }
+      ],
+      "id": "hechos8-nbla-13",
+      "number": 13
+    },
+    {
+      "id": "hechos8-nbla-14",
+      "number": 14,
+      "text": "Cuando los apóstoles que estaban en Jerusalén oyeron que Samaria había recibido la palabra de Dios, les enviaron a Pedro y a Juan,"
+    },
+    {
+      "id": "hechos8-nbla-15",
+      "number": 15,
+      "text": "quienes descendieron y oraron por ellos para que recibieran el Espíritu Santo."
+    },
+    {
+      "id": "hechos8-nbla-16",
+      "number": 16,
+      "text": "Porque todavía no había descendido el Espíritu Santo sobre ninguno de ellos; solo habían sido bautizados en el nombre del Señor Jesús."
+    },
+    {
+      "id": "hechos8-nbla-17",
+      "number": 17,
+      "text": "Entonces Pedro y Juan les imponían las manos, y recibían el Espíritu Santo."
+    },
+    {
+      "id": "hechos8-nbla-18",
+      "number": 18,
+      "text": "Cuando Simón vio que el Espíritu se daba por la imposición de las manos de los apóstoles, les ofreció dinero,"
+    },
+    {
+      "id": "hechos8-nbla-19",
+      "number": 19,
+      "text": "y les dijo: «Denme también a mí esta autoridad, de manera que todo aquel sobre quien ponga mis manos reciba el Espíritu Santo»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos8-nbla-20a",
+          "order": 1,
+          "text": "Entonces Pedro le contestó: «Que tu plata perezca contigo, porque"
+        },
+        {
+          "id": "hechos8-nbla-20b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "pensaste que podías obtener el don de Dios con dinero."
+        }
+      ],
+      "id": "hechos8-nbla-20",
+      "number": 20
+    },
+    {
+      "id": "hechos8-nbla-21",
+      "number": 21,
+      "text": "No tienes parte ni suerte en este asunto, porque tu corazón no es recto delante de Dios."
+    },
+    {
+      "id": "hechos8-nbla-22",
+      "number": 22,
+      "text": "Por tanto, arrepiéntete de esta tu maldad, y ruega al Señor que si es posible se te perdone el intento de tu corazón."
+    },
+    {
+      "id": "hechos8-nbla-23",
+      "number": 23,
+      "text": "Porque veo que estás en hiel de amargura y en cadena de iniquidad»."
+    },
+    {
+      "id": "hechos8-nbla-24",
+      "number": 24,
+      "text": "Pero Simón respondió: «Rueguen ustedes al Señor por mí, para que no me sobrevenga nada de lo que han dicho»."
+    },
+    {
+      "id": "hechos8-nbla-25",
+      "number": 25,
+      "text": "Y ellos, después de haber testificado solemnemente y hablado la palabra del Señor, iniciaron el regreso a Jerusalén anunciando el evangelio en muchas aldeas de los samaritanos."
+    },
+    {
+      "id": "hechos8-nbla-26",
+      "number": 26,
+      "text": "Un ángel del Señor le dijo a Felipe: «Levántate y ve hacia el sur, al camino que desciende de Jerusalén a Gaza». Este es un camino desierto."
+    },
+    {
+      "id": "hechos8-nbla-27",
+      "number": 27,
+      "text": "Él se levantó y fue. Y había un eunuco etíope, alto oficial de Candace, reina de los etíopes, el cual estaba encargado de todos sus tesoros, que había venido a Jerusalén para adorar."
+    },
+    {
+      "id": "hechos8-nbla-28",
+      "number": 28,
+      "text": "Regresaba a su país sentado en su carruaje, y leía al profeta Isaías."
+    },
+    {
+      "id": "hechos8-nbla-29",
+      "number": 29,
+      "text": "Y el Espíritu dijo a Felipe: «Ve y júntate a ese carruaje»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos8-nbla-30a",
+          "order": 1,
+          "text": "Cuando Felipe se acercó corriendo, le oyó leer al profeta Isaías, y le preguntó: «"
+        },
+        {
+          "id": "hechos8-nbla-30b",
+          "order": 2,
+          "text": "¿Entiende usted lo que lee?»."
+        }
+      ],
+      "id": "hechos8-nbla-30",
+      "number": 30
+    },
+    {
+      "id": "hechos8-nbla-31",
+      "number": 31,
+      "text": "El eunuco le respondió: «¿Cómo podré, a menos que alguien me guíe?». E invitó a Felipe a que subiera y se sentara con él."
+    },
+    {
+      "id": "hechos8-nbla-32",
+      "number": 32,
+      "text": "El pasaje de la Escritura que estaba leyendo era este:\n«COMO OVEJA FUE LLEVADO AL MATADERO;\nY COMO CORDERO, MUDO DELANTE DEL QUE LO TRASQUILA,\nNO ABRE ÉL SU BOCA."
+    },
+    {
+      "id": "hechos8-nbla-33",
+      "number": 33,
+      "text": "EN SU HUMILLACIÓN NO SE LE HIZO JUSTICIA;\n¿QUIÉN CONTARÁ SU GENERACIÓN?\nPORQUE SU VIDA ES QUITADA DE LA TIERRA»."
+    },
+    {
+      "id": "hechos8-nbla-34",
+      "number": 34,
+      "text": "El eunuco le dijo a Felipe: «Le ruego que me diga, ¿de quién dice esto el profeta? ¿De sí mismo, o de algún otro?»."
+    },
+    {
+      "id": "hechos8-nbla-35",
+      "number": 35,
+      "text": "Entonces Felipe, comenzando con este pasaje de la Escritura, le anunció el evangelio de Jesús."
+    },
+    {
+      "id": "hechos8-nbla-36",
+      "number": 36,
+      "text": "Yendo por el camino, llegaron a un lugar donde había agua; y el eunuco dijo*: «Ahí hay agua. ¿Qué impide que yo sea bautizado?»."
+    },
+    {
+      "id": "hechos8-nbla-37",
+      "number": 37,
+      "text": "Y Felipe le dijo: «Si usted cree con todo su corazón, puede». «Creo que Jesucristo es el Hijo de Dios», respondió el eunuco."
+    },
+    {
+      "id": "hechos8-nbla-38",
+      "number": 38,
+      "text": "Y mandó parar el carruaje; ambos descendieron al agua, y Felipe lo bautizó."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos8-nbla-39a",
+          "order": 1,
+          "text": "Al salir ellos del agua, el Espíritu del Señor arrebató a Felipe; y no lo vio más el eunuco, que"
+        },
+        {
+          "id": "hechos8-nbla-39b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "continuó su camino gozoso."
+        }
+      ],
+      "id": "hechos8-nbla-39",
+      "number": 39
+    },
+    {
+      "id": "hechos8-nbla-40",
+      "number": 40,
+      "text": "Pero Felipe se encontró en Azoto, y por donde pasaba, anunciaba el evangelio en todas las ciudades, hasta que llegó a Cesarea."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

@@ -1,0 +1,587 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "Orar aquí es esfuerzo, como quien empuja o carga. La guardia vigila por turnos y la iglesia insiste ante un trono más alto.",
+      "id": "hechos12-joya-01",
+      "msg": {
+        "en": "\"the church prayed for him most strenuously\"",
+        "es": "\"la iglesia oró por él con todas sus fuerzas\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos12-nbla-05b"
+          ],
+          "verseId": "hechos12-nbla-05"
+        }
+      ],
+      "order": 1,
+      "range": "5"
+    },
+    {
+      "explanation": "La víspera de su posible muerte, descansa. Quien había negado a Jesús por miedo junto a una fogata ahora puede cerrar los ojos entre cadenas.",
+      "id": "hechos12-joya-02",
+      "msg": {
+        "en": "\"Peter slept like a baby\"",
+        "es": "\"Pedro durmió como un bebé\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos12-nbla-06b"
+          ],
+          "verseId": "hechos12-nbla-06"
+        }
+      ],
+      "order": 2,
+      "range": "6"
+    },
+    {
+      "explanation": "La alegría la atropella. Es un detalle tan humano que se puede ver. La respuesta a la oración está tocando mientras adentro discuten.",
+      "id": "hechos12-joya-03",
+      "msg": {
+        "en": "\"she forgot to open the door and left him standing in the street\"",
+        "es": "\"se le olvidó abrir la puerta y lo dejó parado en la calle\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos12-nbla-14b"
+          ],
+          "verseId": "hechos12-nbla-14"
+        }
+      ],
+      "order": 3,
+      "range": "12-14"
+    },
+    {
+      "explanation": "La falta no fue solo oír la adulación, sino quedarse con ella. «Por nada» retrata a alguien que se creyó origen de todo lo que tenía.",
+      "id": "hechos12-joya-04",
+      "msg": {
+        "en": "\"Herod had given God no credit for anything.\"",
+        "es": "\"Herodes no le había dado a Dios crédito por nada.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos12-nbla-23b"
+          ],
+          "verseId": "hechos12-nbla-23"
+        }
+      ],
+      "order": 4,
+      "range": "23"
+    },
+    {
+      "explanation": "Una frase breve después de un final aparatoso. Sin trono ni guardias, la palabra avanza a grandes zancadas.",
+      "id": "hechos12-joya-05",
+      "msg": {
+        "en": "\"the ministry of God’s Word grew by leaps and bounds\"",
+        "es": "\"el ministerio de la Palabra de Dios crecía a pasos agigantados\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos12-nbla-24b"
+          ],
+          "verseId": "hechos12-nbla-24"
+        }
+      ],
+      "order": 5,
+      "range": "24"
+    }
+  ],
+  "meta": {
+    "book": "Hechos",
+    "bookId": "hechos",
+    "chapter": 12,
+    "studyId": "hechos-12"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-4",
+      "id": "hechos12-msg-01",
+      "msg": {
+        "en": "That’s when King Herod got it into his head to go after some of the church members. He murdered James, John’s brother. When he saw how much it raised his popularity ratings with the Jews, he arrested Peter—all this during Passover Week, mind you—and had him thrown in jail, putting four squads of four soldiers each to guard him. He was planning a public lynching after Passover.",
+        "es": "Fue entonces cuando al rey Herodes se le metió en la cabeza ir tras algunos miembros de la iglesia. Asesinó a Santiago, el hermano de Juan. Cuando vio cuánto le subía la popularidad entre los judíos, arrestó a Pedro —¡y todo esto en plena semana de Pascua, fíjense!— y lo mandó a la cárcel, con cuatro escuadras de cuatro soldados cada una para vigilarlo. Planeaba un linchamiento público después de la Pascua."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-02"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-03"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-04"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "5",
+      "id": "hechos12-msg-02",
+      "msg": {
+        "en": "All the time that Peter was under heavy guard in the jailhouse, the church prayed for him most strenuously.",
+        "es": "Todo el tiempo que Pedro estuvo fuertemente custodiado en la cárcel, la iglesia oró por él con todas sus fuerzas."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-05"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "6",
+      "id": "hechos12-msg-03",
+      "msg": {
+        "en": "Then the time came for Herod to bring him out for the kill. That night, even though shackled to two soldiers, one on either side, Peter slept like a baby. And there were guards at the door keeping their eyes on the place. Herod was taking no chances!",
+        "es": "Llegó el momento en que Herodes lo iba a sacar para matarlo. Esa noche, aunque estaba encadenado a dos soldados, uno a cada lado, Pedro durmió como un bebé. Y había guardias en la puerta sin quitarle el ojo al lugar. ¡Herodes no quería correr riesgos!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-06"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "7-9",
+      "id": "hechos12-msg-04",
+      "msg": {
+        "en": "Suddenly there was an angel at his side and light flooding the room. The angel shook Peter and got him up: “Hurry!” The handcuffs fell off his wrists. The angel said, “Get dressed. Put on your shoes.” Peter did it. Then, “Grab your coat and let’s get out of here.” Peter followed him, but didn’t believe it was really an angel—he thought he was dreaming.",
+        "es": "De repente había un ángel a su lado y la luz inundaba la celda. El ángel sacudió a Pedro y lo levantó: «¡Rápido!». Las esposas se le cayeron de las muñecas. El ángel dijo: «Vístete. Ponte los zapatos». Pedro lo hizo. Luego: «Agarra tu abrigo y vámonos de aquí». Pedro lo siguió, pero no creía que fuera de verdad un ángel; pensaba que estaba soñando."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-09"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "10-11",
+      "id": "hechos12-msg-05",
+      "msg": {
+        "en": "Past the first guard and then the second, they came to the iron gate that led into the city. It swung open before them on its own, and they were out on the street, free as the breeze. At the first intersection the angel left him, going his own way. That’s when Peter realized it was no dream. “I can’t believe it—this really happened! The Master sent his angel and rescued me from Herod’s vicious little production and the spectacle the Jewish mob was looking forward to.”",
+        "es": "Pasaron la primera guardia y luego la segunda, y llegaron a la puerta de hierro que daba a la ciudad. Se abrió sola delante de ellos, y ya estaban en la calle, libres como el viento. En la primera esquina el ángel lo dejó y siguió su camino. Fue entonces cuando Pedro se dio cuenta de que no era un sueño: «No lo puedo creer: ¡esto pasó de verdad! El Señor mandó a su ángel y me rescató del montaje cruel de Herodes y del espectáculo que la turba judía estaba esperando»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-11"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "12-14",
+      "id": "hechos12-msg-06",
+      "msg": {
+        "en": "Still shaking his head, amazed, he went to Mary’s house, the Mary who was John Mark’s mother. The house was packed with praying friends. When he knocked on the door to the courtyard, a young woman named Rhoda came to see who it was. But when she recognized his voice—Peter’s voice!—she was so excited and eager to tell everyone Peter was there that she forgot to open the door and left him standing in the street.",
+        "es": "Todavía moviendo la cabeza, asombrado, fue a casa de María, la María que era madre de Juan Marcos. La casa estaba repleta de amigos orando. Cuando golpeó la puerta del patio, una joven llamada Rode fue a ver quién era. Pero cuando reconoció su voz —¡la voz de Pedro!—, se emocionó tanto y tuvo tantas ganas de contarles a todos que Pedro estaba allí, que se le olvidó abrir la puerta y lo dejó parado en la calle."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-12"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-14"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "15-16",
+      "id": "hechos12-msg-07",
+      "msg": {
+        "en": "But they wouldn’t believe her, dismissing her, dismissing her report. “You’re crazy,” they said. She stuck by her story, insisting. They still wouldn’t believe her and said, “It must be his angel.” All this time poor Peter was standing out in the street, knocking away.",
+        "es": "Pero no quisieron creerle; la despacharon a ella y a su noticia. «Estás loca», le dijeron. Ella se mantuvo en lo dicho, insistiendo. Seguían sin creerle y dijeron: «Debe de ser su ángel». Todo ese tiempo el pobre Pedro estaba afuera en la calle, toque que toque."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-15"
+        },
+        {
+          "clauseIds": [
+            "hechos12-nbla-16a"
+          ],
+          "verseId": "hechos12-nbla-16"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "16-17",
+      "id": "hechos12-msg-08",
+      "msg": {
+        "en": "Finally they opened up and saw him—and went wild! Peter put his hands up and calmed them down. He described how the Master had gotten him out of jail, then said, “Tell James and the brothers what’s happened.” He left them and went off to another place.",
+        "es": "Por fin abrieron y lo vieron, ¡y se enloquecieron! Pedro levantó las manos y los calmó. Les describió cómo el Señor lo había sacado de la cárcel, y dijo: «Cuéntenles a Santiago y a los hermanos lo que ha pasado». Los dejó y se fue a otro lugar."
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos12-nbla-16b"
+          ],
+          "verseId": "hechos12-nbla-16"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-17"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "18-19",
+      "id": "hechos12-msg-09",
+      "msg": {
+        "en": "At daybreak the jail was in an uproar. “Where is Peter? What’s happened to Peter?” When Herod sent for him and they could neither produce him nor explain why not, he ordered their execution: “Off with their heads!” Fed up with Judea and Jews, he went for a vacation to Caesarea.",
+        "es": "Al amanecer la cárcel era un alboroto. «¿Dónde está Pedro? ¿Qué pasó con Pedro?». Cuando Herodes mandó por él y no pudieron ni presentarlo ni explicar por qué no, ordenó ejecutarlos: «¡Que les corten la cabeza!». Harto de Judea y de los judíos, se fue de vacaciones a Cesarea."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-18"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-19"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "20-22",
+      "id": "hechos12-msg-10",
+      "msg": {
+        "en": "But things went from bad to worse for Herod. Now people from Tyre and Sidon put him on the warpath. But they got Blastus, King Herod’s right-hand man, to put in a good word for them and got a delegation together to iron things out. Because they were dependent on Judea for food supplies, they couldn’t afford to let this go on too long. On the day set for their meeting, Herod, robed in pomposity, took his place on the throne and regaled them with a lot of hot air. The people played their part to the hilt and shouted flatteries: “The voice of God! The voice of God!”",
+        "es": "Pero las cosas fueron de mal en peor para Herodes. Ahora la gente de Tiro y de Sidón lo puso en pie de guerra. Pero ellos consiguieron que Blasto, la mano derecha del rey Herodes, hablara bien de ellos, y armaron una delegación para arreglar el asunto. Como dependían de Judea para el suministro de alimentos, no podían permitirse que esto durara demasiado. El día fijado para la reunión, Herodes, vestido de pomposidad, ocupó su lugar en el trono y los deleitó con un montón de palabrería. El pueblo hizo su papel hasta el fondo y gritaba adulaciones: «¡La voz de Dios! ¡La voz de Dios!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-21"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-22"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "23",
+      "id": "hechos12-msg-11",
+      "msg": {
+        "en": "That was the last straw. God had had enough of Herod’s arrogance and sent an angel to strike him down. Herod had given God no credit for anything. Down he went. Rotten to the core, a maggoty old man if there ever was one, he died.",
+        "es": "Esa fue la gota que rebosó la copa. Dios se hartó de la arrogancia de Herodes y envió un ángel a derribarlo. Herodes no le había dado a Dios crédito por nada. Y se fue al suelo. Podrido hasta la médula, un viejo agusanado como pocos, murió."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-23"
+        }
+      ],
+      "order": 11
+    },
+    {
+      "editorialRange": "24",
+      "id": "hechos12-msg-12",
+      "msg": {
+        "en": "Meanwhile, the ministry of God’s Word grew by leaps and bounds.",
+        "es": "Mientras tanto, el ministerio de la Palabra de Dios crecía a pasos agigantados."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-24"
+        }
+      ],
+      "order": 12
+    },
+    {
+      "editorialRange": "25",
+      "id": "hechos12-msg-13",
+      "msg": {
+        "en": "Barnabas and Saul, once they had delivered the relief offering to the church in Jerusalem, went back to Antioch. This time they took John with them, the one they called Mark.",
+        "es": "Bernabé y Saulo, una vez entregada la ofrenda de ayuda a la iglesia en Jerusalén, regresaron a Antioquía. Esta vez se llevaron a Juan, al que llamaban Marcos."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos12-nbla-25"
+        }
+      ],
+      "order": 13
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "hechos12-nbla-01",
+      "number": 1,
+      "text": "Por aquel tiempo el rey Herodes echó mano a algunos que pertenecían a la iglesia para maltratarlos."
+    },
+    {
+      "id": "hechos12-nbla-02",
+      "number": 2,
+      "text": "Hizo matar a espada a Jacobo, el hermano de Juan."
+    },
+    {
+      "id": "hechos12-nbla-03",
+      "number": 3,
+      "text": "Y viendo que esto agradaba a los judíos, hizo arrestar también a Pedro. Esto sucedió durante los días de los Panes sin Levadura."
+    },
+    {
+      "id": "hechos12-nbla-04",
+      "number": 4,
+      "text": "Habiéndolo arrestado, lo puso en la cárcel, entregándolo a cuatro grupos de soldados para que lo custodiaran, con la intención de llevarlo ante el pueblo después de la Pascua."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos12-nbla-05a",
+          "order": 1,
+          "text": "Así pues, Pedro era custodiado en la cárcel, pero"
+        },
+        {
+          "id": "hechos12-nbla-05b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "la iglesia hacía oración ferviente a Dios por él."
+        }
+      ],
+      "id": "hechos12-nbla-05",
+      "number": 5
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos12-nbla-06a",
+          "order": 1,
+          "text": "Esa misma noche, cuando Herodes estaba a punto de venir a buscarlo,"
+        },
+        {
+          "id": "hechos12-nbla-06b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Pedro estaba durmiendo entre dos soldados"
+        },
+        {
+          "id": "hechos12-nbla-06c",
+          "order": 3,
+          "text": ", sujeto con dos cadenas; y unos guardias delante de la puerta custodiaban la cárcel."
+        }
+      ],
+      "id": "hechos12-nbla-06",
+      "number": 6
+    },
+    {
+      "id": "hechos12-nbla-07",
+      "number": 7,
+      "text": "De repente se le apareció un ángel del Señor, y una luz brilló en la celda; y el ángel tocó a Pedro en el costado, y lo despertó diciéndole: «Levántate pronto». Y las cadenas se cayeron de las manos de Pedro."
+    },
+    {
+      "id": "hechos12-nbla-08",
+      "number": 8,
+      "text": "«Vístete y ponte las sandalias», le dijo* el ángel. Así lo hizo, y el ángel añadió: «Envuélvete en tu manto y sígueme»."
+    },
+    {
+      "id": "hechos12-nbla-09",
+      "number": 9,
+      "text": "Y saliendo, Pedro lo seguía, y no sabía que lo que hacía el ángel era de verdad, sino que creía ver una visión."
+    },
+    {
+      "id": "hechos12-nbla-10",
+      "number": 10,
+      "text": "Cuando habían pasado la primera y la segunda guardia, llegaron a la puerta de hierro que conduce a la ciudad, la cual se les abrió por sí misma. Entonces salieron y siguieron por una calle, y de repente el ángel se apartó de él."
+    },
+    {
+      "id": "hechos12-nbla-11",
+      "number": 11,
+      "text": "Cuando Pedro volvió en sí, dijo: «Ahora sé en verdad que el Señor ha enviado a Su ángel, y me ha rescatado de la mano de Herodes y de todo lo que esperaba el pueblo de los judíos»."
+    },
+    {
+      "id": "hechos12-nbla-12",
+      "number": 12,
+      "text": "Al darse cuenta de esto, fue a la casa de María, la madre de Juan, llamado también Marcos, donde muchos estaban reunidos y oraban."
+    },
+    {
+      "id": "hechos12-nbla-13",
+      "number": 13,
+      "text": "Cuando llamó a la puerta de la entrada, una sirvienta llamada Rode salió a ver quién era."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos12-nbla-14a",
+          "order": 1,
+          "text": "Al reconocer la voz de Pedro,"
+        },
+        {
+          "id": "hechos12-nbla-14b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "de alegría no abrió la puerta"
+        },
+        {
+          "id": "hechos12-nbla-14c",
+          "order": 3,
+          "text": ", sino que corrió adentro y anunció que Pedro estaba a la puerta."
+        }
+      ],
+      "id": "hechos12-nbla-14",
+      "number": 14
+    },
+    {
+      "id": "hechos12-nbla-15",
+      "number": 15,
+      "text": "«¡Estás loca!», le dijeron ellos. Pero ella insistía en que así era. Y ellos decían: «Es su ángel»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos12-nbla-16a",
+          "order": 1,
+          "text": "Pero Pedro continuaba llamando;"
+        },
+        {
+          "id": "hechos12-nbla-16b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "y cuando ellos abrieron, lo vieron y se asombraron."
+        }
+      ],
+      "id": "hechos12-nbla-16",
+      "number": 16
+    },
+    {
+      "id": "hechos12-nbla-17",
+      "number": 17,
+      "text": "Y haciéndoles señal con la mano para que guardaran silencio, les contó cómo el Señor lo había sacado de la cárcel. Y les dijo: «Informen de estas cosas a Jacobo y a los hermanos». Entonces salió, y se fue a otro lugar."
+    },
+    {
+      "id": "hechos12-nbla-18",
+      "number": 18,
+      "text": "Cuando se hizo de día, hubo un alboroto no pequeño entre los soldados sobre qué habría sido de Pedro."
+    },
+    {
+      "id": "hechos12-nbla-19",
+      "number": 19,
+      "text": "Herodes, después de buscarlo y no encontrarlo, interrogó a los guardias y ordenó que los llevaran para matarlos. Después de esto Herodes descendió de Judea a Cesarea, y se quedó allí por un tiempo."
+    },
+    {
+      "id": "hechos12-nbla-20",
+      "number": 20,
+      "text": "Herodes estaba muy enojado con los de Tiro y de Sidón. Pero ellos, de común acuerdo se presentaron ante él, y habiéndose ganado a Blasto, camarero del rey, pedían paz, pues su región era abastecida por el territorio del rey."
+    },
+    {
+      "id": "hechos12-nbla-21",
+      "number": 21,
+      "text": "El día señalado, Herodes, vestido con ropa real, se sentó en la tribuna y comenzó a hablarles."
+    },
+    {
+      "id": "hechos12-nbla-22",
+      "number": 22,
+      "text": "Y la gente gritaba: «¡Voz de un dios y no de un hombre es esta!»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos12-nbla-23a",
+          "order": 1,
+          "text": "Al instante un ángel del Señor lo hirió,"
+        },
+        {
+          "id": "hechos12-nbla-23b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "por no haber dado la gloria a Dios"
+        },
+        {
+          "id": "hechos12-nbla-23c",
+          "order": 3,
+          "text": "; y Herodes murió comido de gusanos."
+        }
+      ],
+      "id": "hechos12-nbla-23",
+      "number": 23
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos12-nbla-24a",
+          "order": 1,
+          "text": "Pero"
+        },
+        {
+          "id": "hechos12-nbla-24b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "la palabra del Señor crecía y se multiplicaba."
+        }
+      ],
+      "id": "hechos12-nbla-24",
+      "number": 24
+    },
+    {
+      "id": "hechos12-nbla-25",
+      "number": 25,
+      "text": "Bernabé y Saulo regresaron de Jerusalén después de haber cumplido su misión, llevando consigo a Juan, llamado también Marcos."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

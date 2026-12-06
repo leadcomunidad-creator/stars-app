@@ -1,0 +1,742 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "Venían sin ruta clara y de repente tienen mapa. La dirección llegó cuando seguían moviéndose, después de probar caminos que no se abrieron.",
+      "id": "hechos16-joya-01",
+      "msg": {
+        "en": "\"The dream gave Paul his map.\"",
+        "es": "\"El sueño le dio a Pablo su mapa.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos16-nbla-10b"
+          ],
+          "verseId": "hechos16-nbla-10"
+        }
+      ],
+      "order": 1,
+      "range": "9-10"
+    },
+    {
+      "explanation": "La confianza aparece como regalo. Lidia ya buscaba a Dios y escuchaba con atención, y aun así necesitó que él le diera ese corazón.",
+      "id": "hechos16-joya-02",
+      "msg": {
+        "en": "\"the Master gave her a trusting heart\"",
+        "es": "\"el Señor le dio un corazón confiado\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos16-nbla-14b"
+          ],
+          "verseId": "hechos16-nbla-14"
+        }
+      ],
+      "order": 2,
+      "range": "13-14"
+    },
+    {
+      "explanation": "Con la espalda abierta y los pies sujetos, no susurran. El canto tiene cuerpo y los demás presos lo oyen.",
+      "id": "hechos16-joya-03",
+      "msg": {
+        "en": "\"singing a robust hymn to God\"",
+        "es": "\"cantándole a Dios un himno vigoroso\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos16-nbla-25b"
+          ],
+          "verseId": "hechos16-nbla-25"
+        }
+      ],
+      "order": 3,
+      "range": "25-26"
+    },
+    {
+      "explanation": "La salvación incluye el rescate y también una vida recuperada para su propósito. El hombre que iba a quitarse la vida oye que hay una para él.",
+      "id": "hechos16-joya-04",
+      "msg": {
+        "en": "\"Then you’ll live as you were meant to live\"",
+        "es": "\"Entonces vivirás como fuiste hecho para vivir\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos16-nbla-31b"
+          ],
+          "verseId": "hechos16-nbla-31"
+        }
+      ],
+      "order": 4,
+      "range": "29-31"
+    },
+    {
+      "explanation": "La noche que prometía ser de muerte queda en la memoria familiar como fiesta, con heridas lavadas y mesa servida.",
+      "id": "hechos16-joya-05",
+      "msg": {
+        "en": "\"It was a night to remember\"",
+        "es": "\"Fue una noche para recordar\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "hechos16-nbla-34b"
+          ],
+          "verseId": "hechos16-nbla-34"
+        }
+      ],
+      "order": 5,
+      "range": "32-34"
+    }
+  ],
+  "meta": {
+    "book": "Hechos",
+    "bookId": "hechos",
+    "chapter": 16,
+    "studyId": "hechos-16"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-3",
+      "id": "hechos16-msg-01",
+      "msg": {
+        "en": "Paul came first to Derbe, then Lystra. He found a disciple there by the name of Timothy, son of a devout Jewish mother and Greek father. Friends in Lystra and Iconium all said what a fine young man he was. Paul wanted to recruit him for their mission, but first took him aside and circumcised him so he wouldn’t offend the Jews who lived in those parts. They all knew that his father was Greek.",
+        "es": "Pablo llegó primero a Derbe y luego a Listra. Allí encontró un discípulo llamado Timoteo, hijo de una madre judía devota y de padre griego. Los amigos de Listra y de Iconio decían todos qué buen muchacho era. Pablo quiso reclutarlo para su misión, pero primero lo llevó aparte y lo circuncidó para que no ofendiera a los judíos que vivían por esos lados. Todos sabían que su padre era griego."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-02"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-03"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "4-5",
+      "id": "hechos16-msg-02",
+      "msg": {
+        "en": "As they traveled from town to town, they presented the simple guidelines the Jerusalem apostles and leaders had come up with. That turned out to be most helpful. Day after day the congregations became stronger in faith and larger in size.",
+        "es": "Mientras viajaban de pueblo en pueblo, presentaban las pautas sencillas que habían acordado los apóstoles y líderes de Jerusalén. Eso resultó de gran ayuda. Día tras día las congregaciones se hacían más fuertes en la fe y más grandes en número."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-04"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-05"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "6-8",
+      "id": "hechos16-msg-03",
+      "msg": {
+        "en": "They went to Phrygia, and then on through the region of Galatia. Their plan was to turn west into Asia province, but the Holy Spirit blocked that route. So they went to Mysia and tried to go north to Bithynia, but the Spirit of Jesus wouldn’t let them go there either. Proceeding on through Mysia, they went down to the seaport Troas.",
+        "es": "Fueron a Frigia y después atravesaron la región de Galacia. Su plan era girar al occidente hacia la provincia de Asia, pero el Espíritu Santo les cerró esa ruta. Así que fueron a Misia y trataron de ir al norte, a Bitinia, pero el Espíritu de Jesús tampoco los dejó ir allá. Siguiendo a través de Misia, bajaron al puerto de Troas."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-08"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "9-10",
+      "id": "hechos16-msg-04",
+      "msg": {
+        "en": "That night Paul had a dream: A Macedonian stood on the far shore and called across the sea, “Come over to Macedonia and help us!” The dream gave Paul his map. We went to work at once getting things ready to cross over to Macedonia. All the pieces had come together. We knew now for sure that God had called us to preach the good news to the Europeans.",
+        "es": "Esa noche Pablo tuvo un sueño: un macedonio estaba de pie en la otra orilla y gritaba a través del mar: «¡Ven a Macedonia y ayúdanos!». El sueño le dio a Pablo su mapa. Nos pusimos de inmediato a alistar todo para cruzar a Macedonia. Todas las piezas habían encajado. Ahora sabíamos con certeza que Dios nos había llamado a predicar la buena noticia a los europeos."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-10"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "11-12",
+      "id": "hechos16-msg-05",
+      "msg": {
+        "en": "Putting out from the harbor at Troas, we made a straight run for Samothrace. The next day we tied up at New City and walked from there to Philippi, the main city in that part of Macedonia and, even more importantly, a Roman colony. We lingered there several days.",
+        "es": "Zarpando del puerto de Troas, fuimos derecho a Samotracia. Al día siguiente atracamos en Ciudad Nueva y de allí caminamos a Filipos, la principal ciudad de esa parte de Macedonia y, más importante todavía, una colonia romana. Nos quedamos allí varios días."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-11"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-12"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "13-14",
+      "id": "hechos16-msg-06",
+      "msg": {
+        "en": "On the Sabbath, we left the city and went down along the river where we had heard there was to be a prayer meeting. We took our place with the women who had gathered there and talked with them. One woman, Lydia, was from Thyatira and a dealer in expensive textiles, known to be a Godfearing woman. As she listened with intensity to what was being said, the Master gave her a trusting heart—and she believed!",
+        "es": "El sábado salimos de la ciudad y bajamos por el río, donde habíamos oído que habría una reunión de oración. Nos sentamos con las mujeres que se habían reunido allí y conversamos con ellas. Una mujer, Lidia, era de Tiatira y comerciante de telas finas, conocida como mujer temerosa de Dios. Mientras escuchaba con intensidad lo que se decía, el Señor le dio un corazón confiado, ¡y creyó!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-14"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "15",
+      "id": "hechos16-msg-07",
+      "msg": {
+        "en": "After she was baptized, along with everyone in her household, she said in a surge of hospitality, “If you’re confident that I’m in this with you and believe in the Master truly, come home with me and be my guests.” We hesitated, but she wouldn’t take no for an answer.",
+        "es": "Después de bautizarse, junto con todos los de su casa, dijo en un arranque de hospitalidad: «Si están seguros de que en esto estoy con ustedes y de que creo de verdad en el Señor, vengan a mi casa y sean mis huéspedes». Dudamos, pero ella no aceptó un no por respuesta."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-15"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "16-18",
+      "id": "hechos16-msg-08",
+      "msg": {
+        "en": "One day, on our way to the place of prayer, a slave girl ran into us. She was a psychic and, with her fortunetelling, made a lot of money for the people who owned her. She started following Paul around, calling everyone’s attention to us by yelling out, “These men are working for the Most High God. They’re laying out the road of salvation for you!” She did this for a number of days until Paul, finally fed up with her, turned and commanded the spirit that possessed her, “Out! In the name of Jesus Christ, get out of her!” And it was gone, just like that.",
+        "es": "Un día, camino al lugar de oración, se nos atravesó una muchacha esclava. Era adivina y, diciendo la fortuna, les producía mucho dinero a sus dueños. Empezó a seguir a Pablo por todas partes, llamando la atención de todos hacia nosotros con gritos: «¡Estos hombres trabajan para el Dios Altísimo! ¡Les están trazando el camino de la salvación!». Hizo esto varios días hasta que Pablo, ya harto de ella, se volvió y le ordenó al espíritu que la poseía: «¡Fuera! ¡En el nombre de Jesucristo, sal de ella!». Y se fue, así no más."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-16"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-17"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-18"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "19-22",
+      "id": "hechos16-msg-09",
+      "msg": {
+        "en": "When her owners saw that their lucrative little business was suddenly bankrupt, they went after Paul and Silas, roughed them up and dragged them into the market square. Then the police arrested them and pulled them into a court with the accusation, “These men are disturbing the peace—dangerous Jewish agitators subverting our Roman law and order.” By this time the crowd had turned into a restless mob out for blood.",
+        "es": "Cuando sus dueños vieron que su negocito lucrativo había quebrado de repente, se fueron contra Pablo y Silas, los maltrataron y los arrastraron a la plaza del mercado. La policía los arrestó y los metió ante un tribunal con la acusación: «Estos hombres están alterando la paz: son agitadores judíos peligrosos que subvierten nuestra ley y nuestro orden romanos». Para entonces la multitud se había vuelto una turba inquieta sedienta de sangre."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-19"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-21"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "22-24",
+      "id": "hechos16-msg-10",
+      "msg": {
+        "en": "The judges went along with the mob, had Paul and Silas’s clothes ripped off and ordered a public beating. After beating them black-and-blue, they threw them into jail, telling the jailkeeper to put them under heavy guard so there would be no chance of escape. He did just that—threw them into the maximum security cell in the jail and clamped leg irons on them.",
+        "es": "Los jueces le siguieron la corriente a la turba, hicieron arrancarles la ropa a Pablo y Silas y ordenaron azotarlos en público. Después de dejarlos llenos de moretones, los echaron a la cárcel y le dijeron al carcelero que los tuviera bajo fuerte guardia para que no hubiera posibilidad de escape. Y así lo hizo: los metió en la celda de máxima seguridad y les puso grillos en las piernas."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-22"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-23"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-24"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "25-26",
+      "id": "hechos16-msg-11",
+      "msg": {
+        "en": "Along about midnight, Paul and Silas were at prayer and singing a robust hymn to God. The other prisoners couldn’t believe their ears. Then, without warning, a huge earthquake! The jailhouse tottered, every door flew open, all the prisoners were loose.",
+        "es": "Hacia la medianoche, Pablo y Silas estaban orando y cantándole a Dios un himno vigoroso. Los otros presos no podían creer lo que oían. Entonces, sin aviso, ¡un terremoto enorme! La cárcel se tambaleó, todas las puertas se abrieron de golpe y todos los presos quedaron sueltos."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-25"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-26"
+        }
+      ],
+      "order": 11
+    },
+    {
+      "editorialRange": "27-28",
+      "id": "hechos16-msg-12",
+      "msg": {
+        "en": "Startled from sleep, the jailer saw all the doors swinging loose on their hinges. Assuming that all the prisoners had escaped, he pulled out his sword and was about to do himself in, figuring he was as good as dead anyway, when Paul stopped him: “Don’t do that! We’re all still here! Nobody’s run away!”",
+        "es": "Despertado de un sobresalto, el carcelero vio todas las puertas meciéndose sueltas en sus bisagras. Suponiendo que todos los presos se habían escapado, sacó la espada y estaba a punto de quitarse la vida, pensando que de todos modos era hombre muerto, cuando Pablo lo detuvo: «¡No lo hagas! ¡Todos seguimos aquí! ¡Nadie se ha escapado!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-27"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-28"
+        }
+      ],
+      "order": 12
+    },
+    {
+      "editorialRange": "29-31",
+      "id": "hechos16-msg-13",
+      "msg": {
+        "en": "The jailer got a torch and ran inside. Badly shaken, he collapsed in front of Paul and Silas. He led them out of the jail and asked, “Sirs, what do I have to do to be saved, to really live?” They said, “Put your entire trust in the Master Jesus. Then you’ll live as you were meant to live—and everyone in your house included!”",
+        "es": "El carcelero consiguió una antorcha y entró corriendo. Muy sacudido, se desplomó delante de Pablo y Silas. Los sacó de la cárcel y preguntó: «Señores, ¿qué tengo que hacer para ser salvo, para vivir de verdad?». Ellos dijeron: «Pon toda tu confianza en el Señor Jesús. Entonces vivirás como fuiste hecho para vivir, ¡y eso incluye a todos los de tu casa!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-29"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-30"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-31"
+        }
+      ],
+      "order": 13
+    },
+    {
+      "editorialRange": "32-34",
+      "id": "hechos16-msg-14",
+      "msg": {
+        "en": "They went on to spell out in detail the story of the Master—the entire family got in on this part. They never did get to bed that night. The jailer made them feel at home, dressed their wounds, and then—he couldn’t wait till morning!—was baptized, he and everyone in his family. There in his home, he had food set out for a festive meal. It was a night to remember: He and his entire family had put their trust in God; everyone in the house was in on the celebration.",
+        "es": "Siguieron explicando en detalle la historia del Señor, y toda la familia participó en esta parte. Esa noche nunca llegaron a acostarse. El carcelero hizo que se sintieran en casa, les curó las heridas y luego —¡no pudo esperar hasta la mañana!— se bautizó, él y todos los de su familia. Allí en su hogar mandó servir una comida de fiesta. Fue una noche para recordar: él y toda su familia habían puesto su confianza en Dios; todos en la casa participaban de la celebración."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-32"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-33"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-34"
+        }
+      ],
+      "order": 14
+    },
+    {
+      "editorialRange": "35-36",
+      "id": "hechos16-msg-15",
+      "msg": {
+        "en": "At daybreak, the court judges sent officers with the instructions, “Release these men.” The jailer gave Paul the message, “The judges sent word that you’re free to go on your way. Congratulations! Go in peace!”",
+        "es": "Al amanecer, los jueces enviaron oficiales con la instrucción: «Suelten a esos hombres». El carcelero le dio a Pablo el mensaje: «Los jueces mandaron decir que están libres para seguir su camino. ¡Felicitaciones! ¡Vayan en paz!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-35"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-36"
+        }
+      ],
+      "order": 15
+    },
+    {
+      "editorialRange": "37",
+      "id": "hechos16-msg-16",
+      "msg": {
+        "en": "But Paul wouldn’t budge. He told the officers, “They beat us up in public and threw us in jail, Roman citizens in good standing! And now they want to get us out of the way on the sly without anyone knowing? Nothing doing! If they want us out of here, let them come themselves and lead us out in broad daylight.”",
+        "es": "Pero Pablo no quiso moverse. Les dijo a los oficiales: «Nos golpearon en público y nos echaron a la cárcel, ¡siendo ciudadanos romanos con todos los derechos! ¿Y ahora quieren quitarnos de en medio a escondidas, sin que nadie se entere? ¡Ni hablar! Si quieren que salgamos de aquí, que vengan ellos mismos y nos saquen a plena luz del día»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-37"
+        }
+      ],
+      "order": 16
+    },
+    {
+      "editorialRange": "38-40",
+      "id": "hechos16-msg-17",
+      "msg": {
+        "en": "When the officers reported this, the judges panicked. They had no idea that Paul and Silas were Roman citizens. They hurried over and apologized, personally escorted them from the jail, and then asked them if they wouldn’t please leave the city. Walking out of the jail, Paul and Silas went straight to Lydia’s house, saw their friends again, encouraged them in the faith, and only then went on their way.",
+        "es": "Cuando los oficiales informaron esto, los jueces entraron en pánico. No tenían idea de que Pablo y Silas fueran ciudadanos romanos. Fueron deprisa a disculparse, los escoltaron personalmente fuera de la cárcel y luego les preguntaron si no tendrían la bondad de irse de la ciudad. Al salir de la cárcel, Pablo y Silas fueron derecho a casa de Lidia, vieron otra vez a sus amigos, los animaron en la fe y solo entonces siguieron su camino."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-38"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-39"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "hechos16-nbla-40"
+        }
+      ],
+      "order": 17
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "hechos16-nbla-01",
+      "number": 1,
+      "text": "Pablo llegó también a Derbe y a Listra. Y estaba allí cierto discípulo llamado Timoteo, hijo de una mujer judía creyente, pero de padre griego,"
+    },
+    {
+      "id": "hechos16-nbla-02",
+      "number": 2,
+      "text": "del cual hablaban elogiosamente los hermanos que estaban en Listra y en Iconio."
+    },
+    {
+      "id": "hechos16-nbla-03",
+      "number": 3,
+      "text": "Pablo quiso que este fuera con él, y lo tomó y lo circuncidó por causa de los judíos que había en aquellas regiones, porque todos sabían que su padre era griego."
+    },
+    {
+      "id": "hechos16-nbla-04",
+      "number": 4,
+      "text": "Según pasaban por las ciudades, entregaban los acuerdos tomados por los apóstoles y los ancianos que estaban en Jerusalén, para que los observaran."
+    },
+    {
+      "id": "hechos16-nbla-05",
+      "number": 5,
+      "text": "Así que las iglesias eran confirmadas en la fe, y diariamente crecían en número."
+    },
+    {
+      "id": "hechos16-nbla-06",
+      "number": 6,
+      "text": "Pasaron por la región de Frigia y Galacia, habiendo sido impedidos por el Espíritu Santo de hablar la palabra en Asia."
+    },
+    {
+      "id": "hechos16-nbla-07",
+      "number": 7,
+      "text": "Cuando llegaron a Misia, intentaron ir a Bitinia, pero el Espíritu de Jesús no se lo permitió."
+    },
+    {
+      "id": "hechos16-nbla-08",
+      "number": 8,
+      "text": "Entonces pasando por Misia, descendieron a Troas."
+    },
+    {
+      "id": "hechos16-nbla-09",
+      "number": 9,
+      "text": "Por la noche se le mostró a Pablo una visión: un hombre de Macedonia estaba de pie, suplicándole: «Pasa a Macedonia y ayúdanos»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos16-nbla-10a",
+          "order": 1,
+          "text": "Cuando tuvo la visión, enseguida procuramos ir a Macedonia,"
+        },
+        {
+          "id": "hechos16-nbla-10b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "persuadidos de que Dios nos había llamado para anunciarles el evangelio."
+        }
+      ],
+      "id": "hechos16-nbla-10",
+      "number": 10
+    },
+    {
+      "id": "hechos16-nbla-11",
+      "number": 11,
+      "text": "Así que, saliendo de Troas, navegamos con rumbo directo a Samotracia, y al día siguiente a Neápolis."
+    },
+    {
+      "id": "hechos16-nbla-12",
+      "number": 12,
+      "text": "De allí fuimos a Filipos, que es una ciudad principal de la provincia de Macedonia, una colonia romana; en esta ciudad nos quedamos por varios días."
+    },
+    {
+      "id": "hechos16-nbla-13",
+      "number": 13,
+      "text": "El día de reposo salimos fuera de la puerta, a la orilla de un río, donde pensábamos que habría un lugar de oración. Nos sentamos y comenzamos a hablar a las mujeres que se habían reunido."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos16-nbla-14a",
+          "order": 1,
+          "text": "Y estaba escuchando cierta mujer llamada Lidia, de la ciudad de Tiatira, vendedora de telas de púrpura, que adoraba a Dios; y"
+        },
+        {
+          "id": "hechos16-nbla-14b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "el Señor abrió su corazón"
+        },
+        {
+          "id": "hechos16-nbla-14c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "para que recibiera lo que Pablo decía."
+        }
+      ],
+      "id": "hechos16-nbla-14",
+      "number": 14
+    },
+    {
+      "id": "hechos16-nbla-15",
+      "number": 15,
+      "text": "Cuando ella y su familia se bautizaron, nos rogó: «Si juzgan que soy fiel al Señor, vengan a mi casa y quédense en ella». Y nos persuadió a ir."
+    },
+    {
+      "id": "hechos16-nbla-16",
+      "number": 16,
+      "text": "Mientras íbamos al lugar de oración, nos salió al encuentro una muchacha esclava que tenía espíritu de adivinación, la cual daba grandes ganancias a sus amos, adivinando."
+    },
+    {
+      "id": "hechos16-nbla-17",
+      "number": 17,
+      "text": "Esta, siguiendo a Pablo y a nosotros, gritaba: «Estos hombres son siervos del Dios Altísimo, quienes les proclaman el camino de salvación»."
+    },
+    {
+      "id": "hechos16-nbla-18",
+      "number": 18,
+      "text": "Esto lo hacía por muchos días; pero desagradando esto a Pablo, se volvió y dijo al espíritu: «¡Te ordeno, en el nombre de Jesucristo, que salgas de ella!». Y el espíritu salió en aquel mismo momento."
+    },
+    {
+      "id": "hechos16-nbla-19",
+      "number": 19,
+      "text": "Pero cuando sus amos vieron que se les había ido la esperanza de ganancia para ellos, prendieron a Pablo y a Silas, y los arrastraron hasta la plaza, ante las autoridades."
+    },
+    {
+      "id": "hechos16-nbla-20",
+      "number": 20,
+      "text": "Después de haberlos presentado a los magistrados superiores, dijeron: «Estos hombres, siendo judíos, alborotan nuestra ciudad,"
+    },
+    {
+      "id": "hechos16-nbla-21",
+      "number": 21,
+      "text": "y proclaman costumbres que no nos es lícito aceptar ni observar, puesto que somos romanos»."
+    },
+    {
+      "id": "hechos16-nbla-22",
+      "number": 22,
+      "text": "La multitud se levantó a una contra ellos, y los magistrados superiores, rasgándoles sus ropas, ordenaron que los azotaran con varas."
+    },
+    {
+      "id": "hechos16-nbla-23",
+      "number": 23,
+      "text": "Después de darles muchos azotes, los echaron en la cárcel, ordenando al carcelero que los guardara con seguridad;"
+    },
+    {
+      "id": "hechos16-nbla-24",
+      "number": 24,
+      "text": "el cual, habiendo recibido esa orden, los echó en el calabozo interior y les aseguró los pies en el cepo."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos16-nbla-25a",
+          "order": 1,
+          "text": "Como a medianoche, Pablo y Silas"
+        },
+        {
+          "id": "hechos16-nbla-25b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "oraban y cantaban himnos a Dios"
+        },
+        {
+          "id": "hechos16-nbla-25c",
+          "order": 3,
+          "text": ", y los presos los escuchaban."
+        }
+      ],
+      "id": "hechos16-nbla-25",
+      "number": 25
+    },
+    {
+      "id": "hechos16-nbla-26",
+      "number": 26,
+      "text": "De repente se produjo un gran terremoto, de tal manera que los cimientos de la cárcel fueron sacudidos. Al instante se abrieron todas las puertas y las cadenas de todos se soltaron."
+    },
+    {
+      "id": "hechos16-nbla-27",
+      "number": 27,
+      "text": "Al despertar el carcelero y ver abiertas todas las puertas de la cárcel, sacó su espada y se iba a matar, creyendo que los prisioneros se habían escapado."
+    },
+    {
+      "id": "hechos16-nbla-28",
+      "number": 28,
+      "text": "Pero Pablo clamó a gran voz, diciendo: «No te hagas ningún mal, pues todos estamos aquí»."
+    },
+    {
+      "id": "hechos16-nbla-29",
+      "number": 29,
+      "text": "Entonces él pidió luz y se precipitó adentro, y temblando, se postró ante Pablo y Silas,"
+    },
+    {
+      "id": "hechos16-nbla-30",
+      "number": 30,
+      "text": "y después de sacarlos, dijo: «Señores, ¿qué debo hacer para ser salvo?»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos16-nbla-31a",
+          "order": 1,
+          "text": "Ellos respondieron: «Cree en el Señor Jesús, y"
+        },
+        {
+          "id": "hechos16-nbla-31b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "serás salvo, tú y toda tu casa»."
+        }
+      ],
+      "id": "hechos16-nbla-31",
+      "number": 31
+    },
+    {
+      "id": "hechos16-nbla-32",
+      "number": 32,
+      "text": "Y le hablaron la palabra del Señor a él y a todos los que estaban en su casa."
+    },
+    {
+      "id": "hechos16-nbla-33",
+      "number": 33,
+      "text": "El carcelero los tomó en aquella misma hora de la noche y les lavó las heridas, y enseguida fue bautizado con todos los suyos."
+    },
+    {
+      "clauses": [
+        {
+          "id": "hechos16-nbla-34a",
+          "order": 1,
+          "text": "Llevándolos a su hogar, les dio de comer, y"
+        },
+        {
+          "id": "hechos16-nbla-34b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "se regocijó grandemente por haber creído en Dios con todos los suyos."
+        }
+      ],
+      "id": "hechos16-nbla-34",
+      "number": 34
+    },
+    {
+      "id": "hechos16-nbla-35",
+      "number": 35,
+      "text": "Cuando se hizo de día, los magistrados superiores enviaron a sus oficiales, diciendo: «Suelta a esos hombres»."
+    },
+    {
+      "id": "hechos16-nbla-36",
+      "number": 36,
+      "text": "El carcelero comunicó a Pablo estas palabras, diciendo: «Los magistrados superiores han dado orden de que les suelte. Así que, salgan ahora y vayan en paz»."
+    },
+    {
+      "id": "hechos16-nbla-37",
+      "number": 37,
+      "text": "Pero Pablo les dijo: «Aunque somos ciudadanos romanos, nos han azotado públicamente sin hacernos juicio y nos han echado a la cárcel; ¿y ahora nos sueltan en secreto? ¡De ninguna manera! Que ellos mismos vengan a sacarnos»."
+    },
+    {
+      "id": "hechos16-nbla-38",
+      "number": 38,
+      "text": "Los oficiales informaron esto a los magistrados superiores, y al saber que eran ciudadanos romanos, tuvieron temor."
+    },
+    {
+      "id": "hechos16-nbla-39",
+      "number": 39,
+      "text": "Entonces vinieron y les suplicaron, y después de sacarlos, les rogaban que salieran de la ciudad."
+    },
+    {
+      "id": "hechos16-nbla-40",
+      "number": 40,
+      "text": "Cuando salieron de la cárcel, fueron a casa de Lidia, y al ver a los hermanos, los consolaron y se fueron."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}
