@@ -99,7 +99,7 @@ export default async (req) => {
               temperature: 0.25,
               // El razonamiento interno también consume este límite: con un
               // tope bajo la respuesta se cortaba antes de terminar las notas.
-              maxOutputTokens: 16000,
+              maxOutputTokens: 32000,
               thinkingConfig: { thinkingLevel: 'high' }
             }
           })
