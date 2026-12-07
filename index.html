@@ -7597,7 +7597,7 @@ async function textosVerificadosVersiculo(ref){
     referencia,
     msgEn: bloques.map(b => `${etiqueta(b.editorialRange)} ${b.msg?.en || ''}`).join('\n'),
     msgEs: bloques.map(b => `${etiqueta(b.editorialRange)} ${b.msg?.es || ''}`).join('\n'),
-    nbla: versos.map(v => `(v. ${v.number}) ${(v.clauses || []).map(c => c.text).join(' ').replace(/\s+([,.;:!?])/g, '$1')}`).join('\n')
+    nbla: versos.map(v => `(v. ${v.number}) ${estudioV2ReconstruirVersiculo(v).replace(/\s+([,.;:!?])/g, '$1')}`).join('\n')
   };
 }
 
