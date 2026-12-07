@@ -66,7 +66,7 @@ export default async (req) => {
   if (req.method !== 'POST') return json({ error: 'Método no permitido.' }, 405);
 
   const apiKey = Netlify.env.get('GEMINI_API_KEY');
-  const model = Netlify.env.get('GEMINI_MODEL') || 'gemini-3.1-flash-lite';
+  const model = Netlify.env.get('GEMINI_MODEL') || 'gemini-3.8-flash';
   if (!apiKey) return json({ error: 'Falta configurar GEMINI_API_KEY en Netlify.' }, 500);
 
   let body;
@@ -88,6 +88,10 @@ export default async (req) => {
     async start(controller) {
       const send = (t) => controller.enqueue(encoder.encode(t));
       let wrote = false;
+      // Mientras Gemini piensa no llega ningún texto; en el celular una conexión
+      // callada por mucho tiempo se cae («Se interrumpió la conexión»). Un espacio
+      // cada 4 s la mantiene viva; la app recorta los espacios al final.
+      const latido = setInterval(() => { if (!wrote) { try { send(' '); } catch {} } }, 4000);
       try {
         const upstream = await fetch(endpoint, {
           method: 'POST',
@@ -100,7 +104,7 @@ export default async (req) => {
               // El razonamiento interno también consume este límite: con un
               // tope bajo la respuesta se cortaba antes de terminar las notas.
               maxOutputTokens: 32000,
-              thinkingConfig: { thinkingLevel: 'high' }
+              thinkingConfig: { thinkingLevel: Netlify.env.get('GEMINI_THINKING') || 'low' }
             }
           })
         });
@@ -148,6 +152,7 @@ export default async (req) => {
       } catch {
         send(ERROR_MARK + (wrote ? 'Se interrumpió la conexión con Gemini.' : 'No se pudo conectar con Gemini.'));
       } finally {
+        clearInterval(latido);
         controller.close();
       }
     }

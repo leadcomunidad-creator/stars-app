@@ -636,24 +636,33 @@
 
   /* ── Estudio por Versículo (IA) ── */
   async function analizar(ref) {
-    const campo = document.getElementById('buscaVer') || document.getElementById('buscaVerB');
-    const valor = (ref || (campo && campo.value) || '').trim() || datosDia().ref;
+    // Los dos modelos tienen su casilla; se toma la que tenga texto (antes la Moderna se ignoraba).
+    const escrito = ['buscaVer', 'buscaVerB'].map(id => (document.getElementById(id) || {}).value || '').find(v => v.trim()) || '';
+    const valor = (ref || escrito).trim() || datosDia().ref;
     if (!valor || typeof pedirAnalisisVersiculo !== 'function') return;
-    ir('verRes', { verRef: valor, verPartes: null, verError: false, verEstado: 'Analizando… puede tardar hasta un minuto.', verCargando: true, verV: 'msg', verN: 0 });
+    // Espera en tres pasos (7 dic 2026): buscando el texto → leyendo el contexto → escribiendo.
+    const tok = (st.verTok || 0) + 1;
+    ir('verRes', { verRef: valor, verPartes: null, verError: false, verEstado: '', verCargando: true, verPaso: 1, verTok: tok, verV: 'msg', verN: 0 });
+    setTimeout(() => { if (st.verTok === tok && st.verCargando && st.verPaso < 2) { st.verPaso = 2; pintar(); } }, 2500);
+    let texto = null, fallo = false;
     try {
-      const texto = await pedirAnalisisVersiculo(valor, (p) => {
-        st.verEstado = p && p.reintento ? 'Reintentando…' : 'Escribiendo el análisis…';
+      texto = await pedirAnalisisVersiculo(valor, (p) => {
+        if (st.verTok !== tok) return;
+        st.verPaso = p && p.reintento ? 2 : 3;
         pintar();
       });
-      st.verPartes = partesAnalisis(texto);
-      st.verEstado = '';
     } catch (e) {
-      st.verPartes = null;
-      st.verEstado = ((e && e.message) || 'No se pudo generar el análisis.') + ' Toca «Reintentar».';
-      st.verError = true;
+      fallo = true;
     }
+    if (st.verTok !== tok) return; // la persona canceló o pidió otro versículo
+    st.verPartes = fallo ? null : partesAnalisis(texto);
+    st.verError = fallo;
     st.verCargando = false;
     pintar();
+  }
+  function cancelarAnalisis() {
+    st.verTok = (st.verTok || 0) + 1;
+    ir('versiculo', { lastMode: 'versiculo', verCargando: false, verRef: '', verPartes: null, verError: false });
   }
 
   // El análisis llega en secciones **VERSICULO**, **TEXTO EN INGLES**, **TEXTO EN ESPAÑOL**,
@@ -886,7 +895,13 @@
         const pa = st.verPartes;
         return {
           ref: (pa && pa.ref) || st.verRef || 'Por Versículo', listo: Boolean(pa),
-          estado: st.verEstado || (st.verRef ? '' : 'Escribe un versículo o un rango en el panel y toca «Analizar». La explicación aparece aquí.'),
+          estado: st.verRef ? '' : 'Escribe un versículo o un rango en el panel y toca «Analizar». La explicación aparece aquí.',
+          cargando: Boolean(st.verRef && st.verCargando), error: Boolean(st.verRef && st.verError && !st.verCargando),
+          pasos: [['Buscando el texto', 1], ['Leyendo el contexto', 2], ['Escribiendo la explicación', 3]].map(([l, n]) => {
+            const p = st.verPaso || 1;
+            return { l: l, cls: p > n ? 'hecho' : (p === n ? 'ahora' : ''), hecho: p > n };
+          }),
+          cancelar: cancelarAnalisis, reintentar: () => analizar(st.verRef),
           nbla: pa ? '«' + pa.nbla.replace(/^«|»$/g, '') + '»' : '', es: pa ? pa.es : '', en: pa ? pa.en : '',
           exp: pa ? pa.exp.map((t, i) => ({ t: t, cb: i === 0 ? 'ep' : 'ep ep2' })) : [],
           notas: pa && pa.notas.length ? pa.notas : null,
@@ -898,6 +913,9 @@
           })),
           texto: pa ? versosTexto((st.verV || 'msg') === 'nbla' ? pa.nbla : ((st.verV || 'msg') === 'en' ? pa.en : pa.es)) : [],
           textoEn: (st.verV || 'msg') === 'en' ? 'en' : '',
+          // Texto en un solo bloque, como las tarjetas de versículo de la app (7 dic 2026): «(v. 3) … (v. 4) …» y la versión debajo.
+          textoF: pa ? '«' + versosTexto((st.verV || 'msg') === 'nbla' ? pa.nbla : ((st.verV || 'msg') === 'en' ? pa.en : pa.es)).map(x => (x.n ? '(v. ' + x.n + ') ' : '') + String(x.t).trim()).join(' ') + '»' : '',
+          verL: ({ msg: 'The Message', nbla: 'NBLA', en: 'The Message · inglés' })[st.verV || 'msg'],
           nota: (() => {
             const ns = pa && pa.notas.length ? pa.notas.map(notaVersion) : [];
             if (!ns.length) return null;
@@ -910,8 +928,8 @@
               next: () => { st.verN = (i + 1) % ns.length; pintar(); }
             };
           })(),
-          otra: st.verError ? () => analizar(st.verRef) : () => ir('versiculo', { lastMode: 'versiculo' }),
-          otraL: st.verError ? 'Reintentar' : 'Analizar otro versículo'
+          otra: () => ir('versiculo', { lastMode: 'versiculo' }),
+          otraL: st.verError ? 'Buscar otro versículo' : 'Analizar otro versículo', verOtra: Boolean(st.verRef && !st.verCargando && !st.verError)
         };
       })(),
       ejemplos: [d.ref, 'Filipenses 4:6-7', 'Salmos 23'].filter(Boolean).map((t) => ({ t: t, pick: () => analizar(t) })),

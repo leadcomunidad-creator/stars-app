@@ -1,5 +1,5 @@
 import { PROMPT_VERSICULO } from '../shared/prompt-versiculo.mjs';
-const MODEL = process.env.GEMINI_MODEL || 'gemini-3.1-flash-lite';
+const MODEL = process.env.GEMINI_MODEL || 'gemini-3.8-flash';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 
 
@@ -120,7 +120,7 @@ export default async function handler(req) {
           temperature: 0.25,
           maxOutputTokens: 32000,
           thinkingConfig: {
-            thinkingLevel: 'high'
+            thinkingLevel: process.env.GEMINI_THINKING || 'low'
           }
         }
       })

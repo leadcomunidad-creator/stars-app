@@ -803,9 +803,20 @@
 <div class="only-a"><div class="wrap vra">
  <button class="label narrow-only" style="text-align: left; min-height: 32px" onClick="{{ go.versiculo }}">‹ Por Versículo</button>
  <header class="vra-h vr2-h"><div class="oirrow"><span class="label mut">Estudio por Versículo · con IA</span><sc-if value="{{ oir.hay }}" hint-placeholder-val="{{ false }}"><button class="speak oir {{ oir.on }}" onClick="{{ oir.go }}" aria-label="{{ oir.aria }}" title="{{ oir.aria }}">{{ oir.ico }}</button></sc-if></div><h1 class="vra-ref">{{ vr.ref }}</h1><sc-if value="{{ vr.linea }}" hint-placeholder-val="{{ false }}"><p class="vr2-linea">{{ vr.linea }}</p></sc-if><sc-if value="{{ vr.estado }}"><p class="vra-v">{{ vr.estado }}</p></sc-if></header>
+ <sc-if value="{{ vr.cargando }}" hint-placeholder-val="{{ false }}"><section class="vr2-espera">
+  <div class="vr2-card vr2-sk"><i></i><i></i><i></i><i></i></div>
+  <ol class="vr2-pasos"><sc-for list="{{ vr.pasos }}" as="p" hint-placeholder-count="3"><li class="{{ p.cls }}"><span class="pt"><sc-if value="{{ p.hecho }}" hint-placeholder-val="{{ false }}">✓</sc-if></span>{{ p.l }}</li></sc-for></ol>
+  <p class="vr2-inv">Mientras tanto, lee el versículo despacio una vez más.</p>
+  <button class="vr2-cancel" onClick="{{ vr.cancelar }}">Cancelar</button>
+ </section></sc-if>
+ <sc-if value="{{ vr.error }}" hint-placeholder-val="{{ false }}"><section class="vr2-error">
+  <div class="vr2-card vr2-ec"><p class="vr2-et">No pudimos terminar este estudio</p><p class="vr2-nx">Algo se cortó a mitad del camino. Tu versículo sigue aquí: inténtalo otra vez.</p></div>
+  <button class="btn block" onClick="{{ vr.reintentar }}">Intentar de nuevo</button>
+  <button class="btn ghost block" onClick="{{ vr.otra }}">Buscar otro versículo</button>
+ </section></sc-if>
  <sc-if value="{{ vr.listo }}">
  <section class="vr2-txt"><div class="seg vr2-seg"><sc-for list="{{ vr.tabs }}" as="t" hint-placeholder-count="3"><button class="{{ t.on }}" onClick="{{ t.pick }}">{{ t.l }}</button></sc-for></div>
-  <div class="vr2-card"><p class="vr2-p {{ vr.textoEn }}"><sc-for list="{{ vr.texto }}" as="x"><sc-if value="{{ x.n }}" hint-placeholder-val="{{ false }}"><sup class="vnum">{{ x.n }}</sup></sc-if>{{ x.t }} </sc-for></p></div>
+  <div class="vr2-card"><p class="vr2-vt">{{ vr.textoF }}</p><span class="vr2-vl">{{ vr.verL }}</span></div>
  </section>
  <sc-if value="{{ vr.frase }}" hint-placeholder-val="{{ false }}"><p class="vr2-lead">{{ vr.frase }}</p></sc-if>
  <section class="vra-exp"><div class="label">Explicación</div><div class="read drop"><sc-for list="{{ vr.exp }}" as="x"><p>{{ x.t }}</p></sc-for></div></section>
@@ -815,14 +826,25 @@
  </section></sc-if>
  <sc-if value="{{ vr.llevar }}" hint-placeholder-val="{{ false }}"><div class="grp frase"><div class="grp-h">Para llevar · {{ vr.ref }}</div><p class="grp-p">«{{ vr.llevar }}»</p></div></sc-if>
  </sc-if>
- <button class="btn ghost" style="align-self: flex-start" onClick="{{ vr.otra }}">{{ vr.otraL }}</button>
+ <sc-if value="{{ vr.verOtra }}" hint-placeholder-val="{{ false }}"><button class="btn ghost" style="align-self: flex-start" onClick="{{ vr.otra }}">{{ vr.otraL }}</button></sc-if>
 </div></div>
 <div class="only-b mx"><div class="wrap mx-in vrb">
  <button class="mx-back narrow-only" onClick="{{ go.versiculo }}">‹ Por Versículo</button>
  <section class="mx-block c-siembra vrb-h"><span class="mx-k">Estudio por Versículo · con IA</span><div class="oirrow"><strong class="mx-big">{{ vr.ref }}</strong><sc-if value="{{ oir.hay }}" hint-placeholder-val="{{ false }}"><button class="speak oir {{ oir.on }}" onClick="{{ oir.go }}" aria-label="{{ oir.aria }}" title="{{ oir.aria }}">{{ oir.ico }}</button></sc-if></div><sc-if value="{{ vr.linea }}" hint-placeholder-val="{{ false }}"><p class="mx-p">{{ vr.linea }}</p></sc-if><sc-if value="{{ vr.estado }}"><p class="vrb-v">{{ vr.estado }}</p></sc-if></section>
+ <sc-if value="{{ vr.cargando }}" hint-placeholder-val="{{ false }}"><section class="vr2-espera">
+  <div class="vrb-c c-texto vr2-sk"><i></i><i></i><i></i><i></i></div>
+  <ol class="vr2-pasos"><sc-for list="{{ vr.pasos }}" as="p" hint-placeholder-count="3"><li class="{{ p.cls }}"><span class="pt"><sc-if value="{{ p.hecho }}" hint-placeholder-val="{{ false }}">✓</sc-if></span>{{ p.l }}</li></sc-for></ol>
+  <p class="vr2-inv">Mientras tanto, lee el versículo despacio una vez más.</p>
+  <button class="vr2-cancel" onClick="{{ vr.cancelar }}">Cancelar</button>
+ </section></sc-if>
+ <sc-if value="{{ vr.error }}" hint-placeholder-val="{{ false }}"><section class="mx-block c-reflexion vr2-eb">
+  <strong class="vr2-ne">No pudimos terminar este estudio</strong>
+  <p class="mx-p">Algo se cortó a mitad del camino. Tu versículo sigue aquí: inténtalo otra vez.</p>
+  <div class="vr2-eacc"><button class="pill dark" onClick="{{ vr.reintentar }}">Intentar de nuevo</button><button class="pill line" onClick="{{ vr.otra }}">Otro versículo</button></div>
+ </section></sc-if>
  <sc-if value="{{ vr.listo }}">
  <section class="vrb-vers"><span class="vtog in"><sc-for list="{{ vr.tabs }}" as="t" hint-placeholder-count="3"><button class="{{ t.on }}" onClick="{{ t.pick }}">{{ t.l }}</button></sc-for></span>
-  <div class="vrb-c c-texto"><p class="{{ vr.textoEn }}"><sc-for list="{{ vr.texto }}" as="x"><sc-if value="{{ x.n }}" hint-placeholder-val="{{ false }}"><sup class="vnum">{{ x.n }}</sup></sc-if>{{ x.t }} </sc-for></p></div>
+  <div class="vrb-c c-texto vr2-vc"><p class="vr2-vt">{{ vr.textoF }}</p><span class="vr2-vl">{{ vr.verL }}</span></div>
  </section>
  <sc-if value="{{ vr.frase }}" hint-placeholder-val="{{ false }}"><p class="vrb-v vr2-fb">{{ vr.frase }}</p></sc-if>
  <section class="vrb-exp"><h2 class="mx-h2">Explicación</h2><sc-for list="{{ vr.exp }}" as="x"><p class="{{ x.cb }}">{{ x.t }}</p></sc-for></section>
@@ -832,7 +854,7 @@
  </section></sc-if>
  <sc-if value="{{ vr.llevar }}" hint-placeholder-val="{{ false }}"><section class="mx-block c-siembra vr2-lb"><span class="mx-k">Para llevar · {{ vr.ref }}</span><p class="vr2-ne">«{{ vr.llevar }}»</p></section></sc-if>
  </sc-if>
- <button class="pill solid big" style="align-self: flex-start" onClick="{{ vr.otra }}">{{ vr.otraL }}</button>
+ <sc-if value="{{ vr.verOtra }}" hint-placeholder-val="{{ false }}"><button class="pill solid big" style="align-self: flex-start" onClick="{{ vr.otra }}">{{ vr.otraL }}</button></sc-if>
 </div></div>
 </div>
 </sc-if>
