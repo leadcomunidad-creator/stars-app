@@ -97,10 +97,13 @@ export default async function handler(req) {
     return json({ error: 'Escribe una referencia biblica valida.' }, 400);
   }
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent`;
+  // Respaldo (7 dic 2026): si el modelo principal está saturado, se usa el anterior.
+  const RESPALDO = 'gemini-3.1-flash-lite';
+  const endpointDe = (m) => `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:generateContent`;
+  let usado = MODEL;
 
   try {
-    const geminiRes = await fetch(endpoint, {
+    const pedir = (m) => fetch(endpointDe(m), {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -126,6 +129,11 @@ export default async function handler(req) {
       })
     });
 
+    let geminiRes = await pedir(MODEL);
+    if (!geminiRes.ok && MODEL !== RESPALDO && [429, 500, 503, 504].includes(geminiRes.status)) {
+      usado = RESPALDO;
+      geminiRes = await pedir(RESPALDO);
+    }
     const data = await geminiRes.json();
 
     if (!geminiRes.ok) {
@@ -147,7 +155,7 @@ export default async function handler(req) {
       return json({ error: errorValidacion }, 502);
     }
 
-    return json({ text, model: MODEL });
+    return json({ text, model: usado });
   } catch {
     return json({ error: 'No se pudo conectar con Gemini.' }, 502);
   }

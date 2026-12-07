@@ -81,7 +81,11 @@ export default async (req) => {
   const textos = cleanTextos(body?.textos);
   const userText = textos ? userMessageWithTextos(ref, textos) : ref;
 
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:streamGenerateContent?alt=sse`;
+  // Respaldo (7 dic 2026): si el modelo principal está saturado o no empieza a
+  // escribir en 25 s, se pasa al modelo anterior, que siempre ha respondido.
+  const RESPALDO = 'gemini-3.1-flash-lite';
+  const modelos = model === RESPALDO ? [model] : [model, RESPALDO];
+  const endpointDe = (m) => `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:streamGenerateContent?alt=sse`;
   const encoder = new TextEncoder();
 
   const stream = new ReadableStream({
@@ -92,36 +96,34 @@ export default async (req) => {
       // callada por mucho tiempo se cae («Se interrumpió la conexión»). Un espacio
       // cada 4 s la mantiene viva; la app recorta los espacios al final.
       const latido = setInterval(() => { if (!wrote) { try { send(' '); } catch {} } }, 4000);
-      try {
-        const upstream = await fetch(endpoint, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
-          body: JSON.stringify({
-            systemInstruction: { parts: [{ text: PROMPT_VERSICULO }] },
-            contents: [{ role: 'user', parts: [{ text: userText }] }],
-            generationConfig: {
-              temperature: 0.25,
-              // El razonamiento interno también consume este límite: con un
-              // tope bajo la respuesta se cortaba antes de terminar las notas.
-              maxOutputTokens: 32000,
-              thinkingConfig: { thinkingLevel: Netlify.env.get('GEMINI_THINKING') || 'low' }
-            }
-          })
-        });
 
-        if (!upstream.ok || !upstream.body) {
-          let msg = 'Gemini no pudo generar el análisis.';
-          try { msg = (await upstream.json())?.error?.message || msg; } catch {}
-          send(ERROR_MARK + msg);
-          return;
-        }
+      const pedir = (m, signal) => fetch(endpointDe(m), {
+        signal,
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
+        body: JSON.stringify({
+          systemInstruction: { parts: [{ text: PROMPT_VERSICULO }] },
+          contents: [{ role: 'user', parts: [{ text: userText }] }],
+          generationConfig: {
+            temperature: 0.25,
+            // El razonamiento interno también consume este límite: con un
+            // tope bajo la respuesta se cortaba antes de terminar las notas.
+            maxOutputTokens: 32000,
+            thinkingConfig: { thinkingLevel: Netlify.env.get('GEMINI_THINKING') || 'low' }
+          }
+        })
+      });
 
+      // Lee la respuesta y devuelve el motivo de cierre; 'abortado' si se cortó antes de escribir.
+      const leer = async (upstream, signal) => {
         const reader = upstream.body.getReader();
         const decoder = new TextDecoder();
         let buffer = '';
         let finishReason = '';
         for (;;) {
-          const { value, done } = await reader.read();
+          let value, done;
+          try { ({ value, done } = await reader.read()); }
+          catch (e) { if (signal && signal.aborted && !wrote) return 'abortado'; throw e; }
           if (done) break;
           buffer += decoder.decode(value, { stream: true });
           let nl;
@@ -142,6 +144,32 @@ export default async (req) => {
             }
           }
         }
+        return finishReason;
+      };
+
+      try {
+        let finishReason = null;
+        let msgFallo = 'Gemini no pudo generar el análisis.';
+        for (let i = 0; i < modelos.length && finishReason === null; i++) {
+          const ultimo = i === modelos.length - 1;
+          const ctrl = new AbortController();
+          const espera = ultimo ? null : setTimeout(() => { if (!wrote) ctrl.abort(); }, 25000);
+          try {
+            const r = await pedir(modelos[i], ctrl.signal);
+            if (!r.ok || !r.body) {
+              try { msgFallo = (await r.json())?.error?.message || msgFallo; } catch {}
+              continue;
+            }
+            const res = await leer(r, ctrl.signal);
+            if (res === 'abortado') continue;
+            finishReason = res;
+          } catch (e) {
+            if (ultimo || wrote) throw e;
+          } finally {
+            if (espera) clearTimeout(espera);
+          }
+        }
+        if (finishReason === null) { send(ERROR_MARK + msgFallo); return; }
 
         const corte = FINISH_MESSAGES[finishReason] || (finishReason.startsWith('BLOCK:') ? FINISH_MESSAGES.SAFETY : '');
         if (corte) {
