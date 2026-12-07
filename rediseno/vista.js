@@ -639,7 +639,7 @@
     const campo = document.getElementById('buscaVer') || document.getElementById('buscaVerB');
     const valor = (ref || (campo && campo.value) || '').trim() || datosDia().ref;
     if (!valor || typeof pedirAnalisisVersiculo !== 'function') return;
-    ir('verRes', { verRef: valor, verPartes: null, verError: false, verEstado: 'Analizando… puede tardar hasta un minuto.', verCargando: true });
+    ir('verRes', { verRef: valor, verPartes: null, verError: false, verEstado: 'Analizando… puede tardar hasta un minuto.', verCargando: true, verV: 'msg', verN: 0 });
     try {
       const texto = await pedirAnalisisVersiculo(valor, (p) => {
         st.verEstado = p && p.reintento ? 'Reintentando…' : 'Escribiendo el análisis…';
@@ -674,8 +674,24 @@
       es: parrafos(sec['TEXTO EN ESPANOL']).join(' '),
       nbla: parrafos(sec.NBLA).join(' '),
       exp: parrafos(sec.EXPLICACION),
-      notas: parrafos(sec['NOTAS DE LA VERSION'])
+      notas: parrafos(sec['NOTAS DE LA VERSION']),
+      // Voz nueva (7 dic 2026): secciones que van después de las notas.
+      frase: parrafos(sec['FRASE CENTRAL']).join(' '),
+      linea: parrafos(sec['EN UNA LINEA']).join(' ').replace(/^["«“]|["»”]$/g, ''),
+      llevar: parrafos(sec['PARA LLEVAR']).join(' ').replace(/^["«“]|["»”]$/g, '')
     };
+  }
+  // Texto bíblico con sus marcas «(v. 3)» convertidas en números pequeños.
+  function versosTexto(t) {
+    const out = [];
+    String(t || '').split(/\((vv?\.\s*[\d\s\-–]+)\)/).forEach((x, i) => {
+      const s = x.trim();
+      if (!s) return;
+      if (i % 2) out.push({ n: s.replace(/^vv?\.\s*/, ''), t: '' });
+      else if (out.length && !out[out.length - 1].t) out[out.length - 1].t = s;
+      else out.push({ n: '', t: s });
+    });
+    return out;
   }
 
   function buscarLibro() {
@@ -875,6 +891,25 @@
           exp: pa ? pa.exp.map((t, i) => ({ t: t, cb: i === 0 ? 'ep' : 'ep ep2' })) : [],
           notas: pa && pa.notas.length ? pa.notas : null,
           notasA: pa && pa.notas.length ? pa.notas.map(notaVersion) : null,
+          // Voz nueva (7 dic 2026): una versión a la vez, frase central, notas una por una y «Para llevar».
+          linea: pa ? pa.linea : '', frase: pa ? pa.frase : '', llevar: pa ? pa.llevar : '',
+          tabs: [['msg', 'The Message'], ['nbla', 'NBLA'], ['en', 'Inglés']].map(([id, l]) => ({
+            l: l, on: (st.verV || 'msg') === id ? 'on' : '', pick: () => { st.verV = id; pintar(); }
+          })),
+          texto: pa ? versosTexto((st.verV || 'msg') === 'nbla' ? pa.nbla : ((st.verV || 'msg') === 'en' ? pa.en : pa.es)) : [],
+          textoEn: (st.verV || 'msg') === 'en' ? 'en' : '',
+          nota: (() => {
+            const ns = pa && pa.notas.length ? pa.notas.map(notaVersion) : [];
+            if (!ns.length) return null;
+            const i = Math.min(st.verN || 0, ns.length - 1);
+            const n = ns[i];
+            return {
+              v: n.ref ? n.ref.replace(/^vv\.\s*/, 'Versículos ').replace(/^v\.\s*/, 'Versículo ') : '',
+              es: n.es || n.nbla || n.en, ex: n.exp, pos: (i + 1) + ' de ' + ns.length, varias: ns.length > 1,
+              prev: () => { st.verN = (i + ns.length - 1) % ns.length; pintar(); },
+              next: () => { st.verN = (i + 1) % ns.length; pintar(); }
+            };
+          })(),
           otra: st.verError ? () => analizar(st.verRef) : () => ir('versiculo', { lastMode: 'versiculo' }),
           otraL: st.verError ? 'Reintentar' : 'Analizar otro versículo'
         };
@@ -1070,7 +1105,7 @@
     } else if (mainId === 'verRes' && pp.vr.listo) {
       oirClave = 'ver|' + pp.vr.ref;
       oirQue = 'la explicación';
-      oirTexto = () => unir([pp.vr.ref, pp.vr.nbla, 'Explicación'].concat(pp.vr.exp.map((x) => x.t)));
+      oirTexto = () => unir([pp.vr.ref, pp.vr.nbla, pp.vr.frase, 'Explicación'].concat(pp.vr.exp.map((x) => x.t)).concat(pp.vr.llevar ? ['Para llevar', pp.vr.llevar] : []));
     }
     const claveActual = oirClave || ((mainId === 'texto' || mainId === 'analisis') ? mainId : '');
     if (st.speak && st.speak !== claveActual) callarVoz();

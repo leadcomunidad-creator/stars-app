@@ -35,10 +35,14 @@ function userMessageWithTextos(ref, textos) {
 
 INSTRUCCIÓN PARA ESTA SOLICITUD (tiene prioridad sobre la estructura general):
 La app ya muestra VERSICULO, TEXTO EN INGLES, TEXTO EN ESPAÑOL y NBLA desde sus fuentes verificadas. No los reproduzcas ni los transcribas.
-Entrega ÚNICAMENTE estas dos secciones, con estos encabezados exactos:
+Entrega ÚNICAMENTE estas cinco secciones, en este orden, con estos encabezados exactos:
 **EXPLICACION**
 **NOTAS DE LA VERSION**
+**FRASE CENTRAL**
+**EN UNA LINEA**
+**PARA LLEVAR**
 En las notas cita solo frases breves (menos de 15 palabras) tomadas de los textos de abajo. No copies versículos completos.
+PARA LLEVAR es una frase breve copiada literal de The Message (español) de abajo.
 
 TEXTOS VERIFICADOS DE REFERENCIA (${textos.referencia || ref}):
 The Message (inglés):

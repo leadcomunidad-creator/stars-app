@@ -2162,3 +2162,27 @@
 .frame.b .speak.oir{background:var(--on-accent) !important;color:var(--c,var(--accent))}
 .frame.b .speak.oir.on{box-shadow:0 0 0 3px color-mix(in srgb,var(--on-accent) 45%,transparent)}
 .frame.b .es-c .speak.oir{background:var(--step-texto) !important;color:#12110f}
+
+/* ═════════ Estudio por Versículo · voz nueva (7 dic 2026) ═════════ */
+.vra-h.vr2-h{align-items:stretch;text-align:left;gap:8px}
+.vr2-h .vra-ref{font-size:50px;line-height:54px}
+.vr2-linea{font:400 15px/22px var(--f-ui);color:var(--ink-muted)}
+.vr2-txt{display:flex;flex-direction:column;gap:14px}
+.vr2-seg{max-width:340px}
+.vr2-card{padding:22px 20px;border-radius:var(--r-card);background:var(--surface);border:1px solid var(--line)}
+.vr2-p{font:italic 400 22px/35px var(--f-r);color:var(--ink)}
+.vr2-p.en{color:var(--ink-soft)}
+.vr2-notas,.vrb-vers.vr2n{display:flex;flex-direction:column;gap:14px}
+.vr2-nh{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.vr2-nota{display:flex;flex-direction:column;gap:16px;min-height:280px;box-sizing:border-box;padding:28px 22px;border-radius:var(--r-big);background:var(--surface-raised);border:1px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.vr2-nota .vr2-ne{font:italic 400 30px/37px var(--f-q);color:var(--ink)}
+.vr2-nx{font:400 16px/27px var(--f-r);color:var(--ink-soft)}
+.vr2-nav{display:flex;justify-content:center;gap:12px}
+.vr2-ar{width:44px;height:44px;border-radius:22px;display:grid !important;place-items:center;border:1px solid var(--line-strong) !important;color:var(--ink);font:500 20px/1 var(--f-ui)}
+.vr2-ar.on{background:var(--accent) !important;border-color:var(--accent) !important;color:var(--on-accent)}
+.frame.b .vr2-ar.on{background:var(--ink) !important;border-color:var(--ink) !important;color:var(--bg)}
+.vr2-nb{min-height:260px;gap:14px}
+.vr2-nb .vr2-ne,.vr2-lb .vr2-ne{font:700 26px/32px var(--f-d);letter-spacing:-.02em}
+.vr2-fb{color:var(--ink);margin:0}
+.vrb-c sup.vnum{color:inherit;opacity:.7}
+.vr2-lead{font:italic 400 26px/34px var(--f-q);color:var(--ink);padding-left:16px;border-left:3px solid var(--accent)}
