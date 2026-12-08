@@ -74,7 +74,7 @@
   function pintar() {
     if (pendiente) return;
     pendiente = true;
-    setTimeout(() => { pendiente = false; render(valores()); montarMusica(); devoParaLanding(); }, 0);
+    setTimeout(() => { pendiente = false; render(valores()); montarMusica(); devoParaLanding(); if (vozEl) marcarVoz(false); }, 0);
   }
   // La landing muestra el Paso Diario de hoy en el teléfono: sin sesión también se carga el devocional.
   let landingDevo = false;
@@ -192,8 +192,10 @@
   }
   function elegirCancion(i) { if (repro.player && repro.player.playVideoAt) g(() => repro.player.playVideoAt(i)); st.cancionIdx = i; st.cancAbierta = false; pintar(); }
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { candado = null; montarMusica(); } });
-  function set(o) { return () => { Object.assign(st, o); pintar(); if (o.screen) arriba(); }; }
-  function ir(screen, extra) { Object.assign(st, extra || {}, { screen: screen }); pintar(); arriba(); }
+  // Al entrar a Profundizar, las notas empiezan en la primera.
+  function notasAlInicio(screen) { if (screen === 'profundizar' && st.screen !== 'profundizar') st.pfN = 0; }
+  function set(o) { return () => { notasAlInicio(o.screen); Object.assign(st, o); pintar(); if (o.screen) arriba(); }; }
+  function ir(screen, extra) { notasAlInicio(screen); Object.assign(st, extra || {}, { screen: screen }); pintar(); arriba(); }
   function arriba() {
     setTimeout(() => {
       document.querySelectorAll('#rd-root .content, #rd-root .ws-main, #rd-root .ws-left, #rd-root .frame').forEach((el) => { el.scrollTop = 0; });
@@ -397,18 +399,71 @@
     if (cur) out.push(cur);
     return out.filter(Boolean);
   }
+  /* Lector con resaltado (8 dic 2026, como el lector del EXP de MRV): si el texto llega por partes
+     con su elemento, se resalta el párrafo que se está leyendo y la página baja sola cuando se sale de la vista. */
+  let vozGen = 0, vozEl = null, vozMarcado = null;
+  function marcarVoz(bajar) {
+    const e = vozEl ? vozEl() : null;
+    if (vozMarcado && vozMarcado !== e) vozMarcado.classList.remove('voz-on');
+    vozMarcado = e;
+    if (!e) return;
+    e.classList.add('voz-on');
+    if (!bajar) return;
+    const r = e.getBoundingClientRect();
+    const quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (r.top < 70 || r.bottom > window.innerHeight - 90) e.scrollIntoView({ block: 'center', behavior: quieto ? 'auto' : 'smooth' });
+  }
   function callarVoz() {
+    vozGen++;
     if (window.speechSynthesis) window.speechSynthesis.cancel();
     st.speak = '';
+    vozEl = null; marcarVoz(false);
+  }
+  /* Partes para el lector tomadas de lo que se ve en pantalla (8 dic 2026): cada bloque visible
+     (párrafo, título, cita) se lee y se resalta en su turno. Los números de versículo no se leen. */
+  function visiblesVoz(sel) {
+    return Array.from(document.querySelectorAll(sel)).filter((e) => e.getClientRects().length && !e.closest('[aria-hidden="true"], button'));
+  }
+  function textoVoz(e) {
+    const c = e.cloneNode(true);
+    c.querySelectorAll('sup, .vnum, .vn, button, svg, [aria-hidden="true"]').forEach((x) => x.remove());
+    if (e.matches('p.vv')) c.querySelectorAll('b').forEach((x) => x.remove());
+    let t = c.textContent.replace(/\s+/g, ' ').trim();
+    // Títulos de joyas y notas: «palabra · word» → solo la parte en español; «v. 3» → «Versículo 3».
+    if (e.matches('.eh, .grp-h')) t = t.split(' · ')[0].replace(/^\(|\)$/g, '').replace(/^vv\.\s*/i, 'Versículos ').replace(/^v\.\s*/i, 'Versículo ').replace(/\s*[–-]\s*(?=\d)/g, ' al ');
+    t = t.replace(/[«»“”]/g, '').trim();
+    return t && !/[.!?:;]$/.test(t) ? t + '.' : t;
+  }
+  function partesDom(sel) {
+    return visiblesVoz(sel).map((e, k) => ({ t: textoVoz(e), el: () => visiblesVoz(sel)[k] || null })).filter((x) => x.t);
+  }
+  /* Notas de una en una (Por versículo y Profundizar): ‹ › sin dar la vuelta; en la primera
+     no hay «anterior» y en la última no hay «siguiente». */
+  function carruselNotas(ns, idx, ir) {
+    if (!ns.length) return null;
+    const i = Math.max(0, Math.min(idx || 0, ns.length - 1));
+    const n = ns[i];
+    const hayAnt = i > 0, haySig = i < ns.length - 1;
+    const ref = String(n.ref || '').replace(/^\(|\)$/g, '');
+    return {
+      v: ref ? (/^\d/.test(ref) ? 'Versículo ' + ref : ref.replace(/^vv\.\s*/, 'Versículos ').replace(/^v\.\s*/, 'Versículo ')) : '',
+      es: n.es || n.nbla || n.en, ex: n.exp, pos: (i + 1) + ' de ' + ns.length, varias: ns.length > 1,
+      prevC: 'vr2-ar' + (hayAnt ? '' : ' off'), nextC: 'vr2-ar' + (haySig ? ' on' : ' off'),
+      prev: () => { if (hayAnt) ir(i - 1); }, next: () => { if (haySig) ir(i + 1); }
+    };
   }
   function hablar(clave, textoFn) {
     return () => {
       const ss = window.speechSynthesis;
       if (!ss) { aviso('Tu navegador no puede leer en voz alta'); return; }
       if (st.speak === clave) { callarVoz(); pintar(); return; }
-      ss.cancel();
-      const partes = trozosVoz(textoFn());
-      if (!partes.length) { aviso('Todavía no hay texto para escuchar'); return; }
+      callarVoz();
+      const crudo = textoFn();
+      const cola = [];
+      (Array.isArray(crudo) ? crudo : [{ t: crudo }]).forEach((pt) => {
+        trozosVoz(pt.t).forEach((t, j) => cola.push({ t: t, pt: j === 0 ? pt : null }));
+      });
+      if (!cola.length) { aviso('Todavía no hay texto para escuchar'); return; }
       const vs = ss.getVoices();
       let voz = null;
       for (const p of ['es-419', 'es-mx', 'es-us', 'es-co', 'es-ar', 'es-cl', 'es-pe']) {
@@ -416,16 +471,27 @@
         if (voz) break;
       }
       if (!voz) voz = vs.find((x) => (x.lang || '').toLowerCase().indexOf('es') === 0);
-      partes.forEach((t, i) => {
-        const u = new SpeechSynthesisUtterance(t);
+      const gen = vozGen;
+      const decir = (i) => {
+        if (gen !== vozGen || st.speak !== clave) return;
+        if (i >= cola.length) { st.speak = ''; vozEl = null; marcarVoz(false); pintar(); return; }
+        const c = cola[i];
+        if (c.pt) {
+          if (c.pt.antes) c.pt.antes();
+          vozEl = c.pt.el || null;
+          setTimeout(() => marcarVoz(true), 60);
+        }
+        const u = new SpeechSynthesisUtterance(c.t);
         if (voz) u.voice = voz;
         u.lang = voz ? voz.lang : 'es-419';
         u.rate = 0.95;
-        if (i === partes.length - 1) u.onend = () => { if (st.speak === clave) { st.speak = ''; pintar(); } };
+        u.onend = () => decir(i + 1);
+        u.onerror = (e) => { if (e && (e.error === 'interrupted' || e.error === 'canceled')) return; decir(i + 1); };
         ss.speak(u);
-      });
+      };
       st.speak = clave;
       pintar();
+      decir(0);
     };
   }
 
@@ -916,18 +982,7 @@
           // Texto en un solo bloque, como las tarjetas de versículo de la app (7 dic 2026): «(v. 3) … (v. 4) …» y la versión debajo.
           textoF: pa ? '«' + versosTexto((st.verV || 'msg') === 'nbla' ? pa.nbla : ((st.verV || 'msg') === 'en' ? pa.en : pa.es)).map(x => (x.n ? '(v. ' + x.n + ') ' : '') + String(x.t).trim()).join(' ') + '»' : '',
           verL: ({ msg: 'The Message', nbla: 'NBLA', en: 'The Message · inglés' })[st.verV || 'msg'],
-          nota: (() => {
-            const ns = pa && pa.notas.length ? pa.notas.map(notaVersion) : [];
-            if (!ns.length) return null;
-            const i = Math.min(st.verN || 0, ns.length - 1);
-            const n = ns[i];
-            return {
-              v: n.ref ? n.ref.replace(/^vv\.\s*/, 'Versículos ').replace(/^v\.\s*/, 'Versículo ') : '',
-              es: n.es || n.nbla || n.en, ex: n.exp, pos: (i + 1) + ' de ' + ns.length, varias: ns.length > 1,
-              prev: () => { st.verN = (i + ns.length - 1) % ns.length; pintar(); },
-              next: () => { st.verN = (i + 1) % ns.length; pintar(); }
-            };
-          })(),
+          nota: carruselNotas(pa && pa.notas.length ? pa.notas.map(notaVersion) : [], st.verN, (k) => { st.verN = k; pintar(); }),
           otra: () => ir('versiculo', { lastMode: 'versiculo' }),
           otraL: st.verError ? 'Buscar otro versículo' : 'Analizar otro versículo', verOtra: Boolean(st.verRef && !st.verCargando && !st.verError)
         };
@@ -1031,8 +1086,8 @@
     });
     const guardado = g(() => estaEnBancoStars(key), false);
 
-    const hablarTexto = hablar('texto', () => (st.ver === 'msg' ? d.msgPlano : d.nblaPlano));
-    const hablarAna = hablar('analisis', () => d.idea + ' ' + d.ana.join(' '));
+    const hablarTexto = hablar('texto', () => partesDom('.textostep .passref, .textostep .col-' + (st.ver === 'msg' ? 'msg' : 'nbla') + ' p.vv'));
+    const hablarAna = hablar('analisis', () => partesDom('.analisisstep .pull .label, .analisisstep .pull blockquote, .analisisstep .read > p'));
     const esLeer = mainId === 'texto' || mainId === 'analisis';
     const hablando = st.speak === mainId;
 
@@ -1109,21 +1164,47 @@
     if (mainId === 'profundizar') {
       oirClave = 'pf|' + key;
       oirQue = 'Profundizar';
-      oirTexto = () => unir([d.ref, 'En pocas palabras', d.breve, 'Palabra por palabra']
-        .concat(notasA.flatMap((n) => [refVoz(n.ref), n.es, n.exp])));
+      oirTexto = () => {
+        const ps = partesDom('.pf-top .oirrow .h1, .pf-top .oirrow .mx-big, .pf-breve .pf-lead .label, .pf-breve .pf-lead p, .pf-breve .pf-p, .pf-k-b, .pf-lead-b, .mx-pf-rest p');
+        notasA.forEach((n, k) => {
+          const irA = () => { if ((st.pfNKey === key ? st.pfN || 0 : 0) !== k) { st.pfN = k; st.pfNKey = key; pintar(); } };
+          const ref = String(n.ref || '').replace(/^\(|\)$/g, '');
+          ps.push({ t: unir((k ? [] : ['Palabra por palabra']).concat([/^\d/.test(ref) ? 'Versículo ' + ref : refVoz(ref), n.es || n.nbla])), antes: irA, el: () => visiblesVoz('.pf-notas .vr2-ne')[0] || null });
+          ps.push({ t: unir([n.exp]), antes: irA, el: () => visiblesVoz('.pf-notas .vr2-nx, .pf-notas .mx-p')[0] || null });
+        });
+        return ps;
+      };
     } else if (mainId === 'lector' && pp.lect.t) {
       oirClave = 'lect|' + pp.lect.t + '|' + st.ver;
       oirQue = 'el capítulo';
-      oirTexto = () => unir([pp.lect.t].concat(pp.lect.v.map((b) => b.t)));
+      oirTexto = () => partesDom('.lect-top .h1, .lect-top .mx-big, .read.lect-v > p, .lx > p');
     } else if (mainId === 'estaciones' && pp.cap.titulo) {
       oirClave = 'est|' + pp.cap.titulo + '|' + pp.st.n + '|' + st.ver;
       oirQue = 'la estación';
-      oirTexto = () => unir([pp.cap.titulo, 'Estación ' + pp.st.n + ': ' + pp.st.l]
-        .concat(pp.st.items.flatMap((it) => (pp.st.isTexto ? [it.p] : [refVoz(it.h), it.p]))));
+      oirTexto = () => [{ t: unir([pp.cap.titulo]) }].concat(partesDom('.est-a .est-t, .est-a .est-lead, .est-a .bib > p, .est-a .grp-h, .est-a .grp-p, .es-c .es-t, .es-c .es-lead, .es-c .eh, .es-c .ep'));
     } else if (mainId === 'verRes' && pp.vr.listo) {
-      oirClave = 'ver|' + pp.vr.ref;
+      // Lee lo que está en pantalla y en el mismo orden (8 dic 2026): la versión elegida, la frase,
+      // la explicación, todas las «Frases para mirar de cerca» y «Para llevar».
+      // Nunca en inglés: con la pestaña «Inglés» se lee The Message en español.
+      const vozV = st.verV === 'nbla' ? 'nbla' : 'msg';
+      const vozT = st.verPartes ? versosTexto(vozV === 'nbla' ? st.verPartes.nbla : st.verPartes.es) : [];
+      oirClave = 'ver|' + pp.vr.ref + '|' + vozV;
       oirQue = 'la explicación';
-      oirTexto = () => unir([pp.vr.ref, pp.vr.nbla, pp.vr.frase, 'Explicación'].concat(pp.vr.exp.map((x) => x.t)).concat(pp.vr.llevar ? ['Para llevar', pp.vr.llevar] : []));
+      // Cada parte lleva el elemento que se resalta mientras se lee (el modelo visible, A o B).
+      const vis = (sel, k) => Array.from(document.querySelectorAll('#rd-root ' + sel)).filter((x) => x.getClientRects().length)[k || 0] || null;
+      oirTexto = () => {
+        const ps = [{ t: unir([pp.vr.ref, pp.vr.linea]) },
+          { t: unir([vozV === 'nbla' ? 'NBLA' : 'The Message'].concat(vozT.flatMap((x) => [x.n ? refVoz('v. ' + x.n) : '', x.t]))), el: () => vis('.vr2-vt') }];
+        if (pp.vr.frase) ps.push({ t: unir([pp.vr.frase]), el: () => vis('.vr2-lead, .vr2-fb') });
+        pp.vr.exp.forEach((x, k) => ps.push({ t: unir(k ? [x.t] : ['Explicación', x.t]), el: () => vis('.vra-exp .read > p, .vrb-exp > p', k) }));
+        (pp.vr.notasA || []).forEach((n, k) => {
+          const irA = () => { if ((st.verN || 0) !== k) { st.verN = k; pintar(); } };
+          ps.push({ t: unir((k ? [] : ['Frases para mirar de cerca']).concat([refVoz(/^\d/.test(n.ref || '') ? 'v. ' + n.ref : n.ref), n.es || n.nbla || n.en])), antes: irA, el: () => vis('.vr2-nota .vr2-ne, .vr2-nb .vr2-ne') });
+          ps.push({ t: unir([n.exp]), antes: irA, el: () => vis('.vr2-nota .vr2-nx, .vr2-nb .mx-p') });
+        });
+        if (pp.vr.llevar) ps.push({ t: unir(['Para llevar', pp.vr.llevar]), el: () => vis('.grp.frase .grp-p, .vr2-lb .vr2-ne') });
+        return ps;
+      };
     }
     const claveActual = oirClave || ((mainId === 'texto' || mainId === 'analisis') ? mainId : '');
     if (st.speak && st.speak !== claveActual) callarVoz();
@@ -1184,6 +1265,7 @@
       semPasos: d.sembrarPasos, semLink: d.sembrarLink, semVarios: d.sembrarPasos.length > 1 ? 'varios' : 'uno',
       brv: partirBreve(d.breve),
       notasA: notasA,
+      pfNota: carruselNotas(notasA, st.pfNKey === key ? st.pfN : 0, (k) => { st.pfN = k; st.pfNKey = key; pintar(); }),
       oir: oir,
       canc: { hay: st.canciones.length > 0, abierta: st.canciones.length > 0 && st.cancAbierta, cls: st.cancAbierta ? 'on' : '', txt: st.cancAbierta ? 'Cerrar la lista de canciones' : 'Elegir canción',
         prev: () => controlMusica('prev'), next: () => controlMusica('next'), pp: () => controlMusica('pp'), pausa: st.ytPausa, suena: !st.ytPausa, ppTxt: st.ytPausa ? 'Reanudar' : 'Pausar',

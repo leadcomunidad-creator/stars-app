@@ -454,19 +454,24 @@
 <div class="only-a">
 <div class="wrap stack" style="padding-top: 52px; padding-bottom: 32px">
  <button class="label" style="text-align: left" onClick="{{ go.hoy }}">‹ Paso Diario</button>
- <div class="label mut">Profundizar texto · Estudio exegético</div><div class="oirrow"><h1 class="h1">{{ d.ref }}</h1><sc-if value="{{ oir.hay }}" hint-placeholder-val="{{ false }}"><button class="speak oir {{ oir.on }}" onClick="{{ oir.go }}" aria-label="{{ oir.aria }}" title="{{ oir.aria }}">{{ oir.ico }}</button></sc-if></div>
+ <div class="pf-top"><div class="label mut">Profundizar texto · Estudio exegético</div><div class="oirrow"><h1 class="h1">{{ d.ref }}</h1><sc-if value="{{ oir.hay }}" hint-placeholder-val="{{ false }}"><button class="speak oir {{ oir.on }}" onClick="{{ oir.go }}" aria-label="{{ oir.aria }}" title="{{ oir.aria }}">{{ oir.ico }}</button></sc-if></div></div>
  <div class="pf-breve"><div class="pf-lead"><span class="label">En pocas palabras</span><p>{{ brv.lead }}</p></div><sc-for list="{{ brv.rest }}" as="p"><p class="pf-p">{{ p }}</p></sc-for></div>
- <div class="label mut pf-h">Palabra por palabra</div>
- <sc-for list="{{ notasA }}" as="n" hint-placeholder-count="3"><div class="card stack pfnota"><span class="pf-vrow"><span class="pf-v">{{ n.ref }}</span><b class="pf-tag">MSG</b></span><p class="pf-es">«{{ n.es }}»</p><p class="pf-en">{{ n.en }}</p><p class="pf-nb"><b>NBLA</b> «{{ n.nbla }}»</p><p class="pf-ex">{{ n.exp }}</p></div></sc-for>
+ <sc-if value="{{ pfNota }}"><section class="vr2-notas pf-notas"><div class="vr2-nh"><span class="label">Palabra por palabra</span><span class="label mut">{{ pfNota.pos }}</span></div>
+  <div class="vr2-nota"><sc-if value="{{ pfNota.v }}" hint-placeholder-val="{{ false }}"><span class="label">{{ pfNota.v }}</span></sc-if><p class="vr2-ne">«{{ pfNota.es }}»</p><p class="vr2-nx">{{ pfNota.ex }}</p></div>
+  <sc-if value="{{ pfNota.varias }}"><div class="vr2-nav"><button class="{{ pfNota.prevC }}" onClick="{{ pfNota.prev }}" aria-label="Nota anterior">‹</button><button class="{{ pfNota.nextC }}" onClick="{{ pfNota.next }}" aria-label="Nota siguiente">›</button></div></sc-if>
+ </section></sc-if>
  <div class="pf-acts"><button class="dca-btn solid" onClick="{{ openFil }}">Capítulo de la semana · {{ capSemana }}</button><sc-if value="{{ pfSug.hay }}" hint-placeholder-val="{{ true }}"><button class="dca-btn" onClick="{{ pfSug.go }}">Estudiar {{ pfSug.t }}</button></sc-if><button class="dca-btn" onClick="{{ pfVolver.go }}"><span aria-hidden="true">‹</span> {{ pfVolver.t }}</button></div>
 </div>
 </div>
 <div class="only-b mx">
 <div class="wrap mx-in">
  <button class="mx-back" onClick="{{ go.hoy }}">‹ Paso Diario</button>
- <section class="mx-block {{ profC }}"><span class="mx-k">Profundizar texto · Estudio exegético</span><div class="oirrow"><strong class="mx-big">{{ d.ref }}</strong><sc-if value="{{ oir.hay }}" hint-placeholder-val="{{ false }}"><button class="speak oir {{ oir.on }}" onClick="{{ oir.go }}" aria-label="{{ oir.aria }}" title="{{ oir.aria }}">{{ oir.ico }}</button></sc-if></div><span class="mx-k">En pocas palabras</span><p class="mx-p">{{ brv.lead }}</p></section>
+ <section class="mx-block pf-top {{ profC }}"><span class="mx-k">Profundizar texto · Estudio exegético</span><div class="oirrow"><strong class="mx-big">{{ d.ref }}</strong><sc-if value="{{ oir.hay }}" hint-placeholder-val="{{ false }}"><button class="speak oir {{ oir.on }}" onClick="{{ oir.go }}" aria-label="{{ oir.aria }}" title="{{ oir.aria }}">{{ oir.ico }}</button></sc-if></div><span class="mx-k pf-k-b">En pocas palabras</span><p class="mx-p pf-lead-b">{{ brv.lead }}</p></section>
  <sc-if value="{{ brv.hayRest }}" hint-placeholder-val="{{ true }}"><div class="mx-pf-rest"><sc-for list="{{ brv.rest }}" as="p"><p>{{ p }}</p></sc-for></div></sc-if>
- <ol class="mx-notas {{ profC }}"><sc-for list="{{ notasA }}" as="n" hint-placeholder-count="3"><li class="mx-nota"><span class="vtags"><span class="vtag">{{ n.ref }}</span><b class="vtag-msg">MSG</b></span><div class="nt"><p class="es">«{{ n.es }}»</p><p class="en">{{ n.en }}</p><p class="nb">NBLA · «{{ n.nbla }}»</p><p class="ex">{{ n.exp }}</p></div></li></sc-for></ol>
+ <sc-if value="{{ pfNota }}"><section class="vrb-vers pf-notas"><div class="vr2-nh"><h2 class="mx-h2">Palabra por palabra</h2><span class="mx-note">{{ pfNota.pos }}</span></div>
+  <div class="mx-block c-analisis vr2-nb"><sc-if value="{{ pfNota.v }}" hint-placeholder-val="{{ false }}"><span class="mx-k">{{ pfNota.v }}</span></sc-if><p class="vr2-ne">«{{ pfNota.es }}»</p><p class="mx-p">{{ pfNota.ex }}</p></div>
+  <sc-if value="{{ pfNota.varias }}"><div class="vr2-nav"><button class="{{ pfNota.prevC }}" onClick="{{ pfNota.prev }}" aria-label="Nota anterior">‹</button><button class="{{ pfNota.nextC }}" onClick="{{ pfNota.next }}" aria-label="Nota siguiente">›</button></div></sc-if>
+ </section></sc-if>
  <div class="mdx-bento pfb-acts"><button class="bx wide c-siembra" onClick="{{ openFil }}"><span class="tx"><span class="k">Capítulo de la semana</span><strong>{{ capSemana }}</strong></span><span class="bx-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button><sc-if value="{{ pfSug.hay }}" hint-placeholder-val="{{ true }}"><button class="bx wide c-texto" onClick="{{ pfSug.go }}"><span class="tx"><span class="k">Capítulo sugerido</span><strong>{{ pfSug.t }}</strong></span><span class="bx-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button></sc-if><button class="bx wide c-analisis" onClick="{{ pfVolver.go }}"><span class="tx"><span class="k">Volver</span><strong>{{ pfVolver.d }}</strong></span><span class="bx-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></span></button></div>
 </div>
 </div>
@@ -626,16 +631,16 @@
 <div class="only-a">
 <div class="sec-profundo"><div class="wrap stack" style="padding-top: 52px; padding-bottom: 32px">
  <button class="label" style="text-align: left" onClick="{{ go.capitulo }}">‹ Por Capítulo</button>
- <div class="label mut">Lectura por capítulo</div><div class="oirrow"><h1 class="h1">{{ lect.t }}</h1><sc-if value="{{ oir.hay }}" hint-placeholder-val="{{ false }}"><button class="speak oir {{ oir.on }}" onClick="{{ oir.go }}" aria-label="{{ oir.aria }}" title="{{ oir.aria }}">{{ oir.ico }}</button></sc-if></div><p class="body">Lee primero el texto. Profundiza cuando estés listo.</p>
+ <div class="label mut">Lectura por capítulo</div><div class="oirrow lect-top"><h1 class="h1">{{ lect.t }}</h1><sc-if value="{{ oir.hay }}" hint-placeholder-val="{{ false }}"><button class="speak oir {{ oir.on }}" onClick="{{ oir.go }}" aria-label="{{ oir.aria }}" title="{{ oir.aria }}">{{ oir.ico }}</button></sc-if></div><p class="body">Lee primero el texto. Profundiza cuando estés listo.</p>
  <div class="seg" style="max-width: 280px"><button class="{{ ver.nbla }}" onClick="{{ setVer.nbla }}">NBLA</button><button class="{{ ver.msg }}" onClick="{{ setVer.msg }}">MSG</button></div>
- <div class="read"><sc-for list="{{ lect.v }}" as="b" hint-placeholder-count="5"><p><span class="vnum">{{ b.r }}</span>{{ b.t }}</p></sc-for></div>
+ <div class="read lect-v"><sc-for list="{{ lect.v }}" as="b" hint-placeholder-count="5"><p><span class="vnum">{{ b.r }}</span>{{ b.t }}</p></sc-for></div>
  <div class="lxa-nav"><button class="btn block" onClick="{{ lect.estudiar }}">Estudiar {{ lect.t }}</button><div class="lxa-pn"><button class="btn ghost" onClick="{{ lect.prev }}">‹ {{ lect.prevT }}</button><button class="btn ghost" onClick="{{ lect.next }}">{{ lect.nextT }} ›</button></div></div>
 </div></div>
 </div>
 <div class="only-b mx">
 <div class="wrap mx-in">
  <button class="mx-back" onClick="{{ go.capitulo }}">‹ Por Capítulo</button>
- <section class="mx-block c-texto wsx"><span class="mx-k">Lectura por capítulo</span><div class="oirrow"><strong class="mx-big">{{ lect.t }}</strong><sc-if value="{{ oir.hay }}" hint-placeholder-val="{{ false }}"><button class="speak oir {{ oir.on }}" onClick="{{ oir.go }}" aria-label="{{ oir.aria }}" title="{{ oir.aria }}">{{ oir.ico }}</button></sc-if></div><p class="mx-p">Lee primero el texto. Profundiza cuando estés listo.</p><span class="vtog"><button class="{{ ver.nbla }}" onClick="{{ setVer.nbla }}">NBLA</button><button class="{{ ver.msg }}" onClick="{{ setVer.msg }}">MSG</button></span></section>
+ <section class="mx-block c-texto wsx"><span class="mx-k">Lectura por capítulo</span><div class="oirrow lect-top"><strong class="mx-big">{{ lect.t }}</strong><sc-if value="{{ oir.hay }}" hint-placeholder-val="{{ false }}"><button class="speak oir {{ oir.on }}" onClick="{{ oir.go }}" aria-label="{{ oir.aria }}" title="{{ oir.aria }}">{{ oir.ico }}</button></sc-if></div><p class="mx-p">Lee primero el texto. Profundiza cuando estés listo.</p><span class="vtog"><button class="{{ ver.nbla }}" onClick="{{ setVer.nbla }}">NBLA</button><button class="{{ ver.msg }}" onClick="{{ setVer.msg }}">MSG</button></span></section>
  <div class="lx"><sc-for list="{{ lect.v }}" as="b" hint-placeholder-count="5"><p><span class="vn">{{ b.r }}</span>{{ b.t }}</p></sc-for></div>
  <div class="lx-nav"><button class="rnd" onClick="{{ lect.prev }}" aria-label="{{ lect.prevT }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button><button class="pill solid big" onClick="{{ lect.estudiar }}">Estudiar {{ lect.t }}</button><button class="rnd" onClick="{{ lect.next }}" aria-label="{{ lect.nextT }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button></div>
 </div>
@@ -822,7 +827,7 @@
  <section class="vra-exp"><div class="label">Explicación</div><div class="read drop"><sc-for list="{{ vr.exp }}" as="x"><p>{{ x.t }}</p></sc-for></div></section>
  <sc-if value="{{ vr.nota }}"><section class="vr2-notas"><div class="vr2-nh"><span class="label">Frases para mirar de cerca</span><span class="label mut">{{ vr.nota.pos }}</span></div>
   <div class="vr2-nota"><sc-if value="{{ vr.nota.v }}" hint-placeholder-val="{{ false }}"><span class="label">{{ vr.nota.v }}</span></sc-if><p class="vr2-ne">«{{ vr.nota.es }}»</p><p class="vr2-nx">{{ vr.nota.ex }}</p></div>
-  <sc-if value="{{ vr.nota.varias }}"><div class="vr2-nav"><button class="vr2-ar" onClick="{{ vr.nota.prev }}" aria-label="Frase anterior">‹</button><button class="vr2-ar on" onClick="{{ vr.nota.next }}" aria-label="Frase siguiente">›</button></div></sc-if>
+  <sc-if value="{{ vr.nota.varias }}"><div class="vr2-nav"><button class="{{ vr.nota.prevC }}" onClick="{{ vr.nota.prev }}" aria-label="Frase anterior">‹</button><button class="{{ vr.nota.nextC }}" onClick="{{ vr.nota.next }}" aria-label="Frase siguiente">›</button></div></sc-if>
  </section></sc-if>
  <sc-if value="{{ vr.llevar }}" hint-placeholder-val="{{ false }}"><div class="grp frase"><div class="grp-h">Para llevar · {{ vr.ref }}</div><p class="grp-p">«{{ vr.llevar }}»</p></div></sc-if>
  </sc-if>
@@ -850,7 +855,7 @@
  <section class="vrb-exp"><h2 class="mx-h2">Explicación</h2><sc-for list="{{ vr.exp }}" as="x"><p class="{{ x.cb }}">{{ x.t }}</p></sc-for></section>
  <sc-if value="{{ vr.nota }}"><section class="vrb-vers"><div class="vr2-nh"><h2 class="mx-h2">Frases para mirar de cerca</h2><span class="mx-note">{{ vr.nota.pos }}</span></div>
   <div class="mx-block c-analisis vr2-nb"><sc-if value="{{ vr.nota.v }}" hint-placeholder-val="{{ false }}"><span class="mx-k">{{ vr.nota.v }}</span></sc-if><p class="vr2-ne">«{{ vr.nota.es }}»</p><p class="mx-p">{{ vr.nota.ex }}</p></div>
-  <sc-if value="{{ vr.nota.varias }}"><div class="vr2-nav"><button class="vr2-ar" onClick="{{ vr.nota.prev }}" aria-label="Frase anterior">‹</button><button class="vr2-ar on" onClick="{{ vr.nota.next }}" aria-label="Frase siguiente">›</button></div></sc-if>
+  <sc-if value="{{ vr.nota.varias }}"><div class="vr2-nav"><button class="{{ vr.nota.prevC }}" onClick="{{ vr.nota.prev }}" aria-label="Frase anterior">‹</button><button class="{{ vr.nota.nextC }}" onClick="{{ vr.nota.next }}" aria-label="Frase siguiente">›</button></div></sc-if>
  </section></sc-if>
  <sc-if value="{{ vr.llevar }}" hint-placeholder-val="{{ false }}"><section class="mx-block c-siembra vr2-lb"><span class="mx-k">Para llevar · {{ vr.ref }}</span><p class="vr2-ne">«{{ vr.llevar }}»</p></section></sc-if>
  </sc-if>
