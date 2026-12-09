@@ -74,7 +74,7 @@
   function pintar() {
     if (pendiente) return;
     pendiente = true;
-    setTimeout(() => { pendiente = false; render(valores()); montarMusica(); devoParaLanding(); if (vozEl) marcarVoz(false); }, 0);
+    setTimeout(() => { pendiente = false; render(valores()); montarMusica(); devoParaLanding(); if (vozEl) marcarVoz(false); botonFlotante(); }, 0);
   }
   // La landing muestra el Paso Diario de hoy en el teléfono: sin sesión también se carga el devocional.
   let landingDevo = false;
@@ -413,6 +413,25 @@
     const quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (r.top < 70 || r.bottom > window.innerHeight - 90) e.scrollIntoView({ block: 'center', behavior: quieto ? 'auto' : 'smooth' });
   }
+  /* Botón de escuchar flotante (9 dic 2026, como el EXP de MRV): queda en su sitio y, cuando la página
+     baja y el botón se sale de la vista, flota arriba en el mismo punto para poder pausar o seguir. */
+  function botonFlotante() {
+    document.querySelectorAll('#rd-root .speak.oir, #rd-root .herospeak').forEach((b) => {
+      const caja = b.parentElement;
+      if (!caja || !caja.getClientRects().length) { b.classList.remove('flota'); b.style.left = ''; return; }
+      const rc = caja.getBoundingClientRect();
+      if (!b.classList.contains('flota')) {
+        const r = b.getBoundingClientRect();
+        b.dataset.dy = String(r.top - rc.top); b.dataset.x = String(Math.round(r.left)); b.dataset.h = String(r.height);
+        if (r.bottom < 14) { b.classList.add('flota'); b.style.left = b.dataset.x + 'px'; }
+      } else if (rc.top + Number(b.dataset.dy || 0) + Number(b.dataset.h || 36) >= 14) {
+        b.classList.remove('flota'); b.style.left = '';
+      }
+    });
+  }
+  document.addEventListener('scroll', () => botonFlotante(), { capture: true, passive: true });
+  window.addEventListener('resize', () => { document.querySelectorAll('#rd-root .speak.flota').forEach((b) => { b.classList.remove('flota'); b.style.left = ''; }); botonFlotante(); });
+
   function callarVoz() {
     vozGen++;
     if (window.speechSynthesis) window.speechSynthesis.cancel();
@@ -471,6 +490,16 @@
         if (voz) break;
       }
       if (!voz) voz = vs.find((x) => (x.lang || '').toLowerCase().indexOf('es') === 0);
+      // Empieza por lo que está en pantalla (9 dic 2026, como el EXP de MRV): si la persona bajó,
+      // la lectura arranca en el primer párrafo visible, no desde el principio.
+      let inicio = 0;
+      const primero = cola.findIndex((c) => c.pt && c.pt.el);
+      for (let i = 0; i < cola.length; i++) {
+        const c = cola[i];
+        if (!c.pt || !c.pt.el) continue;
+        const e = c.pt.el();
+        if (e && e.getBoundingClientRect().bottom > 80) { inicio = i === primero ? 0 : i; break; }
+      }
       const gen = vozGen;
       const decir = (i) => {
         if (gen !== vozGen || st.speak !== clave) return;
@@ -491,7 +520,7 @@
       };
       st.speak = clave;
       pintar();
-      decir(0);
+      decir(inicio);
     };
   }
 
@@ -1148,7 +1177,10 @@
     const silOn = st.sonando === 'Spirit' && mainId === 'silencio';
     const plSel = plAll.filter((l) => l.n === st.pl)[0] || plAll[1];
 
-    const nombre = g(() => (document.getElementById('user-name').textContent || '').trim().split(/\s+/)[0], '') || 'Juan';
+    // Nombre de quien inició sesión (9 dic 2026). Sin nombre en la cuenta, el saludo va sin nombre.
+    const perfil = g(() => (window.FB && window.FB.perfil && window.FB.perfil()) || {}, {}) || {};
+    const nombre = String(perfil.nombre || '').trim().split(/\s+/)[0] || '';
+    const nombreVer = nombre || perfil.email || '';
     const hora = new Date().getHours();
 
     const pp = datosProfundo(screen, d);
@@ -1222,8 +1254,8 @@
       wsCls: isList ? 'show-left' : 'show-main',
       wsTitle: mainId === 'hoyMain' ? 'Hoy' : (mainId === 'musicaMain' ? 'Música' : (m.step ? S_NAMES[sIdx] : '')),
       star: star, starDone: isA ? logoA : star, starSplash: isA ? logoA : PAPEL, logoA: logoA, railStar: star,
-      inicial: nombre.charAt(0).toUpperCase(), nombre: nombre,
-      saludo: (hora < 12 ? 'Buenos días, ' : (hora < 19 ? 'Buenas tardes, ' : 'Buenas noches, ')) + nombre + '.',
+      inicial: (nombreVer.charAt(0) || '·').toUpperCase(), nombre: nombreVer,
+      saludo: (hora < 12 ? 'Buenos días' : (hora < 19 ? 'Buenas tardes' : 'Buenas noches')) + (nombre ? ', ' + nombre : '') + '.',
 
       /* día */
       d: d, fechaLarga: fechaLarga(key), racha: racha, rachaDias: racha === 1 ? 'día' : 'días',

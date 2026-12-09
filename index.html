@@ -3010,6 +3010,8 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
     uid: () => _uid,
     datos: () => _userData,
     getIdToken: async () => auth.currentUser ? auth.currentUser.getIdToken() : '',
+    // Nombre de la persona para el saludo y Configuración (9 dic 2026): antes se buscaba en un #user-name que ya no existe y todos veían «Juan».
+    perfil: () => { const u = auth.currentUser; return u ? { nombre: u.displayName || '', email: u.email || '' } : null; },
   };
 
   // ── Login con Google ──
