@@ -123,9 +123,8 @@
  <header class="mtop narrow-only"><div class="brand only-a"><span class="lgo" aria-hidden="true"><span class="o o1"></span><span class="o o2"></span><span class="o o3"></span><span class="o o4"></span><span class="o o5"></span><img src="{{ logoA }}" alt=""></span><span>S · T · A · R · S</span></div><span class="lgo only-b" role="img" aria-label="S · T · A · R · S"><span class="o o1"></span><span class="o o2"></span><span class="o o3"></span><span class="o o4"></span><span class="o o5"></span><img src="{{ star }}" alt=""></span><div class="btnrow" style="align-items: center"><button class="chip" onClick="{{ go.racha }}"><b>{{ racha }}</b> días</button><button class="avatar" onClick="{{ go.config }}" aria-label="Configuración">{{ inicial }}</button></div></header>
  <div class="wrap w hoy">
   <div class="hoya only-a">
+   <div><div class="label mut">{{ fechaLarga }}</div><h1 class="h1" style="margin-top: 6px">{{ saludo }}</h1></div>
    <section class="dia">
-    <div class="label mut">{{ fechaLarga }}</div>
-    <div class="h3">{{ saludo }}</div>
     <h1 class="ttl">{{ d.titulo }}</h1>
     <div class="ref">{{ d.ref }}</div>
     <div class="pills5"><sc-for list="{{ steps }}" as="s" hint-placeholder-count="5"><button class="pl5 {{ s.cls }}" onClick="{{ s.go }}"><span class="ck">✓</span><b>{{ s.L }}</b><strong>{{ s.n }}</strong><em>{{ s.min }}</em></button></sc-for></div>
