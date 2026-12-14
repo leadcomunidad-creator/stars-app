@@ -125,6 +125,7 @@
   <div class="hoya only-a">
    <section class="dia">
     <div class="label mut">{{ fechaLarga }}</div>
+    <div class="h3">{{ saludo }}</div>
     <h1 class="ttl">{{ d.titulo }}</h1>
     <div class="ref">{{ d.ref }}</div>
     <div class="pills5"><sc-for list="{{ steps }}" as="s" hint-placeholder-count="5"><button class="pl5 {{ s.cls }}" onClick="{{ s.go }}"><span class="ck">✓</span><b>{{ s.L }}</b><strong>{{ s.n }}</strong><em>{{ s.min }}</em></button></sc-for></div>
@@ -765,6 +766,11 @@
    <p class="cfc-note">Tu progreso y tu racha se mantienen al cambiar.</p>
   </section></sc-if>
   <section class="cfc-c">
+   <h2 class="cfc-t">Tu nombre</h2>
+   <label class="label mut" for="apodoA">¿Cómo quieres que te llamemos?</label><div class="searchbtn"><input id="apodoA" class="search" maxlength="30" placeholder="{{ apodoVer }}"><button class="btn" onClick="{{ apodoGuardar }}">Guardar</button></div>
+   <p class="cfc-note">Lo verás en el saludo de cada día. Déjalo vacío y guarda para usar el nombre de tu cuenta.</p>
+  </section>
+  <section class="cfc-c">
    <h2 class="cfc-t">Lectura</h2>
    <div class="cfc-row"><span class="t"><strong>Luz</strong><span>Cómo se ve la app</span></span><span class="cfc-luz"><button class="{{ luzN }}" onClick="{{ toggleLuz }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg>Noche</button><button class="{{ diaOn }}" onClick="{{ toggleLuz }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>Día</button></span></div>
    <div class="cfc-row col"><span class="t"><strong>Tamaño de letra</strong><span>Afecta toda la app</span></span><span class="cfc-fs"><b class="s" onClick="{{ fontMenos }}" role="button" aria-label="Letra más pequeña">A</b><span class="tr"><sc-for list="{{ fontBtns }}" as="f"><i class="{{ f.cls }}" onClick="{{ f.pick }}" role="button" aria-label="{{ f.l }}"></i></sc-for></span><b class="l" onClick="{{ fontMas }}" role="button" aria-label="Letra más grande">A</b></span></div>
@@ -789,6 +795,7 @@
  <header class="cfb-h"><strong class="mx-big">{{ cfgTitle }}</strong><span class="cfb-me"><span class="avatar">{{ inicial }}</span>{{ nombre }}</span></header>
  <sc-if value="{{ hayElegir }}" hint-placeholder-val="{{ true }}"><section class="mx-block c-tinta cfb-exp"><span class="mx-k">Experiencia · nuevo</span><strong class="cfb-big">¿Cómo quieres vivir S · T · A · R · S?</strong><span class="cfb-seg"><button class="{{ expOn.moderna }}" onClick="{{ setExp.moderna }}">A Todo Color</button><button class="{{ expOn.clasica }}" onClick="{{ setExp.clasica }}">El Buen Camino</button></span><span class="mx-k">Tu progreso y tu racha se mantienen al cambiar.</span></section></sc-if>
  <div class="cfb-g">
+  <div class="cb c-analisis cb-apodo"><span class="k">Tu nombre</span><strong>¿Cómo quieres que te llamemos?</strong><span class="s">Lo verás en el saludo de cada día. Vacío = nombre de tu cuenta.</span><span class="vb-f"><input id="apodoB" maxlength="30" placeholder="{{ apodoVer }}" aria-label="Cómo quieres que te llamemos"><button class="pill dark" onClick="{{ apodoGuardar }}">Guardar</button></span></div>
   <button class="cb c-texto" onClick="{{ toggleLuz }}"><span class="k">Luz</span><strong>Modo día</strong><span class="s">{{ luzTxt }}</span><span class="toggle cb-tg {{ diaOn }}"></span></button>
   <div class="cb c-analisis"><span class="k">Lectura</span><strong>Tamaño de letra</strong><span class="s">Afecta toda la app</span><span class="cb-fs"><sc-for list="{{ fontBtns }}" as="f"><button class="{{ f.cls }}" onClick="{{ f.pick }}" aria-label="{{ f.l }}">A</button></sc-for></span></div>
   <button class="cb c-reflexion wide" onClick="{{ go.pin }}"><span class="cb-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><span class="cb-lk"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></span><span class="k">Solo tú</span><strong>Mi diario</strong><span class="s">Protegido con PIN · solo tú lo ves</span></button>

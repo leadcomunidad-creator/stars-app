@@ -7,7 +7,7 @@
   if (window.__STARS_REDISENO_MONTADO) return;
   window.__STARS_REDISENO_MONTADO = true;
 
-  const V = '19';
+  const V = '21';
   const BASE = '/rediseno/';
   const apagados = [];
 
@@ -84,11 +84,11 @@
       '#rd-root .content{zoom:var(--rd-zoom,1);overflow-x:hidden}' +
       '#rd-root .vrb-exp .ep.ep2::first-letter{float:none;font:inherit;color:inherit;margin:0}' +
       'html.rd-on #admin-panel{z-index:10001}' +
-      'html.rd-on #admin-racha-modal,html.rd-on #admin-informe-racha-modal{z-index:10002}';
+      'html.rd-on #admin-racha-modal,html.rd-on #admin-informe-racha-modal,html.rd-on #admin-estrellas-modal{z-index:10002}';
     document.head.appendChild(css);
     document.documentElement.classList.add('rd-on');
     // Lo que sí debe verse sobre el rediseño: los avisos y las herramientas de administración.
-    ['toast', 'admin-panel', 'admin-spacer', 'admin-racha-modal', 'admin-informe-racha-modal'].forEach((id) => {
+    ['toast', 'admin-panel', 'admin-spacer', 'admin-racha-modal', 'admin-informe-racha-modal', 'admin-estrellas-modal'].forEach((id) => {
       const el = document.getElementById(id);
       if (el) document.body.appendChild(el);
     });

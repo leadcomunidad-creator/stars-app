@@ -2783,6 +2783,25 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
 
   function userRef(){ return doc(db, 'usuarios', _uid); }
 
+  // true solo cuando los datos de la cuenta llegaron del servidor (14 dic 2026).
+  let _datosListos = false;
+  // Estrella inicial en transacción: el servidor decide si el campo ya existe,
+  // así nunca pisa un saldo que no se alcanzó a leer.
+  async function darEstrellaInicial(){
+    if(!_uid || _uid==='local-test-uid') return;
+    try {
+      const estrellas = await runTransaction(db, async transaction => {
+        const snapshot = await transaction.get(userRef());
+        const data = snapshot.exists() ? snapshot.data() || {} : {};
+        if(data.racha_estrellas !== undefined) return Math.max(0, parseInt(data.racha_estrellas, 10) || 0);
+        transaction.set(userRef(), {racha_estrellas:1}, {merge:true});
+        return 1;
+      });
+      _userData.racha_estrellas = estrellas;
+      if(window._appIniciada && typeof actualizarDevoContextoUI === 'function') actualizarDevoContextoUI();
+    } catch(e){ console.warn('Estrella inicial pendiente', e); }
+  }
+
   // ── Guardar dato en Firestore (merge) ──
   async function fbSet(data){
     if(!_uid || _uid==='local-test-uid') return;
@@ -2875,7 +2894,10 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
     getCurrentChapter: () => String(fbGet('estudio_current_chapter', '') || ''),
     // Estrellas de restauración, días restaurados y Banco S.T.A.R.S.
     // El saldo no tiene tope: cada mes completo puede sumar una estrella nueva.
-    getRachaStars: () => Math.max(0, parseInt(fbGet('racha_estrellas', 1), 10) || 0),
+    // Sin datos del servidor el saldo es desconocido: 0 para no ofrecer canjes,
+    // y la pantalla muestra «…» (datosListos).
+    getRachaStars: () => Math.max(0, parseInt(fbGet('racha_estrellas', 0), 10) || 0),
+    datosListos: () => _datosListos,
     setRachaStars: (cantidad) => {
       const value = Math.max(0, parseInt(cantidad, 10) || 0);
       _userData.racha_estrellas = value;
@@ -3011,7 +3033,14 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
     datos: () => _userData,
     getIdToken: async () => auth.currentUser ? auth.currentUser.getIdToken() : '',
     // Nombre de la persona para el saludo y Configuración (9 dic 2026): antes se buscaba en un #user-name que ya no existe y todos veían «Juan».
-    perfil: () => { const u = auth.currentUser; return u ? { nombre: u.displayName || '', email: u.email || '' } : null; },
+    perfil: () => { const u = auth.currentUser; return u ? { nombre: u.displayName || '', email: u.email || '', apodo: String(fbGet('perfil_apodo', '') || '') } : null; },
+    // «¿Cómo quieres que te llamemos?» (Configuración, 14 dic 2026). Vacío = nombre de la cuenta.
+    setApodo: (valor) => {
+      const limpio = String(valor || '').replace(/\s+/g, ' ').trim().slice(0, 30);
+      _userData.perfil_apodo = limpio;
+      fbSet({perfil_apodo: limpio});
+      return limpio;
+    },
   };
 
   // ── Login con Google ──
@@ -3068,17 +3097,26 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
       if(nameEl) nameEl.textContent = user.displayName || user.email;
       if(photoEl && user.photoURL){ photoEl.src = user.photoURL; photoEl.style.display='block'; }
       // Cargar datos del usuario desde Firestore
+      // 14 dic 2026: si la lectura falla (sin señal, Firebase lento), NO se asume
+      // cuenta nueva. Antes el catch dejaba los datos vacíos y la estrella inicial
+      // se guardaba encima del saldo real (todos quedaban en 1).
+      _datosListos = false;
       try {
         const snap = await getDoc(userRef());
         _userData = snap.exists() ? snap.data() : {};
-      } catch(e){ _userData = {}; }
-      // Toda persona comienza con una estrella de restauración.
-      if(_userData.racha_estrellas === undefined){
-        _userData.racha_estrellas = 1;
-        fbSet({racha_estrellas:1});
-      }
+        _datosListos = true;
+      } catch(e){ console.warn('No se pudieron leer los datos de la cuenta; se esperan del servidor', e); _userData = {}; }
+      // Toda persona comienza con una estrella de restauración, solo si el
+      // servidor confirma que la cuenta aún no tiene saldo.
+      if(_datosListos && _userData.racha_estrellas === undefined) darEstrellaInicial();
       // Escuchar cambios en tiempo real (sync entre dispositivos)
       _unsubscribe = onSnapshot(userRef(), (snap) => {
+        if(!snap.metadata.fromCache && !_datosListos){
+          _datosListos = true;
+          const datosServidor = snap.exists() ? snap.data() || {} : {};
+          if(datosServidor.racha_estrellas === undefined) darEstrellaInicial();
+          if(!snap.exists() && window._appIniciada && typeof actualizarDevoContextoUI === 'function') actualizarDevoContextoUI();
+        }
         if(snap.exists()){
           _userData = snap.data();
           // Refrescar UI si la app ya está cargada
@@ -3207,6 +3245,10 @@ try{
     background:transparent;color:#f5f0e8;border:1px solid #c9a84c88;border-radius:8px;
     padding:5px 12px;font-weight:700;font-family:inherit;font-size:0.75rem;cursor:pointer;
   ">Rifas de racha</button>
+  <button onclick="adminAbrirEstrellasPerdidas()" style="
+    background:transparent;color:#f5f0e8;border:1px solid #c9a84c88;border-radius:8px;
+    padding:5px 12px;font-weight:700;font-family:inherit;font-size:0.75rem;cursor:pointer;
+  ">Estrellas perdidas</button>
   <span id="admin-status" style="color:#c9a84c;font-size:0.6875rem;opacity:0.8;"></span>
   <button onclick="toggleAdminBar(false)" style="
     margin-left:auto;background:transparent;color:#c9a84c;border:1px solid #c9a84c55;border-radius:8px;
@@ -3247,6 +3289,26 @@ try{
   </section>
 </div>
 
+<div id="admin-estrellas-modal" hidden aria-hidden="true" style="
+  position:fixed;inset:0;z-index:10002;background:rgba(0,0,0,.72);padding:20px;
+  align-items:center;justify-content:center;font-family:'Outfit',sans-serif;
+">
+  <section role="dialog" aria-modal="true" aria-labelledby="admin-estrellas-titulo" style="
+    width:min(100%,780px);max-height:calc(100vh - 40px);overflow:auto;background:#16110a;
+    border:1px solid #c9a84c88;border-radius:16px;padding:22px;color:#f5f0e8;box-shadow:0 20px 60px #000;
+  ">
+    <div style="font-size:.6875rem;letter-spacing:.14em;color:#c9a84c;font-weight:700;">ADMINISTRACIÓN</div>
+    <h2 id="admin-estrellas-titulo" style="margin:7px 0 8px;font-family:'Cormorant Garamond',serif;font-size:1.75rem;">Estrellas perdidas</h2>
+    <p style="margin:0 0 16px;color:#d6cec0;font-size:.875rem;line-height:1.5;">Hasta el arreglo del 14 de diciembre, abrir la app con mala señal podía dejar el saldo en 1 estrella. Aquí se calcula cuántas debería tener cada persona (1 de bienvenida + las ganadas − las usadas). «Consultar» no cambia nada. «Antes del 28 oct» cuenta estrellas ganadas cuando el máximo era 3: en esas cuentas el cálculo puede dar de más.</p>
+    <div id="admin-estrellas-estado" role="status" style="min-height:26px;margin:2px 0 12px;color:#d6cec0;font-size:.8125rem;line-height:1.45;"></div>
+    <div id="admin-estrellas-lista" style="display:none;margin:0 0 14px;"></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;">
+      <button onclick="adminCerrarEstrellasPerdidas()" style="background:transparent;color:#d6cec0;border:1px solid #806629;border-radius:8px;padding:9px 12px;font:inherit;cursor:pointer;">Cerrar</button>
+      <button id="admin-estrellas-devolver" onclick="adminDevolverEstrellas()" disabled style="background:#60451c;color:#cbb77b;border:0;border-radius:8px;padding:9px 12px;font-weight:700;font:inherit;cursor:not-allowed;">Devolver a las marcadas</button>
+      <button onclick="adminConsultarEstrellasPerdidas()" style="background:#c9a84c;color:#16110a;border:0;border-radius:8px;padding:9px 12px;font-weight:700;font:inherit;cursor:pointer;">Consultar</button>
+    </div>
+  </section>
+</div>
 <div id="admin-informe-racha-modal" hidden aria-hidden="true" style="
   position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.72);padding:20px;
   align-items:center;justify-content:center;font-family:'Outfit',sans-serif;
@@ -3494,6 +3556,61 @@ function adminInformeReiniciar(){
   if(ev) ev.style.display='none';
   ['admin-informe-exportar','admin-informe-avisar','admin-informe-sortear'].forEach(id=>adminInformeBoton(id,false));
   adminInformeEstado('Elige la rifa y el último mes del periodo, y consulta.');
+}
+/* Estrellas perdidas (14 dic 2026): consultar no escribe; devolver pide confirmación. */
+let _adminEstrellasCasos=[];
+function adminEstrellasEstado(t){const el=document.getElementById('admin-estrellas-estado');if(el)el.textContent=t||'';}
+function adminAbrirEstrellasPerdidas(){
+  if(!window.ADMIN_MODE) return;
+  const modal=document.getElementById('admin-estrellas-modal');if(!modal) return;
+  _adminEstrellasCasos=[];adminEstrellasEstado('');
+  const lista=document.getElementById('admin-estrellas-lista');if(lista){lista.style.display='none';lista.innerHTML='';}
+  adminEstrellasBotonDevolver();
+  modal.hidden=false;modal.style.display='flex';modal.setAttribute('aria-hidden','false');
+}
+function adminCerrarEstrellasPerdidas(){
+  const modal=document.getElementById('admin-estrellas-modal');if(!modal) return;
+  modal.hidden=true;modal.style.display='none';modal.setAttribute('aria-hidden','true');
+}
+function adminEstrellasMarcadas(){return [...document.querySelectorAll('#admin-estrellas-lista input[type=checkbox][data-uid]:checked')].map(x=>x.dataset.uid);}
+function adminEstrellasBotonDevolver(){
+  const b=document.getElementById('admin-estrellas-devolver');if(!b) return;
+  const n=adminEstrellasMarcadas().length;b.disabled=!n;b.style.cursor=n?'pointer':'not-allowed';
+  b.style.background=n?'#c9a84c':'#60451c';b.style.color=n?'#16110a':'#cbb77b';
+  b.textContent=n?'Devolver a las marcadas ('+n+')':'Devolver a las marcadas';
+}
+async function adminLlamarEstrellas(cuerpo){
+  const token=await window.FB?.getIdToken?.();
+  const res=await fetch('/.netlify/functions/revisar-estrellas-racha',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+token},body:JSON.stringify(cuerpo)});
+  const body=await res.json().catch(()=>({}));
+  if(!res.ok) throw new Error(body.error||'No se pudo consultar.');
+  return body;
+}
+async function adminConsultarEstrellasPerdidas(){
+  adminEstrellasEstado('Consultando todas las cuentas…');
+  try{
+    const body=await adminLlamarEstrellas({action:'revisar'});
+    _adminEstrellasCasos=body.casos||[];
+    const lista=document.getElementById('admin-estrellas-lista');
+    const fila=c=>`<tr style="border-top:1px solid #80662955"><td style="padding:6px"><input type="checkbox" data-uid="${escaparHTML(c.uid)}" checked onchange="adminEstrellasBotonDevolver()"></td><td style="padding:6px">${escaparHTML(c.nombre||'')}<br><span style="color:#d6cec0;font-size:.75rem">${escaparHTML(c.email||c.uid)}</span></td><td style="padding:6px;text-align:center">${c.actual}</td><td style="padding:6px;text-align:center">${c.esperado}</td><td style="padding:6px;text-align:center;color:#c9a84c;font-weight:700">+${c.faltan}</td><td style="padding:6px;text-align:center">${c.ganadas} / ${c.restaurados}</td><td style="padding:6px;text-align:center">${c.ganadasAntesTope||''}</td></tr>`;
+    lista.innerHTML=_adminEstrellasCasos.length?`<table style="width:100%;border-collapse:collapse;font-size:.8125rem"><thead><tr style="color:#c9a84c;text-align:center"><th></th><th style="text-align:left;padding:6px">Persona</th><th>Tiene</th><th>Debería</th><th>Faltan</th><th>Ganadas / usadas</th><th>Antes del 28 oct</th></tr></thead><tbody>${_adminEstrellasCasos.map(fila).join('')}</tbody></table>`:'';
+    lista.style.display=_adminEstrellasCasos.length?'block':'none';
+    adminEstrellasEstado(_adminEstrellasCasos.length?`Revisadas ${body.cuentasRevisadas} cuentas: ${body.afectadas} con menos estrellas de las que deberían (${body.estrellasFaltantes} en total). Desmarca a quien no quieras devolverle.`:`Revisadas ${body.cuentasRevisadas} cuentas: nadie tiene menos estrellas de las que debería.`);
+    adminEstrellasBotonDevolver();
+  }catch(e){adminEstrellasEstado(e.message||'No se pudo consultar.');}
+}
+async function adminDevolverEstrellas(){
+  const uids=adminEstrellasMarcadas();if(!uids.length) return;
+  const total=_adminEstrellasCasos.filter(c=>uids.includes(c.uid)).reduce((n,c)=>n+c.faltan,0);
+  const escrito=prompt(`Vas a devolver ${total} estrella(s) a ${uids.length} persona(s). Queda registrado en la auditoría.\n\nEscribe DEVOLVER para confirmar.`);
+  if(escrito!=='DEVOLVER'){adminEstrellasEstado('No se devolvió nada.');return;}
+  adminEstrellasEstado('Devolviendo…');
+  try{
+    const body=await adminLlamarEstrellas({action:'devolver',confirmacion:'DEVOLVER',uids});
+    adminEstrellasEstado(`Listo: ${body.estrellasDevueltas} estrella(s) devueltas a ${body.cuentas} cuenta(s).`);
+    document.querySelectorAll('#admin-estrellas-lista input[type=checkbox]').forEach(x=>{x.checked=false;x.disabled=true;});
+    adminEstrellasBotonDevolver();
+  }catch(e){adminEstrellasEstado(e.message||'No se pudo devolver.');}
 }
 function adminAbrirInformeRacha(){
   if(!window.ADMIN_MODE) return;
@@ -6836,12 +6953,14 @@ function descripcionFechaDevocional(key){return fechaDesdeKey(key).toLocaleDateS
 
 function actualizarDevoContextoUI(){
   const key=getTodayKey();const esHoy=key===getActualTodayKey();const guardado=estaEnBancoStars(key);const stars=getRachaStars();
+  // Mientras no llegan los datos de la cuenta, el saldo se muestra como «…» (14 dic 2026).
+  const listo=!window.FB||!window.FB.datosListos||window.FB.datosListos();
   ['mobile','desktop'].forEach(ctx=>{
-    const saldo=document.getElementById('racha-stars-'+ctx);if(saldo) saldo.innerHTML=`<span>★ ${stars} ${stars===1?'disponible':'disponibles'}</span><small>para restaurar</small>`;
+    const saldo=document.getElementById('racha-stars-'+ctx);if(saldo) saldo.innerHTML=listo?`<span>★ ${stars} ${stars===1?'disponible':'disponibles'}</span><small>para restaurar</small>`:'<span>★ …</span><small>para restaurar</small>';
     const save=document.getElementById('devo-save-'+ctx);if(save){save.innerHTML=guardado?'<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4V4.5z"/></svg><span>Día guardado</span>':'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4V4.5z"/></svg><span>Guardar este día</span>';save.classList.toggle('is-saved',guardado);}
     const hoy=document.getElementById('devo-today-'+ctx);if(hoy) hoy.style.display=esHoy?'none':'inline-block';
   });
-  const cal=document.getElementById('cal-stars-balance');if(cal) cal.textContent='★ '+stars+' '+(stars===1?'disponible':'disponibles');
+  const cal=document.getElementById('cal-stars-balance');if(cal) cal.textContent=listo?'★ '+stars+' '+(stars===1?'disponible':'disponibles'):'★ …';
 }
 function mostrarInfoEstrellas(){
   const key=getTodayKey();
@@ -6980,6 +7099,7 @@ async function reconciliarRecompensasMensuales(){
 let _canjeRachaEnCurso=false;
 async function intentarCanjearEstrella(key){
   if(_canjeRachaEnCurso) return false;
+  if(window.FB?.datosListos&&!window.FB.datosListos()){showToast('Cargando tu cuenta… inténtalo en un momento');return false;}
   if(!esDiaEnVentanaRestauracion(key)){showToast('Ya pasó la ventana de restauración');return false;}
   if(esDiaRestaurado(key)){showToast('Este día ya fue restaurado');return true;}
   const saldo=getRachaStars();
@@ -7012,6 +7132,8 @@ async function intentarCanjearEstrella(key){
 }
 
 async function procesarFinalizacionDia(key){
+  // Sin datos del servidor no se decide nada de la racha (no marcar inválido por un saldo desconocido).
+  if(window.FB?.datosListos&&!window.FB.datosListos()) return;
   const hoy=getActualTodayKey();
   registrarFinalizacionRacha(key);
   if(key===hoy&&esDiaInvalidoParaRacha(key)) quitarDiaInvalidoParaRacha(key,'completado_en_fecha');

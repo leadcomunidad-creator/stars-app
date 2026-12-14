@@ -2230,3 +2230,7 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 .vr2-ar.off{opacity:.28;pointer-events:none}
 /* Botón de escuchar flotante (9 dic 2026): fijo arriba, en el mismo punto horizontal */
 .speak.flota{position:fixed !important;top:calc(14px + env(safe-area-inset-top, 0px));right:auto !important;z-index:80;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+
+/* Tu nombre en Configuración, modelo Moderna (14 dic 2026): ocupa todo el ancho y la casilla se estira. */
+.cfb-g .cb.cb-apodo{grid-column:1 / -1;min-height:0}
+.cb.cb-apodo .vb-f{align-self:stretch}

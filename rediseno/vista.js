@@ -316,6 +316,40 @@
     return { exp: String(exp).slice(0, m.index).trim(), sug: e ? e[1].trim() : '' };
   }
 
+  /* Saludo del día (14 dic 2026, aprobado por Juan): una frase distinta cada día,
+     la misma todo el día y en los dos modelos. Sin nombre, va la versión sin nombre. */
+  const SALUDOS = [
+    ['Hola, {n}.', 'Hola.'],
+    ['Qué bueno verte, {n}.', 'Qué bueno verte.'],
+    ['{n}, este momento es tuyo.', 'Este momento es tuyo.'],
+    ['Respira, {n}. Empecemos.', 'Respira. Empecemos.'],
+    ['Hoy también hay algo para ti, {n}.', 'Hoy también hay algo para ti.'],
+    ['Aquí estás, {n}.', 'Aquí estás.'],
+    ['{n}, vamos paso a paso.', 'Vamos paso a paso.'],
+    ['Hola, {n}. Sin prisa.', 'Hola. Sin prisa.'],
+    ['Un día nuevo, {n}.', 'Un día nuevo.'],
+    ['{n}, empecemos en silencio.', 'Empecemos en silencio.'],
+    ['Gracias por volver, {n}.', 'Gracias por volver.'],
+    ['{n}, tómate tu tiempo.', 'Tómate tu tiempo.'],
+    ['Qué bueno que estás aquí, {n}.', 'Qué bueno que estás aquí.'],
+    ['{h}, {n}.', '{h}.']
+  ];
+  function saludoDelDia(key, nombre, hora) {
+    const p = String(key || '').split('-').map(Number);
+    const dia = p.length === 3 ? Math.round(Date.UTC(p[0], p[1] - 1, p[2]) / 86400000) : 0;
+    const par = SALUDOS[((dia % SALUDOS.length) + SALUDOS.length) % SALUDOS.length];
+    const h = hora < 12 ? 'Buenos días' : (hora < 19 ? 'Buenas tardes' : 'Buenas noches');
+    return (nombre ? par[0] : par[1]).replace('{n}', nombre).replace('{h}', h);
+  }
+  function guardarApodo() {
+    const escrito = ['apodoA', 'apodoB'].map(id => (document.getElementById(id) || {}).value || '').find(v => v.trim()) || '';
+    const valor = String(escrito).replace(/\s+/g, ' ').trim().slice(0, 30);
+    ['apodoA', 'apodoB'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; });
+    g(() => window.FB && window.FB.setApodo && window.FB.setApodo(valor));
+    g(() => showToast(valor ? 'Listo: te saludaremos como ' + valor.split(' ')[0] : 'Usaremos el nombre de tu cuenta'));
+    pintar();
+  }
+
   function fechaLarga(key) {
     const f = fechaDesdeKey(key);
     return DIAS[f.getDay()] + ' ' + f.getDate() + ' de ' + MESES[f.getMonth()];
@@ -1082,7 +1116,9 @@
     if (cur < 0) cur = 5;
     const done = hechos.filter(Boolean).length;
     const racha = g(() => calcularRacha(), 0);
-    const estrellas = g(() => getRachaStars(), 0);
+    // Sin datos de la cuenta todavía, el saldo se muestra «…» (14 dic 2026).
+    const estrellasListas = g(() => !window.FB || !window.FB.datosListos || window.FB.datosListos(), true);
+    const estrellas = estrellasListas ? g(() => getRachaStars(), 0) : '…';
     const steps = S_NAMES.map((n, i) => ({
       cc: CC[i], min: S_MIN[i] + ' min', L: S_LET[i], n: n,
       nodeMeta: hechos[i] ? 'Hecho' : (i === cur ? 'Ahora · ' + S_MIN[i] + ' min' : S_MIN[i] + ' min'),
@@ -1179,7 +1215,10 @@
 
     // Nombre de quien inició sesión (9 dic 2026). Sin nombre en la cuenta, el saludo va sin nombre.
     const perfil = g(() => (window.FB && window.FB.perfil && window.FB.perfil()) || {}, {}) || {};
-    const nombre = String(perfil.nombre || '').trim().split(/\s+/)[0] || '';
+    // Solo el primer nombre, tal como viene (decisión de Juan, 14 dic): el escrito en
+    // Configuración o, si no hay, el de la cuenta de Google. La app nunca arma apodos.
+    const primerNombre = (t) => String(t || '').trim().split(/\s+/)[0] || '';
+    const nombre = primerNombre(perfil.apodo) || primerNombre(perfil.nombre);
     const nombreVer = nombre || perfil.email || '';
     const hora = new Date().getHours();
 
@@ -1255,7 +1294,9 @@
       wsTitle: mainId === 'hoyMain' ? 'Hoy' : (mainId === 'musicaMain' ? 'Música' : (m.step ? S_NAMES[sIdx] : '')),
       star: star, starDone: isA ? logoA : star, starSplash: isA ? logoA : PAPEL, logoA: logoA, railStar: star,
       inicial: (nombreVer.charAt(0) || '·').toUpperCase(), nombre: nombreVer,
-      saludo: (hora < 12 ? 'Buenos días' : (hora < 19 ? 'Buenas tardes' : 'Buenas noches')) + (nombre ? ', ' + nombre : '') + '.',
+      saludo: saludoDelDia(g(() => getActualTodayKey(), key), nombre, hora),
+      apodoVer: String(perfil.apodo || '').trim() || (String(perfil.nombre || '').trim().split(/\s+/)[0] || 'Tu nombre'),
+      apodoGuardar: guardarApodo,
 
       /* día */
       d: d, fechaLarga: fechaLarga(key), racha: racha, rachaDias: racha === 1 ? 'día' : 'días',
@@ -1899,6 +1940,7 @@
       if (id === 'buscaVer' || id === 'buscaVerB') analizar();
       else if (id === 'buscaCap' || id === 'buscaCapB') buscarCap();
       else if (id === 'buscaLibro' || id === 'buscaLibroB') buscarLibro();
+      else if (id === 'apodoA' || id === 'apodoB') guardarApodo();
     });
     // Enlaces compartidos (?study=Juan_15 o ?read=Juan_15) se abren en el diseño nuevo.
     const params = new URLSearchParams(location.search);
