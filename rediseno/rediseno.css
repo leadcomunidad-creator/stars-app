@@ -2149,6 +2149,12 @@
 .nv-go{display:block;margin-top:10px;font:600 14px/20px var(--f-ui)}
 .mx-in > .nv2-wa{margin-top:16px}
 .nv2-ok.b{margin-top:12px;background:var(--ink) !important;color:var(--surface) !important}
+/* Semana 51: la portada ocupa el ancho del texto; las portadas «-claro» (fondo claro) llevan letra oscura */
+.nv2-hero{width:100%;align-self:stretch}
+.nv2-hero:has(.nv2-bg[src*="-claro"]){background:#f8f4ee}
+.nv2-hero:has(.nv2-bg[src*="-claro"]) .nv2-f{color:#b31b2c}
+.nv2-hero:has(.nv2-bg[src*="-claro"]) .nv2-t{color:#1d0a0d}
+.nv2-hero:has(.nv2-bg[src*="-claro"]) .nv2-s{color:#b31b2c}
 
 /* ═════════ v105 · Escuchar en Profundizar, estudios por capítulo, 10 estaciones y versículo:
    el mismo círculo con ▶ del paso Texto, a la derecha del título ═════════ */

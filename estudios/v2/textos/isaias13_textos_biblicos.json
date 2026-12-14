@@ -1,0 +1,442 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "La bandera en el cerro sin árboles se ve desde lejos. Dios no actúa a escondidas. Su juicio se anuncia para que todos lo vean venir.",
+      "id": "isaias13-joya-01",
+      "msg": {
+        "en": "\"Run up a flag on an open hill.\"",
+        "es": "\"Levanten una bandera en un cerro despejado.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias13-nbla-02a"
+          ],
+          "verseId": "isaias13-nbla-02"
+        }
+      ],
+      "order": 1,
+      "range": "2-3"
+    },
+    {
+      "explanation": "En hebreo hay un juego de sonidos entre destrucción y Todopoderoso. MSG busca el efecto con la avalancha: algo que viene de arriba y nadie puede detener.",
+      "id": "isaias13-joya-02",
+      "msg": {
+        "en": "\"an avalanche crashing down from the Strong God!\"",
+        "es": "\"¡una avalancha que se desploma desde el Dios Fuerte!\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias13-nbla-06b"
+          ],
+          "verseId": "isaias13-nbla-06"
+        }
+      ],
+      "order": 2,
+      "range": "6-8"
+    },
+    {
+      "explanation": "El juicio de Dios no es caprichoso. Tiene un objetivo: ponerle fin al mal. Para las víctimas de los tiranos, esta es la mejor noticia posible.",
+      "id": "isaias13-joya-03",
+      "msg": {
+        "en": "\"I’ll put a full stop to the evil on earth,\"",
+        "es": "\"Le pondré punto final al mal en la tierra,\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias13-nbla-11a"
+          ],
+          "verseId": "isaias13-nbla-11"
+        }
+      ],
+      "order": 3,
+      "range": "9-16"
+    },
+    {
+      "explanation": "Lo que desaparece es el orgullo. El problema de Babilonia no fue su tamaño sino su arrogancia. Dios no está en contra de los seres humanos; está en contra de su soberbia.",
+      "id": "isaias13-joya-04",
+      "msg": {
+        "en": "\"Proud humanity will disappear from the earth.\"",
+        "es": "\"La humanidad orgullosa desaparecerá de la tierra.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias13-nbla-11c"
+          ],
+          "verseId": "isaias13-nbla-11"
+        }
+      ],
+      "order": 4,
+      "range": "9-16"
+    },
+    {
+      "explanation": "El texto reconoce la belleza de Babilonia. No la niega. Lo trágico es que tanta gloria termina en ruinas porque se construyó sobre el orgullo.",
+      "id": "isaias13-joya-05",
+      "msg": {
+        "en": "\"And Babylon, most glorious of all kingdoms,\"",
+        "es": "\"Y Babilonia, la más gloriosa de todos los reinos,\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias13-nbla-19a"
+          ],
+          "verseId": "isaias13-nbla-19"
+        }
+      ],
+      "order": 5,
+      "range": "17-22"
+    }
+  ],
+  "meta": {
+    "book": "Isaías",
+    "bookId": "isaias",
+    "chapter": 13,
+    "studyId": "isaias-13"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1",
+      "id": "isaias13-msg-01",
+      "msg": {
+        "en": "The Message on Babylon. Isaiah son of Amoz saw it:",
+        "es": "El Mensaje sobre Babilonia. Isaías, hijo de Amoz, lo vio:"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-01"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "2-3",
+      "id": "isaias13-msg-02",
+      "msg": {
+        "en": "“Run up a flag on an open hill.\nYell loud. Get their attention.\nWave them into formation.\nDirect them to the nerve center of power.\nI’ve taken charge of my special forces,\ncalled up my crack troops.\nThey’re bursting with pride and passion\nto carry out my angry judgment.”",
+        "es": "«Levanten una bandera en un cerro despejado.\nGriten fuerte. Llamen su atención.\nHáganles señas para que formen filas.\nDiríjanlos al centro neurálgico del poder.\nHe tomado el mando de mis fuerzas especiales,\nhe convocado a mis tropas de élite.\nRebosan de orgullo y de pasión\npor ejecutar mi juicio airado»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-02"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-03"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "4-5",
+      "id": "isaias13-msg-03",
+      "msg": {
+        "en": "Thunder rolls off the mountains\nlike a mob huge and noisy—\nThunder of kingdoms in an uproar,\nnations assembling for war.\nGOD-of-the-Angel-Armies is calling\nhis army into battle formation.\nThey come from far-off countries,\nthey pour in across the horizon.\nIt’s GOD on the move with the weapons of his wrath,\nready to destroy the whole country.",
+        "es": "El trueno retumba desde las montañas\ncomo una muchedumbre enorme y ruidosa:\nel trueno de reinos alborotados,\nde naciones que se reúnen para la guerra.\nDIOS-de-los-Ejércitos-Angelicales está llamando\na su ejército a formar para la batalla.\nVienen de países lejanos,\nentran a raudales por el horizonte.\nEs DIOS en marcha con las armas de su ira,\nlisto para destruir todo el país."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-04"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-05"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "6-8",
+      "id": "isaias13-msg-04",
+      "msg": {
+        "en": "Wail! GOD’S Day of Judgment is near—\nan avalanche crashing down from the Strong God!\nEveryone paralyzed in the panic,\nhysterical and unstrung,\nDoubled up in pain\nlike a woman giving birth to a baby.\nHorrified—everyone they see\nis like a face out of a nightmare.",
+        "es": "¡Giman! El Día del Juicio de DIOS está cerca:\n¡una avalancha que se desploma desde el Dios Fuerte!\nTodos paralizados por el pánico,\nhistéricos y fuera de sí,\ndoblados de dolor\ncomo una mujer que da a luz.\nAterrados: cada persona que ven\nes como un rostro salido de una pesadilla."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-08"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "9-16",
+      "id": "isaias13-msg-05",
+      "msg": {
+        "en": "“Watch now. GOD’S Judgment Day comes.\nCruel it is, a day of wrath and anger,\nA day to waste the earth\nand clean out all the sinners.\nThe stars in the sky, the great parade of constellations,\nwill be nothing but black holes.\nThe sun will come up as a black disk,\nand the moon a blank nothing.\nI’ll put a full stop to the evil on earth,\nterminate the dark acts of the wicked.\nI’ll gag all braggarts and boasters—not a peep anymore from them—\nand trip strutting tyrants, leave them flat on their faces.\nProud humanity will disappear from the earth.\nI’ll make mortals rarer than hens’ teeth.\nAnd yes, I’ll even make the sky shake,\nand the earth quake to its roots\nUnder the wrath of GOD-of-the-Angel-Armies,\nthe Judgment Day of his raging anger.\nLike a hunted white-tailed deer,\nlike lost sheep with no shepherd,\nPeople will huddle with a few of their own kind,\nrun off to some makeshift shelter.\nBut tough luck to stragglers—they’ll be killed on the spot,\nthroats cut, bellies ripped open,\nBabies smashed on the rocks\nwhile mothers and fathers watch,\nHouses looted,\nwives raped.",
+        "es": "«Pongan atención. Llega el Día del Juicio de DIOS.\nEs cruel, un día de furia y de ira,\nun día para devastar la tierra\ny limpiarla de todos los pecadores.\nLas estrellas del cielo, el gran desfile de constelaciones,\nno serán más que agujeros negros.\nEl sol saldrá como un disco negro,\ny la luna será una nada en blanco.\nLe pondré punto final al mal en la tierra,\nacabaré con los actos oscuros de los malvados.\nAmordazaré a todos los fanfarrones y presumidos: ni un pío más de ellos,\ny les meteré zancadilla a los tiranos que se pavonean, los dejaré tendidos boca abajo.\nLa humanidad orgullosa desaparecerá de la tierra.\nHaré que los mortales sean más raros que un trébol de cuatro hojas.\nY sí, hasta haré temblar el cielo,\ny la tierra se sacudirá hasta sus raíces\nbajo la ira de DIOS-de-los-Ejércitos-Angelicales,\nel Día del Juicio de su furia desatada.\nComo un venado perseguido por cazadores,\ncomo ovejas perdidas sin pastor,\nla gente se apiñará con unos pocos de los suyos,\ncorrerá a algún refugio improvisado.\nPero mala suerte para los rezagados: los matarán en el acto,\nles cortarán la garganta, les abrirán el vientre,\nlos bebés serán estrellados contra las rocas\nmientras sus madres y padres miran,\nlas casas saqueadas,\nlas esposas violadas."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-11"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-12"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-14"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-16"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "17-22",
+      "id": "isaias13-msg-06",
+      "msg": {
+        "en": "“And now watch this:\nAgainst Babylon, I’m inciting the Medes,\nA ruthless bunch indifferent to bribes,\nthe kind of brutality that no one can blunt.\nThey massacre the young,\nwantonly kick and kill even babies.\nAnd Babylon, most glorious of all kingdoms,\nthe pride and joy of Chaldeans,\nWill end up smoking and stinking like Sodom,\nand, yes, like Gomorrah, when God had finished with them.\nNo one will live there anymore,\ngeneration after generation a ghost town.\nNot even Bedouins will pitch tents there.\nShepherds will give it a wide berth.\nBut strange and wild animals will like it just fine,\nfilling the vacant houses with eerie night sounds.\nSkunks will make it their home,\nand unspeakable night hags will haunt it.\nHyenas will curdle your blood with their laughing,\nand the howling of coyotes will give you the shivers.\n“Babylon is doomed.\nIt won’t be long now.”",
+        "es": "»Y ahora miren esto:\ncontra Babilonia estoy incitando a los medos,\nun grupo despiadado al que no le interesan los sobornos,\nuna brutalidad que nadie puede frenar.\nMasacran a los jóvenes,\npatean y matan sin piedad aun a los bebés.\nY Babilonia, la más gloriosa de todos los reinos,\nel orgullo y la alegría de los caldeos,\nterminará humeando y apestando como Sodoma,\ny, sí, como Gomorra, cuando Dios terminó con ellas.\nYa nadie vivirá allí;\ngeneración tras generación, un pueblo fantasma.\nNi siquiera los beduinos plantarán allí sus carpas.\nLos pastores le darán un rodeo amplio.\nPero a los animales extraños y salvajes les encantará,\nllenarán las casas vacías con ruidos nocturnos escalofriantes.\nLos zorrillos harán de ella su hogar,\ny espantos nocturnos innombrables la rondarán.\nLas hienas les helarán la sangre con sus risas,\ny el aullido de los chacales les dará escalofríos.\n»Babilonia está condenada.\nYa no falta mucho»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-17"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-18"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-19"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-21"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias13-nbla-22"
+        }
+      ],
+      "order": 6
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "isaias13-nbla-01",
+      "number": 1,
+      "text": "Oráculo sobre Babilonia que tuvo en visión Isaías, hijo de Amoz."
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias13-nbla-02a",
+          "order": 1,
+          "text": "Levanten estandarte sobre la colina pelada,"
+        },
+        {
+          "id": "isaias13-nbla-02b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Alcen a ellos la voz,\nAgiten la mano para que entren por las puertas de los nobles."
+        }
+      ],
+      "id": "isaias13-nbla-02",
+      "number": 2
+    },
+    {
+      "id": "isaias13-nbla-03",
+      "number": 3,
+      "text": "Yo he dado órdenes a Mis consagrados,\nTambién he llamado a Mis guerreros,\nA los que se regocijan de Mi gloria,\nPara ejecutar Mi ira."
+    },
+    {
+      "id": "isaias13-nbla-04",
+      "number": 4,
+      "text": "¡Se oye ruido de tumulto en los montes,\nComo de mucha gente!\n¡Ruido de estruendo de reinos,\nDe naciones reunidas!\nEl SEÑOR de los ejércitos pasa revista al ejército para la batalla."
+    },
+    {
+      "id": "isaias13-nbla-05",
+      "number": 5,
+      "text": "Vienen de una tierra lejana,\nDe los más lejanos horizontes,\nEl SEÑOR y los instrumentos de Su indignación,\nPara destruir toda la tierra."
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias13-nbla-06a",
+          "order": 1,
+          "text": "Giman, porque cerca está el día del SEÑOR;"
+        },
+        {
+          "id": "isaias13-nbla-06b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Vendrá como destrucción del Todopoderoso."
+        }
+      ],
+      "id": "isaias13-nbla-06",
+      "number": 6
+    },
+    {
+      "id": "isaias13-nbla-07",
+      "number": 7,
+      "text": "Por tanto, todas las manos se debilitarán,\nEl corazón de todo hombre desfallecerá."
+    },
+    {
+      "id": "isaias13-nbla-08",
+      "number": 8,
+      "text": "Todos se aterrarán;\nDolores y angustias se apoderarán de ellos,\nComo mujer de parto se retorcerán;\nSe mirarán el uno al otro con asombro,\nRostros en llamas serán sus rostros."
+    },
+    {
+      "id": "isaias13-nbla-09",
+      "number": 9,
+      "text": "Miren, el día del SEÑOR viene,\nCruel, con furia y ardiente ira,\nPara convertir en desolación la tierra\nY exterminar de ella a sus pecadores."
+    },
+    {
+      "id": "isaias13-nbla-10",
+      "number": 10,
+      "text": "Pues las estrellas del cielo y sus constelaciones\nNo destellarán su luz.\nSe oscurecerá el sol al salir,\nY la luna no irradiará su luz."
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias13-nbla-11a",
+          "order": 1,
+          "text": "Castigaré al mundo por su maldad"
+        },
+        {
+          "id": "isaias13-nbla-11b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Y a los impíos por su iniquidad.\nTambién pondré fin a la arrogancia de los soberbios,"
+        },
+        {
+          "id": "isaias13-nbla-11c",
+          "order": 3,
+          "separatorBefore": "\n",
+          "text": "Y abatiré el orgullo de los despiadados."
+        }
+      ],
+      "id": "isaias13-nbla-11",
+      "number": 11
+    },
+    {
+      "id": "isaias13-nbla-12",
+      "number": 12,
+      "text": "Haré al mortal más escaso que el oro puro,\nY a la humanidad más escasa que el oro de Ofir."
+    },
+    {
+      "id": "isaias13-nbla-13",
+      "number": 13,
+      "text": "Por tanto, haré estremecer los cielos,\nY la tierra será removida de su lugar\nAnte la furia del SEÑOR de los ejércitos,\nEn el día de Su ardiente ira."
+    },
+    {
+      "id": "isaias13-nbla-14",
+      "number": 14,
+      "text": "Y sucederá que, como gacela perseguida\nO como ovejas que nadie reúne,\nCada uno volverá a su propio pueblo,\nY cada uno huirá a su propia tierra."
+    },
+    {
+      "id": "isaias13-nbla-15",
+      "number": 15,
+      "text": "Cualquiera que sea hallado será traspasado,\nY cualquiera que sea capturado caerá a espada."
+    },
+    {
+      "id": "isaias13-nbla-16",
+      "number": 16,
+      "text": "También sus pequeños serán estrellados\nDelante de sus ojos;\nSerán saqueadas sus casas\nY violadas sus mujeres."
+    },
+    {
+      "id": "isaias13-nbla-17",
+      "number": 17,
+      "text": "Voy a provocar a los medos contra ellos,\nQue no estiman la plata ni se deleitan en el oro."
+    },
+    {
+      "id": "isaias13-nbla-18",
+      "number": 18,
+      "text": "Con sus arcos barrerán a los jóvenes,\nNo tendrán compasión ni aun del fruto del vientre,\nTampoco de los niños tendrán piedad sus ojos."
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias13-nbla-19a",
+          "order": 1,
+          "text": "Y Babilonia, hermosura de los reinos, gloria del orgullo de los caldeos,"
+        },
+        {
+          "id": "isaias13-nbla-19b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Será como cuando Dios destruyó a Sodoma y a Gomorra."
+        }
+      ],
+      "id": "isaias13-nbla-19",
+      "number": 19
+    },
+    {
+      "id": "isaias13-nbla-20",
+      "number": 20,
+      "text": "Nunca más será poblada ni habitada de generación en generación.\nNo pondrá tienda allí el árabe,\nNi los pastores harán descansar allí sus rebaños;"
+    },
+    {
+      "id": "isaias13-nbla-21",
+      "number": 21,
+      "text": "Sino que allí descansarán los moradores del desierto,\nY sus casas estarán llenas de búhos.\nTambién habitarán allí los avestruces, y allí brincarán las cabras peludas."
+    },
+    {
+      "id": "isaias13-nbla-22",
+      "number": 22,
+      "text": "En sus torres fortificadas aullarán las hienas\nY en sus lujosos palacios los chacales.\nEstá próximo a llegar su tiempo,\nY sus días no se prolongarán."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

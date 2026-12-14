@@ -1,0 +1,297 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "El texto describe con admiración a un pueblo africano. NBLA menciona su piel brillante. La Biblia no mira con desprecio a las naciones lejanas; las ve con sus rasgos y su belleza.",
+      "id": "isaias18-joya-01",
+      "msg": {
+        "en": "\"go to this people tall and handsome,\"",
+        "es": "\"vayan a este pueblo alto y bien parecido,\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias18-nbla-02b"
+          ],
+          "verseId": "isaias18-nbla-02"
+        }
+      ],
+      "order": 1,
+      "range": "1-2"
+    },
+    {
+      "explanation": "La llamada es para todo el mundo. Lo que Dios va a hacer no será un asunto privado de Judá. Todos los habitantes de la tierra están invitados a mirar.",
+      "id": "isaias18-joya-02",
+      "msg": {
+        "en": "\"When you see a flag flying on the mountain, look!\"",
+        "es": "\"cuando vean una bandera ondeando en el monte, ¡miren!\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias18-nbla-03b"
+          ],
+          "verseId": "isaias18-nbla-03"
+        }
+      ],
+      "order": 2,
+      "range": "3"
+    },
+    {
+      "explanation": "El calor del sol no hace ruido, pero madura la cosecha entera. Así es la presencia de Dios en la historia: silenciosa y eficaz.",
+      "id": "isaias18-joya-03",
+      "msg": {
+        "en": "\"Quiet as warmth that comes from the sun,\"",
+        "es": "\"callado como el calor que viene del sol,\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias18-nbla-04b"
+          ],
+          "verseId": "isaias18-nbla-04"
+        }
+      ],
+      "order": 3,
+      "range": "4-6"
+    },
+    {
+      "explanation": "En la tierra seca de Judá, el rocío nocturno mantenía vivas las plantas en verano. Nadie lo oye caer, pero sin él no hay fruto.",
+      "id": "isaias18-joya-04",
+      "msg": {
+        "en": "\"silent as dew during harvest.\"",
+        "es": "\"silencioso como el rocío en tiempo de cosecha».\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias18-nbla-04c"
+          ],
+          "verseId": "isaias18-nbla-04"
+        }
+      ],
+      "order": 4,
+      "range": "4-6"
+    },
+    {
+      "explanation": "Los mensajeros llegaron a Jerusalén buscando una alianza. Un día llegarán buscando a Dios. El mismo camino, otro propósito.",
+      "id": "isaias18-joya-05",
+      "msg": {
+        "en": "\"to Mount Zion, GOD’s place.\"",
+        "es": "\"al Monte Sión, el lugar de DIOS.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias18-nbla-07b"
+          ],
+          "verseId": "isaias18-nbla-07"
+        }
+      ],
+      "order": 5,
+      "range": "7"
+    }
+  ],
+  "meta": {
+    "book": "Isaías",
+    "bookId": "isaias",
+    "chapter": 18,
+    "studyId": "isaias-18"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "isaias18-msg-01",
+      "msg": {
+        "en": "Doom to the land of flies and mosquitoes\nbeyond the Ethiopian rivers,\nShipping emissaries all over the world,\ndown rivers and across seas.\nGo, swift messengers,\ngo to this people tall and handsome,\nThis people held in respect everywhere,\nthis people mighty and merciless,\nfrom the land crisscrossed with rivers.",
+        "es": "¡Ay de la tierra de moscas y zancudos\nmás allá de los ríos de Etiopía,\nque despacha emisarios por todo el mundo,\nríos abajo y a través de los mares!\nVayan, mensajeros veloces,\nvayan a este pueblo alto y bien parecido,\na este pueblo respetado en todas partes,\na este pueblo poderoso y despiadado,\nde la tierra surcada por ríos."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias18-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias18-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "3",
+      "id": "isaias18-msg-02",
+      "msg": {
+        "en": "Everybody everywhere,\nall earth-dwellers:\nWhen you see a flag flying on the mountain, look!\nWhen you hear the trumpet blown, listen!",
+        "es": "Todos en todas partes,\ntodos los habitantes de la tierra:\ncuando vean una bandera ondeando en el monte, ¡miren!\ncuando oigan sonar la trompeta, ¡escuchen!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias18-nbla-03"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "4-6",
+      "id": "isaias18-msg-03",
+      "msg": {
+        "en": "For here’s what GOD told me:\n“I’m not going to say anything,\nbut simply look on from where I live,\nQuiet as warmth that comes from the sun,\nsilent as dew during harvest.”\nAnd then, just before harvest, after the blossom\nhas turned into a maturing grape,\nHe’ll step in and prune back the new shoots,\nruthlessly hack off all the growing branches.\nHe’ll leave them piled on the ground\nfor birds and animals to feed on—\nFodder for the summering birds,\nfodder for the wintering animals.",
+        "es": "Porque esto es lo que DIOS me dijo:\n«No voy a decir nada,\nsimplemente voy a observar desde donde vivo,\ncallado como el calor que viene del sol,\nsilencioso como el rocío en tiempo de cosecha».\nY entonces, justo antes de la cosecha, después de que la flor\nse ha convertido en uva que madura,\nintervendrá y podará los brotes nuevos,\ncortará sin piedad todas las ramas que están creciendo.\nLas dejará amontonadas en el suelo\npara que coman las aves y los animales:\nalimento para las aves en verano,\nalimento para los animales en invierno."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias18-nbla-04"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias18-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias18-nbla-06"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "7",
+      "id": "isaias18-msg-04",
+      "msg": {
+        "en": "Then tribute will be brought to GOD-of-the-Angel-Armies,\nbrought from this people tall and handsome,\nThis people once held in respect everywhere,\nthis people once mighty and merciless,\nFrom the land crisscrossed with rivers,\nto Mount Zion, GOD’s place.",
+        "es": "Entonces se le traerá tributo a DIOS-de-los-Ejércitos-Angelicales,\ntraído de este pueblo alto y bien parecido,\nde este pueblo antes respetado en todas partes,\nde este pueblo antes poderoso y despiadado,\nde la tierra surcada por ríos,\nal Monte Sión, el lugar de DIOS."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias18-nbla-07"
+        }
+      ],
+      "order": 4
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "isaias18-nbla-01",
+      "number": 1,
+      "text": "¡Ay de la tierra del zumbido de alas\nQue está más allá de los ríos de Cus,"
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias18-nbla-02a",
+          "order": 1,
+          "text": "La que envía por el mar embajadores\nEn naves de junco sobre la superficie de las aguas!\nId, veloces mensajeros, a una nación"
+        },
+        {
+          "id": "isaias18-nbla-02b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "De alta estatura y de piel brillante,"
+        },
+        {
+          "id": "isaias18-nbla-02c",
+          "order": 3,
+          "separatorBefore": "\n",
+          "text": "A un pueblo temido por todas partes,\nUna nación poderosa y opresora\nCuya tierra surcan los ríos."
+        }
+      ],
+      "id": "isaias18-nbla-02",
+      "number": 2
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias18-nbla-03a",
+          "order": 1,
+          "text": "Todos ustedes, habitantes del mundo y moradores de la tierra,"
+        },
+        {
+          "id": "isaias18-nbla-03b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Tan pronto como se alce la bandera sobre los montes, la verán,"
+        },
+        {
+          "id": "isaias18-nbla-03c",
+          "order": 3,
+          "separatorBefore": "\n",
+          "text": "Y tan pronto como la trompeta sea tocada, la oirán."
+        }
+      ],
+      "id": "isaias18-nbla-03",
+      "number": 3
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias18-nbla-04a",
+          "order": 1,
+          "text": "Porque así me ha dicho el SEÑOR:\n«Me estaré quieto y miraré desde Mi morada,"
+        },
+        {
+          "id": "isaias18-nbla-04b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Como calor resplandeciente al sol,"
+        },
+        {
+          "id": "isaias18-nbla-04c",
+          "order": 3,
+          "separatorBefore": "\n",
+          "text": "Como nube de rocío en el calor de la cosecha»."
+        }
+      ],
+      "id": "isaias18-nbla-04",
+      "number": 4
+    },
+    {
+      "id": "isaias18-nbla-05",
+      "number": 5,
+      "text": "Pues antes de la cosecha, tan pronto como el botón se abra\nY la flor se convierta en uva madura,\nÉl cortará los pámpanos con podaderas\nY podará y quitará los sarmientos."
+    },
+    {
+      "id": "isaias18-nbla-06",
+      "number": 6,
+      "text": "Juntos serán dejados para las aves de rapiña de los montes,\nY para las bestias de la tierra.\nPasarán allí el verano las aves de rapiña,\nY todas las bestias de la tierra allí invernarán."
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias18-nbla-07a",
+          "order": 1,
+          "text": "En aquel tiempo será traído un obsequio al SEÑOR de los ejércitos\nDe parte de un pueblo de alta estatura y de piel brillante,\nDe un pueblo temido por todas partes,\nDe una nación poderosa y opresora,\nCuya tierra surcan los ríos,"
+        },
+        {
+          "id": "isaias18-nbla-07b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Al lugar del nombre del SEÑOR de los ejércitos, el monte Sión."
+        }
+      ],
+      "id": "isaias18-nbla-07",
+      "number": 7
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

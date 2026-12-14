@@ -1,0 +1,617 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "MSG subraya el esfuerzo del dueño; NBLA, la calidad del fruto. Juntas muestran el dolor del texto: mucho amor invertido y nada que sirva para el vino.",
+      "id": "isaias5-joya-01",
+      "msg": {
+        "en": "\"but for all his pains he got junk grapes.\"",
+        "es": "\"pero con todo su esfuerzo obtuvo uvas de desecho.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias5-nbla-02b"
+          ],
+          "verseId": "isaias5-nbla-02"
+        }
+      ],
+      "order": 1,
+      "range": "1-2"
+    },
+    {
+      "explanation": "Dios no se defiende con fuerza; pregunta. Deja a los oyentes sin excusa: el problema no estuvo en el cuidado.",
+      "id": "isaias5-joya-02",
+      "msg": {
+        "en": "\"Can you think of anything I could have done\"",
+        "es": "\"¿Se les ocurre algo que yo hubiera podido hacer\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias5-nbla-04a"
+          ],
+          "verseId": "isaias5-nbla-04"
+        }
+      ],
+      "order": 2,
+      "range": "3-4"
+    },
+    {
+      "explanation": "La justicia aparece como cosecha, algo que se espera de un terreno trabajado. Lo que creció fue sangre. El fruto no se finge.",
+      "id": "isaias5-joya-03",
+      "msg": {
+        "en": "\"He looked for a crop of justice\"",
+        "es": "\"Buscó una cosecha de justicia\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias5-nbla-07b"
+          ],
+          "verseId": "isaias5-nbla-07"
+        }
+      ],
+      "order": 3,
+      "range": "7"
+    },
+    {
+      "explanation": "El letrero de MSG convierte en imagen lo que NBLA describe como soledad. La codicia termina construyendo muros y dejando al acaparador solo.",
+      "id": "isaias5-joya-04",
+      "msg": {
+        "en": "\"posting NO TRESPASSING signs,\"",
+        "es": "\"que ponen letreros de PROHIBIDO EL PASO,\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias5-nbla-08b"
+          ],
+          "verseId": "isaias5-nbla-08"
+        }
+      ],
+      "order": 4,
+      "range": "8-10"
+    },
+    {
+      "explanation": "Aquí las versiones casi coinciden palabra por palabra. La frase no necesita adorno: describe el último paso del engaño, cuando ya no se reconoce el pecado.",
+      "id": "isaias5-joya-05",
+      "msg": {
+        "en": "\"Doom to you who call evil good\"",
+        "es": "\"¡Ay de ustedes que al mal le llaman bien\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias5-nbla-20a"
+          ],
+          "verseId": "isaias5-nbla-20"
+        }
+      ],
+      "order": 5,
+      "range": "20"
+    },
+    {
+      "explanation": "La raíz de todos los ayes es un no. Antes de las tierras robadas y los sobornos hubo una palabra de Dios rechazada.",
+      "id": "isaias5-joya-06",
+      "msg": {
+        "en": "\"Because they said no to the revelation\"",
+        "es": "\"porque le dijeron que no a la revelación\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias5-nbla-24b"
+          ],
+          "verseId": "isaias5-nbla-24"
+        }
+      ],
+      "order": 6,
+      "range": "24"
+    }
+  ],
+  "meta": {
+    "book": "Isaías",
+    "bookId": "isaias",
+    "chapter": 5,
+    "studyId": "isaias-5"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "isaias5-msg-01",
+      "msg": {
+        "en": "I’ll sing a ballad to the one I love,\na love ballad about his vineyard:\nThe one I love had a vineyard,\na fine, well-placed vineyard.\nHe hoed the soil and pulled the weeds,\nand planted the very best vines.\nHe built a lookout, built a winepress,\na vineyard to be proud of.\nHe looked for a vintage yield of grapes,\nbut for all his pains he got junk grapes.",
+        "es": "Le cantaré una balada al que amo,\nuna balada de amor sobre su viña:\nEl que amo tenía una viña,\nuna viña buena y bien ubicada.\nAzadonó la tierra y arrancó la maleza,\ny sembró las mejores cepas.\nConstruyó una torre de vigía, construyó un lagar,\nuna viña para sentirse orgulloso.\nEsperaba una cosecha de uvas de primera,\npero con todo su esfuerzo obtuvo uvas de desecho."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "3-4",
+      "id": "isaias5-msg-02",
+      "msg": {
+        "en": "“Now listen to what I’m telling you,\nyou who live in Jerusalem and Judah.\nWhat do you think is going on\nbetween me and my vineyard?\nCan you think of anything I could have done\nto my vineyard that I didn’t do?\nWhen I expected good grapes,\nwhy did I get bitter grapes?",
+        "es": "«Ahora escuchen lo que les digo,\nustedes que viven en Jerusalén y en Judá.\n¿Qué creen que está pasando\nentre mi viña y yo?\n¿Se les ocurre algo que yo hubiera podido hacer\npor mi viña y no hice?\nCuando esperaba uvas buenas,\n¿por qué recibí uvas amargas?"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-03"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-04"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "5-6",
+      "id": "isaias5-msg-03",
+      "msg": {
+        "en": "“Well now, let me tell you\nwhat I’ll do to my vineyard:\nI’ll tear down its fence\nand let it go to ruin.\nI’ll knock down the gate\nand let it be trampled.\nI’ll turn it into a patch of weeds, untended, uncared for—\nthistles and thorns will take over.\nI’ll give orders to the clouds:\n‘Don’t rain on that vineyard, ever!’”",
+        "es": "»Pues bien, déjenme decirles\nlo que voy a hacer con mi viña:\nVoy a derribar su cerca\ny dejarla que se arruine.\nVoy a tumbar la puerta\ny dejar que la pisoteen.\nLa convertiré en un rastrojo, sin cuidado y sin atención;\nlos cardos y los espinos se apoderarán de ella.\nLes daré órdenes a las nubes:\n“¡No lluevan sobre esa viña, nunca!”»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-06"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "7",
+      "id": "isaias5-msg-04",
+      "msg": {
+        "en": "Do you get it? The vineyard of GOD-of-the-Angel-Armies\nis the country of Israel.\nAll the men and women of Judah\nare the garden he was so proud of.\nHe looked for a crop of justice\nand saw them murdering each other.\nHe looked for a harvest of righteousness\nand heard only the moans of victims.",
+        "es": "¿Entienden? La viña de DIOS-de-los-Ejércitos-Angelicales\nes el país de Israel.\nTodos los hombres y mujeres de Judá\nson el huerto del que él estaba tan orgulloso.\nBuscó una cosecha de justicia\ny los vio matándose unos a otros.\nBuscó una cosecha de rectitud\ny solo oyó los gemidos de las víctimas."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-07"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "8-10",
+      "id": "isaias5-msg-05",
+      "msg": {
+        "en": "Doom to you who buy up all the houses\nand grab all the land for yourselves—\nEvicting the old owners,\nposting NO TRESPASSING signs,\nTaking over the country,\nleaving everyone homeless and landless.\nI overheard GOD-of-the-Angel-Armies say:\n“Those mighty houses will end up empty.\nThose extravagant estates will be deserted.\nA ten-acre vineyard will produce a pint of wine,\na fifty-pound sack of seed, a quart of grain.”",
+        "es": "¡Ay de ustedes que compran todas las casas\ny se quedan con toda la tierra!\nQue desalojan a los antiguos dueños,\nque ponen letreros de PROHIBIDO EL PASO,\nque se apoderan del país\ny dejan a todos sin casa y sin tierra.\nAlcancé a oír a DIOS-de-los-Ejércitos-Angelicales decir:\n«Esas casas imponentes terminarán vacías.\nEsas haciendas lujosas quedarán abandonadas.\nUna viña de cuatro hectáreas dará medio litro de vino;\nun bulto de semilla, un puñado de grano»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-10"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "11-17",
+      "id": "isaias5-msg-06",
+      "msg": {
+        "en": "Doom to those who get up early\nand start drinking booze before breakfast,\nWho stay up all hours of the night\ndrinking themselves into a stupor.\nThey make sure their banquets are well-furnished\nwith harps and flutes and plenty of wine,\nBut they’ll have nothing to do with the work of GOD,\npay no mind to what he is doing.\nTherefore my people will end up in exile\nbecause they don’t know the score.\nTheir “big men” will starve to death\nand the common people die of thirst.\nSheol developed a huge appetite,\nswallowing people nonstop!\nBig people and little people alike\ndown that gullet, to say nothing of all the drunks.\nThe down-and-out on a par\nwith the high-and-mighty,\nWindbag boasters crumpled,\nflaccid as a punctured bladder.\nBut by working justice,\nGOD-of-the-Angel-Armies will be a mountain.\nBy working righteousness,\nHoly God will show what “holy” is.\nAnd lambs will graze\nas if they owned the place,\nKids and calves\nright at home in the ruins.",
+        "es": "¡Ay de los que madrugan\ny empiezan a beber trago antes del desayuno,\nque se quedan despiertos toda la noche\nbebiendo hasta quedar atontados!\nSe aseguran de que sus banquetes estén bien surtidos\ncon arpas y flautas y vino en abundancia,\npero no quieren saber nada de la obra de DIOS,\nno prestan atención a lo que él está haciendo.\nPor eso mi pueblo terminará en el exilio:\nno entienden lo que está pasando.\nSus «grandes hombres» morirán de hambre\ny la gente común morirá de sed.\nEl Seol desarrolló un apetito enorme,\n¡se traga gente sin parar!\nGrandes y pequeños por igual\nbajan por esa garganta, sin contar a todos los borrachos.\nLos caídos en desgracia al mismo nivel\nque los altos y poderosos,\nlos fanfarrones desinflados,\nflácidos como una vejiga pinchada.\nPero al obrar con justicia,\nDIOS-de-los-Ejércitos-Angelicales será una montaña.\nAl obrar con rectitud,\nel Dios Santo mostrará qué es «santo».\nY los corderos pastarán\ncomo si fueran los dueños del lugar,\ncabritos y terneros\ncomo en su casa entre las ruinas."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-11"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-12"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-14"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-16"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-17"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "18-19",
+      "id": "isaias5-msg-07",
+      "msg": {
+        "en": "Doom to you who use lies to sell evil,\nwho haul sin to market by the truckload,\nWho say, “What’s God waiting for?\nLet him get a move on so we can see it.\nWhatever The Holy of Israel has cooked up,\nwe’d like to check it out.”",
+        "es": "¡Ay de ustedes que usan mentiras para vender el mal,\nque llevan el pecado al mercado por camionadas,\nque dicen: «¿Qué espera Dios?\nQue se apure para que lo veamos.\nLo que sea que el Santo de Israel tenga preparado,\nnos gustaría verlo»!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-18"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-19"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "20",
+      "id": "isaias5-msg-08",
+      "msg": {
+        "en": "Doom to you who call evil good\nand good evil,\nWho put darkness in place of light\nand light in place of darkness,\nWho substitute bitter for sweet\nand sweet for bitter!",
+        "es": "¡Ay de ustedes que al mal le llaman bien\ny al bien, mal,\nque ponen tinieblas en lugar de luz\ny luz en lugar de tinieblas,\nque cambian lo amargo por dulce\ny lo dulce por amargo!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-20"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "21-23",
+      "id": "isaias5-msg-09",
+      "msg": {
+        "en": "Doom to you who think you’re so smart,\nwho hold such a high opinion of yourselves!\nAll you’re good at is drinking—champion boozers\nwho collect trophies from drinking bouts\nAnd then line your pockets with bribes from the guilty\nwhile you violate the rights of the innocent.",
+        "es": "¡Ay de ustedes que se creen tan listos,\nque tienen tan alta opinión de sí mismos!\nEn lo único que son buenos es en beber: campeones del trago\nque coleccionan trofeos de borracheras,\ny luego se llenan los bolsillos con sobornos de los culpables\nmientras pisotean los derechos de los inocentes."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-21"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-22"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-23"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "24",
+      "id": "isaias5-msg-10",
+      "msg": {
+        "en": "But they won’t get by with it. As fire eats stubble\nand dry grass goes up in smoke,\nTheir souls will atrophy,\ntheir achievements crumble into dust,\nBecause they said no to the revelation\nof GOD-of-the-Angel-Armies,\nWould have nothing to do\nwith The Holy of Israel.",
+        "es": "Pero no se saldrán con la suya. Como el fuego devora el rastrojo\ny la hierba seca se vuelve humo,\nsus almas se marchitarán,\nsus logros se desmoronarán en polvo,\nporque le dijeron que no a la revelación\nde DIOS-de-los-Ejércitos-Angelicales,\nno quisieron saber nada\ndel Santo de Israel."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-24"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "25-30",
+      "id": "isaias5-msg-11",
+      "msg": {
+        "en": "That’s why GOD flamed out in anger against his people,\nreached out and knocked them down.\nThe mountains trembled\nas their dead bodies piled up in the streets.\nBut even after that, he was still angry,\nhis fist still raised, ready to hit them again.\nHe raises a flag, signaling a distant nation,\nwhistles for people at the ends of the earth.\nAnd here they come—\non the run!\nNone drag their feet, no one stumbles,\nno one sleeps or dawdles.\nShirts are on and pants buckled,\nevery boot is spit-polished and tied.\nTheir arrows are sharp,\nbows strung,\nThe hooves of their horses shod,\nchariot wheels greased.\nRoaring like a pride of lions,\nthe full-throated roars of young lions,\nThey growl and seize their prey,\ndragging it off—no rescue for that one!\nThey’ll roar and roar and roar on that Day,\nlike the roar of ocean billows.\nLook as long and hard as you like at that land,\nyou’ll see nothing but darkness and trouble.\nEvery light in the sky\nwill be blacked out by the clouds.",
+        "es": "Por eso DIOS estalló en ira contra su pueblo,\nextendió la mano y lo derribó.\nLos montes temblaron\nmientras los cadáveres se amontonaban en las calles.\nPero aun después de eso, seguía enojado,\ncon el puño todavía en alto, listo para golpear otra vez.\nLevanta una bandera, le hace señas a una nación lejana,\nle silba a la gente de los confines de la tierra.\nY aquí vienen,\n¡a la carrera!\nNinguno arrastra los pies, ninguno tropieza,\nninguno duerme ni se entretiene.\nCamisas puestas y cinturones abrochados,\ncada bota lustrada y amarrada.\nSus flechas están afiladas,\nlos arcos tensados,\nlos cascos de sus caballos herrados,\nlas ruedas de los carros engrasadas.\nRugen como una manada de leones,\nlos rugidos a todo pulmón de leones jóvenes;\ngruñen y atrapan la presa\ny se la llevan arrastrando: ¡nadie la rescata!\nRugirán y rugirán y rugirán en aquel Día,\ncomo el rugido de las olas del mar.\nMiren cuanto quieran y con atención esa tierra,\nno verán más que oscuridad y angustia.\nToda luz del cielo\nquedará apagada por las nubes."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-25"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-26"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-27"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-28"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-29"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias5-nbla-30"
+        }
+      ],
+      "order": 11
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "isaias5-nbla-01",
+      "number": 1,
+      "text": "Cantaré ahora a mi amado,\nEl canto de mi amado acerca de Su viña.\nMi bien amado tenía una viña en una fértil colina."
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias5-nbla-02a",
+          "order": 1,
+          "text": "La cavó por todas partes, quitó sus piedras,\nY la plantó de vides escogidas.\nEdificó una torre en medio de ella,\nY también excavó en ella un lagar.\nEsperaba que produjera uvas buenas,"
+        },
+        {
+          "id": "isaias5-nbla-02b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Pero solo produjo uvas silvestres."
+        }
+      ],
+      "id": "isaias5-nbla-02",
+      "number": 2
+    },
+    {
+      "id": "isaias5-nbla-03",
+      "number": 3,
+      "text": "Y ahora, moradores de Jerusalén y hombres de Judá,\nJuzguen entre Mí y Mi viña."
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias5-nbla-04a",
+          "order": 1,
+          "text": "¿Qué más se puede hacer por Mi viña,"
+        },
+        {
+          "id": "isaias5-nbla-04b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Que Yo no haya hecho en ella?\n¿Por qué, cuando esperaba que produjera uvas buenas,\nProdujo uvas silvestres?"
+        }
+      ],
+      "id": "isaias5-nbla-04",
+      "number": 4
+    },
+    {
+      "id": "isaias5-nbla-05",
+      "number": 5,
+      "text": "Ahora pues, dejen que les diga\nLo que Yo he de hacer a Mi viña:\n«Quitaré su vallado y será consumida;\nDerribaré su muro y será pisoteada."
+    },
+    {
+      "id": "isaias5-nbla-06",
+      "number": 6,
+      "text": "Y haré que quede desolada.\nNo será podada ni labrada,\nY crecerán zarzas y espinos.\nTambién mandaré a las nubes que no derramen lluvia sobre ella»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias5-nbla-07a",
+          "order": 1,
+          "text": "Ciertamente, la viña del SEÑOR de los ejércitos es la casa de Israel,\nY los hombres de Judá Su plantío delicioso."
+        },
+        {
+          "id": "isaias5-nbla-07b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Él esperaba equidad, pero hubo derramamiento de sangre;"
+        },
+        {
+          "id": "isaias5-nbla-07c",
+          "order": 3,
+          "separatorBefore": "\n",
+          "text": "Justicia, pero hubo clamor."
+        }
+      ],
+      "id": "isaias5-nbla-07",
+      "number": 7
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias5-nbla-08a",
+          "order": 1,
+          "text": "¡Ay de los que juntan casa con casa,\nY añaden campo a campo\nHasta que no queda sitio alguno,"
+        },
+        {
+          "id": "isaias5-nbla-08b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Para así habitar ustedes solos en medio de la tierra!"
+        }
+      ],
+      "id": "isaias5-nbla-08",
+      "number": 8
+    },
+    {
+      "id": "isaias5-nbla-09",
+      "number": 9,
+      "text": "A mis oídos el SEÑOR de los ejércitos ha jurado:\n«Ciertamente muchas casas serán desoladas,\nGrandes y hermosas, pero sin moradores."
+    },
+    {
+      "id": "isaias5-nbla-10",
+      "number": 10,
+      "text": "Porque cuatro hectáreas (2 acres) de viña producirán solo 22 litros de vino,\nY 220 litros de semilla producirán solo 22 litros de grano»."
+    },
+    {
+      "id": "isaias5-nbla-11",
+      "number": 11,
+      "text": "¡Ay de los que se levantan muy de mañana para ir tras la bebida,\nDe los que trasnochan para que el vino los encienda!"
+    },
+    {
+      "id": "isaias5-nbla-12",
+      "number": 12,
+      "text": "En sus banquetes hay lira y arpa, pandero y flauta, y vino,\nPero no contemplan las obras del SEÑOR,\nNi ven la obra de Sus manos."
+    },
+    {
+      "id": "isaias5-nbla-13",
+      "number": 13,
+      "text": "Por eso va cautivo Mi pueblo por falta de discernimiento.\nSus notables están muertos de hambre\nY su multitud reseca de sed."
+    },
+    {
+      "id": "isaias5-nbla-14",
+      "number": 14,
+      "text": "Por tanto, el Seol ha ensanchado su garganta y ha abierto sin medida su boca.\nY a él desciende el esplendor de Jerusalén, su multitud, su alboroto y el que se divertía en ella."
+    },
+    {
+      "id": "isaias5-nbla-15",
+      "number": 15,
+      "text": "El hombre común será humillado y el hombre de importancia abatido,\nY los ojos de los altivos serán abatidos."
+    },
+    {
+      "id": "isaias5-nbla-16",
+      "number": 16,
+      "text": "Pero el SEÑOR de los ejércitos será exaltado por Su juicio,\nY el Dios santo se mostrará santo por Su justicia."
+    },
+    {
+      "id": "isaias5-nbla-17",
+      "number": 17,
+      "text": "Entonces pastarán los corderos como en praderas propias,\nY en los lugares desolados de los ricos, extranjeros comerán."
+    },
+    {
+      "id": "isaias5-nbla-18",
+      "number": 18,
+      "text": "¡Ay de los que arrastran la iniquidad con cuerdas de falsedad\nY el pecado como con coyundas de carretas!"
+    },
+    {
+      "id": "isaias5-nbla-19",
+      "number": 19,
+      "text": "Los que dicen: «Que se dé prisa, que apresure Su obra, para que la veamos;\nQue se acerque y venga el propósito del Santo de Israel,\nPara que lo sepamos»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias5-nbla-20a",
+          "order": 1,
+          "text": "¡Ay de los que llaman al mal bien y al bien mal,"
+        },
+        {
+          "id": "isaias5-nbla-20b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Que tienen las tinieblas por luz y la luz por tinieblas,\nQue tienen lo amargo por dulce y lo dulce por amargo!"
+        }
+      ],
+      "id": "isaias5-nbla-20",
+      "number": 20
+    },
+    {
+      "id": "isaias5-nbla-21",
+      "number": 21,
+      "text": "¡Ay de los sabios a sus propios ojos\nE inteligentes ante sí mismos!"
+    },
+    {
+      "id": "isaias5-nbla-22",
+      "number": 22,
+      "text": "¡Ay de los héroes para beber vino\nY valientes para mezclar bebidas,"
+    },
+    {
+      "id": "isaias5-nbla-23",
+      "number": 23,
+      "text": "Que justifican al impío por soborno\nY quitan al justo su derecho!"
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias5-nbla-24a",
+          "order": 1,
+          "text": "Por tanto, como la lengua de fuego consume el rastrojo,\nY la hierba seca cae ante la llama,\nSu raíz como podredumbre se volverá y su flor como polvo será esparcida."
+        },
+        {
+          "id": "isaias5-nbla-24b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Porque desecharon la ley del SEÑOR de los ejércitos,"
+        },
+        {
+          "id": "isaias5-nbla-24c",
+          "order": 3,
+          "separatorBefore": "\n",
+          "text": "Y despreciaron la palabra del Santo de Israel."
+        }
+      ],
+      "id": "isaias5-nbla-24",
+      "number": 24
+    },
+    {
+      "id": "isaias5-nbla-25",
+      "number": 25,
+      "text": "Por esta causa se ha encendido la ira del SEÑOR contra Su pueblo,\nY ha extendido Su mano contra ellos y los ha herido.\nLos montes temblaron y sus cadáveres yacen como desecho en medio de las calles.\nCon todo esto, no se ha agotado Su ira,\nY aún está extendida Su mano."
+    },
+    {
+      "id": "isaias5-nbla-26",
+      "number": 26,
+      "text": "Alzará estandarte a la nación lejana,\nY le silbará desde los confines de la tierra,\nY vendrá muy pronto, con rapidez."
+    },
+    {
+      "id": "isaias5-nbla-27",
+      "number": 27,
+      "text": "En ella nadie está cansado ni nadie se tambalea,\nNinguno dormita ni duerme.\nA ninguno se le ha desatado el cinturón de la cintura,\nNi se le ha roto la correa de su sandalia."
+    },
+    {
+      "id": "isaias5-nbla-28",
+      "number": 28,
+      "text": "Sus flechas están afiladas y todos sus arcos entesados.\nLos cascos de sus caballos son como pedernal y las ruedas de sus carros como torbellino."
+    },
+    {
+      "id": "isaias5-nbla-29",
+      "number": 29,
+      "text": "Su rugido es como de leona, ruge como leoncillos.\nGruñe y atrapa la presa,\nY se la lleva sin que nadie la libre."
+    },
+    {
+      "id": "isaias5-nbla-30",
+      "number": 30,
+      "text": "En aquel día gruñirá sobre ella como el bramido del mar.\nSi se mira hacia la tierra, hay tinieblas y angustia;\nAun la luz es oscurecida por sus nubes."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}
