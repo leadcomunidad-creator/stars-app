@@ -74,7 +74,7 @@
   function pintar() {
     if (pendiente) return;
     pendiente = true;
-    setTimeout(() => { pendiente = false; render(valores()); montarMusica(); devoParaLanding(); if (vozEl) marcarVoz(false); botonFlotante(); }, 0);
+    setTimeout(() => { pendiente = false; render(valores()); revisarVozPend(); pintarLector(); montarMusica(); devoParaLanding(); if (vozEl) marcarVoz(false); botonFlotante(); }, 0);
   }
   // La landing muestra el Paso Diario de hoy en el teléfono: sin sesión también se carga el devocional.
   let landingDevo = false;
@@ -362,7 +362,8 @@
     const ref = String(devo.versiculo || '').replace(/\s*\((NBLA|MSG)\)\s*$/i, '');
     return {
       hay: Boolean(devo.titulo),
-      temporada: (window.SERIE_DATA && window.SERIE_DATA.temporada) || 'Mayor que mi realidad',
+      temporada: (window.SERIE_DATA && window.SERIE_DATA.temporada) || '',
+      hayBlog: Boolean(window.SERIE_DATA && window.SERIE_DATA.blog_url),
       serie: serie,
       serieSub: (window.SERIE_DATA && window.SERIE_DATA.serie_subtitulo) || '',
       titulo: devo.titulo || 'Sin Paso Diario para este día',
@@ -469,8 +470,56 @@
   function callarVoz() {
     vozGen++;
     if (window.speechSynthesis) window.speechSynthesis.cancel();
+    if (vozAudio) { vozAudio.onended = vozAudio.onerror = null; vozAudio.pause(); }
     st.speak = '';
+    lec = null;
     vozEl = null; marcarVoz(false);
+    pintarLector();
+  }
+  /* Voz de STARS (9 dic 2026): en el Paso Diario (Texto, Análisis y Profundizar) cada párrafo suena
+     con la voz grabada de STARS (Algieba; desde el 21 dic 2026 solo esta voz, decisión de Juan del 15-12). Cada audio se
+     reconoce por la huella de su texto; si un párrafo no tiene audio, lo lee la voz del celular. */
+  const VOZ_STARS = 'Algieba';
+  const VOZ_DIR = '/audio-voz/';
+  let vozIdx = null, vozAudio = null;
+  function cargarIndiceVoz() {
+    fetch(VOZ_DIR + 'indice.json', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((j) => { vozIdx = j || {}; pintar(); }).catch(() => { vozIdx = {}; });
+  }
+  cargarIndiceVoz();
+  function huellaVoz(t) {
+    const b = new TextEncoder().encode(String(t || '').replace(/\s+/g, ' ').trim());
+    let h = 0x811c9dc5;
+    for (let i = 0; i < b.length; i++) { h ^= b[i]; h = Math.imul(h, 0x01000193) >>> 0; }
+    return h.toString(16).padStart(8, '0') + '-' + b.length.toString(16);
+  }
+  function audioVoz(clave, t) {
+    if (!/^(silencio|texto|analisis|reflexion|siembra|pf\||fin\|)/.test(clave) || !vozIdx) return '';
+    const voz = VOZ_STARS;
+    const h = huellaVoz(t);
+    return vozIdx[voz] && vozIdx[voz][h] ? VOZ_DIR + voz + '/' + h + '.mp3' : '';
+  }
+  /* 21 dic 2026 (Juan): la voz del navegador NUNCA suena. El botón ▶ solo aparece cuando todo
+     lo que se va a leer tiene audio grabado de la voz de STARS. Se revisa después de pintar,
+     con lo que está en pantalla, y se recuerda por día, paso y versión. */
+  const vozListo = {};
+  let vozPend = null;
+  function vozCompleta(h, extra) {
+    if (h && h.clave && typeof window.__vozCosecha === 'function') return true;  // preparar audios: mostrar todo
+    if (!h || !h.clave || !vozIdx) return false;
+    const k = h.clave + '|' + (extra || '') + '|' + st.ver;
+    if (k in vozListo) return vozListo[k];
+    vozPend = { k: k, h: h };
+    return false;
+  }
+  function revisarVozPend() {
+    const p = vozPend; vozPend = null;
+    if (!p || !vozIdx || (p.k in vozListo)) return;
+    let partes = [];
+    try { partes = p.h.txt(); } catch (e) { return; }
+    partes = Array.isArray(partes) ? partes : [{ t: partes }];
+    if (!partes.length) return;
+    vozListo[p.k] = partes.some((x) => audioVoz(p.h.clave, x.t));  // 21-12: basta con una parte grabada; lo que falta se salta en silencio
+    if (vozListo[p.k]) pintar();
   }
   /* Partes para el lector tomadas de lo que se ve en pantalla (8 dic 2026): cada bloque visible
      (párrafo, título, cita) se lee y se resalta en su turno. Los números de versículo no se leen. */
@@ -505,58 +554,74 @@
       prev: () => { if (hayAnt) ir(i - 1); }, next: () => { if (haySig) ir(i + 1); }
     };
   }
+  /* LECTOR (21 dic 2026, como el lector del manuscrito del expediente 2027): solo audio grabado de
+     Algieba. ▶ empieza desde el comienzo; tocar cualquier párrafo empieza ahí. El párrafo que suena se resalta. */
+  let lec = null, lecDisp = null, lecBar = null;
+  const lecVel = 1;
   function hablar(clave, textoFn) {
-    return () => {
-      const ss = window.speechSynthesis;
-      if (!ss) { aviso('Tu navegador no puede leer en voz alta'); return; }
-      if (st.speak === clave) { callarVoz(); pintar(); return; }
-      callarVoz();
+    const fn = (desde) => {
+      const conIndice = typeof desde === 'number';
+      if (!conIndice && st.speak === clave) { callarVoz(); pintar(); return; }
       const crudo = textoFn();
+      const partes = Array.isArray(crudo) ? crudo : [{ t: crudo }];
+      // Para preparar los audios de la semana: entrega los textos tal como se leen, sin hablar.
+      if (typeof window.__vozCosecha === 'function') { window.__vozCosecha(clave, partes.map((p) => ({ t: p.t, h: huellaVoz(p.t) }))); return; }
+      callarVoz();
       const cola = [];
-      (Array.isArray(crudo) ? crudo : [{ t: crudo }]).forEach((pt) => {
-        trozosVoz(pt.t).forEach((t, j) => cola.push({ t: t, pt: j === 0 ? pt : null }));
+      partes.forEach((pt, k) => {
+        const src = audioVoz(clave, pt.t);
+        if (src) cola.push({ t: pt.t, pt: pt, src: src, k: k });
       });
-      if (!cola.length) { aviso('Todavía no hay texto para escuchar'); return; }
-      const vs = ss.getVoices();
-      let voz = null;
-      for (const p of ['es-419', 'es-mx', 'es-us', 'es-co', 'es-ar', 'es-cl', 'es-pe']) {
-        voz = vs.find((x) => (x.lang || '').replace('_', '-').toLowerCase() === p);
-        if (voz) break;
-      }
-      if (!voz) voz = vs.find((x) => (x.lang || '').toLowerCase().indexOf('es') === 0);
-      // Empieza por lo que está en pantalla (9 dic 2026, como el EXP de MRV): si la persona bajó,
-      // la lectura arranca en el primer párrafo visible, no desde el principio.
+      if (!cola.length) return;
       let inicio = 0;
-      const primero = cola.findIndex((c) => c.pt && c.pt.el);
-      for (let i = 0; i < cola.length; i++) {
-        const c = cola[i];
-        if (!c.pt || !c.pt.el) continue;
-        const e = c.pt.el();
-        if (e && e.getBoundingClientRect().bottom > 80) { inicio = i === primero ? 0 : i; break; }
-      }
-      const gen = vozGen;
-      const decir = (i) => {
-        if (gen !== vozGen || st.speak !== clave) return;
-        if (i >= cola.length) { st.speak = ''; vozEl = null; marcarVoz(false); pintar(); return; }
-        const c = cola[i];
-        if (c.pt) {
-          if (c.pt.antes) c.pt.antes();
-          vozEl = c.pt.el || null;
-          setTimeout(() => marcarVoz(true), 60);
-        }
-        const u = new SpeechSynthesisUtterance(c.t);
-        if (voz) u.voice = voz;
-        u.lang = voz ? voz.lang : 'es-419';
-        u.rate = 0.95;
-        u.onend = () => decir(i + 1);
-        u.onerror = (e) => { if (e && (e.error === 'interrupted' || e.error === 'canceled')) return; decir(i + 1); };
-        ss.speak(u);
-      };
+      if (conIndice) { const x = cola.findIndex((c) => c.k >= desde); inicio = x < 0 ? 0 : x; }
+      lec = { clave: clave, cola: cola, i: inicio, on: true, gen: vozGen };
       st.speak = clave;
       pintar();
-      decir(inicio);
+      lecIr(inicio);
     };
+    fn.clave = clave; fn.txt = textoFn;
+    return fn;
   }
+  function lecIr(i) {
+    if (!lec || lec.gen !== vozGen) return;
+    if (i < 0) i = 0;
+    if (i >= lec.cola.length) { callarVoz(); pintar(); return; }
+    lec.i = i;
+    const c = lec.cola[i];
+    if (c.pt.antes) c.pt.antes();
+    vozEl = c.pt.el || null;
+    setTimeout(() => marcarVoz(true), 80);
+    if (!vozAudio) vozAudio = new Audio();
+    const yo = lec;
+    vozAudio.onended = () => { if (lec === yo && yo.on) lecIr(yo.i + 1); };
+    vozAudio.onerror = () => { if (lec === yo && yo.on) lecIr(yo.i + 1); };
+    vozAudio.src = c.src;
+    vozAudio.playbackRate = lecVel;
+    if (yo.on) {
+      const p = vozAudio.play();
+      if (p && p.catch) p.catch((e) => { if (e && e.name !== 'AbortError' && lec === yo) { yo.on = false; pintarLector(); } });
+    }
+    pintarLector();
+  }
+
+
+  // 21 dic 2026 (Juan): sin barra de controles. Solo ▶ arriba (empezar y detener) y tocar un
+  // párrafo para que la lectura siga desde ahí. Velocidad siempre 1×.
+  function pintarLector() {
+    if (lecBar || !document.body) return;
+    lecBar = true;
+    document.addEventListener('click', (ev) => {
+      if (!lecDisp) return;
+      const t = ev.target;
+      if (!t || !t.closest || t.closest('button, a, input, textarea, select, label')) return;
+      let partes = [];
+      try { partes = lecDisp.txt(); } catch (e) { return; }
+      const k = (Array.isArray(partes) ? partes : []).findIndex((p) => { const e = p.el && p.el(); return e && e.contains(t); });
+      if (k >= 0) lecDisp(k);
+    }, true);
+  }
+
 
   /* ── pasos ── */
   function abrirPaso(i) {
@@ -1151,9 +1216,23 @@
     });
     const guardado = g(() => estaEnBancoStars(key), false);
 
-    const hablarTexto = hablar('texto', () => partesDom('.textostep .passref, .textostep .col-' + (st.ver === 'msg' ? 'msg' : 'nbla') + ' p.vv'));
-    const hablarAna = hablar('analisis', () => partesDom('.analisisstep .pull .label, .analisisstep .pull blockquote, .analisisstep .read > p'));
-    const esLeer = mainId === 'texto' || mainId === 'analisis';
+    // 21 dic 2026: Texto lee la NBLA y después The Message (sin leer títulos, decisión de Juan). En el
+    // celular se ve una columna a la vez: al pasar a la otra versión, la pantalla cambia sola.
+    const colVoz = (v) => Array.from(document.querySelectorAll('.textostep .col-' + v + ' p.vv')).filter((e) => !e.closest('[aria-hidden="true"]'));
+    const partesCol = (v) => {
+      const els = colVoz(v);
+      if (!els.length) return [];
+      const antes = () => { const e = colVoz(v)[0]; if (e && !e.getClientRects().length && st.ver !== v) { st.ver = v; pintar(); } };
+      return els.map((e, k) => ({ t: textoVoz(e), el: () => colVoz(v)[k] || null, antes: antes }));
+    };
+    const hablarTexto = hablar('texto', () => partesDom('.textostep .passref').concat(partesCol('nbla'), partesCol('msg')));
+    const hablarSil = hablar('silencio', () => partesDom('.silencio .prayer'));
+    const hablarAna = hablar('analisis', () => partesDom('.analisisstep .pull blockquote, .analisisstep .read > p'));
+    // 10 dic 2026: lector también en Reflexión (la pregunta) y Sembrar (los pasos de la práctica).
+    const hablarRef = hablar('reflexion', () => partesDom('.reflexionstep .bigq'));
+    const hablarSem = hablar('siembra', () => partesDom('.siembrastep .sem-steps .ptext'));
+    const LEER = { silencio: [hablarSil, 'Escuchar la oración'], texto: [hablarTexto, 'Escuchar el pasaje'], analisis: [hablarAna, 'Escuchar el análisis'], reflexion: [hablarRef, 'Escuchar la reflexión'], siembra: [hablarSem, 'Escuchar la práctica de hoy'] };
+    const esLeer = Boolean(LEER[mainId]);
     const hablando = st.speak === mainId;
 
     const restante = timerRestante();
@@ -1232,15 +1311,23 @@
     let oirClave = '';
     let oirTexto = () => '';
     let oirQue = 'el estudio';
-    if (mainId === 'profundizar') {
+    if (mainId === 'completo') {
+      oirClave = 'fin|' + key;
+      oirQue = 'la oración y la frase';
+      oirTexto = () => {
+        const sel = '.dca-cierre .quote, .dca-fprev .fs-q, .dcb-cierre p, .bx.tall.c-reflexion > span:not(.bx-go)';
+        const vis = () => Array.from(document.querySelectorAll(sel)).filter((e) => e.getClientRects().length && !e.closest('[aria-hidden="true"]'));
+        return vis().map((e, k) => ({ t: textoVoz(e), el: () => vis()[k] || null })).filter((x) => x.t);
+      };
+    } else if (mainId === 'profundizar') {
       oirClave = 'pf|' + key;
       oirQue = 'Profundizar';
       oirTexto = () => {
-        const ps = partesDom('.pf-top .oirrow .h1, .pf-top .oirrow .mx-big, .pf-breve .pf-lead .label, .pf-breve .pf-lead p, .pf-breve .pf-p, .pf-k-b, .pf-lead-b, .mx-pf-rest p');
+        const ps = partesDom('.pf-top .oirrow .h1, .pf-top .oirrow .mx-big, .pf-breve .pf-lead p, .pf-breve .pf-p, .pf-k-b, .pf-lead-b, .mx-pf-rest p');
         notasA.forEach((n, k) => {
           const irA = () => { if ((st.pfNKey === key ? st.pfN || 0 : 0) !== k) { st.pfN = k; st.pfNKey = key; pintar(); } };
           const ref = String(n.ref || '').replace(/^\(|\)$/g, '');
-          ps.push({ t: unir((k ? [] : ['Palabra por palabra']).concat([/^\d/.test(ref) ? 'Versículo ' + ref : refVoz(ref), n.es || n.nbla])), antes: irA, el: () => visiblesVoz('.pf-notas .vr2-ne')[0] || null });
+          ps.push({ t: unir([].concat([/^\d/.test(ref) ? 'Versículo ' + ref : refVoz(ref), n.es || n.nbla])), antes: irA, el: () => visiblesVoz('.pf-notas .vr2-ne')[0] || null });
           ps.push({ t: unir([n.exp]), antes: irA, el: () => visiblesVoz('.pf-notas .vr2-nx, .pf-notas .mx-p')[0] || null });
         });
         return ps;
@@ -1277,11 +1364,15 @@
         return ps;
       };
     }
-    const claveActual = oirClave || ((mainId === 'texto' || mainId === 'analisis') ? mainId : '');
+    const claveActual = oirClave || (esLeer ? mainId : '');
     if (st.speak && st.speak !== claveActual) callarVoz();
     const oyendo = Boolean(oirClave) && st.speak === oirClave;
+    const oirGo = hablar(oirClave, oirTexto);
+    const lecOkPaso = esLeer && vozCompleta(LEER[mainId][0], key);
+    const lecOkOir = Boolean(oirClave) && vozCompleta(oirGo, '');
+    lecDisp = lecOkPaso ? LEER[mainId][0] : (lecOkOir ? oirGo : null);
     const oir = {
-      hay: Boolean(oirClave), go: hablar(oirClave, oirTexto), on: oyendo ? 'on' : '',
+      hay: lecOkOir, go: oirGo, on: oyendo ? 'on' : '',
       ico: oyendo ? '❚❚' : '▶', aria: oyendo ? 'Detener la lectura' : 'Escuchar ' + oirQue
     };
 
@@ -1318,9 +1409,9 @@
       stepNext: completarPaso(sIdx),
       stepAnt: { hay: sIdx > 0, n: S_NAMES[Math.max(0, sIdx - 1)], go: () => { if (sIdx === 3 || sIdx === 4) guardarTextoDiario(sIdx); ir(STEP_IDS[Math.max(0, sIdx - 1)]); } },
       stepMeta: ['Sigue: Texto', 'Sigue: Análisis', 'Sigue: Reflexión', 'Sigue: Sembrar', 'Último paso del día'][sIdx],
-      hayLeer: esLeer, leerPaso: mainId === 'analisis' ? hablarAna : hablarTexto,
+      hayLeer: lecOkPaso, leerPaso: esLeer ? LEER[mainId][0] : hablarTexto,
       leerPasoOn: hablando ? 'on' : '', leerPasoSt: 'st-' + mainId, leerPasoIco: hablando ? '❚❚' : '▶',
-      leerPasoLbl: hablando ? 'Detener la lectura' : (mainId === 'analisis' ? 'Escuchar el análisis' : 'Escuchar el pasaje'),
+      leerPasoLbl: hablando ? 'Detener la lectura' : (esLeer ? LEER[mainId][1] : 'Escuchar el pasaje'),
       ver: { msg: st.ver === 'msg' ? 'on' : '', nbla: st.ver === 'nbla' ? 'on' : '' },
       setVer: { msg: set({ ver: 'msg' }), nbla: set({ ver: 'nbla' }) },
       parCls: st.ver === 'msg' ? 'show-msg' : 'show-nbla',

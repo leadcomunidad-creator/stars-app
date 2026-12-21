@@ -581,6 +581,8 @@
 .frame.b .herospeak{background:var(--on-accent) !important;color:var(--on-accent-ink)}
 .frame.b .herospeak.st-texto{color:var(--step-texto)}
 .frame.b .herospeak.st-analisis{color:var(--step-analisis)}
+.frame.b .herospeak.st-reflexion{color:var(--step-reflexion)}
+.frame.b .herospeak.st-siembra{color:var(--step-siembra)}
 .frame.b .herospeak.on{box-shadow:0 0 0 3px color-mix(in srgb,var(--on-accent) 45%,transparent)}
 
 /* ═════════ v43 · Moderna: el color del paso llena toda la pantalla y tarjetas legibles sobre el color ═════════ */
@@ -2234,3 +2236,4 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 /* Tu nombre en Configuración, modelo Moderna (14 dic 2026): ocupa todo el ancho y la casilla se estira. */
 .cfb-g .cb.cb-apodo{grid-column:1 / -1;min-height:0}
 .cb.cb-apodo .vb-f{align-self:stretch}
+

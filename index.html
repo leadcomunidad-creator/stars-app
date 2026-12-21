@@ -4794,13 +4794,13 @@ window.addEventListener('DOMContentLoaded', ()=>{
   </section>
 </div>
 
-<div class="novedades-modal" id="novedades-modal" aria-hidden="true" data-portada="rediseno/img/novedades/v16-claro.svg" data-fechas="21 al 27 de diciembre" data-serie="Mayor que mi realidad · Colosenses 3">
+<div class="novedades-modal" id="novedades-modal" aria-hidden="true" data-portada="rediseno/img/novedades/v16-claro.svg" data-fechas="21 al 27 de diciembre" data-serie="Navidad · Lucas 1 y 2">
   <div class="novedades-modal-bg"></div>
   <section class="novedades-sheet" role="dialog" aria-modal="true" aria-labelledby="novedades-title">
     <div class="novedades-handle" aria-hidden="true"></div>
     <div class="novedades-kicker">Novedades en S.T.A.R.S</div>
-    <h2 class="novedades-title" id="novedades-title">Jesús es nuestra vida</h2>
-    <p class="novedades-intro">Llega la semana de Navidad, y con ella una pregunta: si Jesús vino, ¿qué cambia en mi vida? Empezaremos por los días que se sienten grises, con un hombre al que Jesús salió a buscar. Conoceremos al Pastor que nos llama por nuestro nombre y leeremos lo que Pablo escribió: Cristo es nuestra vida. En Nochebuena y Navidad celebraremos que Dios está con nosotros, y cerraremos con el propósito que Él le da a nuestra vida.</p>
+    <h2 class="novedades-title" id="novedades-title">Una Navidad para leer y escuchar</h2>
+    <p class="novedades-intro">Esta semana vivimos la Navidad despacio. Miraremos a María, que recibió una noticia imposible y cantó porque Dios se fijó en ella. En Nochebuena y Navidad celebraremos que Dios está con nosotros, y después veremos a María guardar todo en su corazón y a Simeón, que esperó toda la vida para ver a Jesús. Y hay algo nuevo: ahora el Paso Diario también se puede escuchar.</p>
 
     <div class="novedades-item">
       <div class="novedades-icon" aria-hidden="true">
@@ -4808,7 +4808,7 @@ window.addEventListener('DOMContentLoaded', ()=>{
       </div>
       <div>
         <div class="novedades-item-title">Pregunta de la semana</div>
-        <p class="novedades-item-copy">¿Le pido a Jesús que mejore mi vida, o estoy dejando que Él sea mi vida?</p>
+        <p class="novedades-item-copy">¿Qué situación de este año siento imposible, y qué cambia si la pongo en las manos de Dios?</p>
       </div>
     </div>
 
@@ -4817,18 +4817,18 @@ window.addEventListener('DOMContentLoaded', ()=>{
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.47 6.03.88-4.36 4.25 1.03 6-5.4-2.84L6.6 19.6l1.03-6-4.36-4.25 6.03-.88L12 3Z"/></svg>
       </div>
       <div>
-        <div class="novedades-item-title">Profundiza en Colosenses 3</div>
-        <p class="novedades-item-copy">Esta semana el botón «Estudio» abre Colosenses 3 todos los días. Es el capítulo donde Pablo llama a Cristo «nuestra vida». Al final de «Profundizar el texto» encontrarás cada día una invitación a estudiar también el capítulo que leíste.</p>
+        <div class="novedades-item-title">Cada día, el estudio del capítulo que leíste</div>
+        <p class="novedades-item-copy">Esta semana el botón «Estudiar» abre cada día el capítulo del pasaje: Lucas 1, Mateo 1, Juan 17 y Lucas 2. Al final de «Profundizar el texto» también encontrarás la invitación a estudiarlo.</p>
       </div>
     </div>
 
     <div class="novedades-item">
       <div class="novedades-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
       </div>
       <div>
-        <div class="novedades-item-title">Nuevo: la app te saluda por tu nombre</div>
-        <p class="novedades-item-copy">Cada día te recibe un saludo distinto. Si quieres que te llamemos de otra manera, entra a Configuración y escríbelo en «¿Cómo quieres que te llamemos?».</p>
+        <div class="novedades-item-title">Nuevo: ahora puedes escuchar el Paso Diario</div>
+        <p class="novedades-item-copy">Una voz de STARS te lee el pasaje, el análisis, la reflexión, la práctica y «Profundizar el texto». Para escucharla, toca el botón ▶ que aparece arriba en cada paso; tócalo otra vez para detenerla.</p>
       </div>
     </div>
 
@@ -9064,7 +9064,7 @@ function toggleConfigPanel(panelId, trigger){
 // ÚNICO lugar para cambiar la versión semanal de Novedades. Al subirla (v11 → v12)
 // cambian a la vez la clave local, la de sesión y la de Firebase, y el aviso
 // vuelve a mostrarse a todos al abrir la app.
-const NOVEDADES_VERSION = 'v16';
+const NOVEDADES_VERSION = 'v17';
 window.STARS_NOVEDADES_VERSION = NOVEDADES_VERSION;
 const NOVEDADES_RACHA_LOCAL_KEY = `stars_novedades_contenido_${NOVEDADES_VERSION}_vista`;
 const NOVEDADES_RACHA_SESSION_KEY = `stars_novedades_contenido_${NOVEDADES_VERSION}_pospuesta`;
