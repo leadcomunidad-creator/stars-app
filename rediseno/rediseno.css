@@ -2237,3 +2237,36 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 .cfb-g .cb.cb-apodo{grid-column:1 / -1;min-height:0}
 .cb.cb-apodo .vb-f{align-self:stretch}
 
+
+/* 22 dic 2026 (Juan): los títulos van a la IZQUIERDA; lo que va centrado es el contenido: mismo margen a
+   lado y lado. El pasaje sin números de versículo no lleva la sangría de los números. */
+.stepcontent{margin-left:auto;margin-right:auto;width:100%;box-sizing:border-box}
+.textostep .vv:has(> b:empty){grid-template-columns:minmax(0,1fr)}
+.textostep .vv > b:empty{display:none}
+/* Las líneas de avance ocupan todo el ancho también en computador */
+@container (min-width: 900px){.steptop .segs,.steptop .stories{max-width:none}}
+/* 22 dic 2026 (Juan): el logo va plano y nítido, en el color de las letras S·T·A·R·S, de día y de noche.
+   La imagen original trae un halo dibujado: se oculta (object-position) y se pinta la estrella de trazo limpio como máscara. */
+.frame.a .brand > .lgo > img,
+.frame.a .cfc-lg > img,
+.frame.a .glowstar{object-fit:none;object-position:-9999px 0;background:var(--accent-ink);filter:none;
+ -webkit-mask:url(img/estrella-tinta.png) center/contain no-repeat;mask:url(img/estrella-tinta.png) center/contain no-repeat}
+.frame.a .glowstar{background:var(--accent)}
+/* 21 dic 2026 · A Todo Color */
+.ana-cierre{text-align:center;margin:20px 0 4px}
+.ver-padre{margin:22px 0 6px}
+.frame.a .ver-padre{display:none !important}  /* solo A Todo Color: en El Buen Camino no va (decisión de Juan: 1 de enero) */
+.aviso-iphone{margin-top:16px;width:100%}
+
+/* Sembrar: nota final aparte de los pasos (22 dic 2026) */
+.semcard .sem-nota{border-top:1px solid var(--line,currentColor);padding-top:16px;font:400 17px/27px var(--f-r);color:var(--ink)}
+.semcard .sem-nota .pb,.semcard .sem-nota .pq{display:inline !important;margin:0 !important;padding:0 !important;font-size:inherit;line-height:inherit;min-height:0}
+.semcard .sem-nota .pq{font-size:1.12em !important}
+.semcard .sem-nota .pb{font-family:inherit;font-weight:600;color:var(--accent-ink)}
+.frame.b .stepmain .semcard .sem-nota{color:inherit;border-top-color:currentColor}
+.frame.b .stepmain .semcard .sem-nota .pb{color:inherit}
+/* 22 dic 2026: sin tarjeta de mensaje en Hoy, «Tu racha» llena la columna en tablet vertical */
+@container (min-width: 600px) and (max-width: 999px){
+ .hoya > .rachacard:not(:has(~ .blogcap)){grid-row:3 / span 2 !important;align-self:stretch}
+ .hoyb > .rachacard:not(:has(~ .blogline)){grid-row:4 / span 2 !important;align-self:stretch}
+}

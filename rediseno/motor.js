@@ -80,7 +80,7 @@
       el.setAttribute(nombre, interpolar(a.value, scope));
     }
     dibujarHijos(nodo, scope, el);
-    if (tag === 'textarea') el.value = el.textContent;
+    if (tag === 'textarea') { el.value = el.textContent; el.__base = el.value; }
     destino.appendChild(el);
     if (typeof ref === 'function') el.__ref = ref;
   }
@@ -93,6 +93,8 @@
   }
 
   function sincronizarAtributos(viejo, nuevo) {
+    // El mismo campo pasa a ser otro (de Reflexión a Sembrar, o de un día a otro): se llena de nuevo aunque tenga el foco.
+    const otro = viejo.localName === 'textarea' && (viejo.id !== nuevo.id || viejo.getAttribute('data-dia') !== nuevo.getAttribute('data-dia'));
     for (const a of Array.from(viejo.attributes)) {
       if (!nuevo.hasAttribute(a.name)) viejo.removeAttribute(a.name);
     }
@@ -102,10 +104,11 @@
     viejo.__on = nuevo.__on;
     viejo.__ref = nuevo.__ref;
     // Lo que la persona escribe no se pisa: solo se fija el valor si el campo no está en uso.
-    if ((viejo.localName === 'input' || viejo.localName === 'textarea') && document.activeElement !== viejo) {
+    if ((viejo.localName === 'input' || viejo.localName === 'textarea') && (otro || document.activeElement !== viejo)) {
       if (viejo.dataset.vivo !== '1') {
         const v = nuevo.localName === 'textarea' ? nuevo.value : (nuevo.getAttribute('value') || '');
         if (viejo.value !== v) viejo.value = v;
+        viejo.__base = v;
       }
     }
   }

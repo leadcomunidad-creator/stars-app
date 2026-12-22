@@ -57,6 +57,7 @@
     lastMode: '',
     pfDesde: '',
     vidDesde: '',
+    vidFun: '',
     sonando: '',
     canciones: [],
     ytPausa: false,
@@ -229,6 +230,14 @@
     if (ultimo < txt.length) out.push({ t: txt.slice(ultimo), plain: true });
     return out;
   }
+  // La nota final (qué más hay en el Paso Diario) va aparte de la práctica: después de la línea en blanco
+  // o, en semanas anteriores, desde «Después, abre «Profundizar el texto»».
+  function partirSembrar(txt) {
+    const s = String(txt || '').trim();
+    let i = s.search(/\n\s*\n/);
+    if (i < 0) i = s.search(/\s(Después|Luego),? abre «\s*Profundizar (el )?texto/i);
+    return i < 0 ? { practica: s, nota: '' } : { practica: s.slice(0, i).trim(), nota: s.slice(i).trim() };
+  }
   function pasosSembrar(txt) {
     // Se corta en frases sin partir lo que está entre «».
     const frases = [];
@@ -360,21 +369,34 @@
     const sembrar = String(devo.sembrar || '');
     const pt = devo.profundizar_texto || {};
     const ref = String(devo.versiculo || '').replace(/\s*\((NBLA|MSG)\)\s*$/i, '');
+    // 21 dic 2026 (Juan): en A Todo Color la cabecera es «Una vida a todo color», el cierre
+    // «Él vino a ser tu vida.» y el enlace es Un solo link. Va con el modelo (no con la fecha),
+    // para que el administrador lo pruebe antes del 1 de enero.
+    const atc = expActual() === 'moderna';
     return {
       hay: Boolean(devo.titulo),
-      temporada: (window.SERIE_DATA && window.SERIE_DATA.temporada) || '',
-      hayBlog: Boolean(window.SERIE_DATA && window.SERIE_DATA.blog_url),
+      atc: atc,
+      temporada: atc ? 'Una vida a todo color' : ((window.SERIE_DATA && window.SERIE_DATA.temporada) || ''),
+      // 22 dic 2026 (Juan): lugar APAGADO. Vuelve solo cuando exista el blog de A Todo Color y Juan lo diga
+      // (poner window.STARS_TARJETA_BLOG = true; aquí y en renderSerieCard de index.html).
+      // En A Todo Color sigue «Un solo link» (Juan, 21 dic 2026).
+      hayBlog: atc || (Boolean(window.STARS_TARJETA_BLOG) && Boolean(window.SERIE_DATA && window.SERIE_DATA.blog_url)),
+      haySerie: Boolean(window.STARS_TARJETA_BLOG),
+      blogK: atc ? 'Una vida a todo color' : 'Último mensaje · ' + ((window.SERIE_DATA && window.SERIE_DATA.temporada) || ''),
+      blogT: atc ? 'Un solo link' : serie,
+      blogGo: atc ? 'Abrir' : 'Leer el mensaje',
+      blogSub: atc ? '' : ((window.SERIE_DATA && window.SERIE_DATA.serie_subtitulo) || ''),
       serie: serie,
       serieSub: (window.SERIE_DATA && window.SERIE_DATA.serie_subtitulo) || '',
       titulo: devo.titulo || 'Sin Paso Diario para este día',
       ref: ref,
-      frase: devo.frase || pref('stars_rd_frase', '') || '«Mayor que mi realidad es Su Verdad.»',
+      frase: devo.frase || pref('stars_rd_frase', '') || '',
       oracion: devo.oracion || '',
       idea: devo.idea_central || '',
       ana: Array.isArray(devo.analisis) ? devo.analisis : (devo.analisis ? [devo.analisis] : []),
       reflex: devo.reflexion || '',
-      sembrarPasos: pasosSembrar(sembrar),
-      sembrarLink: /«\s*profundizar (el )?texto\s*»/i.test(sembrar),
+      sembrarPasos: pasosSembrar(partirSembrar(sembrar).practica),
+      sembrarNota: segmentosSembrar(partirSembrar(sembrar).nota),
       cierre: devo.oracion_cierre || '',
       breve: pt.explicacion_breve || '',
       nblaRef: (devo.texto_ntv && devo.texto_ntv.ref) || 'NBLA',
@@ -493,7 +515,7 @@
     return h.toString(16).padStart(8, '0') + '-' + b.length.toString(16);
   }
   function audioVoz(clave, t) {
-    if (!/^(silencio|texto|analisis|reflexion|siembra|pf\||fin\|)/.test(clave) || !vozIdx) return '';
+    if (!/^(texto|analisis|reflexion|siembra|pf\|)/.test(clave) || !vozIdx) return '';
     const voz = VOZ_STARS;
     const h = huellaVoz(t);
     return vozIdx[voz] && vozIdx[voz][h] ? VOZ_DIR + voz + '/' + h + '.mp3' : '';
@@ -575,6 +597,11 @@
       if (!cola.length) return;
       let inicio = 0;
       if (conIndice) { const x = cola.findIndex((c) => c.k >= desde); inicio = x < 0 ? 0 : x; }
+      else if (clave === 'texto' && st.ver === 'msg') {
+        // Una sola versión a la vista y es MSG: empieza en The Message. Con las dos a la vista, desde el comienzo.
+        const nb = document.querySelector('.textostep .col-nbla');
+        if (nb && !nb.getClientRects().length) { const x = cola.findIndex((c) => c.pt.ver === 'msg'); if (x >= 0) inicio = x; }
+      }
       lec = { clave: clave, cola: cola, i: inicio, on: true, gen: vozGen };
       st.speak = clave;
       pintar();
@@ -633,6 +660,11 @@
   function textoDiario(i) {
     const el = document.getElementById(i === 3 ? 'refA' : 'semA');
     return el ? el.value.trim() : '';
+  }
+  // Aviso veraz: «Guardado» solo cuando el servidor de la cuenta ya lo confirmó.
+  function estadoDiario(campo, key) {
+    const e = g(() => window.FB.diarioEstado(campo, key), '');
+    return e === 'ok' ? 'Guardado en tu cuenta' : (e === 'pend' ? 'Pendiente de subir' : '');
   }
   function guardarTextoDiario(i) {
     const t = textoDiario(i);
@@ -1216,22 +1248,25 @@
     });
     const guardado = g(() => estaEnBancoStars(key), false);
 
-    // 21 dic 2026: Texto lee la NBLA y después The Message (sin leer títulos, decisión de Juan). En el
-    // celular se ve una columna a la vez: al pasar a la otra versión, la pantalla cambia sola.
+    // 22 dic 2026 (Juan, REGLAS_DE_VOZ_STARS.md): Texto se lee corrido y anuncia siempre la versión: «Lucas 1:35–37,
+    // NBLA», el pasaje; el selector pasa solo a MSG; «Lucas 1:35–37, The Message», el pasaje, y para ahí. El título
+    // grande no se lee. Si la persona tiene MSG puesto (una columna a la vez), ▶ arranca en The Message.
     const colVoz = (v) => Array.from(document.querySelectorAll('.textostep .col-' + v + ' p.vv')).filter((e) => !e.closest('[aria-hidden="true"]'));
     const partesCol = (v) => {
       const els = colVoz(v);
       if (!els.length) return [];
       const antes = () => { const e = colVoz(v)[0]; if (e && !e.getClientRects().length && st.ver !== v) { st.ver = v; pintar(); } };
-      return els.map((e, k) => ({ t: textoVoz(e), el: () => colVoz(v)[k] || null, antes: antes }));
+      const rotulo = () => document.querySelector('.textostep .col-' + v + ' > .label');
+      const anuncio = { t: d.ref + ', ' + (v === 'msg' ? 'The Message' : 'NBLA') + '.', el: rotulo, antes: antes, ver: v };
+      return [anuncio].concat(els.map((e, k) => ({ t: textoVoz(e), el: () => colVoz(v)[k] || null, antes: antes, ver: v })));
     };
-    const hablarTexto = hablar('texto', () => partesDom('.textostep .passref').concat(partesCol('nbla'), partesCol('msg')));
-    const hablarSil = hablar('silencio', () => partesDom('.silencio .prayer'));
+    const hablarTexto = hablar('texto', () => partesCol('nbla').concat(partesCol('msg')));
+    // 22 dic 2026 (Juan): Silencio no se graba ni se lee, y no lleva ▶.
     const hablarAna = hablar('analisis', () => partesDom('.analisisstep .pull blockquote, .analisisstep .read > p'));
     // 10 dic 2026: lector también en Reflexión (la pregunta) y Sembrar (los pasos de la práctica).
     const hablarRef = hablar('reflexion', () => partesDom('.reflexionstep .bigq'));
-    const hablarSem = hablar('siembra', () => partesDom('.siembrastep .sem-steps .ptext'));
-    const LEER = { silencio: [hablarSil, 'Escuchar la oración'], texto: [hablarTexto, 'Escuchar el pasaje'], analisis: [hablarAna, 'Escuchar el análisis'], reflexion: [hablarRef, 'Escuchar la reflexión'], siembra: [hablarSem, 'Escuchar la práctica de hoy'] };
+    const hablarSem = hablar('siembra', () => partesDom('.siembrastep .sem-steps .ptext, .siembrastep .sem-nota'));
+    const LEER = { texto: [hablarTexto, 'Escuchar el pasaje'], analisis: [hablarAna, 'Escuchar el análisis'], reflexion: [hablarRef, 'Escuchar la reflexión'], siembra: [hablarSem, 'Escuchar la práctica de hoy'] };
     const esLeer = Boolean(LEER[mainId]);
     const hablando = st.speak === mainId;
 
@@ -1311,19 +1346,15 @@
     let oirClave = '';
     let oirTexto = () => '';
     let oirQue = 'el estudio';
-    if (mainId === 'completo') {
-      oirClave = 'fin|' + key;
-      oirQue = 'la oración y la frase';
-      oirTexto = () => {
-        const sel = '.dca-cierre .quote, .dca-fprev .fs-q, .dcb-cierre p, .bx.tall.c-reflexion > span:not(.bx-go)';
-        const vis = () => Array.from(document.querySelectorAll(sel)).filter((e) => e.getClientRects().length && !e.closest('[aria-hidden="true"]'));
-        return vis().map((e, k) => ({ t: textoVoz(e), el: () => vis()[k] || null })).filter((x) => x.t);
-      };
-    } else if (mainId === 'profundizar') {
+    // Día sembrado: sin voz ni ▶, tampoco en la oración de cierre (Juan, 22 dic 2026).
+    if (mainId === 'profundizar') {
       oirClave = 'pf|' + key;
       oirQue = 'Profundizar';
       oirTexto = () => {
-        const ps = partesDom('.pf-top .oirrow .h1, .pf-top .oirrow .mx-big, .pf-breve .pf-lead p, .pf-breve .pf-p, .pf-k-b, .pf-lead-b, .mx-pf-rest p');
+        // 22 dic 2026 (Juan): la cita; «En pocas palabras» con todos sus párrafos; «Palabra por palabra»; y cada
+        // tarjeta igual: «Versículo N», la frase grande y la explicación. Para al final.
+        const ps = partesDom('.pf-top .oirrow .h1, .pf-top .oirrow .mx-big, .pf-breve .pf-lead .label, .pf-breve .pf-lead p, .pf-breve .pf-p, .pf-k-b, .pf-lead-b, .mx-pf-rest p');
+        if (notasA.length) ps.push({ t: 'Palabra por palabra.', antes: () => { if ((st.pfNKey === key ? st.pfN || 0 : 0) !== 0) { st.pfN = 0; st.pfNKey = key; pintar(); } }, el: () => visiblesVoz('.pf-notas .vr2-nh .label, .pf-notas .vr2-nh .mx-h2')[0] || null });
         notasA.forEach((n, k) => {
           const irA = () => { if ((st.pfNKey === key ? st.pfN || 0 : 0) !== k) { st.pfN = k; st.pfNKey = key; pintar(); } };
           const ref = String(n.ref || '').replace(/^\(|\)$/g, '');
@@ -1383,7 +1414,7 @@
       ppEntry: leftMode === 'estudio', ppMode: leftMode !== 'estudio',
       wsCls: isList ? 'show-left' : 'show-main',
       wsTitle: mainId === 'hoyMain' ? 'Hoy' : (mainId === 'musicaMain' ? 'Música' : (m.step ? S_NAMES[sIdx] : '')),
-      star: star, starDone: isA ? logoA : star, starSplash: isA ? logoA : PAPEL, logoA: logoA, railStar: star,
+      star: star, starDone: isA ? logoA : star, starSplash: isA ? logoA : PAPEL, logoA: logoA, railStar: PAPEL,  // el riel siempre es oscuro (21-12: el logo se perdía de día)
       inicial: (nombreVer.charAt(0) || '·').toUpperCase(), nombre: nombreVer,
       saludo: saludoDelDia(g(() => getActualTodayKey(), key), nombre, hora),
       apodoVer: String(perfil.apodo || '').trim() || (String(perfil.nombre || '').trim().split(/\s+/)[0] || 'Tu nombre'),
@@ -1399,7 +1430,11 @@
       nextGo: nextGo, nextLbl: nextLbl, nextTxt: cur < 5 ? nextLbl + ' · ' + S_MIN[cur] + ' min' : nextLbl,
       progTxt: (done * 20) + '% completo · ' + done + ' de 5 pasos',
       weekA: weekA,
-      abrirBlog: () => { if (typeof abrirBlog === 'function') abrirBlog(); },
+      // 21 dic 2026 (Juan): aviso para iPhone (el ícono nuevo solo aparece si se borra y se instala de nuevo).
+      // Solo en iPhone/iPad, en A Todo Color; al tocarlo se cierra para siempre en ese aparato.
+      avisoIphone: AVISO_IPHONE && expActual() === 'moderna' && /iPhone|iPad|iPod/.test(navigator.userAgent || '') && !pref('stars_aviso_iphone', ''),
+      cerrarAvisoIphone: () => { setPref('stars_aviso_iphone', '1'); pintar(); },
+      abrirBlog: () => { if (expActual() === 'moderna') { window.open(UN_SOLO_LINK, '_blank', 'noopener'); return; } if (typeof abrirBlog === 'function') abrirBlog(); },
       capSemana: d.destino ? d.destino.libro + ' ' + d.destino.capitulo : 'el capítulo',
       openFil: () => { if (d.destino) abrirCapitulo(d.destino.libro, d.destino.capitulo); else aviso('No se pudo identificar el capítulo de hoy'); },
       stepCls: 's' + (sIdx + 1), stepL: S_LET[sIdx], stepNum: String(sIdx + 1), stepName: S_NAMES[sIdx],
@@ -1421,12 +1456,15 @@
       timerSub: (hechos[0] || st.timer.done) ? 'Silencio completo' : (timerActivo ? 'Respira y ora' : 'Toca para iniciar'),
       notas: notas, nota5: notas.length ? notas[notas.length - 1].exp : '',
       fraseC: CC[diaN % 5], profC: CC[(diaN + 2) % 5],
-      fraseIG: isA ? () => descargarFraseA('9:16', fv, d, logoA) : () => descargarFrase('9:16'),
-      frasePNG: isA ? () => descargarFraseA('1:1', fv, d, logoA) : () => descargarFrase('1:1'),
-      fraseVideo: () => (isA ? videoFraseA(fv, d, logoA) : videoFraseA(estiloFrase2027(diaN % 5), d, PAPEL)),
-      fraseVidOn: st.video ? 'on' : '', fraseVidSub: st.video ? 'Preparando… ' + st.video.txt : 'En movimiento', fraseVideoTxt: st.video ? 'Preparando el video… ' + st.video.txt : 'Descargar video', fraseVideoCls: st.video ? 'btn ghost block vid on' : 'btn ghost block vid', fraseVideoDca: st.video ? 'dca-btn vid on' : 'dca-btn vid',
+      fraseIG: () => tocarFrase('imagen', key, () => (isA ? descargarFraseA('9:16', fv, d, logoA) : descargarFraseA('9:16', estiloFrase2027(diaN % 5), d, PAPEL))),
+      fraseVideo: () => tocarFrase('video', key, () => (isA ? videoFraseA(fv, d, logoA) : videoFraseA(estiloFrase2027(diaN % 5), d, PAPEL))),
+      fraseImgTxt: listaFrase('imagen', key) ? 'Guardar imagen' : 'Descargar imagen', fraseIgTxt: listaFrase('imagen', key) ? 'Guardar imagen' : 'Descargar para Instagram',
+      fraseIgB: listaFrase('imagen', key) ? 'Guardar imagen' : 'Para Instagram', fraseImgSub: listaFrase('imagen', key) ? 'Lista: toca para guardarla' : 'Historia 9:16',
+      fraseVidT: listaFrase('video', key) ? 'Guardar video' : 'Descargar video', fraseVidB: listaFrase('video', key) ? 'Guardar video' : 'Video',
+      fraseVidOn: st.video ? 'on' : '', fraseVidSub: st.video ? 'Preparando… ' + st.video.txt : (listaFrase('video', key) ? 'Listo: toca para guardarlo' : 'En movimiento'),
+      fraseVideoTxt: st.video ? 'Preparando el video… ' + st.video.txt : (listaFrase('video', key) ? 'Guardar video' : 'Descargar video'), fraseVideoCls: st.video ? 'btn ghost block vid on' : 'btn ghost block vid', fraseVideoDca: st.video ? 'dca-btn vid on' : 'dca-btn vid',
       fraseSt: fv.css, fraseCls: 'story fv-' + fv.id, fraseQ: '«' + limpiarFrase(d.frase) + '»', fraseNota: fv.nota,
-      semPasos: d.sembrarPasos, semLink: d.sembrarLink, semVarios: d.sembrarPasos.length > 1 ? 'varios' : 'uno',
+      semPasos: d.sembrarPasos, semNota: d.sembrarNota, semHayNota: d.sembrarNota.length > 0, semVarios: d.sembrarPasos.length > 1 ? 'varios' : 'uno',
       brv: partirBreve(d.breve),
       notasA: notasA,
       pfNota: carruselNotas(notasA, st.pfNKey === key ? st.pfN : 0, (k) => { st.pfN = k; st.pfNKey = key; pintar(); }),
@@ -1473,6 +1511,9 @@
       verMetodo: () => { const el = Array.from(document.querySelectorAll('#rd-root .ld-seg')).filter((x) => x.offsetParent)[0]; if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' }); },
       splMeta: fechaLarga(key),
       salirVideo: salirVideo, vidBtn: st.vidDesde === 'config' ? 'Volver' : 'Empezar',
+      vidSrc: st.vidFun ? VID_FUN_DIR + st.vidFun + '.mp4' : 'rediseno/video/lanzamiento-2025.mp4?v=1',
+      vidPoster: st.vidFun ? VID_FUN_DIR + st.vidFun + '.jpg' : 'rediseno/video/lanzamiento-2025.jpg?v=1',
+      videosFun: expActual() === 'moderna' && st.screen === 'config' ? (buscarVideosFun(), VIDEOS_FUNCIONES).filter((v) => vidFunHay[v.f]).map((v) => ({ n: v.n, ver: () => { st.vidFun = v.f; ir('video', { vidDesde: 'config' }); } })) : [],
       ldTag: isA0 ? 'Disfruta el Buen Camino.' : 'Una Vida a Todo Color.',
       ldStar: isA0 ? logoA : star,
       splQ: isA0 ? '«Disfruta el Buen Camino.»' : '«Una Vida a Todo Color.»',
@@ -1484,6 +1525,7 @@
       cerrarDiario: () => { pin.abierto = false; abrirDiario(); },
       entries: entradasDiario(),
       drTabs: [['todo', 'Todo'], ['diario', 'Paso Diario'], ['profundo', 'Paso Profundo']].map((t) => ({ l: t[1], cls: pin.tab === t[0] ? 'on' : '', pick: () => { pin.tab = t[0]; pintar(); } })),
+      diarioDia: key, refEstado: estadoDiario('reflexion', key), semEstado: estadoDiario('sembrar', key),
       refTexto: g(() => window.FB.getReflexion(key), ''), semTexto: g(() => window.FB.getSembrar(key), ''),
       fontBtns: [0, 1, 2, 3, 4].map((i) => ({ cls: i === fuenteIdx() ? 'on' : '', l: ['Muy pequeña', 'Pequeña', 'Normal', 'Grande', 'Muy grande'][i], pick: () => cambiarFuente(i) })),
       fontMenos: () => cambiarFuente(fuenteIdx() - 1), fontMas: () => cambiarFuente(fuenteIdx() + 1),
@@ -1550,6 +1592,20 @@
     });
     out.sort((a, b) => (a.key === b.key ? (a.tipo < b.tipo ? -1 : 1) : (a.key < b.key ? 1 : -1)));
     const q = g(() => normalizarBusqueda(pin.q), pin.q.toLowerCase());
+    // Versiones que perdieron contra una más reciente de otro dispositivo: se conservan y se muestran.
+    const copias = datos.diario_copias || {};
+    Object.keys(copias).forEach((k) => {
+      const m = /^(reflexion|sembrar)_(\d{4}-\d{2}-\d{2})$/.exec(k);
+      if (!m) return;
+      const f = fechaDesdeKey(m[2]);
+      Object.keys(copias[k] || {}).forEach((c) => {
+        if (!String(copias[k][c] || '').trim()) return;
+        out.push({ key: m[2], tipo: m[1] + 'z', dt: String(f.getDate()), mo: MESES[f.getMonth()].slice(0, 3),
+          f: 'Paso Diario · ' + (m[1] === 'reflexion' ? 'Reflexión' : 'Mi paso de hoy') + ' · Otra versión, escrita en otro dispositivo',
+          t: String(copias[k][c]), cc: m[1] === 'reflexion' ? 'c-reflexion' : 'c-siembra' });
+      });
+    });
+    out.sort((a, b) => (a.key === b.key ? (a.tipo < b.tipo ? -1 : 1) : (a.key < b.key ? 1 : -1)));
     return out.filter((e) => (pin.tab !== 'profundo') && (!q || g(() => normalizarBusqueda(e.t + ' ' + e.f), '').indexOf(q) >= 0));
   }
 
@@ -1610,6 +1666,7 @@
   function salirVideo() {
     const desde = st.vidDesde;
     st.vidDesde = '';
+    st.vidFun = '';
     ir(desde === 'config' ? 'config' : pantallaInicial());
   }
   function pantallaInicial() {
@@ -1639,9 +1696,45 @@
 
   /* Modelos lanzados para todos. El administrador ve todos para revisarlos antes de su fecha.
      30 nov 2026: El Buen Camino (clasica). 20 dic 2026: se suma Una Vida a Todo Color (moderna). */
-  const LANZADOS = ['clasica'];
-  function modelosVisibles() { return window.ADMIN_MODE ? ['clasica', 'moderna'] : LANZADOS; }
-  function expActual() { const v = modelosVisibles(); return v.indexOf(st.exp) >= 0 ? st.exp : LANZADOS[LANZADOS.length - 1]; }
+  /* 21 dic 2026 (Juan): desde el 1-ene-2027 a las 00:00 hay UN solo modelo para todos, A Todo Color,
+     y el administrador ve lo mismo que todos. Antes de esa fecha el administrador ve los dos para probar.
+     Salida de emergencia hasta el 31-ene-2027: abrir la app con ?anterior=1 vuelve a El Buen Camino
+     en ese aparato (y ?anterior=0 la quita). El cambio usa la fecha de administrador si está puesta. */
+  const ATC_DESDE = new Date(2027, 0, 1, 0, 0, 0);
+  /* 21 dic 2026: lugar listo para los 4 videos de funciones que hace Canales (tarea 13 del tablero).
+     Basta con dejar cada archivo en rediseno/video/funciones/ (nombre.mp4 y nombre.jpg de portada):
+     la fila aparece sola en Ajustes de A Todo Color. Mientras no exista el archivo, no se muestra nada. */
+  const VID_FUN_DIR = 'rediseno/video/funciones/';
+  const VIDEOS_FUNCIONES = [
+    { n: 'Paso Diario', f: 'paso-diario' },
+    { n: 'Silencio y música', f: 'silencio-y-musica' },
+    { n: 'Tu diario', f: 'tu-diario' },
+    { n: 'Guardados', f: 'guardados' },
+  ];
+  const vidFunHay = {};
+  let vidFunVisto = false;
+  /* Solo se pregunta por los videos al abrir Ajustes en A Todo Color (el público no hace esas consultas). */
+  function buscarVideosFun() { if (vidFunVisto) return; vidFunVisto = true; VIDEOS_FUNCIONES.forEach((v) => {
+    try { fetch(VID_FUN_DIR + v.f + '.mp4', { method: 'HEAD', cache: 'no-store' }).then((r) => { if (r.ok && /video/.test(r.headers.get('content-type') || '')) { vidFunHay[v.f] = true; pintar(); } }).catch(() => {}); } catch (_) { /* nada */ }
+  }); }
+  /* 22 dic 2026: aviso de iPhone APAGADO (falta decisión de Juan). El diario se guarda en la cuenta, no solo en el celular: quitar la app
+     solo perdería lo que aún diga «Pendiente de subir». Para encenderlo: true. */
+  const AVISO_IPHONE = false;
+  const UN_SOLO_LINK = 'https://lhscolweb.netlify.app/unlink';
+  const ANTERIOR_HASTA = new Date(2027, 1, 1, 0, 0, 0);
+  function ahoraModelo() { return window.ADMIN_DATE ? new Date(window.ADMIN_DATE) : new Date(); }
+  function atcLanzado() { return ahoraModelo() >= ATC_DESDE; }
+  (function salidaEmergencia() {
+    try {
+      const q = new URLSearchParams(location.search).get('anterior');
+      if (q === '1') localStorage.setItem('stars_rd_anterior', '1');
+      if (q === '0') localStorage.removeItem('stars_rd_anterior');
+    } catch (_) { /* nada */ }
+  })();
+  function anteriorActiva() { return pref('stars_rd_anterior', '') === '1' && ahoraModelo() < ANTERIOR_HASTA; }
+  function lanzados() { return atcLanzado() ? (anteriorActiva() ? ['clasica'] : ['moderna']) : ['clasica']; }
+  function modelosVisibles() { return (window.ADMIN_MODE && !atcLanzado()) ? ['clasica', 'moderna'] : lanzados(); }
+  function expActual() { const v = modelosVisibles(); const L = lanzados(); return v.indexOf(st.exp) >= 0 ? st.exp : L[L.length - 1]; }
   function tocaElegir() { return !st.exp && modelosVisibles().length > 1; }
   function cambiarExp(e) { if (modelosVisibles().indexOf(e) < 0) return; st.exp = e; setPref('stars_rd_exp', e); pintar(); }
   function cambiarTema(t) { st.tema = t; setPref('stars_tema', t); pintar(); }
@@ -1669,7 +1762,7 @@
   // Modelo 2027 · el video usa el color del día de la tarjeta de la frase (colores de los pasos).
   function estiloFrase2027(i) {
     const c = ['#97a4e6', '#6cc0c4', '#e6b24c', '#ff7f57', '#a3cc72'][i] || '#ff7f57';
-    const e = { id: 'color', bg: c, ink: '#12110f', acc: '#12110f', mut: 'rgba(18,17,15,.66)', logo: '#12110f' };
+    const e = { id: 'color', atc: true, bg: c, ink: '#12110f', acc: '#12110f', mut: 'rgba(18,17,15,.66)', logo: '#12110f' };
     e.css = '';
     return e;
   }
@@ -1683,6 +1776,7 @@
     if (!frase) return null;
     const W = 1080;
     const H = formato === '9:16' ? 1920 : 1080;
+    if (e.atc) return prepararFraseAtc('«' + frase + '»', W, H, formato, e, d);
     try {
       await Promise.all([
         document.fonts.load('italic 400 80px "Cormorant Garamond"'),
@@ -1728,33 +1822,99 @@
     return { W: W, H: H, e: e, d: d, formato: formato, C: C, top: top, estrella: estrella, lineas: lineas, size: size };
   }
 
+  /* A Todo Color: el mismo diseño de la tarjeta .mx-story (comillas grandes, Bricolage, texto a la izquierda, color del día),
+     llevado de 380 a 1080 de ancho. Sin halos ni desenfoques. */
+  const LETRA_ATC = '"Bricolage Grotesque", system-ui, sans-serif';
+  const espaciar = (cx, px) => { if ('letterSpacing' in cx) cx.letterSpacing = px + 'px'; };
+  async function prepararFraseAtc(frase, W, H, formato, e, d) {
+    try { await Promise.all([document.fonts.load('700 90px "Bricolage Grotesque"', frase), document.fonts.load('600 38px "Bricolage Grotesque"')]); } catch (_) { /* letra de respaldo */ }
+    const medir = document.createElement('canvas').getContext('2d');
+    const zona = formato === '9:16' ? 980 : 460;
+    let size = formato === '9:16' ? 112 : 84;
+    let lineas = [];
+    for (;;) {
+      medir.font = '700 ' + size + 'px ' + LETRA_ATC;
+      espaciar(medir, -0.025 * size);
+      lineas = [];
+      let l = '';
+      let ancho = 0;
+      frase.split(/\s+/).forEach((p) => {
+        const prueba = l ? l + ' ' + p : p;
+        if (l && medir.measureText(prueba).width > W - 170) { lineas.push(l); l = p; } else l = prueba;
+        ancho = Math.max(ancho, medir.measureText(l).width);
+      });
+      if (l) lineas.push(l);
+      if ((lineas.length * size * 1.125 <= zona && ancho <= W - 170) || size <= 44) break;
+      size -= 4;
+    }
+    return { atc: true, W: W, H: H, e: e, d: d, formato: formato, lineas: lineas, size: size };
+  }
+  function dibujarFraseAtc(cx, P, t) {
+    const { W, H, e, lineas, size } = P;
+    const fijo = t === undefined;
+    const ver = (ini, dur) => (fijo ? 1 : suave((t - ini) / dur));
+    const X = 85;
+    const alto = P.formato === '9:16';
+    const arriba = alto ? 200 : 70;
+    const abajo = alto ? H - 200 : H - 80;
+    cx.globalAlpha = 1; cx.filter = 'none'; cx.textAlign = 'left'; cx.textBaseline = 'alphabetic';
+    cx.fillStyle = e.bg; cx.fillRect(0, 0, W, H);
+    cx.fillStyle = e.ink;
+    // Comillas grandes: suben a su lugar
+    const q = ver(0.2, 0.9);
+    const qs = alto ? 420 : 300;
+    cx.globalAlpha = 0.25 * q;
+    espaciar(cx, 0);
+    cx.font = '700 ' + qs + 'px Georgia, serif';
+    cx.fillText('“', X - 12, arriba + qs * 0.75 + (1 - q) * 60);
+    // Frase, palabra por palabra, siempre nítida
+    const lh = size * 1.125;
+    const bloque = lineas.length * lh + 100;
+    const techo = arriba + qs * 0.45;
+    let y = techo + (abajo - 60 - techo - bloque) / 2 + size * 0.8;
+    cx.font = '700 ' + size + 'px ' + LETRA_ATC;
+    espaciar(cx, -0.025 * size);
+    let k = 0;
+    lineas.forEach((l) => {
+      let hecho = '';
+      l.split(' ').forEach((w) => {
+        const a = ver(1.1 + k * 0.22, 0.5);
+        if (a > 0) { cx.globalAlpha = a; cx.fillText(w, X + cx.measureText(hecho).width, y + (1 - a) * 46); }
+        hecho += w + ' ';
+        k += 1;
+      });
+      y += lh;
+    });
+    // Cita y firma
+    const fin = 1.1 + k * 0.22 + 0.5;
+    cx.globalAlpha = 0.8 * ver(fin, 0.6);
+    espaciar(cx, 0);
+    cx.font = '600 40px ' + LETRA_ATC;
+    cx.fillText(P.d.ref || '', X, y - lh + size * 0.3 + 90);
+    cx.globalAlpha = 0.6 * ver(fin + 0.4, 0.6);
+    cx.font = '600 32px ' + LETRA_ATC;
+    espaciar(cx, 3.8);
+    cx.fillText('S · T · A · R · S · @lhscol', X, abajo);
+    espaciar(cx, 0);
+    if (!fijo) {
+      cx.globalAlpha = 0.18; cx.fillRect(X, H - 130, W - 2 * X, 6);
+      cx.globalAlpha = 1; cx.fillRect(X, H - 130, (W - 2 * X) * Math.min(1, t / VIDEO_SEG), 6);
+    }
+    cx.globalAlpha = 1;
+  }
+
   const suave = (x) => { const v = Math.max(0, Math.min(1, x)); return v * v * (3 - 2 * v); };
 
   // Dibuja la frase. t = segundos del video; sin t, la imagen final (todo visible y quieto).
   function dibujarFrase(cx, P, t) {
+    if (P.atc) { dibujarFraseAtc(cx, P, t); return; }
     const { W, H, e, C, top, estrella, lineas, size } = P;
     const fijo = t === undefined;
     const tt = fijo ? 99 : t;
-    // Fondo y resplandor
+    // Fondo liso: sin halos ni desenfoques (Juan)
     cx.globalAlpha = 1;
     cx.filter = 'none';
     cx.fillStyle = e.bg; cx.fillRect(0, 0, W, H);
-    if (e.id === 'noche') {
-      const k = fijo ? 1 : 0.55 + 0.45 * suave(tt / 3) + 0.08 * Math.sin(tt * 0.9);
-      const gr = cx.createRadialGradient(W / 2, H * 0.42, 40, W / 2, H * 0.42, W * 0.9 * k);
-      gr.addColorStop(0, e.acc + '33'); gr.addColorStop(1, e.acc + '00');
-      cx.fillStyle = gr; cx.fillRect(0, 0, W, H);
-    }
-    // En el video, un resplandor que respira despacio detrás del logo (en los tres estilos)
-    if (!fijo) {
-      const resp = suave(tt / 2) * (0.75 + 0.25 * Math.sin(tt * 1.1));
-      const cy = top - 15 + C / 2;
-      const rg = cx.createRadialGradient(W / 2, cy, 10, W / 2, cy, 260 + 60 * resp);
-      const base = e.id === 'color' ? '#ffffff' : e.acc;
-      const alfa = Math.round((e.id === 'color' ? 70 : 60) * resp).toString(16).padStart(2, '0');
-      rg.addColorStop(0, base + alfa); rg.addColorStop(1, base + '00');
-      cx.fillStyle = rg; cx.fillRect(0, 0, W, H * 0.45);
-    }
     // Logo: entra girando, aparecen los cinco círculos uno a uno y luego gira despacio
     const lx = W / 2;
     const ly = top - 15 + C / 2;
@@ -1785,7 +1945,7 @@
     cx.fillStyle = e.acc;
     cx.font = '300 30px Outfit, sans-serif';
     cx.fillText('S  ·  T  ·  A  ·  R  ·  S', W / 2, top + 175);
-    // Frase: en la imagen, completa; en el video, palabra por palabra, nítida desde un desenfoque
+    // Frase: en la imagen, completa; en el video, palabra por palabra, siempre nítida
     const lh = size * 1.22;
     const centro = P.formato === '9:16' ? H * 0.5 : H * 0.54;
     let y = centro - (lineas.length * lh) / 2 + size * 0.8;
@@ -1805,9 +1965,7 @@
         const ancho = cx.measureText(w).width;
         if (a > 0) {
           cx.globalAlpha = a;
-          cx.filter = a < 1 ? 'blur(' + ((1 - a) * 8).toFixed(1) + 'px)' : 'none';
           cx.fillText(w, x, y + (1 - a) * 14);
-          cx.filter = 'none';
         }
         x += ancho + esp;
         k += 1;
@@ -1839,13 +1997,14 @@
     cx.globalAlpha = 1;
   }
 
-  // Guarda un archivo en el teléfono (en iPhone, con el menú de compartir).
-  async function guardarArchivo(blob, nombre, msg) {
-    const archivo = typeof File === 'function' ? new File([blob], nombre, { type: blob.type }) : null;
-    const ios = /iP(hone|ad|od)/.test(navigator.userAgent);
-    if (ios && archivo && navigator.canShare && navigator.canShare({ files: [archivo] })) {
-      try { await navigator.share({ files: [archivo] }); return; } catch (_) { /* sigue a la descarga */ }
-    }
+  /* Entrega la imagen o el video. En iPhone y iPad solo se puede con el menú de compartir, y Safari exige un toque
+     reciente: si ya pasó mucho tiempo (el video tarda en prepararse), el mismo botón cambia a «Guardar…» y ese toque comparte. */
+  function esIOS() { return /iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1); }
+  function archivoCompartible(blob, nombre) {
+    const f = typeof File === 'function' ? new File([blob], nombre, { type: blob.type }) : null;
+    return esIOS() && f && g(() => navigator.canShare && navigator.canShare({ files: [f] }), false) ? f : null;
+  }
+  function descargarEnlace(blob, nombre, msg) {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.download = nombre; a.href = url;
@@ -1853,17 +2012,37 @@
     aviso(msg);
     setTimeout(() => URL.revokeObjectURL(url), 60000);
   }
+  async function guardarArchivo(blob, nombre, msg, tipo, key) {
+    const f = archivoCompartible(blob, nombre);
+    if (!f) { descargarEnlace(blob, nombre, msg); return; }
+    if (tipo === 'imagen') {
+      try { await navigator.share({ files: [f] }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
+    }
+    st.listoFrase = { tipo: tipo, key: key, exp: expActual(), f: f, blob: blob, nombre: nombre, msg: msg };
+    pintar();
+    aviso(tipo === 'video' ? 'Tu video está listo. Toca «Guardar video».' : 'Tu imagen está lista. Toca «Guardar imagen».');
+  }
+  function listaFrase(tipo, key) { const l = st.listoFrase; return Boolean(l && l.tipo === tipo && l.key === key && l.exp === expActual()); }
+  function tocarFrase(tipo, key, preparar) {
+    if (!listaFrase(tipo, key)) { preparar(); return; }
+    const l = st.listoFrase;
+    navigator.share({ files: [l.f] }).then(() => { st.listoFrase = null; pintar(); }).catch((e) => {
+      if (e && e.name === 'AbortError') return;   // la persona cerró el menú: el botón sigue listo
+      st.listoFrase = null; pintar(); descargarEnlace(l.blob, l.nombre, l.msg);
+    });
+  }
 
   async function descargarFraseA(formato, e, d, logoSrc) {
+    const key = getTodayKey();
     const P = await prepararFrase(formato, e, d, logoSrc);
     if (!P) { aviso('Hoy no hay frase'); return; }
     const cv = document.createElement('canvas');
     cv.width = P.W; cv.height = P.H;
     dibujarFrase(cv.getContext('2d'), P);
-    const nombre = 'frase-stars-' + getTodayKey() + '-' + (formato === '9:16' ? 'historia' : 'imagen') + '.png';
+    const nombre = 'frase-stars-' + key + '-' + (formato === '9:16' ? 'historia' : 'imagen') + '.png';
     cv.toBlob((blob) => {
       if (!blob) { aviso('No se pudo preparar la imagen'); return; }
-      guardarArchivo(blob, nombre, 'Imagen guardada en Descargas');
+      guardarArchivo(blob, nombre, 'Imagen guardada en Descargas', 'imagen', key);
     }, 'image/png');
   }
 
@@ -1872,6 +2051,7 @@
   const VIDEO_SEG = 15;
   // Respaldo (teléfonos sin WebCodecs): grabación en vivo. Su MP4 puede no gustarle a Instagram.
   async function videoFraseGrabado(e, d, logoSrc) {
+    const key = getTodayKey();
     if (st.video) return;
     const tipos = ['video/mp4;codecs=avc1.42E01E', 'video/mp4;codecs=avc1', 'video/mp4', 'video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm'];
     const tipo = typeof MediaRecorder !== 'undefined' ? tipos.find((x) => { try { return MediaRecorder.isTypeSupported(x); } catch (_) { return false; } }) : null;
@@ -1911,7 +2091,7 @@
     const blob = new Blob(trozosVideo, { type: tipo.split(';')[0] });
     if (!blob.size) { aviso('No se pudo crear el video'); return; }
     const ext = tipo.indexOf('mp4') >= 0 ? 'mp4' : 'webm';
-    await guardarArchivo(blob, 'frase-stars-' + getTodayKey() + '-video.' + ext, 'Video guardado en Descargas');
+    await guardarArchivo(blob, 'frase-stars-' + key + '-video.' + ext, 'Video guardado en Descargas', 'video', key);
   }
 
   /* Video armado cuadro por cuadro (WebCodecs + mp4-muxer): MP4 estándar H.264, 30 cuadros
@@ -1942,6 +2122,7 @@
   }
   async function videoFraseA(e, d, logoSrc) {
     if (st.video) return;
+    const key = getTodayKey();
     st.video = { txt: '0 %' };
     pintar();
     const listo = await cargarMuxer();
@@ -1996,19 +2177,13 @@
       st.video = null;
       pintar();
       const blob = new Blob([destino.buffer], { type: 'video/mp4' });
-      await guardarArchivo(blob, 'frase-stars-' + getTodayKey() + '-video.mp4', 'Video guardado en Descargas');
+      await guardarArchivo(blob, 'frase-stars-' + key + '-video.mp4', 'Video guardado en Descargas', 'video', key);
     } catch (err) {
       console.warn('[rediseño] video cuadro por cuadro', err);
       st.video = null;
       pintar();
       await videoFraseGrabado(e, d, logoSrc);
     }
-  }
-
-  async function descargarFrase(formato) {
-    if (typeof pasoDiarioDescargarFrase !== 'function' || typeof _pd2FraseEstado === 'undefined') { aviso('No se pudo preparar la imagen'); return; }
-    _pd2FraseEstado.mobile.formato = formato;
-    await g(() => pasoDiarioDescargarFrase('mobile'));
   }
 
   /* ── montaje ── */
@@ -2022,7 +2197,14 @@
       window[nombre] = function () { const r = orig.apply(this, arguments); pintar(); return r; };
     });
     window.addEventListener('resize', () => { st.w = window.innerWidth; pintar(); });
+    window.addEventListener('stars-diario', () => pintar());
     raiz.addEventListener('input', (e) => {
+      if (e.target.id === 'refA' || e.target.id === 'semA') {
+        const el = e.target;
+        g(() => window.FB.diarioEscribir(el.id === 'refA' ? 'reflexion' : 'sembrar', el.dataset.dia, el.value, el.__base));
+        el.__base = el.value;
+        return;
+      }
       if (e.target.id === 'drBusca' || e.target.id === 'drBuscaB') { pin.q = e.target.value; pintar(); }
     });
     raiz.addEventListener('keydown', (e) => {

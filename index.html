@@ -2808,6 +2808,136 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
     try { await setDoc(userRef(), data, {merge:true}); } catch(e){ console.error('fbSet',e); }
   }
 
+  /* ── Diario (22 dic 2026): nada se pierde ──
+     Cada letra queda primero en el dispositivo (lista de pendientes, por cuenta) y sube sola a la cuenta.
+     Solo sale de pendientes cuando el servidor confirma. Si otro dispositivo escribió lo mismo mientras tanto,
+     gana lo más reciente y la otra versión se conserva en «diario_copias». */
+  let _srv = {};              // lo último que confirmó el servidor
+  let _memPend = null;        // respaldo si el dispositivo no deja guardar
+  let _subiendo = false, _tSubir = null;
+  const clavePend = () => 'stars_diario_pend_' + _uid;
+  function leerPend(){
+    if(_memPend) return _memPend;
+    try { return JSON.parse(localStorage.getItem(clavePend()) || '{}') || {}; } catch(e){ return {}; }
+  }
+  function guardarPend(p){
+    try { localStorage.setItem(clavePend(), JSON.stringify(p)); _memPend = null; } catch(e){ _memPend = p; }
+  }
+  function avisarDiario(){ window.dispatchEvent(new Event('stars-diario')); }
+  // Copias que la cuenta no dejó guardar: se conservan en este dispositivo y el diario las muestra igual.
+  const claveCopias = () => 'stars_diario_copias_' + _uid;
+  function leerCopias(){ try { return JSON.parse(localStorage.getItem(claveCopias()) || '{}') || {}; } catch(e){ return {}; } }
+  function guardarCopiaLocal(k, cuando, texto){
+    const c = leerCopias();
+    if(Object.values(c[k] || {}).includes(texto)) return;
+    c[k] = {...(c[k] || {}), [cuando]: texto};
+    localStorage.setItem(claveCopias(), JSON.stringify(c));   // si el dispositivo no deja, falla aquí y no se pisa nada
+    juntarCopias();
+  }
+  function juntarCopias(){
+    const c = leerCopias();
+    if(!Object.keys(c).length) return;
+    const todas = {..._srv.diario_copias || {}};
+    Object.keys(c).forEach(k => { todas[k] = {...(todas[k] || {}), ...c[k]}; });
+    _userData.diario_copias = todas;
+  }
+  function recibirDatos(data){
+    _srv = {...data};
+    _userData = data;
+    juntarCopias();
+    const p = leerPend();
+    Object.keys(p).forEach(k => { _userData[k] = p[k].t; });
+  }
+  function escribirDiario(k, texto, base){
+    if(!_uid) return;
+    const t = String(texto || '');
+    const p = leerPend();
+    const habia = p[k];
+    if(!habia && t === (_userData[k] || '')) return;
+    if(habia && habia.t === t) return;
+    p[k] = { t, m: Date.now(), b: habia ? habia.b : (base !== undefined ? base : (_datosListos ? (_srv[k] || '') : null)) };
+    guardarPend(p);
+    _userData[k] = t;
+    if(!habia) avisarDiario();
+    programarSubida(1200);
+  }
+  function programarSubida(ms){ clearTimeout(_tSubir); _tSubir = setTimeout(subirDiario, ms); }
+  async function subirUno(k, e){
+    return runTransaction(db, async tx => {
+      const snap = await tx.get(userRef());
+      const data = snap.exists() ? snap.data() || {} : {};
+      const sv = data[k] || '';
+      const meta = Number((data.diario_meta || {})[k]) || 0;
+      if(sv === e.t) return sv;
+      const cambio = sv !== e.b;                       // otro dispositivo escribió desde que se empezó aquí
+      if(cambio && meta > e.m){                        // lo del servidor es más nuevo: no se pisa
+        if(e.t && !sv.startsWith(e.t)) tx.set(userRef(), {diario_copias:{[k]:{[e.m]: e.t}}}, {merge:true});
+        return sv;
+      }
+      const datos = {[k]: e.t, diario_meta:{[k]: e.m}};
+      if(cambio && sv && !e.t.startsWith(sv)) datos.diario_copias = {[k]:{[meta || e.m - 1]: sv}};
+      tx.set(userRef(), datos, {merge:true});
+      return e.t;
+    });
+  }
+  /* Respaldo (22 dic 2026): si las reglas de la cuenta no aceptan diario_meta o diario_copias, se guarda solo el
+     texto, como siempre. Sin hora en la cuenta, si otro dispositivo escribió entretanto gana lo que se está
+     escribiendo ahora; si estuvo esperando (sin señal o con la app cerrada), se deja lo de la cuenta. La otra versión queda en este dispositivo. */
+  async function subirSoloTexto(k, e){
+    return runTransaction(db, async tx => {
+      const snap = await tx.get(userRef());
+      const data = snap.exists() ? snap.data() || {} : {};
+      const sv = data[k] || '';
+      const meta = Number((data.diario_meta || {})[k]) || 0;
+      if(sv === e.t) return sv;
+      if(sv && sv !== e.b){
+        const quedaCuenta = sv.startsWith(e.t) || (meta ? meta > e.m : Boolean(e.r) || Date.now() - e.m > 15000);
+        if(quedaCuenta){
+          if(e.t && !sv.startsWith(e.t)) guardarCopiaLocal(k, e.m, e.t);
+          return sv;
+        }
+        if(!e.t.startsWith(sv)) guardarCopiaLocal(k, meta || e.m - 1, sv);
+      }
+      tx.set(userRef(), {[k]: e.t}, {merge:true});
+      return e.t;
+    });
+  }
+  async function subirConRespaldo(k, e){
+    try { return await subirUno(k, e); }
+    catch(err){
+      if(!err || err.code !== 'permission-denied') throw err;
+      return subirSoloTexto(k, e);
+    }
+  }
+  function marcarAtrasado(){ const p = leerPend(); Object.keys(p).forEach(k => { p[k].r = 1; }); guardarPend(p); }
+  async function subirDiario(){
+    if(_subiendo || !_uid || _uid === 'local-test-uid') return;
+    const claves = Object.keys(leerPend());
+    if(!claves.length) return;
+    if(navigator.onLine === false){ marcarAtrasado(); return; }   // al volver la señal se intenta de nuevo
+    _subiendo = true;
+    let fallo = false;
+    for(const k of claves){
+      const e = leerPend()[k];
+      if(!e) continue;
+      try {
+        const quedo = await Promise.race([subirConRespaldo(k, e), new Promise((_, no) => setTimeout(() => no(new Error('sin respuesta')), 20000))]);
+        _srv[k] = quedo;
+        const p = leerPend();
+        if(p[k] && p[k].m === e.m){ delete p[k]; _userData[k] = quedo; }
+        else if(p[k]) p[k].b = quedo;                  // se siguió escribiendo mientras subía
+        guardarPend(p);
+      } catch(err){ fallo = true; console.warn('Diario pendiente de subir', err && (err.code || err.message)); }
+    }
+    _subiendo = false;
+    avisarDiario();
+    if(fallo) marcarAtrasado();
+    if(Object.keys(leerPend()).length) programarSubida(fallo ? 15000 : 800);
+  }
+  window.addEventListener('online', () => programarSubida(0));
+  window.addEventListener('pagehide', subirDiario);
+  document.addEventListener('visibilitychange', subirDiario);
+
   // Clave de Firebase para «Novedades vistas»: se deriva de NOVEDADES_VERSION
   // (definida junto a las claves locales). Nunca escribir aquí una versión fija.
   function novedadesFbKey(){
@@ -2837,17 +2967,17 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
       return pasos[idx] === '1';
     },
     // Reflexión diaria
-    setReflexion: (fecha, texto) => {
-      const key = 'reflexion_' + fecha;
-      _userData[key] = texto;
-      fbSet({[key]: texto});
-    },
+    setReflexion: (fecha, texto) => { escribirDiario('reflexion_' + fecha, texto); programarSubida(0); },
     getReflexion: (fecha) => fbGet('reflexion_' + fecha, ''),
     // Sembrar diaria
-    setSembrar: (fecha, texto) => {
-      const key = 'sembrar_' + fecha;
-      _userData[key] = texto;
-      fbSet({[key]: texto});
+    setSembrar: (fecha, texto) => { escribirDiario('sembrar_' + fecha, texto); programarSubida(0); },
+    // Guardado mientras se escribe. base = lo que mostraba el campo antes de esta letra.
+    diarioEscribir: (campo, fecha, texto, base) => escribirDiario(campo + '_' + fecha, texto, base),
+    // 'pend' = todavía no lo confirma la cuenta; 'ok' = confirmado por el servidor; '' = nada escrito.
+    diarioEstado: (campo, fecha) => {
+      const k = campo + '_' + fecha;
+      if(leerPend()[k]) return 'pend';
+      return _srv[k] && _srv[k] === _userData[k] ? 'ok' : '';
     },
     getSembrar: (fecha) => fbGet('sembrar_' + fecha, ''),
     // Reflexión estudio profundo
@@ -3068,6 +3198,8 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
   };
 
   window.cerrarSesion = async function(){
+    // Primero intenta subir lo pendiente del diario; si no alcanza, queda en el dispositivo para esta misma cuenta.
+    try { await Promise.race([subirDiario(), new Promise(ok => setTimeout(ok, 4000))]); } catch(e){}
     if(_unsubscribe) _unsubscribe();
     await signOut(auth);
     _uid = null;
@@ -3103,9 +3235,9 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
       _datosListos = false;
       try {
         const snap = await getDoc(userRef());
-        _userData = snap.exists() ? snap.data() : {};
+        recibirDatos(snap.exists() ? snap.data() : {});
         _datosListos = true;
-      } catch(e){ console.warn('No se pudieron leer los datos de la cuenta; se esperan del servidor', e); _userData = {}; }
+      } catch(e){ console.warn('No se pudieron leer los datos de la cuenta; se esperan del servidor', e); recibirDatos({}); }
       // Toda persona comienza con una estrella de restauración, solo si el
       // servidor confirma que la cuenta aún no tiene saldo.
       if(_datosListos && _userData.racha_estrellas === undefined) darEstrellaInicial();
@@ -3118,7 +3250,8 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
           if(!snap.exists() && window._appIniciada && typeof actualizarDevoContextoUI === 'function') actualizarDevoContextoUI();
         }
         if(snap.exists()){
-          _userData = snap.data();
+          recibirDatos(snap.data());
+          if(!snap.metadata.fromCache) programarSubida(300);
           // Refrescar UI si la app ya está cargada
           if(window._appIniciada){
             if(typeof sincronizarCapituloActualDesdeCuenta === 'function') sincronizarCapituloActualDesdeCuenta();
@@ -3172,7 +3305,7 @@ try{
 </script>
 <!-- PANTALLA LOGIN -->
 <div id="login-screen" style="display:none">
-  <iframe id="stars-landing-frame" title="Landing de S.T.A.R.S." src="landing-original/Main.dc.html?v=landing-final-2"></iframe>
+  <iframe id="stars-landing-frame" title="Landing de S.T.A.R.S." src="landing-original/Main.dc.html?v=landing-final-3"></iframe>
   <script>
     (function(){
       const frame = document.getElementById('stars-landing-frame');
@@ -4000,7 +4133,6 @@ window.addEventListener('DOMContentLoaded', ()=>{
       <div style="margin:12px 20px 20px;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,0.18),transparent)"></div>
       <div style="padding:0 20px 36px;text-align:center">
         <div style="font-family:'Cormorant Garamond',serif;font-size:0.8125rem;color:rgba(201,168,76,0.35);letter-spacing:0.22em;text-transform:uppercase;margin-bottom:6px" class="stars-footer-brand">S · T · A · R · S</div>
-        <div style="font-size:7.5px;color:rgba(245,240,232,0.18);letter-spacing:0.18em;text-transform:uppercase" class="stars-footer-lema">Mayor que mi realidad es su verdad · LHSCOL · 2026</div>
       </div>
 
     </div>
@@ -4309,7 +4441,6 @@ window.addEventListener('DOMContentLoaded', ()=>{
     <div style="margin:12px 20px 20px;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,0.18),transparent)"></div>
     <div style="padding:0 20px 36px;text-align:center">
       <div style="font-family:'Cormorant Garamond',serif;font-size:0.8125rem;color:rgba(201,168,76,0.35);letter-spacing:0.22em;text-transform:uppercase;margin-bottom:6px" class="stars-footer-brand">S · T · A · R · S</div>
-      <div style="font-size:7.5px;color:rgba(245,240,232,0.18);letter-spacing:0.18em;text-transform:uppercase" class="stars-footer-lema">Mayor que mi realidad es su verdad · LHSCOL · 2026</div>
     </div>
   </div>
 
@@ -4451,7 +4582,6 @@ window.addEventListener('DOMContentLoaded', ()=>{
     <div style="margin:12px 20px 20px;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,0.18),transparent)"></div>
     <div style="padding:0 20px 36px;text-align:center">
       <div style="font-family:'Cormorant Garamond',serif;font-size:0.8125rem;color:rgba(201,168,76,0.35);letter-spacing:0.22em;text-transform:uppercase;margin-bottom:6px" class="stars-footer-brand">S · T · A · R · S</div>
-      <div style="font-size:7.5px;color:rgba(245,240,232,0.18);letter-spacing:0.18em;text-transform:uppercase" class="stars-footer-lema">Mayor que mi realidad es su verdad · LHSCOL · 2026</div>
     </div>
   </div>
 
@@ -4569,7 +4699,6 @@ window.addEventListener('DOMContentLoaded', ()=>{
         <div class="analisis-block"><p class="pd2-lede"></p></div>
         <div class="analisis-block"><p class="pd2-paragraph"></p></div>
         <div class="analisis-block"><p class="pd2-paragraph"></p></div>
-        <div class="pd2-analisis-footer">Mayor que mi realidad es Su Verdad.</div>
       </div>
       <button class="done-btn show pd2-complete-btn" onclick="cerrarModalConMarca(2)">✓ He leído el análisis</button>
     </div></div>
@@ -5127,12 +5256,16 @@ async function cargarIndiceEstudiosV2() {
 
 // Inicialización del contenido
 async function initContenido() {
-  const now = new Date();
-  const year = window.ADMIN_YEAR || now.getFullYear();
-  const week = window.ADMIN_WEEK || getISOWeek(now);
+  // 21 dic 2026: la semana ISO puede cruzar de año (semana 53 de 2026 = 28 dic – 3 ene):
+  // el año del archivo es el del jueves de esa semana, no el del día de hoy.
+  const now = fechaActualBase();
+  const isoHoy = semanaISOConAnio(now);
+  const year = window.ADMIN_YEAR || isoHoy.year;
+  const week = window.ADMIN_WEEK || isoHoy.week;
   
   const cargado = await cargarDevocionalSemana(year, week);
-  if (week > 1) await cargarDevocionalSemana(year, week - 1);
+  if (window.ADMIN_WEEK) { if (week > 1) await cargarDevocionalSemana(year, week - 1); }
+  else { const isoPrev = semanaISOConAnio(new Date(now.getFullYear(), now.getMonth(), now.getDate() - 7)); await cargarDevocionalSemana(isoPrev.year, isoPrev.week); }
   
   // Cargar índice de estudios y de introducciones a libros (en paralelo)
   await Promise.all([cargarIndiceCapitulos(), cargarIndiceEstudiosV2(), cargarIndiceIntros()]);
@@ -5180,7 +5313,7 @@ function renderSerieCard(){
   const subEl  = document.getElementById('serie-subtitulo');
   if(!card) return;
 
-  if(window.SERIE_DATA && window.SERIE_DATA.serie_titulo && window.SERIE_DATA.blog_url){
+  if(window.SERIE_DATA && window.STARS_TARJETA_BLOG && window.SERIE_DATA.serie_titulo && window.SERIE_DATA.blog_url){
     if(tempEl) tempEl.textContent = (window.SERIE_DATA.temporada || '').toUpperCase();
     if(titEl)  titEl.textContent  = window.SERIE_DATA.serie_titulo || '';
     card.style.display = 'block';
@@ -6087,7 +6220,7 @@ function dskWsPaso(idx){
     const idea=devo.idea_central&&String(devo.idea_central).trim()?`<div class="pd2-idea is-visible"><div class="pd2-idea-rule"></div><div class="pd2-idea-label">Idea central</div><div class="pd2-idea-text">${escaparHTML(devo.idea_central)}</div><div class="pd2-idea-rule"></div></div>`:'';
     const bienvenida=devo.bienvenida&&String(devo.bienvenida).trim()?`<p class="pd2-welcome is-visible">${sanearHTMLPermitido(devo.bienvenida)}</p>`:'';
     const parrafos=(devo.analisis||[]).map((p,i)=>`<p class="${i===0?'pd2-lede':'pd2-paragraph'}">${sanearHTMLPermitido(p)}</p>`).join('');
-    contenido=`${idea}<div class="pd2-sec" style="border-top:0;padding-top:0">${bienvenida}${parrafos}<div class="pd2-analisis-footer">Mayor que mi realidad es Su Verdad.</div></div>${dskBtnConfirmar(2)}`;
+    contenido=`${idea}<div class="pd2-sec" style="border-top:0;padding-top:0">${bienvenida}${parrafos}</div>${dskBtnConfirmar(2)}`;
   }else if(idx===3){
     contenido=`<div class="pd2-sec pd2-center" style="border-top:0;padding-top:0"><div class="pd2-eyebrow">Pregunta de reflexión</div><div class="pd2-question">${sanearHTMLPermitido(devo.reflexion)}</div><div class="pd2-note">📓 Escribe tu reflexión en tu cuaderno o app de notas — tu espacio personal, sin límites.</div></div>${dskBtnConfirmar(3)}`;
   }else if(idx===4){
@@ -9584,7 +9717,7 @@ function construirHTMLExegetico(d){
     const invitacion=partes.find(x=>/sección [«\"]Estudio[»\"]|estudia [A-ZÁÉÍÓÚÑ]/i.test(x))||'';
     const cuerpo=partes.filter(x=>x!==lema&&x!==invitacion).join('\n\n');
     const esUltima=i===(d.notas||[]).length-1;
-    const cierre=esUltima?`${lema?`<div class="pt-motto">${escaparHTML(lema)}</div>`:''}${invitacion?`<div class="pt-study-invite">${escaparHTML(invitacion)}</div>`:''}${botonesEstudio}`:'';
+    const cierre=esUltima?`${invitacion?`<div class="pt-study-invite">${escaparHTML(invitacion)}</div>`:''}${botonesEstudio}`:'';
     const nblaNota=n.texto_nbla||'';
     return `<div class="pt-card">
       <div class="pt-card-ref">${escaparHTML(ref)}</div>
@@ -11849,7 +11982,6 @@ function dskIlSec(btn, idx){
           <div style="margin:12px 20px 20px;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,0.18),transparent)"></div>
           <div style="padding:0 20px 36px;text-align:center">
             <div style="font-family:'Cormorant Garamond',serif;font-size:0.8125rem;color:rgba(201,168,76,0.35);letter-spacing:0.22em;text-transform:uppercase;margin-bottom:6px" class="stars-footer-brand">S · T · A · R · S</div>
-            <div style="font-size:0.46875rem;color:rgba(245,240,232,0.18);letter-spacing:0.18em;text-transform:uppercase" class="stars-footer-lema">Mayor que mi realidad es su verdad · LHSCOL · 2026</div>
           </div>
         </div>
         <!-- ── ESTUDIO ── -->
@@ -11921,7 +12053,6 @@ function dskIlSec(btn, idx){
           <div style="margin:12px 20px 20px;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,0.18),transparent)"></div>
           <div style="padding:0 20px 36px;text-align:center">
             <div style="font-family:'Cormorant Garamond',serif;font-size:0.8125rem;color:rgba(201,168,76,0.35);letter-spacing:0.22em;text-transform:uppercase;margin-bottom:6px" class="stars-footer-brand">S · T · A · R · S</div>
-            <div style="font-size:0.46875rem;color:rgba(245,240,232,0.18);letter-spacing:0.18em;text-transform:uppercase" class="stars-footer-lema">Mayor que mi realidad es su verdad · LHSCOL · 2026</div>
           </div>
           </div>
           <div class="dsk-study-panel" id="dsk-study-panel-por-capitulo">
@@ -11986,7 +12117,6 @@ function dskIlSec(btn, idx){
           <div style="margin:12px 20px 20px;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,0.18),transparent)"></div>
           <div style="padding:0 20px 36px;text-align:center">
             <div style="font-family:'Cormorant Garamond',serif;font-size:0.8125rem;color:rgba(201,168,76,0.35);letter-spacing:0.22em;text-transform:uppercase;margin-bottom:6px" class="stars-footer-brand">S · T · A · R · S</div>
-            <div style="font-size:0.46875rem;color:rgba(245,240,232,0.18);letter-spacing:0.18em;text-transform:uppercase" class="stars-footer-lema">Mayor que mi realidad es su verdad · LHSCOL · 2026</div>
           </div>
           </div>
         </div>
@@ -12036,7 +12166,6 @@ function dskIlSec(btn, idx){
           <div style="margin:12px 20px 20px;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,0.18),transparent)"></div>
           <div style="padding:0 20px 36px;text-align:center">
             <div style="font-family:'Cormorant Garamond',serif;font-size:0.8125rem;color:rgba(201,168,76,0.35);letter-spacing:0.22em;text-transform:uppercase;margin-bottom:6px" class="stars-footer-brand">S · T · A · R · S</div>
-            <div style="font-size:0.46875rem;color:rgba(245,240,232,0.18);letter-spacing:0.18em;text-transform:uppercase" class="stars-footer-lema">Mayor que mi realidad es su verdad · LHSCOL · 2026</div>
           </div>
         </div>
 
