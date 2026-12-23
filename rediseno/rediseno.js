@@ -73,11 +73,11 @@
     css.dataset.rd = '1';
     css.textContent =
       'html.rd-on #app-root,html.rd-on #login-screen{display:none!important}' +
-      'html.rd-on,html.rd-on body{overflow:hidden;background:#12110f}' +
+      'html.rd-on,html.rd-on body{overflow:hidden;background:#1b2145}' +
       '#rd-root{position:fixed;inset:0;z-index:50}' +
       '#rd-root > .frame{position:absolute;inset:0;width:100%;height:100%}' +
       'html.rd-on #toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:10000;max-width:min(88vw,420px);' +
-      'background:#f2ede4;color:#12110f;padding:11px 18px;border-radius:999px;font:500 14px/1.35 Outfit,system-ui,sans-serif;' +
+      'background:#f2ede4;color:#1b2145;padding:11px 18px;border-radius:999px;font:500 14px/1.35 Outfit,system-ui,sans-serif;' +
       'text-align:center;opacity:0;pointer-events:none;transition:opacity .2s;box-shadow:0 8px 30px rgba(0,0,0,.35)}' +
       'html.rd-on #toast.show{opacity:1}' +
       'html.rd-on{font-size:16px!important}' +

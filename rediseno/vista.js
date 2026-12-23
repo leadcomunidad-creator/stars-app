@@ -7,7 +7,7 @@
   'use strict';
 
   const IMG = 'rediseno/img/';
-  const TINTA = IMG + 'estrella-tinta.png';
+  const TINTA = IMG + 'estrella-azul.png';
   const PAPEL = IMG + 'estrella-papel.png';
   const GOLD = IMG + 'logo-dorado.png';
 
@@ -1369,7 +1369,9 @@
     const avs = sec === 'profundo' ? avancesGuardados() : [];
     const elegidos = avs.flatMap((l) => l.caps.map((c) => c.k)).filter((k) => st.sel[k]);
     const cuantos = (n) => n === 1 ? '1 capítulo' : n + ' capítulos';
+    const porc = (x) => (x > 0 && x < 10 ? Math.max(0.1, x).toFixed(1).replace('.', ',').replace(',0', '') : Math.round(x)) + '%';
     const rec = {
+      pct: porc(pctN),
       hay: avs.length > 0, btn: avs.length > 0 && !st.borrando, edit: Boolean(st.borrando), n: totalLeidos.toLocaleString('de-DE'),
       t: totalLeidos === 1 ? 'capítulo estudiado' : 'capítulos estudiados', w: 'width: ' + Math.max(totalLeidos ? 1 : 0, pctN) + '%',
       nota: st.borrando ? 'Toca los capítulos que quieras borrar.' : (avs.length ? 'Toca una etapa para ver tus capítulos.' : 'Cuando termines un estudio, tu avance aparece aquí.'),
@@ -1382,7 +1384,7 @@
         const hechosB = conAv.reduce((a, l) => a + l.caps.filter((c) => c.leido).length, 0);
         const abierta = st.borrando ? conAv.length > 0 : st.tb === b.num;
         return {
-          num: String(b.num), n: b.name, cc: CC[i % 5], prog: hechosB + ' de ' + total, w: 'width: ' + (hechosB ? Math.max(2, hechosB / total * 100) : 0) + '%',
+          num: String(b.num), n: b.name, cc: CC[i % 5], prog: hechosB + ' de ' + total, pct: porc(total ? hechosB / total * 100 : 0), w: 'width: ' + (hechosB ? Math.max(2, hechosB / total * 100) : 0) + '%',
           cls: (abierta ? 'on ' : '') + (st.borrando && !conAv.length ? 'no' : ''), exp: abierta ? 'true' : 'false', pick: () => { if (st.borrando) return; st.tb = abierta ? 0 : b.num; pintar(); },
           open: abierta, nada: !conAv.length,
           libros: abierta ? conAv.map((l) => ({
@@ -1868,7 +1870,7 @@
   // Modelo 2027 · el video usa el color del día de la tarjeta de la frase (colores de los pasos).
   function estiloFrase2027(i) {
     const c = ['#97a4e6', '#6cc0c4', '#e6b24c', '#ff7f57', '#a3cc72'][i] || '#ff7f57';
-    const e = { id: 'color', atc: true, bg: c, ink: '#12110f', acc: '#12110f', mut: 'rgba(18,17,15,.66)', logo: '#12110f' };
+    const e = { id: 'color', atc: true, bg: c, ink: '#1b2145', acc: '#1b2145', mut: 'rgba(27,33,69,.72)', logo: '#1b2145' };
     e.css = '';
     return e;
   }
