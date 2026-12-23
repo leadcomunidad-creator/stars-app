@@ -1,9 +1,9 @@
 /* ══════════════════════════════════════════════
-   S · T · A · R · S · Service Worker v53
+   S · T · A · R · S · Service Worker v55
    Activación inmediata y actualización al abrir o retomar la PWA
    JSON dinámicos: Network-first sin caché agresivo
 ══════════════════════════════════════════════ */
-const SW_VERSION = 'stars-v53';
+const SW_VERSION = 'stars-v55';
 const CACHE_NAME = SW_VERSION;
 const SHELL_FILES = [
   '/',
@@ -11,17 +11,14 @@ const SHELL_FILES = [
   '/manifest.json',
   '/logo-v2.png',
   '/logo-stars-lockup-crop.png',
-  '/icons/favicon.ico',
-  '/icons/favicon-16.png',
-  '/icons/favicon-32.png',
-  '/icons/favicon-48.png',
-  '/icons/favicon-64.png',
-  '/icons/stars-favicon-v2.png',
-  '/icons/apple-touch-icon-v2.png',
-  '/icons/icon-192-v2.png',
-  '/icons/icon-512-v2.png',
-  '/icons/icon-maskable-192-v2.png',
-  '/icons/icon-maskable-512-v2.png'
+  '/icons/favicon-v3.ico',
+  '/icons/favicon-32-v3.png',
+  '/icons/stars-favicon-v3.png',
+  '/icons/apple-touch-icon-v3.png',
+  '/icons/icon-192-v3.png',
+  '/icons/icon-512-v3.png',
+  '/icons/icon-maskable-192-v3.png',
+  '/icons/icon-maskable-512-v3.png'
 ];
 
 // INSTALL — precache del shell. La app decide cuándo es seguro activar.
