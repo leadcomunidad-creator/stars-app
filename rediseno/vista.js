@@ -7,8 +7,8 @@
   'use strict';
 
   const IMG = 'rediseno/img/';
-  const TINTA = IMG + 'estrella-tinta.png';
-  const PAPEL = IMG + 'estrella-papel.png';
+  const TINTA = IMG + 'estrella-azul-v2.png';
+  const PAPEL = IMG + 'estrella-papel-v2.png';
   const GOLD = IMG + 'logo-dorado.png';
 
   const STEP_IDS = ['silencio', 'texto', 'analisis', 'reflexion', 'siembra'];
@@ -31,7 +31,7 @@
   const PL_KEY = { Word: 'Para escuchar la Palabra', Spirit: 'Para meditar y orar', Music: 'Para disfrutar', Work: 'Para enfocarse', Happy: 'Para celebrar' };
   const PL_CC = { Word: 'c-texto', Spirit: 'c-silencio', Music: 'c-analisis', Work: 'c-reflexion', Happy: 'c-siembra' };
   const PL_MOM = { Word: 'Al leer la Palabra', Spirit: 'Para tu Silencio', Music: 'Para cualquier momento', Work: 'Al estudiar o trabajar', Happy: 'Para celebrar' };
-  const LANDING_DIARIO = [['S', 'Silencio', '5 min', 'Detente un momento, aquieta tu atención y haz una oración breve.'], ['T', 'Texto', '3 min', 'Lee el pasaje en The Message y NBLA.'], ['A', 'Análisis', '3 min', 'Comprende el mensaje central del texto.'], ['R', 'Reflexión', '2 min', 'Responde con sinceridad a una pregunta para tu día.'], ['S', 'Siembra', '2 min', 'Convierte tu reflexión en una práctica concreta.']];
+  const LANDING_DIARIO = [['S', 'Silencio', '5 min', 'Detente un momento, aquieta tu atención y haz una oración breve.'], ['T', 'Texto', '3 min', 'Lee el pasaje en The Message y NBLA.'], ['A', 'Análisis', '3 min', 'Comprende el mensaje central del texto.'], ['R', 'Reflexión', '2 min', 'Responde con sinceridad a una pregunta para tu día.'], ['S', 'Sembrar', '2 min', 'Convierte tu reflexión en una práctica concreta.']];
   const LANDING_PROFUNDO = [['S', 'Silencio', '5 min', 'Para el corazón. Oración breve.'], ['T', 'Texto', '15 min', 'MSG + NBLA en paralelo.'], ['A', 'Análisis', '20 min', '10 estaciones de estudio.'], ['R', 'Reflexión', '10 min', 'Dios · Yo · Haré.'], ['S', 'Sembrar', '10 min', 'Archivo de predicación.']];
   const SOPORTE ='https://wa.me/573173708570?text=Hola%2C%20necesito%20ayuda%20con%20S.T.A.R.S.%20Me%20ocurri%C3%B3%20lo%20siguiente%3A';
   const LHSCOL = 'https://lhscolweb.netlify.app/';
@@ -66,7 +66,8 @@
     ytLoop: false,
     ytShuf: false,
     cancAbierta: false,
-    cancionIdx: -1
+    cancionIdx: -1,
+    qL: '', qC: '', sel: {}, selOk: false, unoOk: false
   };
   if (['lhscol', 'oxigeno', 'mesa', 'sala'].indexOf(st.tema) < 0) st.tema = 'lhscol';
 
@@ -196,7 +197,10 @@
   // Al entrar a Profundizar, las notas empiezan en la primera.
   function notasAlInicio(screen) { if (screen === 'profundizar' && st.screen !== 'profundizar') st.pfN = 0; }
   function set(o) { return () => { notasAlInicio(o.screen); Object.assign(st, o); pintar(); if (o.screen) arriba(); }; }
-  function ir(screen, extra) { notasAlInicio(screen); Object.assign(st, extra || {}, { screen: screen }); pintar(); arriba(); }
+  function ir(screen, extra) { notasAlInicio(screen);
+    // Del estudio o del lector se vuelve a la pantalla de donde se vino (23 dic 2026).
+    if ((screen === 'estaciones' || screen === 'lector') && st.screen !== 'estaciones' && st.screen !== 'lector') st.desde = st.screen;
+    if (screen !== st.screen) Object.assign(st, { sel: {}, selOk: false, unoOk: false, borrando: false }); Object.assign(st, extra || {}, { screen: screen }); pintar(); arriba(); }
   function arriba() {
     setTimeout(() => {
       document.querySelectorAll('#rd-root .content, #rd-root .ws-main, #rd-root .ws-left, #rd-root .frame').forEach((el) => { el.scrollTop = 0; });
@@ -802,7 +806,7 @@
     pintar();
   }
   async function abrirIntro(libro) {
-    ir('intro', { introLibro: libro, ib: 0 });
+    ir('intro', { introLibro: libro, ib: -1, ol: libro, ob: etapaDe(libro) });
     await g(() => cargarIntroLibro(libro));
     pintar();
   }
@@ -929,21 +933,67 @@
     return out;
   }
 
+  /* Búsqueda de libros: filtra mientras se escribe (23 dic 2026). Entiende «lucas», «1 sam» y «lucas 3». */
+  const nb = (t) => g(() => normalizarBusqueda(String(t || '').split(':')[0]), '').replace(/\s+/g, ' ');
+  function partirBusca(q) {
+    const t = nb(q);
+    const m = /^(.*\D)\s*(\d+)$/.exec(t);
+    return m ? { t: m[1].trim(), cap: parseInt(m[2], 10) } : { t: t, cap: 0 };
+  }
+  function coincide(nombre, t) {
+    const n = nb(nombre);
+    return n.indexOf(t) === 0 || n.split(' ').some((x) => x.indexOf(t) === 0) || n.replace(/ /g, '').indexOf(t.replace(/ /g, '')) === 0;
+  }
+  // El libro que se abre solo: el que se llama igual a lo escrito o el único que queda.
+  function libroUnico(nombres, t) {
+    if (!t) return '';
+    const hay = nombres.filter((n) => coincide(n, t));
+    return hay.find((n) => nb(n) === t) || (hay.length === 1 ? hay[0] : '');
+  }
+  function etapaDe(libro) { const b = librosOrdenados().find((x) => x.libros.some((l) => l.n === libro)); return b ? b.num : 0; }
   function buscarLibro() {
-    const campo = document.getElementById('buscaLibro') || document.getElementById('buscaLibroB');
-    const q = g(() => normalizarBusqueda(campo.value || ''), '');
-    if (!q) return;
-    for (const b of librosOrdenados()) {
-      const l = b.libros.find((x) => g(() => normalizarBusqueda(x.n), '') === q || g(() => normalizarBusqueda(x.n), '').indexOf(q) === 0);
-      if (l) { st.ob = b.num; st.ol = l.n; pintar(); return; }
-    }
-    aviso('No encontré ese libro');
+    const b = partirBusca(st.qL);
+    if (!b.t) return;
+    const nombres = librosOrdenados().flatMap((x) => x.libros.map((l) => l.n));
+    const libro = libroUnico(nombres, b.t) || nombres.find((n) => coincide(n, b.t));
+    if (!libro) { aviso('No encontré ese libro'); return; }
+    if (b.cap && b.cap <= totalCaps(libro)) { abrirCapitulo(libro, b.cap); return; }
+    Object.assign(st, { ob: etapaDe(libro), ol: libro, introLibro: '', ib: -1 });
+    pintar();
   }
   function buscarCap() {
-    const campo = document.getElementById('buscaCap') || document.getElementById('buscaCapB');
-    const destino = g(() => pasoDiarioCapituloDesdeReferencia((campo && campo.value) || ''), null);
-    if (destino) abrirLector(destino.libro, destino.capitulo);
-    else aviso('Escribe un libro y un capítulo, por ejemplo: Números 13');
+    const b = partirBusca(st.qC);
+    if (!b.t) return;
+    const nombres = (typeof BIBLIA_CANON_GRUPOS !== 'undefined' ? BIBLIA_CANON_GRUPOS : []).flatMap((x) => x.libros.map((l) => l.n));
+    const libro = libroUnico(nombres, b.t) || nombres.find((n) => coincide(n, b.t));
+    if (!libro) { aviso('No encontré ese libro'); return; }
+    if (b.cap && b.cap <= totalCaps(libro)) { abrirLector(libro, b.cap); return; }
+    st.oc = libro;
+    pintar();
+  }
+
+  /* Borrar avances (23 dic 2026, Juan): el del capítulo abierto o varios desde el tracker. */
+  function avancesGuardados() {
+    const out = [];
+    librosOrdenados().forEach((b) => b.libros.forEach((l) => {
+      const caps = [];
+      for (let i = 1; i <= l.c; i += 1) {
+        const k = claveCap(l.n, i);
+        const leido = g(() => isCapLeido(l.n, i), false);
+        const av = leido ? 10 : Math.min(9, g(() => getEstudioMaxSec(k), 0) || 0);
+        if (av) caps.push({ k: k, n: i, leido: leido, av: av });
+      }
+      if (caps.length) out.push({ n: l.n, caps: caps });
+    }));
+    return out;
+  }
+  function borrar(keys) {
+    if (!keys.length) return;
+    borrarAvances(keys);
+    Object.assign(st, { sel: {}, selOk: false, unoOk: false, borrando: false });
+    if (st.capRef && keys.indexOf(claveCap(st.capRef.libro, st.capRef.cap)) >= 0) st.station = 0;
+    aviso(keys.length === 1 ? 'Avance borrado' : keys.length + ' avances borrados');
+    pintar();
   }
 
   function moverChips(dir) {
@@ -963,7 +1013,12 @@
       const av = Math.min(g(() => getEstudioMaxSec(actual), 0) || 0, 9);
       sigue = { t: libro + ' ' + cap, sub: 'Estudio profundo · 10 estaciones', meta: 'Estación ' + (av + 1) + ' de 10 · ' + ESTACIONES[av], btn: 'Continuar con ' + ESTACIONES[av], av: av, ref: { libro: libro, cap: cap }, abrir: () => abrirCapitulo(libro, cap) };
     } else if (d.destino) {
-      sigue = { t: d.destino.libro + ' ' + d.destino.capitulo, sub: 'El capítulo de la semana', meta: 'Estación 1 de 10 · ' + ESTACIONES[0], btn: 'Empezar el estudio', av: 0, ref: { libro: d.destino.libro, cap: d.destino.capitulo }, abrir: () => abrirCapitulo(d.destino.libro, d.destino.capitulo) };
+      const kD = claveCap(d.destino.libro, d.destino.capitulo);
+      const avD = Math.min(g(() => getEstudioMaxSec(kD), 0) || 0, 9);
+      // Terminado o empezado: se muestra como está, no como «Estación 1 de 10» (23 dic 2026).
+      if (g(() => isCapLeido(d.destino.libro, d.destino.capitulo), false)) sigue = { t: d.destino.libro + ' ' + d.destino.capitulo, sub: 'El capítulo de la semana', meta: 'Completado · 100%', btn: 'Volver al estudio', av: 10, ref: { libro: d.destino.libro, cap: d.destino.capitulo }, abrir: () => abrirCapitulo(d.destino.libro, d.destino.capitulo) };
+      else if (avD) sigue = { t: d.destino.libro + ' ' + d.destino.capitulo, sub: 'El capítulo de la semana', meta: 'Estación ' + (avD + 1) + ' de 10 · ' + ESTACIONES[avD], btn: 'Continuar con ' + ESTACIONES[avD], av: avD, ref: { libro: d.destino.libro, cap: d.destino.capitulo }, abrir: () => abrirCapitulo(d.destino.libro, d.destino.capitulo) };
+      else sigue = { t: d.destino.libro + ' ' + d.destino.capitulo, sub: 'El capítulo de la semana', meta: 'Estación 1 de 10 · ' + ESTACIONES[0], btn: 'Empezar el estudio', av: 0, ref: { libro: d.destino.libro, cap: d.destino.capitulo }, abrir: () => abrirCapitulo(d.destino.libro, d.destino.capitulo) };
     } else {
       sigue = { t: 'Paso Profundo', sub: 'Elige un capítulo para empezar', meta: '', btn: 'Elegir capítulo', av: 0, abrir: () => ir('capitulo', { lastMode: 'capitulo' }) };
     }
@@ -971,10 +1026,15 @@
 
     /* Por Capítulo (orden canónico) */
     const grupos = typeof BIBLIA_CANON_GRUPOS !== 'undefined' ? BIBLIA_CANON_GRUPOS : [];
+    const bC = partirBusca(st.qC);
+    const autoC = libroUnico(grupos.flatMap((gr) => gr.libros.map((l) => l.n)), bC.t);
     const canon = grupos.map((gr, i) => ({
       n: gr.nombre, cc: CCx[i % 5],
-      books: gr.libros.map((l) => ({ n: l.n, c: l.caps, open: st.oc === l.n, oc: st.oc === l.n ? 'on' : '', pick: set({ oc: st.oc === l.n ? '' : l.n }), caps: st.oc === l.n ? capsDe(l.n, l.caps, 'lector') : [] }))
-    }));
+      books: gr.libros.filter((l) => !bC.t || coincide(l.n, bC.t)).map((l) => {
+        const open = st.oc === l.n || autoC === l.n;
+        return { n: l.n, c: l.caps, open: open, oc: open ? 'on' : '', pick: set({ oc: st.oc === l.n ? '' : l.n }), caps: open ? capsDe(l.n, l.caps, 'lector').filter((c) => !bC.cap || c.n === String(bC.cap)) : [] };
+      })
+    })).filter((gr) => gr.books.length);
     const libroN = st.oc || (st.lectRef && st.lectRef.libro) || 'Génesis';
     const grupoAb = grupos.find((gr) => gr.libros.some((l) => l.n === libroN));
     const libroC = totalCaps(libroN) || ((grupoAb && grupoAb.libros.find((l) => l.n === libroN)) || {}).caps || 0;
@@ -1062,7 +1122,9 @@
     };
 
     /* Introducción */
-    const libroIntro = st.introLibro || st.ol || 'Juan';
+    const libroIntro = st.introLibro || st.ol || '';
+    const hayIntro = g(() => INTROS_DISPONIBLES.has(libroIntro), false);
+    const cap1 = libroIntro ? libroIntro + ' 1' : '';
     if (screen === 'metodo' && !st.introLibro && st.ol && g(() => INTROS_DISPONIBLES.has(st.ol), false) && !g(() => INTROS_LIBROS[st.ol], null)) {
       g(() => cargarIntroLibro(st.ol)).then(pintar);
     }
@@ -1070,7 +1132,7 @@
     const portada = (idat && idat.portada) || {};
     const poster = idat && idat.recursos && idat.recursos.poster;
     const introRaw = (idat && idat.bloques) || [];
-    const ib = st.ib === undefined ? 0 : st.ib;
+    const ib = st.ib === undefined ? -1 : st.ib;
     const introBlocks = introRaw.map((x, i) => ({
       t: x.titulo || '', d: x.descripcion || '', body: textoPlano(Object.assign({}, x, { titulo: undefined, descripcion: undefined })).join('\n\n'),
       open: ib === i, sign: ib === i ? '−' : '+', n: '0' + (i + 1), cc: CCx[i % 5], pick: () => { st.ib = st.ib === i ? -1 : i; pintar(); }
@@ -1079,7 +1141,11 @@
       t: portada.titulo || libroIntro, sub: portada.subtitulo || '',
       cita: portada.cita ? portada.cita + (portada.referencia ? ' · ' + portada.referencia : '') : '',
       caps: (totalCaps(libroIntro) || '') + ' capítulos',
-      poster: poster ? '/' + String(poster.preview || poster.full || '').replace(/^\//, '') : IMG + 'poster-juan.jpg',
+      hay: hayIntro, falta: !hayIntro,
+      btn: (hayEstudio(libroIntro, 1) ? 'Estudiar ' : 'Leer ') + cap1,
+      estudiar: () => { st.lastMode = 'metodo'; abrirCapitulo(libroIntro, 1); },
+      hayPoster: Boolean(poster), verPoster: () => { if (poster) abrir('/' + String(poster.full || poster.preview || '').replace(/^\//, '')); },
+      poster: poster ? '/' + String(poster.preview || poster.full || '').replace(/^\//, '') : '',
       posterAlt: poster ? (poster.alt || poster.titulo || '') : ''
     };
 
@@ -1087,6 +1153,9 @@
       sigue: sigue, stSegs: segs, stLines: segs.map((x, i) => x + ' ' + CCx[i % 5]),
       canon: canon, canonB: canon,
       libroAb: { n: libroN, c: libroC, caps: capsDe(libroN, libroC, 'lector') }, libroGrupo: grupoAb ? grupoAb.nombre : '',
+      libroIntro: { hay: g(() => INTROS_DISPONIBLES.has(libroN), false), l: 'Introducción a ' + libroN, go: () => abrirIntro(libroN) },
+      sinCap: bC.t && !canon.length ? 'No hay ningún libro con «' + st.qC.trim() + '».' : '', qC: st.qC,
+      uno: { hay: Boolean(ref) && (avance > 0 || g(() => isCapLeido(ref.libro, ref.cap), false)) && !st.unoOk, conf: Boolean(st.unoOk && ref), q: ref ? '¿Borrar tu avance de ' + ref.libro + ' ' + ref.cap + '?' : '', pedir: () => { st.unoOk = true; pintar(); }, no: () => { st.unoOk = false; pintar(); }, si: () => { if (ref) borrar([claveCap(ref.libro, ref.cap)]); } },
       introLbl: 'Introducción a ' + libroIntro, introBlocks: introBlocks, introB: introBlocks, intro: intro,
       lect: lect,
       cap: { titulo: ref ? ref.libro + ' ' + ref.cap : '' }, stations: stations, stationsB: stations,
@@ -1169,6 +1238,13 @@
     ['hoy', 'completo', 'profundizar', 'frase', 'racha', 'guardados', 'novedades', 'rifa', 'estudio', 'trackerFull',
       'lector', 'intro', 'estaciones', 'verRes', 'musica', 'config', 'pin', 'diario', 'splash', 'elegir', 'libro'].forEach((k) => { go[k] = set({ screen: k }); });
     PP_IDS.forEach((k) => { go[k] = set({ screen: k, lastMode: k }); });
+    go.metodo = () => ir('metodo', { lastMode: 'metodo', qL: '' });
+    go.capitulo = () => ir('capitulo', { lastMode: 'capitulo', qC: '' });
+    // Un solo tracker (23 dic 2026, Juan): una pantalla, y de ella siempre se vuelve a Paso Profundo.
+    go.tracker = go.trackerFull = () => ir('trackerFull', { lastMode: '', tb: 0 });
+    const DESDE = { metodo: 'Por Método', intro: 'Introducción', capitulo: 'Por Capítulo', trackerFull: 'Tu recorrido', versiculo: 'Por Versículo', estudio: 'Paso Profundo' };
+    const desde = DESDE[st.desde] ? st.desde : 'estudio';
+    go.atras = () => ir(desde);
     STEP_IDS.forEach((k, i) => { go[k] = abrirPaso(i); });
     go.hoy = () => {
       if (st.screen === 'splash') { salirBienvenida(); return; }
@@ -1194,14 +1270,15 @@
 
     const sec = PROF_ALL.indexOf(screen) >= 0 ? 'profundo' : (screen === 'musica' ? 'musica' : 'diario');
     let mainId = screen;
-    if (isList) mainId = sec === 'diario' ? 'hoyMain' : (sec === 'musica' ? 'musicaMain' : (screen === 'versiculo' ? 'verRes' : (screen === 'tracker' ? 'trackerFull' : (screen === 'capitulo' ? 'libro' : (screen === 'metodo' ? 'intro' : 'estaciones')))));
-    const pairMode = { verRes: 'versiculo', trackerFull: 'tracker', lector: 'capitulo', intro: 'metodo', libro: 'capitulo', estaciones: (st.lastMode === 'metodo' || st.lastMode === 'capitulo') ? st.lastMode : 'estudio' };
+    if (isList && screen === 'metodo' && !st.introLibro && !st.ol) mainId = 'metodoVacio';
+    else if (isList) mainId = sec === 'diario' ? 'hoyMain' : (sec === 'musica' ? 'musicaMain' : (screen === 'versiculo' ? 'verRes' : (screen === 'tracker' ? 'trackerFull' : (screen === 'capitulo' ? 'libro' : (screen === 'metodo' ? 'intro' : 'estaciones')))));
+    const pairMode = { verRes: 'versiculo', trackerFull: 'estudio', lector: st.desde === 'trackerFull' || st.desde === 'estudio' ? 'estudio' : 'capitulo', intro: 'metodo', libro: 'capitulo', estaciones: st.desde === 'trackerFull' ? 'estudio' : (st.lastMode === 'metodo' || st.lastMode === 'capitulo') ? st.lastMode : 'estudio' };
     const leftMode = screen === 'estudio' ? 'estudio' : (PP_IDS.indexOf(screen) >= 0 ? screen : (pairMode[screen] || 'estudio'));
     const L = { diario: sec === 'diario', profundo: sec === 'profundo', musica: sec === 'musica' };
     const lmo = {}; PP_IDS.forEach((k) => { lmo[k] = leftMode === k; });
     const m = { step: STEP_IDS.indexOf(mainId) >= 0, musicaMain: mainId === 'musicaMain', hoyMain: mainId === 'hoyMain' };
     ['silencio', 'texto', 'analisis', 'reflexion', 'siembra', 'completo', 'profundizar', 'frase', 'racha', 'guardados', 'novedades', 'rifa',
-      'trackerFull', 'lector', 'intro', 'estaciones', 'pin', 'diario', 'config', 'verRes', 'libro'].forEach((k) => { m[k] = mainId === k; });
+      'trackerFull', 'lector', 'intro', 'estaciones', 'pin', 'diario', 'config', 'verRes', 'libro', 'metodoVacio'].forEach((k) => { m[k] = mainId === k; });
     const diaIds = ['hoy', 'completo', 'profundizar', 'frase', 'racha', 'guardados', 'novedades', 'rifa', 'pin', 'diario', 'config'].concat(STEP_IDS);
     const nav = { diario: diaIds.indexOf(screen) >= 0 ? 'on' : '', profundo: PROF_ALL.indexOf(screen) >= 0 ? 'on' : '', musica: screen === 'musica' ? 'on' : '' };
 
@@ -1275,21 +1352,52 @@
 
     /* Paso Profundo */
     const bloquesRaw = librosOrdenados();
+    const bL = partirBusca(st.qL);
+    const autoL = libroUnico(bloquesRaw.flatMap((b) => b.libros.map((l) => l.n)), bL.t);
     const openB = st.ob;
+    const abreL = (l) => st.ol === l.n || autoL === l.n;
     const bloques = bloquesRaw.map((b, i) => ({
       num: String(b.num), name: b.name, desc: b.desc, count: b.libros.length + (b.libros.length === 1 ? ' libro' : ' libros'),
-      open: openB === b.num, cls: (openB === b.num ? 'open' : '') + (i === bloquesRaw.length - 1 ? ' last' : ''), cc: CC[i % 5],
+      open: bL.t ? true : openB === b.num, cls: (bL.t || openB === b.num ? 'open' : '') + (i === bloquesRaw.length - 1 ? ' last' : ''), cc: CC[i % 5],
       pick: set({ ob: openB === b.num ? 0 : b.num }),
-      books: b.libros.map((l) => ({ n: l.n, c: l.c, open: st.ol === l.n, oc: st.ol === l.n ? 'on' : '', pick: set({ ol: st.ol === l.n ? '' : l.n, introLibro: '' }), caps: st.ol === l.n ? capsDe(l.n, l.c, 'metodo') : [] }))
-    }));
+      books: b.libros.filter((l) => !bL.t || coincide(l.n, bL.t)).map((l) => ({ n: l.n, c: l.c, open: abreL(l), oc: abreL(l) ? 'on' : '', pick: set({ ol: st.ol === l.n ? '' : l.n, introLibro: '', ib: -1 }), caps: abreL(l) ? capsDe(l.n, l.c, 'metodo').filter((c) => !bL.cap || c.n === String(bL.cap)) : [] }))
+    })).filter((b) => b.books.length).map((b) => (bL.t ? Object.assign(b, { count: b.books.length + (b.books.length === 1 ? ' libro' : ' libros') }) : b));
     const totalLeidos = leidos();
-    const pct = Math.round(totalLeidos / 1189 * 100);
-    const trackBlq = bloquesRaw.map((b, i) => {
-      const total = b.libros.reduce((a, l) => a + l.c, 0);
-      const hechosB = b.libros.reduce((a, l) => a + g(() => _capsLeidosLibro(l.n, l.c), 0), 0);
-      const p = total ? Math.round(hechosB / total * 100) : 0;
-      return { num: String(b.num), name: b.name, prog: hechosB + ' de ' + total + ' caps · ' + p + '%', w: 'width: ' + p + '%', cc: CC[i % 5] };
-    });
+    const pctN = totalLeidos / 1189 * 100;
+    // Menos del 10 % se muestra con un decimal: con «0%» parecía que no había marcado nada (23 dic 2026).
+    const pct = pctN > 0 && pctN < 10 ? Math.max(0.1, pctN).toFixed(1).replace('.', ',') : Math.round(pctN);
+    const avs = sec === 'profundo' ? avancesGuardados() : [];
+    const elegidos = avs.flatMap((l) => l.caps.map((c) => c.k)).filter((k) => st.sel[k]);
+    const cuantos = (n) => n === 1 ? '1 capítulo' : n + ' capítulos';
+    const porc = (x) => (x > 0 && x < 10 ? Math.max(0.1, x).toFixed(1).replace('.', ',').replace(',0', '') : Math.round(x)) + '%';
+    const rec = {
+      pct: porc(pctN),
+      hay: avs.length > 0, btn: avs.length > 0 && !st.borrando, edit: Boolean(st.borrando), n: totalLeidos.toLocaleString('de-DE'),
+      t: totalLeidos === 1 ? 'capítulo estudiado' : 'capítulos estudiados', w: 'width: ' + Math.max(totalLeidos ? 1 : 0, pctN) + '%',
+      nota: st.borrando ? 'Toca los capítulos que quieras borrar.' : (avs.length ? 'Toca una etapa para ver tus capítulos.' : 'Cuando termines un estudio, tu avance aparece aquí.'),
+      borrar: () => { Object.assign(st, { borrando: true, sel: {}, selOk: false }); pintar(); }, salir: () => { Object.assign(st, { borrando: false, sel: {}, selOk: false }); pintar(); },
+      listo: st.borrando && elegidos.length > 0 && !st.selOk, listoL: 'Borrar ' + cuantos(elegidos.length), conf: st.borrando && elegidos.length > 0 && st.selOk,
+      q: '¿Borrar tu avance de ' + cuantos(elegidos.length) + '? Tu racha y tus estrellas no cambian.', pedir: () => { st.selOk = true; pintar(); }, no: () => { st.selOk = false; pintar(); }, si: () => borrar(elegidos),
+      etapas: bloquesRaw.map((b, i) => {
+        const total = b.libros.reduce((a, l) => a + l.c, 0);
+        const conAv = b.libros.map((l) => avs.find((x) => x.n === l.n)).filter(Boolean);
+        const hechosB = conAv.reduce((a, l) => a + l.caps.filter((c) => c.leido).length, 0);
+        const abierta = st.borrando ? conAv.length > 0 : st.tb === b.num;
+        return {
+          num: String(b.num), n: b.name, cc: CC[i % 5], prog: hechosB + ' de ' + total, pct: porc(total ? hechosB / total * 100 : 0), w: 'width: ' + (hechosB ? Math.max(2, hechosB / total * 100) : 0) + '%',
+          cls: (abierta ? 'on ' : '') + (st.borrando && !conAv.length ? 'no' : ''), exp: abierta ? 'true' : 'false', pick: () => { if (st.borrando) return; st.tb = abierta ? 0 : b.num; pintar(); },
+          open: abierta, nada: !conAv.length,
+          libros: abierta ? conAv.map((l) => ({
+            n: l.n, prog: l.caps.filter((c) => c.leido).length + ' de ' + totalCaps(l.n),
+            caps: l.caps.map((c) => ({
+              n: String(c.n), m: c.leido ? 'Listo' : c.av + ' de 10', cls: (c.leido ? 'fin ' : '') + (st.sel[c.k] ? 'sel' : ''), on: st.sel[c.k] ? 'true' : 'false',
+              aria: l.n + ' ' + c.n + ', ' + (c.leido ? 'terminado' : 'vas en la estación ' + (c.av + 1) + ' de 10'),
+              pick: () => { if (st.borrando) { if (st.sel[c.k]) delete st.sel[c.k]; else st.sel[c.k] = 1; st.selOk = false; pintar(); } else abrirCapitulo(l.n, c.n); }
+            }))
+          })) : []
+        };
+      })
+    };
 
     /* Modelo 2026 · Capítulos estudiados: la Biblia en miniatura (66 libros, cada uno se llena
        según lo estudiado) y el capítulo de la semana con su avance. */
@@ -1414,7 +1522,7 @@
       ppEntry: leftMode === 'estudio', ppMode: leftMode !== 'estudio',
       wsCls: isList ? 'show-left' : 'show-main',
       wsTitle: mainId === 'hoyMain' ? 'Hoy' : (mainId === 'musicaMain' ? 'Música' : (m.step ? S_NAMES[sIdx] : '')),
-      star: star, starDone: isA ? logoA : star, starSplash: isA ? logoA : PAPEL, logoA: logoA, railStar: PAPEL,  // el riel siempre es oscuro (21-12: el logo se perdía de día)
+      star: star, starDone: isA ? logoA : star, starSplash: isA ? logoA : star, logoA: logoA, railStar: PAPEL,  // el riel siempre es oscuro (21-12: el logo se perdía de día)
       inicial: (nombreVer.charAt(0) || '·').toUpperCase(), nombre: nombreVer,
       saludo: saludoDelDia(g(() => getActualTodayKey(), key), nombre, hora),
       apodoVer: String(perfil.apodo || '').trim() || (String(perfil.nombre || '').trim().split(/\s+/)[0] || 'Tu nombre'),
@@ -1485,7 +1593,7 @@
       guardNota: saved.length ? '' : 'Aún no tienes días guardados. Guarda uno desde Día completo.',
 
       /* Paso Profundo */
-      bloques: bloques, bloquesB: bloques, trackBlq: trackBlq, trackB: trackBlq,
+      bloques: bloques, bloquesB: bloques, rec: rec, atrasL: DESDE[desde], qL: st.qL, sinLibro: bL.t && !bloques.length ? 'No hay ningún libro con «' + st.qL.trim() + '».' : '',
       leidos: totalLeidos.toLocaleString('es-CO'), pendientes: (1189 - totalLeidos).toLocaleString('es-CO'), pct: pct + '%', pctW: 'width: ' + Math.max(pct, 1) + '%',
 
       /* Música */
@@ -1514,9 +1622,10 @@
       vidSrc: st.vidFun ? VID_FUN_DIR + st.vidFun + '.mp4' : 'rediseno/video/lanzamiento-2025.mp4?v=1',
       vidPoster: st.vidFun ? VID_FUN_DIR + st.vidFun + '.jpg' : 'rediseno/video/lanzamiento-2025.jpg?v=1',
       videosFun: expActual() === 'moderna' && st.screen === 'config' ? (buscarVideosFun(), VIDEOS_FUNCIONES).filter((v) => vidFunHay[v.f]).map((v) => ({ n: v.n, ver: () => { st.vidFun = v.f; ir('video', { vidDesde: 'config' }); } })) : [],
-      ldTag: isA0 ? 'Disfruta el Buen Camino.' : 'Una Vida a Todo Color.',
+      ldTag: isA0 ? 'Disfruta el Buen Camino.' : 'Mayor que mi realidad… es Su Verdad',
       ldStar: isA0 ? logoA : star,
-      splQ: isA0 ? '«Disfruta el Buen Camino.»' : '«Una Vida a Todo Color.»',
+      splQ: isA0 ? '«Disfruta el Buen Camino.»' : 'Mayor que mi\u00a0realidad… es\u00a0Su\u00a0Verdad',
+      anio: String(key).slice(0, 4), pieLink: () => abrir('https://lhscolweb.netlify.app/'), pieIG: () => abrir('https://instagram.com/lhscol'), pieStaff: () => abrir('https://lhscolweb.netlify.app/staff'),
       pinDots: [0, 1, 2, 3].map((i) => (i < pin.buf.length ? 'on' : '')),
       pinMsg: pin.modo === 'crear' ? 'Crea un PIN de 4 dígitos para tu diario.' : (pin.modo === 'confirmar' ? 'Escríbelo otra vez para confirmarlo.' : 'Solo tú puedes verlo. Ingresa tu PIN.'),
       keys: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', '⌫'].map((k) => ({ k: k, cls: k === '' ? 'blank' : '', pick: () => tecla(k) })),
@@ -1762,7 +1871,7 @@
   // Modelo 2027 · el video usa el color del día de la tarjeta de la frase (colores de los pasos).
   function estiloFrase2027(i) {
     const c = ['#97a4e6', '#6cc0c4', '#e6b24c', '#ff7f57', '#a3cc72'][i] || '#ff7f57';
-    const e = { id: 'color', atc: true, bg: c, ink: '#12110f', acc: '#12110f', mut: 'rgba(18,17,15,.66)', logo: '#12110f' };
+    const e = { id: 'color', atc: true, bg: c, ink: '#1b2145', acc: '#1b2145', mut: 'rgba(27,33,69,.72)', logo: '#1b2145' };
     e.css = '';
     return e;
   }
@@ -2205,6 +2314,8 @@
         el.__base = el.value;
         return;
       }
+      if (e.target.id === 'buscaLibro' || e.target.id === 'buscaLibroB') { st.qL = e.target.value; pintar(); return; }
+      if (e.target.id === 'buscaCap' || e.target.id === 'buscaCapB') { st.qC = e.target.value; pintar(); return; }
       if (e.target.id === 'drBusca' || e.target.id === 'drBuscaB') { pin.q = e.target.value; pintar(); }
     });
     raiz.addEventListener('keydown', (e) => {
