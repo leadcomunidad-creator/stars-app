@@ -207,7 +207,7 @@
    </button>
   </div>
   <div class="mdx only-b">
-   <header class="mdx-head"><h1 class="mdx-t">Paso Profundo</h1><span class="mdx-sub">{{ leidos }} de 1.189 capítulos estudiados</span></header>
+   <header class="mdx-head"><h1 class="mdx-t">Paso Profundo</h1></header>
    <button class="mdx-block c-texto" onClick="{{ openJuan }}">
     <span class="mdx-k">Sigue donde quedaste</span>
     <span class="mdx-big">{{ sigue.t }}</span>
@@ -222,7 +222,7 @@
      <button class="bx c-analisis" onClick="{{ go.versiculo }}"><span class="bx-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span><strong>Por Versículo</strong><span>Explicación con IA</span></button>
     </div>
    </section>
-   <button class="mdx-stat" onClick="{{ go.trackerFull }}"><span class="mdx-h">Capítulos estudiados</span><span class="num"><b>{{ leidos }}</b><span>de 1.189</span></span><span class="mdx-bar"><i style="{{ pctW }}"></i></span></button>
+   <button class="rch" onClick="{{ go.trackerFull }}"><span class="rch-c"><span class="k">Tu recorrido</span><strong>{{ rec.n }} {{ rec.t }}</strong><span class="rch-b" aria-hidden="true"><sc-for list="{{ rec.etapas }}" as="b" hint-placeholder-count="10"><i class="{{ b.cc }}"><u style="{{ b.w }}"></u></i></sc-for></span></span><span class="bx-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button>
    <button class="bx wide c-siembra" onClick="{{ openFil }}"><span class="tx"><span class="k">Capítulo de la semana</span><strong>{{ capSemana }}</strong></span><span class="bx-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button>
   </div>
  <p class="mx-note mx-center ver-padre">Conectando con las Verdades del Padre</p>
@@ -312,20 +312,6 @@
 </div>
 </sc-if>
 
- <sc-if value="{{ lmo.tracker }}" hint-placeholder-val="{{ false }}">
-<div class="only-a">
- <div class="wrap w stack" style="padding-top: 22px; padding-bottom: 32px">
-  <div class="card stack"><div class="label">Tracker de lectura</div><div class="h2">Tu recorrido por la Biblia</div><p class="body">Consulta lo leído, lo pendiente y continúa desde cualquier libro.</p><div style="display: flex; align-items: baseline; gap: 10px"><span class="h1">{{ pct }}</span><span class="meta">completado</span></div><span class="bar"><i style="{{ pctW }}"></i></span><div class="grid"><div class="stat"><b>{{ leidos }}</b><span class="meta">Leídos</span></div><div class="stat"><b>1.189</b><span class="meta">Total</span></div><div class="stat"><b>{{ pendientes }}</b><span class="meta">Pendientes</span></div></div><button class="btn" onClick="{{ go.trackerFull }}">Abrir tracker completo</button></div>
- </div>
- </div>
-<div class="only-b mx">
-<div class="wrap w mx-in mxs">
- <section class="mx-block c-siembra"><span class="mx-k">Tracker de lectura · Tu recorrido por la Biblia</span><span class="mx-num"><b>{{ pct }}</b><span>completado</span></span><p class="mx-p">Consulta lo leído, lo pendiente y continúa desde cualquier libro.</p></section>
- <div class="tk3"><div class="c-silencio"><b>{{ leidos }}</b><span>Leídos</span></div><div class="c-texto"><b>1.189</b><span>Total</span></div><div class="c-analisis"><b>{{ pendientes }}</b><span>Pendientes</span></div></div>
- <button class="pill solid big" onClick="{{ go.trackerFull }}">Abrir tracker completo</button>
-</div>
-</div>
-</sc-if>
 </div>
 </sc-if>
 
@@ -602,32 +588,24 @@
 
 
 <sc-if value="{{ m.trackerFull }}" hint-placeholder-val="{{ false }}">
-<div class="only-a">
-<div class="sec-profundo"><div class="wrap w stack" style="padding-top: 52px; padding-bottom: 32px">
- <button class="label" style="text-align: left" onClick="{{ go.tracker }}">‹ Paso Profundo</button>
- <h1 class="h1">Tracker de lectura</h1><p class="body">Tu recorrido completo por la Biblia.</p>
- <div class="grid"><div class="card stat"><b>1.189</b><span class="meta">Total capítulos</span></div><div class="card stat"><b>{{ leidos }}</b><span class="meta">Leídos</span></div><div class="card stat"><b>{{ pendientes }}</b><span class="meta">Pendientes</span></div><div class="card stat"><b>{{ pct }}</b><span class="meta">Progreso</span></div></div>
- <p class="meta">El progreso se marca automáticamente al completar las 10 estaciones del estudio de cada capítulo.</p>
- <sc-if value="{{ av.hay }}"><section class="avs"><div class="avs-h"><h2 class="h2">Tus avances</h2><button class="avx" onClick="{{ av.todo }}">{{ av.todoL }}</button></div><p class="meta">Toca los capítulos que quieras volver a empezar. Tu racha y tus estrellas no cambian.</p>
-  <sc-for list="{{ av.libros }}" as="l"><div class="avl {{ l.cc }}"><div class="avl-h"><strong>{{ l.n }}</strong><button onClick="{{ l.todo }}">{{ l.todoL }}</button></div><div class="avl-c"><sc-for list="{{ l.caps }}" as="c"><button class="{{ c.cls }}" aria-pressed="{{ c.on }}" aria-label="{{ c.aria }}" onClick="{{ c.pick }}"><b>{{ c.n }}</b><span>{{ c.m }}</span></button></sc-for></div></div></sc-for>
-  <sc-if value="{{ av.btn }}"><button class="btn" onClick="{{ av.pedir }}">{{ av.btnL }}</button></sc-if>
-  <sc-if value="{{ av.conf }}"><div class="avq"><strong>{{ av.q }}</strong><span class="avq-b"><button class="btn" onClick="{{ av.si }}">Sí, borrar</button><button class="btn ghost" onClick="{{ av.no }}">Cancelar</button></span></div></sc-if></section></sc-if>
- <sc-for list="{{ trackBlq }}" as="b" hint-placeholder-count="10"><div class="blq"><button><span class="num">{{ b.num }}</span><span style="flex: 1"><span class="h3" style="display: block">{{ b.name }}</span><span class="meta">{{ b.prog }}</span><span class="bar"><i style="{{ b.w }}"></i></span></span><span class="chev">›</span></button></div></sc-for>
+<div class="only-a"><div class="sec-profundo"><div class="wrap w stack" style="padding-top: 52px; padding-bottom: 32px">
+ <button class="label" style="text-align: left" onClick="{{ go.estudio }}">‹ Paso Profundo</button>
+ <header class="rcd-h"><h1 class="h1">Tu recorrido</h1><div class="rcd-n"><b>{{ rec.n }}</b><span>{{ rec.t }}<br>de 1.189</span></div><span class="rcd-b"><i style="{{ rec.w }}"></i></span></header>
+ <div class="rcd-top"><p>{{ rec.nota }}</p><sc-if value="{{ rec.btn }}"><button class="avx" onClick="{{ rec.borrar }}">Borrar avances</button></sc-if><sc-if value="{{ rec.edit }}"><button class="avx" onClick="{{ rec.salir }}">Cancelar</button></sc-if></div>
+ <div class="rcd"><sc-for list="{{ rec.etapas }}" as="b" hint-placeholder-count="10"><section class="rcd-e {{ b.cc }} {{ b.cls }}"><button class="rcd-r" aria-expanded="{{ b.exp }}" onClick="{{ b.pick }}"><span class="n">{{ b.num }}</span><span class="tx"><strong>{{ b.n }}</strong><span class="br"><i style="{{ b.w }}"></i></span></span><span class="pr">{{ b.prog }}</span></button>
+  <sc-if value="{{ b.open }}"><div class="rcd-l"><sc-if value="{{ b.nada }}"><p>Todavía no has estudiado capítulos de esta etapa.</p></sc-if><sc-for list="{{ b.libros }}" as="l"><div><div class="rcd-t"><strong>{{ l.n }}</strong><span>{{ l.prog }}</span></div><div class="avl-c"><sc-for list="{{ l.caps }}" as="c"><button class="{{ c.cls }}" aria-pressed="{{ c.on }}" aria-label="{{ c.aria }}" onClick="{{ c.pick }}"><b>{{ c.n }}</b><span>{{ c.m }}</span></button></sc-for></div></div></sc-for></div></sc-if></section></sc-for></div>
+ <sc-if value="{{ rec.listo }}"><div class="rcd-pie"><button class="btn" onClick="{{ rec.pedir }}">{{ rec.listoL }}</button></div></sc-if>
+ <sc-if value="{{ rec.conf }}"><div class="rcd-pie"><div class="avq"><strong>{{ rec.q }}</strong><span class="avq-b"><button class="btn" onClick="{{ rec.si }}">Sí, borrar</button><button class="btn ghost" onClick="{{ rec.no }}">No</button></span></div></div></sc-if>
+</div></div></div>
+<div class="only-b mx"><div class="wrap w mx-in">
+ <button class="mx-back" onClick="{{ go.estudio }}">‹ Paso Profundo</button>
+ <header class="rcd-h"><h1 class="mx-t">Tu recorrido</h1><div class="rcd-n"><b>{{ rec.n }}</b><span>{{ rec.t }}<br>de 1.189</span></div><span class="rcd-b"><i style="{{ rec.w }}"></i></span></header>
+ <div class="rcd-top"><p>{{ rec.nota }}</p><sc-if value="{{ rec.btn }}"><button class="avx" onClick="{{ rec.borrar }}">Borrar avances</button></sc-if><sc-if value="{{ rec.edit }}"><button class="avx" onClick="{{ rec.salir }}">Cancelar</button></sc-if></div>
+ <div class="rcd"><sc-for list="{{ rec.etapas }}" as="b" hint-placeholder-count="10"><section class="rcd-e {{ b.cc }} {{ b.cls }}"><button class="rcd-r" aria-expanded="{{ b.exp }}" onClick="{{ b.pick }}"><span class="n">{{ b.num }}</span><span class="tx"><strong>{{ b.n }}</strong><span class="br"><i style="{{ b.w }}"></i></span></span><span class="pr">{{ b.prog }}</span></button>
+  <sc-if value="{{ b.open }}"><div class="rcd-l"><sc-if value="{{ b.nada }}"><p>Todavía no has estudiado capítulos de esta etapa.</p></sc-if><sc-for list="{{ b.libros }}" as="l"><div><div class="rcd-t"><strong>{{ l.n }}</strong><span>{{ l.prog }}</span></div><div class="avl-c"><sc-for list="{{ l.caps }}" as="c"><button class="{{ c.cls }}" aria-pressed="{{ c.on }}" aria-label="{{ c.aria }}" onClick="{{ c.pick }}"><b>{{ c.n }}</b><span>{{ c.m }}</span></button></sc-for></div></div></sc-for></div></sc-if></section></sc-for></div>
+ <sc-if value="{{ rec.listo }}"><div class="rcd-pie"><button class="pill solid big" onClick="{{ rec.pedir }}">{{ rec.listoL }}</button></div></sc-if>
+ <sc-if value="{{ rec.conf }}"><div class="rcd-pie"><div class="avq"><strong>{{ rec.q }}</strong><span class="avq-b"><button class="pill solid big" onClick="{{ rec.si }}">Sí, borrar</button><button class="pill line" onClick="{{ rec.no }}">No</button></span></div></div></sc-if>
 </div></div>
-</div>
-<div class="only-b mx">
-<div class="wrap w mx-in">
- <button class="mx-back" onClick="{{ go.tracker }}">‹ Paso Profundo</button>
- <header class="mx-head"><h1 class="mx-t">Tracker de lectura</h1><p class="mx-sub">Tu recorrido completo por la Biblia.</p></header>
- <div class="tkf"><div class="mx-num"><b>{{ leidos }}</b><span>de 1.189 capítulos · {{ pct }}</span></div><div class="tk3"><div class="c-silencio"><b>1.189</b><span>Total capítulos</span></div><div class="c-texto"><b>{{ leidos }}</b><span>Leídos</span></div><div class="c-analisis"><b>{{ pendientes }}</b><span>Pendientes</span></div></div></div>
- <p class="mx-note">El progreso se marca automáticamente al completar las 10 estaciones del estudio de cada capítulo.</p>
- <sc-if value="{{ av.hay }}"><section class="avs"><div class="avs-h"><h2 class="avs-t">Tus avances</h2><button class="avx" onClick="{{ av.todo }}">{{ av.todoL }}</button></div><p class="mx-note">Toca los capítulos que quieras volver a empezar. Tu racha y tus estrellas no cambian.</p>
-  <sc-for list="{{ av.libros }}" as="l"><div class="avl {{ l.cc }}"><div class="avl-h"><strong>{{ l.n }}</strong><button onClick="{{ l.todo }}">{{ l.todoL }}</button></div><div class="avl-c"><sc-for list="{{ l.caps }}" as="c"><button class="{{ c.cls }}" aria-pressed="{{ c.on }}" aria-label="{{ c.aria }}" onClick="{{ c.pick }}"><b>{{ c.n }}</b><span>{{ c.m }}</span></button></sc-for></div></div></sc-for>
-  <sc-if value="{{ av.btn }}"><button class="pill solid big" onClick="{{ av.pedir }}">{{ av.btnL }}</button></sc-if>
-  <sc-if value="{{ av.conf }}"><div class="avq"><strong>{{ av.q }}</strong><span class="avq-b"><button class="pill solid big" onClick="{{ av.si }}">Sí, borrar</button><button class="pill line" onClick="{{ av.no }}">Cancelar</button></span></div></sc-if></section></sc-if>
- <div class="tkb"><sc-for list="{{ trackB }}" as="b" hint-placeholder-count="10"><div class="tkb-r {{ b.cc }}"><span class="n">{{ b.num }}</span><span class="tx"><strong>{{ b.name }}</strong><span class="br"><i style="{{ b.w }}"></i></span><span class="pr">{{ b.prog }}</span></span></div></sc-for></div>
-</div>
-</div>
 </sc-if>
 
 <sc-if value="{{ m.libro }}" hint-placeholder-val="{{ false }}">
@@ -647,7 +625,7 @@
 <sc-if value="{{ m.lector }}" hint-placeholder-val="{{ false }}">
 <div class="only-a">
 <div class="sec-profundo"><div class="wrap stack" style="padding-top: 52px; padding-bottom: 32px">
- <button class="label" style="text-align: left" onClick="{{ go.capitulo }}">‹ Por Capítulo</button>
+ <button class="label" style="text-align: left" onClick="{{ go.atras }}">‹ {{ atrasL }}</button>
  <div class="label mut">Lectura por capítulo</div><div class="oirrow lect-top"><h1 class="h1">{{ lect.t }}</h1><sc-if value="{{ oir.hay }}" hint-placeholder-val="{{ false }}"><button class="speak oir {{ oir.on }}" onClick="{{ oir.go }}" aria-label="{{ oir.aria }}" title="{{ oir.aria }}">{{ oir.ico }}</button></sc-if></div><p class="body">Lee primero el texto. Profundiza cuando estés listo.</p>
  <div class="seg" style="max-width: 280px"><button class="{{ ver.nbla }}" onClick="{{ setVer.nbla }}">NBLA</button><button class="{{ ver.msg }}" onClick="{{ setVer.msg }}">MSG</button></div>
  <div class="read lect-v"><sc-for list="{{ lect.v }}" as="b" hint-placeholder-count="5"><p><span class="vnum">{{ b.r }}</span>{{ b.t }}</p></sc-for></div>
@@ -656,7 +634,7 @@
 </div>
 <div class="only-b mx">
 <div class="wrap mx-in">
- <button class="mx-back" onClick="{{ go.capitulo }}">‹ Por Capítulo</button>
+ <button class="mx-back" onClick="{{ go.atras }}">‹ {{ atrasL }}</button>
  <section class="mx-block c-texto wsx"><span class="mx-k">Lectura por capítulo</span><div class="oirrow lect-top"><strong class="mx-big">{{ lect.t }}</strong><sc-if value="{{ oir.hay }}" hint-placeholder-val="{{ false }}"><button class="speak oir {{ oir.on }}" onClick="{{ oir.go }}" aria-label="{{ oir.aria }}" title="{{ oir.aria }}">{{ oir.ico }}</button></sc-if></div><p class="mx-p">Lee primero el texto. Profundiza cuando estés listo.</p><span class="vtog"><button class="{{ ver.nbla }}" onClick="{{ setVer.nbla }}">NBLA</button><button class="{{ ver.msg }}" onClick="{{ setVer.msg }}">MSG</button></span></section>
  <div class="lx"><sc-for list="{{ lect.v }}" as="b" hint-placeholder-count="5"><p><span class="vn">{{ b.r }}</span>{{ b.t }}</p></sc-for></div>
  <div class="lx-nav"><button class="rnd" onClick="{{ lect.prev }}" aria-label="{{ lect.prevT }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button><button class="pill solid big" onClick="{{ lect.estudiar }}">Estudiar {{ lect.t }}</button><button class="rnd" onClick="{{ lect.next }}" aria-label="{{ lect.nextT }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button></div>
@@ -696,7 +674,7 @@
 <sc-if value="{{ m.estaciones }}" hint-placeholder-val="{{ false }}">
 <div class="only-a">
 <div class="sec-profundo"><div class="wrap w stack" style="padding-top: 52px; padding-bottom: 32px">
- <button class="label" style="text-align: left" onClick="{{ go.metodo }}">‹ {{ cap.titulo }}</button>
+ <button class="label" style="text-align: left" onClick="{{ go.atras }}">‹ {{ atrasL }}</button>
  <div class="studyhero stack" style="gap: 8px; align-items: center"><div class="label">S · T · A · R · S</div><h1 class="h1">{{ cap.titulo }}</h1><span class="meta">Estudio profundo · 10 estaciones</span><button class="btn ghost" onClick="{{ compartir }}">Compartir estudio</button></div>
  <div class="card"><div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><span class="body"><b style="color: var(--ink)">Estás aquí</b> · Estación {{ st.n }} de 10</span><span class="badge">{{ stBadge }}</span></div><div class="trail"><sc-for list="{{ trail }}" as="t" hint-placeholder-count="10"><i class="{{ t.cls }}" style="{{ t.pos }}"></i></sc-for></div></div>
  <div class="est-row"><button class="est-arr" onClick="{{ chipsMove.prev }}" aria-label="Ver estaciones anteriores">‹</button><div class="chips est-chips" ref="{{ chipsRef }}"><sc-for list="{{ stations }}" as="x" hint-placeholder-count="10"><button class="{{ x.st }}" onClick="{{ x.pick }}">{{ x.n }} · {{ x.l }}</button></sc-for></div><button class="est-arr" onClick="{{ chipsMove.next }}" aria-label="Ver estaciones siguientes">›</button></div>
@@ -714,7 +692,7 @@
 </div>
 <div class="only-b mx">
 <div class="wrap w mx-in">
- <button class="mx-back" onClick="{{ go.metodo }}">‹ {{ cap.titulo }}</button>
+ <button class="mx-back" onClick="{{ go.atras }}">‹ {{ atrasL }}</button>
  <section class="mx-block c-texto es-h wsx"><span class="mx-k">Estudio profundo · 10 estaciones</span><strong class="mx-big">{{ cap.titulo }}</strong><span class="mx-k es-pr">Estación {{ st.n }} de 10 · {{ stBadge }}</span><button class="pill line" style="align-self: flex-start" onClick="{{ compartir }}">Compartir estudio</button></section>
  <nav class="es-step" aria-label="Estaciones"><sc-for list="{{ stationsB }}" as="x" hint-placeholder-count="10"><button class="es-d {{ x.st }}" onClick="{{ x.pick }}" aria-label="{{ x.l }}">{{ x.n2 }}</button></sc-for></nav>
  <article class="es-c k-{{ st.kind }}"><span class="mx-k2">{{ cap.titulo }} · Estación {{ st.n }} de 10</span><div class="oirrow"><h2 class="es-t">{{ st.l }}</h2><sc-if value="{{ oir.hay }}" hint-placeholder-val="{{ false }}"><button class="speak oir {{ oir.on }}" onClick="{{ oir.go }}" aria-label="{{ oir.aria }}" title="{{ oir.aria }}">{{ oir.ico }}</button></sc-if></div><p class="es-lead">{{ st.lead }}</p>
