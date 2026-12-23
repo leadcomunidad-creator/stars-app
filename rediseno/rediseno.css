@@ -2356,11 +2356,12 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 .casacard .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
 .casacard .k{font:500 13px/17px var(--f-ui);color:var(--tz);opacity:.8}
 .casacard strong{font:700 20px/24px var(--f-d);letter-spacing:-.02em}
-.casacard .fl{width:36px;height:36px;flex:none;border-radius:999px;display:grid;place-items:center;background:var(--tz);color:var(--fz);font:600 16px/1 var(--f-ui)}
-/* de día: azul noche sobre crema; de noche, el espejo: crema sobre azul noche */
+.casacard .fl{width:36px;height:36px;flex:none;border-radius:999px;display:grid;place-items:center;background:var(--claro);color:var(--tinta);font:600 16px/1 var(--f-ui)}
+/* de día, azul noche sobre crema; de noche, un azul más claro que el fondo (opción 1, Juan, 23 dic). Los iconitos de color van en los dos */
 [data-theme="b-alba"]{--fz:var(--tinta);--tz:var(--claro)}
-[data-theme="b-noche"]{--fz:var(--claro);--tz:var(--tinta)}
-[data-theme^="b-"] .hoyb .todaycard > .btn{background:var(--fz) !important;color:var(--tz) !important}
+[data-theme="b-noche"]{--fz:#3a4275;--tz:var(--claro)}
+[data-theme="b-noche"] .hoyb .todaycard > .btn,[data-theme="b-noche"] .hoyhero .btn.hm-go{background:var(--step-silencio) !important;color:var(--tinta) !important}
+[data-theme="b-alba"] .hoyb .todaycard > .btn{background:var(--fz) !important;color:var(--tz) !important}
 [data-theme^="b-"] .hoyb .hondo > button,[data-theme^="b-"] .trio > .extra{background:var(--fz) !important;border-color:var(--fz) !important;color:var(--tz)}
 [data-theme^="b-"] .hoyb .hondo strong,[data-theme^="b-"] .hoyb .hondo .meta,[data-theme^="b-"] .trio > .extra strong,[data-theme^="b-"] .trio > .extra .meta,[data-theme^="b-"] .trio > .extra .quote{color:var(--tz)}
 [data-theme^="b-"] .hoyb .hondo .meta,[data-theme^="b-"] .trio > .extra .meta{opacity:.8}
