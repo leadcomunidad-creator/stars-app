@@ -1,9 +1,9 @@
 /* ══════════════════════════════════════════════
-   S · T · A · R · S · Service Worker v55
+   S · T · A · R · S · Service Worker v56
    Activación inmediata y actualización al abrir o retomar la PWA
    JSON dinámicos: Network-first sin caché agresivo
 ══════════════════════════════════════════════ */
-const SW_VERSION = 'stars-v55';
+const SW_VERSION = 'stars-v56';
 const CACHE_NAME = SW_VERSION;
 const SHELL_FILES = [
   '/',

@@ -124,6 +124,8 @@
 .mark > .base{opacity:.16}
 .mark > .lit{position:absolute;inset:0;-webkit-mask-image:conic-gradient(#000 0 var(--deg),transparent var(--deg));mask-image:conic-gradient(#000 0 var(--deg),transparent var(--deg))}
 .d0{--deg:0deg}.d1{--deg:72deg}.d2{--deg:144deg}.d3{--deg:216deg}.d4{--deg:288deg}.d5{--deg:360deg}
+/* 23 dic 2026: con los 5 pasos hechos no va la máscara; dejaba una rayita vertical en la punta de arriba */
+.d5 > .lit{-webkit-mask-image:none;mask-image:none}
 .poster{position:relative;overflow:hidden;flex:none;height:200px}
 .poster > img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.15) 72%,transparent 88%);mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.15) 72%,transparent 88%)}
 .poster{overflow:visible}
@@ -1135,7 +1137,7 @@
  .hoya > .rachacard{grid-column:2;grid-row:1}
  .hoya > .blogline{grid-column:2;grid-row:2;align-self:start}
  .hoyb > .rachacard{grid-column:2;grid-row:2}
- .hoyb > .blogline{grid-column:2;grid-row:3;align-self:start}
+ .hoyb > .casacard{grid-column:2;grid-row:3;align-self:start}
  .hoya > section.narrow-only{grid-column:1 / -1;grid-row:3}
  .hoyb > section.narrow-only{grid-column:1 / -1;grid-row:4}
  .hoya .pills5{max-width:none}
@@ -1161,7 +1163,7 @@
  .hoya > .rachacard{grid-column:2 !important;grid-row:2 !important}
  .hoya > .blogline{grid-column:2 !important;grid-row:3 !important}
  .hoyb > .rachacard{grid-column:2 !important;grid-row:3 !important}
- .hoyb > .blogline{grid-column:2 !important;grid-row:4 !important}
+ .hoyb > .casacard{grid-column:2 !important;grid-row:4 !important}
  .hoya .dia .ttl{font-size:46px;line-height:50px}
  .hoya .dia .ref,.hoyb .todaycard .ref{font-size:21px;line-height:28px}
  .hoyb .todaycard .ttl{font-size:42px;line-height:46px;max-width:calc(100% - 150px)}
@@ -1959,7 +1961,7 @@
  .hoyb > section.narrow-only > .label{grid-column:1 !important;grid-row:3 !important;margin-bottom:-8px}
  .hoyb > section.narrow-only > .hondo{grid-column:1 !important;grid-row:4 / span 2 !important;grid-auto-rows:minmax(0,1fr);align-self:stretch}
  .hoyb > .rachacard{grid-column:2 !important;grid-row:4 !important}
- .hoyb > .blogline{grid-column:2 !important;grid-row:5 !important;align-self:stretch}
+ .hoyb > .casacard{grid-column:2 !important;grid-row:5 !important;align-self:stretch}
  .hoyb .hondo > button > strong{white-space:nowrap}
 }
 .frame.b .stepmain .steprow > .stepback{background:transparent !important;border:1.5px solid currentColor !important;color:inherit !important}
@@ -2268,7 +2270,7 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 /* 22 dic 2026: sin tarjeta de mensaje en Hoy, «Tu racha» llena la columna en tablet vertical */
 @container (min-width: 600px) and (max-width: 999px){
  .hoya > .rachacard:not(:has(~ .blogcap)){grid-row:3 / span 2 !important;align-self:stretch}
- .hoyb > .rachacard:not(:has(~ .blogline)){grid-row:4 / span 2 !important;align-self:stretch}
+ .hoyb > .rachacard:not(:has(~ .casacard)){grid-row:4 / span 2 !important;align-self:stretch}
 }
 
 /* 23 dic 2026 (Juan): buscador que filtra, franja visible de noche, introducción sin difuminado y borrar avances */
@@ -2345,3 +2347,26 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 .ld-pie{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;margin-top:10px;font:400 13px/20px var(--f-ui);color:var(--ink-muted)}
 .ld-pie-r{display:inline-flex;align-items:center;gap:6px}
 .ld-pie-r > button{padding:6px 2px !important;font:inherit;color:inherit;display:inline-flex}
+
+/* ═════════ 23 dic 2026 (Juan): Paso Diario de día con más fuerza, y Música sin la franja de arriba ═════════ */
+@container app (max-width: 999px){.sec-musica .mx-in.mz2{padding-top:0}}
+@container app (min-width: 1000px){.ws-left .sec-musica .mx-in.mz2{padding-top:28px}}
+.casacard{display:flex !important;align-items:center;gap:16px;width:100%;text-align:left !important;padding:16px 20px !important;border-radius:var(--r-card);background:var(--tinta) !important;color:var(--claro);min-height:88px}
+[data-theme="b-noche"] .casacard{background:var(--surface-raised) !important;border:1px solid var(--line) !important}
+.casacard > img{width:56px;height:56px;object-fit:contain;flex:none}
+.casacard .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.casacard .k{font:500 13px/17px var(--f-ui);color:var(--claro);opacity:.8}
+.casacard strong{font:700 20px/24px var(--f-d);letter-spacing:-.02em}
+.casacard .fl{width:36px;height:36px;flex:none;border-radius:999px;display:grid;place-items:center;background:var(--claro);color:var(--tinta);font:600 16px/1 var(--f-ui)}
+[data-theme="b-alba"] .hoyb .todaycard > .btn{background:var(--tinta) !important;color:var(--claro) !important}
+[data-theme="b-alba"] .hoyb .hondo > button,[data-theme="b-alba"] .trio > .extra{background:var(--tinta) !important;border-color:var(--tinta) !important;color:var(--claro)}
+[data-theme="b-alba"] .hoyb .hondo strong,[data-theme="b-alba"] .hoyb .hondo .meta,[data-theme="b-alba"] .trio > .extra strong,[data-theme="b-alba"] .trio > .extra .meta,[data-theme="b-alba"] .trio > .extra .quote{color:var(--claro)}
+[data-theme="b-alba"] .hoyb .hondo .meta,[data-theme="b-alba"] .trio > .extra .meta{opacity:.8}
+[data-theme="b-alba"] .hoyb .hondo .ic{color:var(--tinta);background:var(--step-analisis)}
+[data-theme="b-alba"] .hoyb .hondo > button:nth-child(2) .ic{background:var(--step-texto)}
+[data-theme="b-alba"] .hoyb .hondo > button:nth-child(3) .ic{background:var(--step-reflexion)}
+[data-theme="b-alba"] .hoyb > .rachacard{background:var(--step-silencio) !important;border-color:var(--step-silencio) !important}
+[data-theme="b-alba"] .hoyb > .rachacard :is(.meta,.rtop b,.day){color:var(--tinta)}
+[data-theme="b-alba"] .hoyb > .rachacard .day > i{border-color:var(--tinta);color:var(--tinta)}
+[data-theme="b-alba"] .hoyb > .rachacard .day.done > i{background:var(--tinta);color:var(--claro)}
+[data-theme="b-alba"] .hoyb > .rachacard .day.rest > i::after{color:var(--tinta)}

@@ -374,7 +374,7 @@
     const pt = devo.profundizar_texto || {};
     const ref = String(devo.versiculo || '').replace(/\s*\((NBLA|MSG)\)\s*$/i, '');
     // 21 dic 2026 (Juan): en A Todo Color la cabecera es «Una vida a todo color», el cierre
-    // «Él vino a ser tu vida.» y el enlace es Un solo link. Va con el modelo (no con la fecha),
+    // «Él vino a ser tu vida.» y el enlace es la página de la temporada (23 dic). Va con el modelo (no con la fecha),
     // para que el administrador lo pruebe antes del 1 de enero.
     const atc = expActual() === 'moderna';
     return {
@@ -1542,7 +1542,8 @@
       // Solo en iPhone/iPad, en A Todo Color; al tocarlo se cierra para siempre en ese aparato.
       avisoIphone: AVISO_IPHONE && expActual() === 'moderna' && /iPhone|iPad|iPod/.test(navigator.userAgent || '') && !pref('stars_aviso_iphone', ''),
       cerrarAvisoIphone: () => { setPref('stars_aviso_iphone', '1'); pintar(); },
-      abrirBlog: () => { if (expActual() === 'moderna') { window.open(UN_SOLO_LINK, '_blank', 'noopener'); return; } if (typeof abrirBlog === 'function') abrirBlog(); },
+      casa: casaCard(),
+      abrirBlog: () => { if (expActual() === 'moderna') { window.open(casaCard().url, '_blank', 'noopener'); return; } if (typeof abrirBlog === 'function') abrirBlog(); },
       capSemana: d.destino ? d.destino.libro + ' ' + d.destino.capitulo : 'el capítulo',
       openFil: () => { if (d.destino) abrirCapitulo(d.destino.libro, d.destino.capitulo); else aviso('No se pudo identificar el capítulo de hoy'); },
       stepCls: 's' + (sIdx + 1), stepL: S_LET[sIdx], stepNum: String(sIdx + 1), stepName: S_NAMES[sIdx],
@@ -1829,7 +1830,11 @@
   /* 22 dic 2026: aviso de iPhone APAGADO (falta decisión de Juan). El diario se guarda en la cuenta, no solo en el celular: quitar la app
      solo perdería lo que aún diga «Pendiente de subir». Para encenderlo: true. */
   const AVISO_IPHONE = false;
-  const UN_SOLO_LINK = 'https://lhscolweb.netlify.app/unlink';
+  /* 23 dic 2026 (Juan): «Un solo link» es algo interno y no le dice nada a la gente.
+     El cuadro de abajo lleva a la página de la temporada. */
+  function casaCard() {
+    return { img: IMG + 'temporada-v.png', k: 'Temporada 2027', t: 'Una vida a todo color', url: 'https://lhscolweb.netlify.app/atodocolor' };
+  }
   const ANTERIOR_HASTA = new Date(2027, 1, 1, 0, 0, 0);
   function ahoraModelo() { return window.ADMIN_DATE ? new Date(window.ADMIN_DATE) : new Date(); }
   function atcLanzado() { return ahoraModelo() >= ATC_DESDE; }
