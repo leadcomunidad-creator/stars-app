@@ -31,7 +31,7 @@
   const PL_KEY = { Word: 'Para escuchar la Palabra', Spirit: 'Para meditar y orar', Music: 'Para disfrutar', Work: 'Para enfocarse', Happy: 'Para celebrar' };
   const PL_CC = { Word: 'c-texto', Spirit: 'c-silencio', Music: 'c-analisis', Work: 'c-reflexion', Happy: 'c-siembra' };
   const PL_MOM = { Word: 'Al leer la Palabra', Spirit: 'Para tu Silencio', Music: 'Para cualquier momento', Work: 'Al estudiar o trabajar', Happy: 'Para celebrar' };
-  const LANDING_DIARIO = [['S', 'Silencio', '5 min', 'Detente un momento, aquieta tu atención y haz una oración breve.'], ['T', 'Texto', '3 min', 'Lee el pasaje en The Message y NBLA.'], ['A', 'Análisis', '3 min', 'Comprende el mensaje central del texto.'], ['R', 'Reflexión', '2 min', 'Responde con sinceridad a una pregunta para tu día.'], ['S', 'Siembra', '2 min', 'Convierte tu reflexión en una práctica concreta.']];
+  const LANDING_DIARIO = [['S', 'Silencio', '5 min', 'Detente un momento, aquieta tu atención y haz una oración breve.'], ['T', 'Texto', '3 min', 'Lee el pasaje en The Message y NBLA.'], ['A', 'Análisis', '3 min', 'Comprende el mensaje central del texto.'], ['R', 'Reflexión', '2 min', 'Responde con sinceridad a una pregunta para tu día.'], ['S', 'Sembrar', '2 min', 'Convierte tu reflexión en una práctica concreta.']];
   const LANDING_PROFUNDO = [['S', 'Silencio', '5 min', 'Para el corazón. Oración breve.'], ['T', 'Texto', '15 min', 'MSG + NBLA en paralelo.'], ['A', 'Análisis', '20 min', '10 estaciones de estudio.'], ['R', 'Reflexión', '10 min', 'Dios · Yo · Haré.'], ['S', 'Sembrar', '10 min', 'Archivo de predicación.']];
   const SOPORTE ='https://wa.me/573173708570?text=Hola%2C%20necesito%20ayuda%20con%20S.T.A.R.S.%20Me%20ocurri%C3%B3%20lo%20siguiente%3A';
   const LHSCOL = 'https://lhscolweb.netlify.app/';
@@ -1622,9 +1622,10 @@
       vidSrc: st.vidFun ? VID_FUN_DIR + st.vidFun + '.mp4' : 'rediseno/video/lanzamiento-2025.mp4?v=1',
       vidPoster: st.vidFun ? VID_FUN_DIR + st.vidFun + '.jpg' : 'rediseno/video/lanzamiento-2025.jpg?v=1',
       videosFun: expActual() === 'moderna' && st.screen === 'config' ? (buscarVideosFun(), VIDEOS_FUNCIONES).filter((v) => vidFunHay[v.f]).map((v) => ({ n: v.n, ver: () => { st.vidFun = v.f; ir('video', { vidDesde: 'config' }); } })) : [],
-      ldTag: isA0 ? 'Disfruta el Buen Camino.' : 'Una Vida a Todo Color.',
+      ldTag: isA0 ? 'Disfruta el Buen Camino.' : 'Mayor que mi realidad… es Su Verdad',
       ldStar: isA0 ? logoA : star,
-      splQ: isA0 ? '«Disfruta el Buen Camino.»' : '«Una Vida a Todo Color.»',
+      splQ: isA0 ? '«Disfruta el Buen Camino.»' : 'Mayor que mi\u00a0realidad… es\u00a0Su\u00a0Verdad',
+      anio: String(key).slice(0, 4), pieLink: () => abrir('https://lhscolweb.netlify.app/'), pieIG: () => abrir('https://instagram.com/lhscol'), pieStaff: () => abrir('https://lhscolweb.netlify.app/staff'),
       pinDots: [0, 1, 2, 3].map((i) => (i < pin.buf.length ? 'on' : '')),
       pinMsg: pin.modo === 'crear' ? 'Crea un PIN de 4 dígitos para tu diario.' : (pin.modo === 'confirmar' ? 'Escríbelo otra vez para confirmarlo.' : 'Solo tú puedes verlo. Ingresa tu PIN.'),
       keys: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', '⌫'].map((k) => ({ k: k, cls: k === '' ? 'blank' : '', pick: () => tecla(k) })),

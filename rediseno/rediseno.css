@@ -2337,3 +2337,11 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 .spl-bar > i{background:linear-gradient(90deg,var(--step-silencio) 0 20%,var(--step-texto) 0 40%,var(--step-analisis) 0 60%,var(--step-reflexion) 0 80%,var(--step-siembra) 0)}
 .frame.b .hoyhero{background:var(--surface)}
 .rcd-r > .pr{text-align:right}.rcd-r > .pr > b{display:block;font:700 15px/19px var(--f-ui);color:var(--ink)}
+
+/* 23 dic 2026 (Juan): la frase de S·T·A·R·S es «Mayor que mi realidad… es Su Verdad»; títulos de los cuadros a la misma altura; pie único */
+.ld-step > strong{margin-top:22px}
+.ld-m > strong{margin-top:34px}
+.spl-q{max-width:22ch}
+.ld-pie{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;margin-top:10px;font:400 13px/20px var(--f-ui);color:var(--ink-muted)}
+.ld-pie-r{display:inline-flex;align-items:center;gap:6px}
+.ld-pie-r > button{padding:6px 2px !important;font:inherit;color:inherit;display:inline-flex}
