@@ -2351,22 +2351,25 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 /* ═════════ 23 dic 2026 (Juan): Paso Diario de día con más fuerza, y Música sin la franja de arriba ═════════ */
 @container app (max-width: 999px){.sec-musica .mx-in.mz2{padding-top:0}}
 @container app (min-width: 1000px){.ws-left .sec-musica .mx-in.mz2{padding-top:28px}}
-.casacard{display:flex !important;align-items:center;gap:16px;width:100%;text-align:left !important;padding:16px 20px !important;border-radius:var(--r-card);background:var(--tinta) !important;color:var(--claro);min-height:88px}
-[data-theme="b-noche"] .casacard{background:var(--surface-raised) !important;border:1px solid var(--line) !important}
+.casacard{display:flex !important;align-items:center;gap:16px;width:100%;text-align:left !important;padding:16px 20px !important;border-radius:var(--r-card);background:var(--fz) !important;color:var(--tz);min-height:88px}
 .casacard > img{width:56px;height:56px;object-fit:contain;flex:none}
 .casacard .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
-.casacard .k{font:500 13px/17px var(--f-ui);color:var(--claro);opacity:.8}
+.casacard .k{font:500 13px/17px var(--f-ui);color:var(--tz);opacity:.8}
 .casacard strong{font:700 20px/24px var(--f-d);letter-spacing:-.02em}
 .casacard .fl{width:36px;height:36px;flex:none;border-radius:999px;display:grid;place-items:center;background:var(--claro);color:var(--tinta);font:600 16px/1 var(--f-ui)}
-[data-theme="b-alba"] .hoyb .todaycard > .btn{background:var(--tinta) !important;color:var(--claro) !important}
-[data-theme="b-alba"] .hoyb .hondo > button,[data-theme="b-alba"] .trio > .extra{background:var(--tinta) !important;border-color:var(--tinta) !important;color:var(--claro)}
-[data-theme="b-alba"] .hoyb .hondo strong,[data-theme="b-alba"] .hoyb .hondo .meta,[data-theme="b-alba"] .trio > .extra strong,[data-theme="b-alba"] .trio > .extra .meta,[data-theme="b-alba"] .trio > .extra .quote{color:var(--claro)}
-[data-theme="b-alba"] .hoyb .hondo .meta,[data-theme="b-alba"] .trio > .extra .meta{opacity:.8}
-[data-theme="b-alba"] .hoyb .hondo .ic{color:var(--tinta);background:var(--step-analisis)}
-[data-theme="b-alba"] .hoyb .hondo > button:nth-child(2) .ic{background:var(--step-texto)}
-[data-theme="b-alba"] .hoyb .hondo > button:nth-child(3) .ic{background:var(--step-reflexion)}
-[data-theme="b-alba"] .hoyb > .rachacard{background:var(--step-silencio) !important;border-color:var(--step-silencio) !important}
-[data-theme="b-alba"] .hoyb > .rachacard :is(.meta,.rtop b,.day){color:var(--tinta)}
-[data-theme="b-alba"] .hoyb > .rachacard .day > i{border-color:var(--tinta);color:var(--tinta)}
-[data-theme="b-alba"] .hoyb > .rachacard .day.done > i{background:var(--tinta);color:var(--claro)}
-[data-theme="b-alba"] .hoyb > .rachacard .day.rest > i::after{color:var(--tinta)}
+/* de día, azul noche sobre crema; de noche, un azul más claro que el fondo (opción 1, Juan, 23 dic). Los iconitos de color van en los dos */
+[data-theme="b-alba"]{--fz:var(--tinta);--tz:var(--claro)}
+[data-theme="b-noche"]{--fz:#3a4275;--tz:var(--claro)}
+[data-theme="b-noche"] .hoyb .todaycard > .btn,[data-theme="b-noche"] .hoyhero .btn.hm-go{background:var(--step-silencio) !important;color:var(--tinta) !important}
+[data-theme="b-alba"] .hoyb .todaycard > .btn{background:var(--fz) !important;color:var(--tz) !important}
+[data-theme^="b-"] .hoyb .hondo > button,[data-theme^="b-"] .trio > .extra{background:var(--fz) !important;border-color:var(--fz) !important;color:var(--tz)}
+[data-theme^="b-"] .hoyb .hondo strong,[data-theme^="b-"] .hoyb .hondo .meta,[data-theme^="b-"] .trio > .extra strong,[data-theme^="b-"] .trio > .extra .meta,[data-theme^="b-"] .trio > .extra .quote{color:var(--tz)}
+[data-theme^="b-"] .hoyb .hondo .meta,[data-theme^="b-"] .trio > .extra .meta{opacity:.8}
+[data-theme^="b-"] .hoyb .hondo .ic{color:var(--tinta);background:var(--step-analisis)}
+[data-theme^="b-"] .hoyb .hondo > button:nth-child(2) .ic{background:var(--step-texto)}
+[data-theme^="b-"] .hoyb .hondo > button:nth-child(3) .ic{background:var(--step-reflexion)}
+[data-theme^="b-"] .hoyb > .rachacard{background:var(--step-silencio) !important;border-color:var(--step-silencio) !important}
+[data-theme^="b-"] .hoyb > .rachacard :is(.h3,.meta,.rtop b,.day){color:var(--tinta)}
+[data-theme^="b-"] .hoyb > .rachacard .day > i{border-color:var(--tinta);color:var(--tinta)}
+[data-theme^="b-"] .hoyb > .rachacard .day.done > i{background:var(--tinta);color:var(--claro)}
+[data-theme^="b-"] .hoyb > .rachacard .day.rest > i::after{color:var(--tinta)}
