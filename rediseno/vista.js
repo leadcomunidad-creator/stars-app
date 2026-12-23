@@ -7,8 +7,8 @@
   'use strict';
 
   const IMG = 'rediseno/img/';
-  const TINTA = IMG + 'estrella-azul.png';
-  const PAPEL = IMG + 'estrella-papel.png';
+  const TINTA = IMG + 'estrella-azul-v2.png';
+  const PAPEL = IMG + 'estrella-papel-v2.png';
   const GOLD = IMG + 'logo-dorado.png';
 
   const STEP_IDS = ['silencio', 'texto', 'analisis', 'reflexion', 'siembra'];
@@ -1522,7 +1522,7 @@
       ppEntry: leftMode === 'estudio', ppMode: leftMode !== 'estudio',
       wsCls: isList ? 'show-left' : 'show-main',
       wsTitle: mainId === 'hoyMain' ? 'Hoy' : (mainId === 'musicaMain' ? 'Música' : (m.step ? S_NAMES[sIdx] : '')),
-      star: star, starDone: isA ? logoA : star, starSplash: isA ? logoA : PAPEL, logoA: logoA, railStar: PAPEL,  // el riel siempre es oscuro (21-12: el logo se perdía de día)
+      star: star, starDone: isA ? logoA : star, starSplash: isA ? logoA : star, logoA: logoA, railStar: PAPEL,  // el riel siempre es oscuro (21-12: el logo se perdía de día)
       inicial: (nombreVer.charAt(0) || '·').toUpperCase(), nombre: nombreVer,
       saludo: saludoDelDia(g(() => getActualTodayKey(), key), nombre, hora),
       apodoVer: String(perfil.apodo || '').trim() || (String(perfil.nombre || '').trim().split(/\s+/)[0] || 'Tu nombre'),
