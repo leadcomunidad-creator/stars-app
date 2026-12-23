@@ -374,7 +374,7 @@
     const pt = devo.profundizar_texto || {};
     const ref = String(devo.versiculo || '').replace(/\s*\((NBLA|MSG)\)\s*$/i, '');
     // 21 dic 2026 (Juan): en A Todo Color la cabecera es «Una vida a todo color», el cierre
-    // «Él vino a ser tu vida.» y el enlace es Un solo link. Va con el modelo (no con la fecha),
+    // «Él vino a ser tu vida.» y el enlace es la página de la temporada (23 dic). Va con el modelo (no con la fecha),
     // para que el administrador lo pruebe antes del 1 de enero.
     const atc = expActual() === 'moderna';
     return {
@@ -1830,12 +1830,10 @@
   /* 22 dic 2026: aviso de iPhone APAGADO (falta decisión de Juan). El diario se guarda en la cuenta, no solo en el celular: quitar la app
      solo perdería lo que aún diga «Pendiente de subir». Para encenderlo: true. */
   const AVISO_IPHONE = false;
-  /* 23 dic 2026 (Juan): «Un solo link» es algo interno y no le dice nada a la gente. El cuadro de abajo
-     lleva a la web de LHSCOL (o a la página de la temporada: la otra opción que Juan va a mirar). */
+  /* 23 dic 2026 (Juan): «Un solo link» es algo interno y no le dice nada a la gente.
+     El cuadro de abajo lleva a la página de la temporada. */
   function casaCard() {
-    return window.STARS_TARJETA_ATC
-      ? { img: IMG + 'temporada-v.png', k: 'Temporada 2027', t: 'Una vida a todo color', url: 'https://lhscolweb.netlify.app/atodocolor' }
-      : { img: IMG + 'casita-crema.svg', k: 'LHSCOL', t: 'Un lugar para pertenecer', url: 'https://lhscolweb.netlify.app/web' };
+    return { img: IMG + 'temporada-v.png', k: 'Temporada 2027', t: 'Una vida a todo color', url: 'https://lhscolweb.netlify.app/atodocolor' };
   }
   const ANTERIOR_HASTA = new Date(2027, 1, 1, 0, 0, 0);
   function ahoraModelo() { return window.ADMIN_DATE ? new Date(window.ADMIN_DATE) : new Date(); }
