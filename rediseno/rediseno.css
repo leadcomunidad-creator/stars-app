@@ -2333,4 +2333,7 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 .frame.b .bk2 *,.frame.b .et2-h .c,.frame.b .mx-nov .n,.frame.b .mzt .no,.frame.b .bx.wide > .tx > .k{opacity:.9 !important}
 [data-theme="b-alba"] .ppback .label{color:#22686c !important}
 [data-theme="b-alba"] .chip > b{color:var(--ink) !important}
+.frame.b .spl-glow,.spl-glow{display:none}
+.spl-bar > i{background:linear-gradient(90deg,var(--step-silencio) 0 20%,var(--step-texto) 0 40%,var(--step-analisis) 0 60%,var(--step-reflexion) 0 80%,var(--step-siembra) 0)}
+.frame.b .hoyhero{background:var(--surface)}
 .rcd-r > .pr{text-align:right}.rcd-r > .pr > b{display:block;font:700 15px/19px var(--f-ui);color:var(--ink)}
