@@ -167,7 +167,7 @@
     <span class="week"><sc-for list="{{ weekA }}" as="w" hint-placeholder-count="7"><span class="day {{ w.cls }}">{{ w.d }}<i>{{ w.n }}</i></span></sc-for></span>
     <span class="meta">Calendario y días guardados ›</span>
    </button>
-   <sc-if value="{{ d.hayBlog }}" hint-placeholder-val="{{ true }}"><button class="card blogline" onClick="{{ abrirBlog }}"><span><span class="meta" style="display: block">{{ d.blogK }}</span><strong class="h3">{{ d.blogT }}</strong></span><span class="chev">↗</span></button></sc-if>
+   <button class="casacard" onClick="{{ abrirBlog }}"><img src="{{ casa.img }}" alt=""><span class="tx"><span class="k">{{ casa.k }}</span><strong>{{ casa.t }}</strong></span><span class="fl" aria-hidden="true">→</span></button>
   </div>
  <sc-if value="{{ avisoIphone }}" hint-placeholder-val="{{ false }}"><button class="card blogline aviso-iphone" onClick="{{ cerrarAvisoIphone }}" aria-label="Cerrar el aviso"><span><span class="meta" style="display: block">S · T · A · R · S a todo color</span><strong class="h3">¿Tienes iPhone? Te sugerimos borrarla e instalarla de nuevo</strong></span><span class="chev" aria-hidden="true">✕</span></button></sc-if>
  <p class="mx-note mx-center ver-padre">Mayor que mi realidad… es Su Verdad</p>
