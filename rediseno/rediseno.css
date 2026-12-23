@@ -124,6 +124,8 @@
 .mark > .base{opacity:.16}
 .mark > .lit{position:absolute;inset:0;-webkit-mask-image:conic-gradient(#000 0 var(--deg),transparent var(--deg));mask-image:conic-gradient(#000 0 var(--deg),transparent var(--deg))}
 .d0{--deg:0deg}.d1{--deg:72deg}.d2{--deg:144deg}.d3{--deg:216deg}.d4{--deg:288deg}.d5{--deg:360deg}
+/* 23 dic 2026: con los 5 pasos hechos no va la máscara; dejaba una rayita vertical en la punta de arriba */
+.d5 > .lit{-webkit-mask-image:none;mask-image:none}
 .poster{position:relative;overflow:hidden;flex:none;height:200px}
 .poster > img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.15) 72%,transparent 88%);mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.15) 72%,transparent 88%)}
 .poster{overflow:visible}

@@ -7,8 +7,8 @@
   'use strict';
 
   const IMG = 'rediseno/img/';
-  const TINTA = IMG + 'estrella-azul-v3.png';
-  const PAPEL = IMG + 'estrella-papel-v3.png';
+  const TINTA = IMG + 'estrella-azul-v2.png';
+  const PAPEL = IMG + 'estrella-papel-v2.png';
   const GOLD = IMG + 'logo-dorado.png';
 
   const STEP_IDS = ['silencio', 'texto', 'analisis', 'reflexion', 'siembra'];
