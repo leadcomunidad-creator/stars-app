@@ -3015,6 +3015,18 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
       const key = 'estudio_progress_' + String(capKey||'').replace(/\s+/g,'_');
       return parseInt(fbGet(key, '0'), 10) || 0;
     },
+    // 23 dic 2026 (Juan): borrar el avance de uno o varios capítulos. Queda la fecha del borrado para que
+    // otro aparato con el avance viejo guardado no lo vuelva a subir (ver aplicarBorradoAvance).
+    borrarAvances: (keys) => {
+      const cambios = {}, ahora = Date.now();
+      (keys || []).forEach((k) => {
+        ['cap_estudio_' + k, 'cap_' + k, 'estudio_progress_' + k].forEach((c) => { delete _userData[c]; cambios[c] = deleteField(); });
+        _userData['avance_borrado_' + k] = ahora; cambios['avance_borrado_' + k] = ahora;
+        if(_userData.estudio_current_chapter === k){ _userData.estudio_current_chapter = ''; cambios.estudio_current_chapter = ''; }
+      });
+      if(Object.keys(cambios).length) fbSet(cambios);
+    },
+    getAvanceBorrado: (k) => Number(fbGet('avance_borrado_' + k, 0)) || 0,
     // Último capítulo abierto: permite continuar entre dispositivos
     setCurrentChapter: (capKey) => {
       const value = String(capKey || '');
@@ -8527,7 +8539,36 @@ function db_abrirDiario(){ navTo('diario'); }
 const _navToOriginal = typeof navTo !== 'undefined' ? navTo : null;
 // Key por capítulo: stars_cap_LIBRO_N
 function capKey(libro, cap){ return 'stars_cap_'+libro.replace(/\s/g,'_')+'_'+cap; }
+// Borra de este aparato lo que había del capítulo (libro_cap).
+function limpiarAvanceLocal(key){
+  const sinEspacios = String(key||'').replace(/\s+/g,'_');
+  ['stars_cap_' + sinEspacios, 'stars_estudio_' + sinEspacios, estudioProgressKey(key)].forEach(k => localStorage.removeItem(k));
+  if(typeof _ecapMaxSec !== 'undefined') delete _ecapMaxSec[key];
+  if(_starsOpenChapterKey === key){
+    _starsOpenChapterKey = '';
+    try{ localStorage.removeItem(STARS_CURRENT_CHAPTER_KEY); sessionStorage.removeItem(STARS_CURRENT_CHAPTER_KEY); }catch(_){}
+  }
+}
+// Si el avance se borró en otro aparato, aquí también se borra, una sola vez.
+function aplicarBorradoAvance(key){
+  const t = window.FB && window.FB.getAvanceBorrado ? window.FB.getAvanceBorrado(key) : 0;
+  if(!t || Number(localStorage.getItem('stars_borrado_' + key) || 0) >= t) return;
+  limpiarAvanceLocal(key);
+  localStorage.setItem('stars_borrado_' + key, String(t));
+}
+function borrarAvances(keys){
+  const lista = (keys || []).map(k => String(k).replace(/\s+/g,'_'));
+  if(!lista.length) return;
+  if(window.FB && window.FB.borrarAvances) window.FB.borrarAvances(lista);
+  lista.forEach(k => {
+    limpiarAvanceLocal(k);
+    const t = window.FB && window.FB.getAvanceBorrado ? window.FB.getAvanceBorrado(k) : 0;
+    if(t) localStorage.setItem('stars_borrado_' + k, String(t));
+  });
+  updateTracker();
+}
 function isCapLeido(libro, cap){
+  aplicarBorradoAvance(String(libro).replace(/\s/g,'_') + '_' + cap);
   const localDone = localStorage.getItem(capKey(libro,cap)) === '1';
   if(!window.FB) return localDone;
   const cloudDone = window.FB.isCap(libro, cap);
@@ -8536,6 +8577,7 @@ function isCapLeido(libro, cap){
 }
 function estudioProgressKey(key){ return 'stars_estudio_progress_' + String(key||'').replace(/\s+/g,'_'); }
 function getEstudioMaxSec(key){
+  aplicarBorradoAvance(String(key||'').replace(/\s+/g,'_'));
   const stored = parseInt(localStorage.getItem(estudioProgressKey(key)) || '0', 10);
   const cloud = window.FB ? window.FB.getEstudioProgress(key) : 0;
   const mem = _ecapMaxSec[key] || 0;
