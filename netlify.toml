@@ -11,7 +11,7 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
-# La landing final se carga solo dentro de la misma PWA de S.T.A.R.S.
+# La landing final se carga solo dentro de la misma PWA de STARS
 [[headers]]
   for = "/landing-original/*"
   [headers.values]

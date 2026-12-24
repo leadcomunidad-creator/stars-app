@@ -109,7 +109,7 @@ export default async function handler(req) {
     const db = getFirestore(admin.app);
     const userRef = db.collection('usuarios').doc(target.uid);
     const snapshot = await userRef.get();
-    if (!snapshot.exists) throw requestError('La cuenta no tiene datos de S.T.A.R.S. para revisar.', 404);
+    if (!snapshot.exists) throw requestError('La cuenta no tiene datos de STARS para revisar.', 404);
     const current = snapshot.data() || {};
     const casePreview = createCase({ user: target, data: current, date });
 

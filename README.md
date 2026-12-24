@@ -1,4 +1,4 @@
-# S.T.A.R.S. — LHSCOL · PWA
+# STARS — LHSCOL · PWA
 
 Sistema Total de Absorción y Reflexión de la Escritura  
 Versión PWA para Netlify con contenido dinámico desde GitHub.
@@ -156,7 +156,7 @@ La `fecha` indica cuándo se publicó (sirve para mostrar el badge "NUEVO" los p
 }
 ```
 
-Las 10 secciones corresponden al método S.T.A.R.S. de estudio por capítulo. El HTML de cada sección puede usar las clases CSS de la app: `estudio-sec-label`, `estudio-sec-titulo`, `estudio-sec-body`, `estudio-frase-tap`, etc.
+Las 10 secciones corresponden al método STARS de estudio por capítulo. El HTML de cada sección puede usar las clases CSS de la app: `estudio-sec-label`, `estudio-sec-titulo`, `estudio-sec-body`, `estudio-frase-tap`, etc.
 
 ---
 

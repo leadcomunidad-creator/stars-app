@@ -1,4 +1,4 @@
-/* S · T · A · R · S · Rediseño — motor de plantillas
+/* STARS · Rediseño — motor de plantillas
    Dibuja rediseno/plantilla.html (el marcado aprobado del prototipo) con datos reales.
    Entiende lo mismo que el prototipo: {{ ruta }}, <sc-if value>, <sc-for list as> y onClick.
    Al volver a dibujar, actualiza el DOM existente en lugar de reemplazarlo, para no perder

@@ -1,4 +1,4 @@
-/* S · T · A · R · S · Rediseño — arranque
+/* STARS · Rediseño — arranque
    Desde el lanzamiento del 30 de noviembre de 2026 es la app para todas las cuentas
    (index.html lo carga al abrir, antes de saber la sesión, para que la bienvenida salga
    desde el primer instante). ?app=actual en la dirección vuelve a la app de siempre. */
@@ -7,7 +7,7 @@
   if (window.__STARS_REDISENO_MONTADO) return;
   window.__STARS_REDISENO_MONTADO = true;
 
-  const V = '57';
+  const V = '58';
   const BASE = '/rediseno/';
   const apagados = [];
 
