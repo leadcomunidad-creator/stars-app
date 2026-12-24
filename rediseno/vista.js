@@ -1634,7 +1634,7 @@
       videosFun: expActual() === 'moderna' && st.screen === 'config' ? (buscarVideosFun(), VIDEOS_FUNCIONES).filter((v) => vidFunHay[v.f]).map((v) => ({ n: v.n, ver: () => { st.vidFun = v.f; ir('video', { vidDesde: 'config' }); } })) : [],
       ldTag: isA0 ? 'Disfruta el Buen Camino.' : 'Mayor que mi realidad… es Su Verdad',
       ldStar: isA0 ? logoA : star,
-      entCls: v.splash ? 'espera' : 'lista',
+      entCls: (v.splash ? 'espera' : 'lista') + (letraLista ? ' letra' : ''),
       cieloEnt: pintarCielo,
       splQ: isA0 ? '«Disfruta el Buen Camino.»' : 'Mayor que mi\u00a0realidad… es\u00a0Su\u00a0Verdad',
       anio: String(key).slice(0, 4), pieLink: () => abrir('https://lhscolweb.netlify.app/'), pieIG: () => abrir('https://instagram.com/lhscol'), pieStaff: () => abrir('https://lhscolweb.netlify.app/staff'),
@@ -2351,7 +2351,14 @@
       setTimeout(() => { if (params.get('study')) abrirCapitulo(libro, parseInt(em[2], 10)); else abrirLector(libro, parseInt(em[2], 10)); }, 9200);
     }
     render(valores());
-    g(() => document.fonts.ready.then(() => pintar()));
+    // El nombre gigante espera su letra (máximo 2 segundos) para no aparecer con otra y cortarse.
+    const t0 = Date.now();
+    (function esperarLetra() {
+      const listo = () => { letraLista = true; pintar(); };
+      const otra = () => { if (Date.now() - t0 > 2000) listo(); else setTimeout(esperarLetra, 80); };
+      try { document.fonts.load('800 100px "Bricolage Grotesque"').then((f) => (f.length ? listo() : otra()), otra); } catch (_) { listo(); }
+    })();
+    setTimeout(() => { if (!letraLista) { letraLista = true; pintar(); } }, 2200);
     // Bienvenida: 9 segundos o hasta que toque la pantalla. La primera vez, elegir modelo.
     setTimeout(() => { if (st.screen === 'splash') salirBienvenida(); }, 9000);
   }
@@ -2359,6 +2366,7 @@
   /* ── Cielo estrellado de la entrada 2027 ──
      Las estrellas salen siempre en el mismo orden y nunca caen sobre el texto, los botones,
      la estrella ni el telescopio. Solo se vuelve a dibujar si cambia el tamaño o la letra. */
+  let letraLista = false;
   function pintarCielo(ent) {
     const caja = ent.querySelector('.en-cielo');
     const R = caja.getBoundingClientRect();
