@@ -1269,6 +1269,10 @@
     go.landing = () => { if (confirm('¿Cerrar sesión en este dispositivo?')) cerrarSesion(); };
 
     const v = { landing: screen === 'landing', splash: screen === 'splash', elegir: screen === 'elegir', video: screen === 'video' };
+    // Entrada 2027 (24 dic 2026): la bienvenida y la entrada son la misma pantalla. La de El Buen Camino queda hasta el 31 de diciembre.
+    v.entrada = !isA && (v.landing || v.splash);
+    v.landingA = isA && v.landing;
+    v.splashA = isA && v.splash;
     v.inApp = !v.landing && !v.splash && !v.elegir && !v.video;
     const isList = LIST_IDS.indexOf(screen) >= 0;
     v.showBot = isList;
@@ -1630,6 +1634,8 @@
       videosFun: expActual() === 'moderna' && st.screen === 'config' ? (buscarVideosFun(), VIDEOS_FUNCIONES).filter((v) => vidFunHay[v.f]).map((v) => ({ n: v.n, ver: () => { st.vidFun = v.f; ir('video', { vidDesde: 'config' }); } })) : [],
       ldTag: isA0 ? 'Disfruta el Buen Camino.' : 'Mayor que mi realidad… es Su Verdad',
       ldStar: isA0 ? logoA : star,
+      entCls: v.splash ? 'espera' : 'lista',
+      cieloEnt: pintarCielo,
       splQ: isA0 ? '«Disfruta el Buen Camino.»' : 'Mayor que mi\u00a0realidad… es\u00a0Su\u00a0Verdad',
       anio: String(key).slice(0, 4), pieLink: () => abrir('https://lhscolweb.netlify.app/'), pieIG: () => abrir('https://instagram.com/lhscol'), pieStaff: () => abrir('https://lhscolweb.netlify.app/staff'),
       pinDots: [0, 1, 2, 3].map((i) => (i < pin.buf.length ? 'on' : '')),
@@ -2345,8 +2351,69 @@
       setTimeout(() => { if (params.get('study')) abrirCapitulo(libro, parseInt(em[2], 10)); else abrirLector(libro, parseInt(em[2], 10)); }, 9200);
     }
     render(valores());
+    g(() => document.fonts.ready.then(() => pintar()));
     // Bienvenida: 9 segundos o hasta que toque la pantalla. La primera vez, elegir modelo.
     setTimeout(() => { if (st.screen === 'splash') salirBienvenida(); }, 9000);
+  }
+
+  /* ── Cielo estrellado de la entrada 2027 ──
+     Las estrellas salen siempre en el mismo orden y nunca caen sobre el texto, los botones,
+     la estrella ni el telescopio. Solo se vuelve a dibujar si cambia el tamaño o la letra. */
+  function pintarCielo(ent) {
+    const caja = ent.querySelector('.en-cielo');
+    const R = caja.getBoundingClientRect();
+    if (!R.width) return;
+    // El telescopio y la estrella se miden en su lugar final, aunque todavía estén entrando.
+    const G = ent.querySelector('.en-gr').getBoundingClientRect();
+    const ct = getComputedStyle(ent.querySelector('.en-tel'));
+    const tel = { width: parseFloat(ct.width), left: G.left + parseFloat(ct.left) };
+    tel.top = G.bottom - parseFloat(ct.bottom) - (tel.width * 340) / 330;
+    if (!(tel.width > 0)) return;
+    const libres = Array.from(ent.querySelectorAll('[data-libre]')).map((el) => {
+      let q = el.getBoundingClientRect();
+      if (el.matches('.en-wm, .en-le')) { const g2 = document.createRange(); g2.selectNodeContents(el); q = g2.getBoundingClientRect(); }
+      if (el.matches('.en-est')) q = { left: G.left + el.offsetLeft, right: G.left + el.offsetLeft + el.offsetWidth, top: G.top + el.offsetTop, bottom: G.top + el.offsetTop + el.offsetHeight, width: el.offsetWidth };
+      const m = Number(el.dataset.libre) + 6;
+      return q.width ? [q.left - R.left - m, q.right - R.left + m, q.top - R.top - m, q.bottom - R.top + m] : null;
+    }).filter(Boolean);
+    const e = tel.width / 330;
+    const ox = tel.left - R.left - 30 * e;
+    const oy = tel.top - R.top - 60 * e;
+    libres.push([ox + 108 * e, ox + 304 * e, oy + 226 * e, R.height]);
+    const llave = [R.width, R.height, tel.left, tel.top].concat(libres.join()).map((x) => (typeof x === 'number' ? Math.round(x) : x)).join('|');
+    if (caja.__llave === llave) return;
+    caja.__llave = llave;
+    const k = R.width >= 900 ? 1.3 : (R.width >= 640 ? 1.5 : 1.05);
+    const cuantas = Math.min(420, Math.round((R.width * R.height) / (2900 * k * k)));
+    let semilla = 27;
+    const azar = (a, b) => { semilla = (semilla * 16807) % 2147483647; return a + (b - a) * (semilla / 2147483647); };
+    const cos = Math.cos(-0.576);
+    const sen = Math.sin(-0.576);
+    const puestas = [];
+    let quietas = '';
+    let vivas = '';
+    for (let t = 0; t < 9000 && puestas.length < cuantas; t += 1) {
+      const x = azar(14, R.width - 14);
+      const y = azar(14, R.height - 16);
+      const grande = puestas.length < cuantas * 0.16;
+      if (libres.some((c) => x > c[0] && x < c[1] && y > c[2] && y < c[3])) continue;
+      const dx = (x - ox) / e - 205;
+      const dy = (y - oy) / e - 214;
+      const u = dx * cos + dy * sen;
+      const w = -dx * sen + dy * cos;
+      const m = (14 * k) / e;
+      if (u > -176 - m && u < 172 + m && Math.abs(w) < (u > 118 ? 52 : (u > -20 ? 42 : 30)) + m) continue;
+      if (puestas.some((p) => (x - p[0]) * (x - p[0]) + (y - p[1]) * (y - p[1]) < Math.pow(k * (p[2] && grande ? 34 : 17), 2))) continue;
+      puestas.push([x, y, grande]);
+      const f = (n) => n.toFixed(1);
+      if (grande) {
+        const r = azar(6, 10) * k;
+        const q = r * 0.1;
+        const d = 'M' + f(x) + ' ' + f(y - r) + 'Q' + f(x + q) + ' ' + f(y - q) + ' ' + f(x + r) + ' ' + f(y) + 'Q' + f(x + q) + ' ' + f(y + q) + ' ' + f(x) + ' ' + f(y + r) + 'Q' + f(x - q) + ' ' + f(y + q) + ' ' + f(x - r) + ' ' + f(y) + 'Q' + f(x - q) + ' ' + f(y - q) + ' ' + f(x) + ' ' + f(y - r) + 'Z';
+        if (puestas.length % 2) vivas += '<path class="tt' + (puestas.length % 3) + '" d="' + d + '"/>'; else quietas += '<path d="' + d + '"/>';
+      } else quietas += '<circle cx="' + f(x) + '" cy="' + f(y) + '" r="' + f([1.1, 1.4, 1.4, 1.9, 2.6][Math.floor(azar(0, 4.99))] * k) + '"/>';
+    }
+    caja.innerHTML = '<svg width="' + R.width + '" height="' + R.height + '" fill="#F2EDE4">' + quietas + vivas + '</svg>';
   }
 
   /* ── Bienvenida → landing (sin sesión) o la app (cuenta de Juan) ── */
