@@ -2002,7 +2002,7 @@
 .lda-link{min-height:44px;font:600 15px/1 var(--f-ui);color:var(--accent-ink)}
 /* Teléfono con la pantalla real */
 .lda-phone{position:relative;justify-self:center;width:300px;height:560px;border-radius:44px;padding:10px;background:linear-gradient(160deg,#2b261d,#0f0d0a 60%);box-shadow:0 0 0 1px #3a3327,0 40px 80px rgba(0,0,0,.55);margin-bottom:-120px;z-index:1}
-.lda-glow{position:absolute;inset:-30%;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 22%,transparent),transparent 62%);z-index:-1}
+.lda-glow{position:absolute;inset:-30%;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 22%,transparent),transparent 62%);z-index:-1;pointer-events:none}
 .lda-scr{height:100%;border-radius:36px;overflow:hidden;background:#0d0b08;color:#f3ede2;padding:22px 14px;display:flex;flex-direction:column;gap:12px;text-align:left}
 .lda-sbar{display:flex;align-items:center;justify-content:space-between}
 .lda-sb{display:flex;align-items:center;gap:6px;font:300 8px/1 var(--f-ui);letter-spacing:.28em;color:#d9b965}
