@@ -2374,18 +2374,30 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 [data-theme^="b-"] .hoyb > .rachacard .day.done > i{background:var(--tinta);color:var(--claro)}
 [data-theme^="b-"] .hoyb > .rachacard .day.rest > i::after{color:var(--tinta)}
 
-/* 24 dic 2026 (Juan): final de Ajustes. Ayuda en el verde de WhatsApp; La HouSe en crema de noche y
-   azul noche de día; Cerrar sesión en rojo. */
+/* 24 dic 2026 (Juan): final de Ajustes. Fichas sobrias, crema de noche y azul noche de día;
+   el color lo llevan los íconos: WhatsApp, la casita y salir. */
 .cfb-list:not(:has(.cfb-r)){display:none}
-.cf3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.cf3 > button{display:flex !important;flex-direction:column;align-items:flex-start;gap:4px;min-height:184px;padding:16px 14px !important;border-radius:24px;text-align:left}
-.cf3 svg{width:36px;height:36px;margin-bottom:auto;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.cf3 svg.wa{fill:currentColor;stroke:none}
+.cf3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;--f:#f2ede4;--t:#1b2145}
+[data-theme="b-alba"] .cf3{--f:#1b2145;--t:#f2ede4}
+.cf3 > button{display:flex !important;flex-direction:column;align-items:flex-start;gap:4px;min-height:176px;padding:16px 14px !important;border-radius:24px;text-align:left;background:var(--f) !important;color:var(--t) !important}
+.cf3 i{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;margin-bottom:26px;color:#1b2145}
+.cf3 i svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cf3 .i-wa{background:#25d366;color:#fff}.cf3 .i-wa svg{fill:currentColor;stroke:none}
+.cf3 .i-lh{background:var(--t);color:var(--f)}.cf3 .i-lh svg{width:34px;height:34px}
+.cf3 .i-out{background:#ff7f57}
 .cf3 strong{font:700 17px/19px var(--f-d);letter-spacing:-.02em}
 .cf3 span{font:500 13px/17px var(--f-ui)}
-.cf3-wa{background:#25d366 !important;color:#1b2145 !important}
-.cf3-lh{background:#f2ede4 !important;color:#1b2145 !important}
-[data-theme="b-alba"] .cf3-lh{background:#1b2145 !important;color:#f2ede4 !important}
-.cf3-out{background:#c9321f !important;color:#fff !important}
 @container (min-width: 600px){.cf3 > button{padding:20px !important}.cf3 strong{font-size:23px;line-height:26px}.cf3 span{font-size:15px;line-height:20px}}
 @container (max-width: 330px){.cf3 > button{padding:14px 10px !important}.cf3 strong{font-size:15px;line-height:17px}.cf3 span{font-size:12px;line-height:15px}}
+
+/* 24 dic 2026 (Juan, opción 2): la noche con crema en la barra lateral y en la tarjeta del día. */
+[data-theme="b-noche"] .rail{background:#f2ede4;color:#1b2145}
+[data-theme="b-noche"] .rail>button{opacity:1}
+[data-theme="b-noche"] .rail>button.on{background:#1b2145;color:#f2ede4}
+[data-theme="b-noche"] .rail>.avatar{background:#1b2145!important;color:#f2ede4!important}
+[data-theme="b-noche"] .rail img{content:url(/rediseno/img/estrella-azul-v2.png)}
+[data-theme="b-noche"] :is(.todaycard,.hoyhero){--bg:#f2ede4;--surface:#f9f6f0;--surface-raised:#fcfaf6;--line:#dcd7d0;--line-strong:#7e819b;--ink:#1b2145;--ink-soft:#3b4166;--ink-muted:#5c6080;--accent-ink:#22686c;color:#1b2145;background:#f2ede4!important}
+[data-theme="b-noche"] :is(.todaycard,.hoyhero) img{content:url(/rediseno/img/estrella-azul-v2.png)}
+[data-theme="b-noche"] .todaycard .mp{--surface:#f2ede4}
+.frame[data-theme="b-noche"][data-theme] .todaycard .mp.locked{background:color-mix(in srgb,var(--c) 55%,#f2ede4)!important;color:#1b2145!important}
+.frame[data-theme="b-noche"][data-theme] .todaycard .mp.locked>b{color:#1b2145!important;opacity:.75}
