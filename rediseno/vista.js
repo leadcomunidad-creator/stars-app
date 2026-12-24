@@ -1815,7 +1815,7 @@
      y el administrador ve lo mismo que todos. Antes de esa fecha el administrador ve los dos para probar.
      Salida de emergencia hasta el 31-ene-2027: abrir la app con ?anterior=1 vuelve a El Buen Camino
      en ese aparato (y ?anterior=0 la quita). El cambio usa la fecha de administrador si está puesta. */
-  /* 24 dic 2026: adelantado al 24-dic-2026; por ahora la app solo la usa Juan. */ const ATC_DESDE = new Date(2026, 11, 24, 0, 0, 0);
+  const ATC_DESDE = new Date(2027, 0, 1, 0, 0, 0);
   /* 21 dic 2026: lugar listo para los 4 videos de funciones que hace Canales (tarea 13 del tablero).
      Basta con dejar cada archivo en rediseno/video/funciones/ (nombre.mp4 y nombre.jpg de portada):
      la fila aparece sola en Ajustes de A Todo Color. Mientras no exista el archivo, no se muestra nada. */
