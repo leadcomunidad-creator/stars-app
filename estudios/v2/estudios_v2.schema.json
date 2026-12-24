@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://lhscol.local/schemas/estudios-v2.schema.json",
-  "title": "S.T.A.R.S. Estudios V2",
+  "title": "STARS Estudios V2",
   "description": "Contrato de contenido para un estudio bíblico de diez estaciones. No contiene estilos ni estado del usuario.",
   "type": "object",
   "additionalProperties": false,

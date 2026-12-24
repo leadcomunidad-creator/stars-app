@@ -1,16 +1,16 @@
 /* ══════════════════════════════════════════════
-   S · T · A · R · S · Service Worker v57
+   STARS · Service Worker v58
    Activación inmediata y actualización al abrir o retomar la PWA
    JSON dinámicos: Network-first sin caché agresivo
 ══════════════════════════════════════════════ */
-const SW_VERSION = 'stars-v57';
+const SW_VERSION = 'stars-v58';
 const CACHE_NAME = SW_VERSION;
 const SHELL_FILES = [
   '/',
   '/index.html',
   '/manifest.json',
   '/logo-v2.png',
-  '/logo-stars-lockup-crop.png',
+  '/logo-stars-lockup-v3.png',
   '/icons/favicon-v3.ico',
   '/icons/favicon-32-v3.png',
   '/icons/stars-favicon-v3.png',

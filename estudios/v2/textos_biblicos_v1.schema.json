@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://lhscol.local/schemas/textos-biblicos-v1.schema.json",
-  "title": "S.T.A.R.S. Textos bíblicos complementarios V1",
+  "title": "STARS Textos bíblicos complementarios V1",
   "description": "Contrato opcional y reutilizable para capas MSG y NBLA asociadas a un estudio V2. El complemento se activa de forma atómica: si el documento completo o sus validaciones cruzadas fallan, el renderer debe usar Texto y Joyas del estudio V2 actual.",
   "$comment": "Validaciones cruzadas externas obligatorias: unicidad global de identificadores; unicidad y continuidad de órdenes dentro de cada colección; existencia real de versículos y cláusulas referenciadas; correspondencia entre studyId, libro, capítulo y el JSON V2; continuidad canónica; ausencia de versículos duplicados; reconstrucción literal de versículos divididos; fidelidad frente a las fuentes maestras; e integridad completa antes de activar el complemento.",
   "type": "object",

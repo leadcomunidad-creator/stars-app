@@ -1,4 +1,4 @@
-/* S · T · A · R · S · Rediseño — vista
+/* STARS · Rediseño — vista
    Calcula lo que muestra cada pantalla a partir de los datos reales de la app.
    No reescribe ninguna lógica de datos: lee y escribe solo con las funciones que ya
    existen (getDevoHoy, marcarPaso, isDayComplete, calcularRacha, getRachaStars,
@@ -33,7 +33,7 @@
   const PL_MOM = { Word: 'Al leer la Palabra', Spirit: 'Para tu Silencio', Music: 'Para cualquier momento', Work: 'Al estudiar o trabajar', Happy: 'Para celebrar' };
   const LANDING_DIARIO = [['S', 'Silencio', '5 min', 'Detente un momento, aquieta tu atención y haz una oración breve.'], ['T', 'Texto', '3 min', 'Lee el pasaje en The Message y NBLA.'], ['A', 'Análisis', '3 min', 'Comprende el mensaje central del texto.'], ['R', 'Reflexión', '2 min', 'Responde con sinceridad a una pregunta para tu día.'], ['S', 'Sembrar', '2 min', 'Convierte tu reflexión en una práctica concreta.']];
   const LANDING_PROFUNDO = [['S', 'Silencio', '5 min', 'Para el corazón. Oración breve.'], ['T', 'Texto', '15 min', 'MSG + NBLA en paralelo.'], ['A', 'Análisis', '20 min', '10 estaciones de estudio.'], ['R', 'Reflexión', '10 min', 'Dios · Yo · Haré.'], ['S', 'Sembrar', '10 min', 'Archivo de predicación.']];
-  const SOPORTE ='https://wa.me/573173708570?text=Hola%2C%20necesito%20ayuda%20con%20S.T.A.R.S.%20Me%20ocurri%C3%B3%20lo%20siguiente%3A';
+  const SOPORTE ='https://wa.me/573173708570?text=Hola%2C%20necesito%20ayuda%20con%20STARS.%20Me%20ocurri%C3%B3%20lo%20siguiente%3A';
   const LHSCOL = 'https://lhscolweb.netlify.app/';
 
   /* ── preferencias del rediseño (solo en este teléfono) ── */
@@ -521,8 +521,13 @@
   function audioVoz(clave, t) {
     if (!/^(texto|analisis|reflexion|siembra|pf\|)/.test(clave) || !vozIdx) return '';
     const voz = VOZ_STARS;
-    const h = huellaVoz(t);
-    return vozIdx[voz] && vozIdx[voz][h] ? VOZ_DIR + voz + '/' + h + '.mp3' : '';
+    const hay = (x) => { const h = huellaVoz(x); return vozIdx[voz] && vozIdx[voz][h] ? VOZ_DIR + voz + '/' + h + '.mp3' : ''; };
+    // 24 dic 2026 (Juan): el nombre se escribe STARS, sin puntos. Lo grabado antes se reconoce por
+    // la huella del texto con puntos: si no aparece, se busca con las formas anteriores.
+    const s = String(t || '');
+    let r = hay(s);
+    if (!r && s.indexOf('STARS') >= 0) ['S.T.A.R.S.', 'S·T·A·R·S', 'S · T · A · R · S'].some((n) => (r = hay(s.replace(/STARS/g, n)) || hay(s.replace(/STARS\.?/g, n))));
+    return r;
   }
   /* 21 dic 2026 (Juan): la voz del navegador NUNCA suena. El botón ▶ solo aparece cuando todo
      lo que se va a leer tiene audio grabado de la voz de STARS. Se revisa después de pintar,
@@ -1102,7 +1107,7 @@
         ? (ldat.textos.msgBlocks || []).map((b) => ({ r: b.editorialRange || '', t: (b.msg && b.msg.es) || '' }))
         : (ldat.textos.nblaVerses || []).map((x) => ({ r: String(x.number), t: textoVersiculo(x) }));
     } else if (ldat) {
-      lv = [{ r: '', t: 'Este capítulo todavía no tiene el texto cargado en S · T · A · R · S.' }];
+      lv = [{ r: '', t: 'Este capítulo todavía no tiene el texto cargado en STARS.' }];
     } else if (lr) {
       lv = [{ r: '', t: 'Cargando…' }];
     }
@@ -2008,7 +2013,7 @@
     cx.globalAlpha = 0.6 * ver(fin + 0.4, 0.6);
     cx.font = '600 32px ' + LETRA_ATC;
     espaciar(cx, 3.8);
-    cx.fillText('S · T · A · R · S · @lhscol', X, abajo);
+    cx.fillText('STARS · @lhscol', X, abajo);
     espaciar(cx, 0);
     if (!fijo) {
       cx.globalAlpha = 0.18; cx.fillRect(X, H - 130, W - 2 * X, 6);
@@ -2058,7 +2063,7 @@
     cx.globalAlpha = fijo ? 1 : suave((tt - 2.4) / 0.8);
     cx.fillStyle = e.acc;
     cx.font = '300 30px Outfit, sans-serif';
-    cx.fillText('S  ·  T  ·  A  ·  R  ·  S', W / 2, top + 175);
+    cx.fillText('STARS', W / 2, top + 175);
     // Frase: en la imagen, completa; en el video, palabra por palabra, siempre nítida
     const lh = size * 1.22;
     const centro = P.formato === '9:16' ? H * 0.5 : H * 0.54;
