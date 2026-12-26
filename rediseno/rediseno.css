@@ -2464,3 +2464,10 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 .rachacard .rcal{align-self:flex-start;min-height:44px;margin:-8px 0 -12px;padding:0 12px 0 0 !important}
 [data-theme^="b-"] .hoyb > .rachacard .day.ve > i{outline-color:var(--tinta)}
 [data-theme^="b-"] .hoyb > .rachacard .rcal{color:var(--tinta)}
+/* Frase para hoy: tres salidas en una sola fila (26 dic 2026) */
+.fr3{width:100%;max-width:380px;margin:0 auto;display:flex;flex-direction:column;gap:10px;text-align:center}
+.fr3 > div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border-radius:22px;background:var(--surface-raised);border:1px solid var(--line)}
+.fr3 button{display:flex !important;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:66px;border-radius:18px;font:600 14px/18px var(--f-ui);color:var(--ink);text-align:center}
+.fr3 button:active{background:var(--accent-tint)}
+.fr3 button.on{pointer-events:none;opacity:.7}
+.fr3 svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}

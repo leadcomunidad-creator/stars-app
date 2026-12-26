@@ -1636,6 +1636,8 @@
       notas: notas, nota5: notas.length ? notas[notas.length - 1].exp : '',
       fraseC: CC[diaN % 5], profC: CC[(diaN + 2) % 5],
       fraseIG: () => tocarFrase('imagen', key, () => (isA ? descargarFraseA('9:16', fv, d, logoA) : descargarFraseA('9:16', estiloFrase2027(diaN % 5), d, PAPEL))),
+      fraseFeed: () => tocarFrase('feed', key, () => (isA ? descargarFraseA('3:4', fv, d, logoA) : descargarFraseA('3:4', estiloFrase2027(diaN % 5), d, PAPEL))),
+      fraseHisT: listaFrase('imagen', key) ? 'Guardar' : 'Historia', fraseFeedT: listaFrase('feed', key) ? 'Guardar' : 'Feed', fraseVidC: st.video ? st.video.txt : (listaFrase('video', key) ? 'Guardar' : 'Video'),
       fraseVideo: () => tocarFrase('video', key, () => (isA ? videoFraseA(fv, d, logoA) : videoFraseA(estiloFrase2027(diaN % 5), d, PAPEL))),
       fraseImgTxt: listaFrase('imagen', key) ? 'Guardar imagen' : 'Descargar imagen', fraseIgTxt: listaFrase('imagen', key) ? 'Guardar imagen' : 'Descargar para Instagram',
       fraseIgB: listaFrase('imagen', key) ? 'Guardar imagen' : 'Para Instagram', fraseImgSub: listaFrase('imagen', key) ? 'Lista: toca para guardarla' : 'Historia 9:16',
@@ -1962,7 +1964,7 @@
     const frase = limpiarFrase(d.frase);
     if (!frase) return null;
     const W = 1080;
-    const H = formato === '9:16' ? 1920 : 1080;
+    const H = formato === '9:16' ? 1920 : (formato === '3:4' ? 1440 : 1080);   // 3:4 = el feed de Instagram (26 dic 2026)
     if (e.atc) return prepararFraseAtc('«' + frase + '»', W, H, formato, e, d);
     try {
       await Promise.all([
@@ -1971,7 +1973,7 @@
       ]);
     } catch (_) { /* se usa la letra de respaldo */ }
     const C = 150;
-    const top = formato === '9:16' ? 190 : 100;
+    const top = formato === '9:16' ? 190 : (formato === '3:4' ? 130 : 100);
     const img = await cargarImagen(logoSrc);
     let estrella = null;
     if (img) {
@@ -1986,8 +1988,8 @@
     // Frase: el tamaño se ajusta para que quepa
     const medir = document.createElement('canvas').getContext('2d');
     const maxW = W - 200;
-    const zonaAlto = formato === '9:16' ? 900 : 500;
-    let size = formato === '9:16' ? 108 : 84;
+    const zonaAlto = formato === '9:16' ? 900 : (formato === '3:4' ? 720 : 500);
+    let size = formato === '1:1' ? 84 : 108;
     let lineas = [];
     const partir = (fs) => {
       medir.font = 'italic 400 ' + fs + 'px "Cormorant Garamond", Georgia, serif';
@@ -2016,8 +2018,8 @@
   async function prepararFraseAtc(frase, W, H, formato, e, d) {
     try { await Promise.all([document.fonts.load('700 90px "Bricolage Grotesque"', frase), document.fonts.load('600 38px "Bricolage Grotesque"')]); } catch (_) { /* letra de respaldo */ }
     const medir = document.createElement('canvas').getContext('2d');
-    const zona = formato === '9:16' ? 980 : 460;
-    let size = formato === '9:16' ? 112 : 84;
+    const zona = formato === '9:16' ? 980 : (formato === '3:4' ? 700 : 460);
+    let size = formato === '1:1' ? 84 : 112;
     let lineas = [];
     for (;;) {
       medir.font = '700 ' + size + 'px ' + LETRA_ATC;
@@ -2042,14 +2044,15 @@
     const ver = (ini, dur) => (fijo ? 1 : suave((t - ini) / dur));
     const X = 85;
     const alto = P.formato === '9:16';
-    const arriba = alto ? 200 : 70;
-    const abajo = alto ? H - 200 : H - 80;
+    const feed = P.formato === '3:4';
+    const arriba = alto ? 200 : (feed ? 90 : 70);
+    const abajo = alto ? H - 200 : H - (feed ? 100 : 80);
     cx.globalAlpha = 1; cx.filter = 'none'; cx.textAlign = 'left'; cx.textBaseline = 'alphabetic';
     cx.fillStyle = e.bg; cx.fillRect(0, 0, W, H);
     cx.fillStyle = e.ink;
     // Comillas grandes: suben a su lugar
     const q = ver(0.2, 0.9);
-    const qs = alto ? 420 : 300;
+    const qs = alto ? 420 : (feed ? 380 : 300);
     cx.globalAlpha = 0.25 * q;
     espaciar(cx, 0);
     cx.font = '700 ' + qs + 'px Georgia, serif';
@@ -2202,7 +2205,7 @@
   async function guardarArchivo(blob, nombre, msg, tipo, key) {
     const f = archivoCompartible(blob, nombre);
     if (!f) { descargarEnlace(blob, nombre, msg); return; }
-    if (tipo === 'imagen') {
+    if (tipo !== 'video') {
       try { await navigator.share({ files: [f] }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
     }
     st.listoFrase = { tipo: tipo, key: key, exp: expActual(), f: f, blob: blob, nombre: nombre, msg: msg };
@@ -2226,10 +2229,10 @@
     const cv = document.createElement('canvas');
     cv.width = P.W; cv.height = P.H;
     dibujarFrase(cv.getContext('2d'), P);
-    const nombre = 'frase-stars-' + key + '-' + (formato === '9:16' ? 'historia' : 'imagen') + '.png';
+    const nombre = 'frase-stars-' + key + '-' + (formato === '9:16' ? 'historia' : 'feed') + '.png';
     cv.toBlob((blob) => {
       if (!blob) { aviso('No se pudo preparar la imagen'); return; }
-      guardarArchivo(blob, nombre, 'Imagen guardada en Descargas', 'imagen', key);
+      guardarArchivo(blob, nombre, 'Imagen guardada en Descargas', formato === '9:16' ? 'imagen' : 'feed', key);
     }, 'image/png');
   }
 
