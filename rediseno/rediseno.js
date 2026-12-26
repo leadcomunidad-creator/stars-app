@@ -7,7 +7,7 @@
   if (window.__STARS_REDISENO_MONTADO) return;
   window.__STARS_REDISENO_MONTADO = true;
 
-  const V = '59';
+  const V = '60';
   const BASE = '/rediseno/';
   const apagados = [];
 
@@ -102,6 +102,14 @@
     ['rd-root', 'rd-ocultar', 'rd-pre-css'].forEach((id) => { const el = document.getElementById(id); if (el) el.remove(); });
     if (window.STARS_VISTA && window.STARS_VISTA.detener) window.STARS_VISTA.detener();
   }
+
+  // Administración: solo se descarga cuando la cuenta administradora toca la llavecita de Ajustes.
+  let admListo = null;
+  window.STARS_ADMIN_ABRIR = function () {
+    if (!window.ADMIN_MODE) return;
+    admListo = admListo || cargarScript('admin.js');
+    admListo.then(() => window.STARS_ADMIN.abrir()).catch(() => { admListo = null; if (typeof showToast === 'function') showToast('No se pudo abrir. Intente de nuevo.'); });
+  };
 
   async function datosListos() {
     await esperar(() => typeof getDevoHoy === 'function' && getDevoHoy() && window.FB && window.FB.datos, 8000);

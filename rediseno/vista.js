@@ -421,18 +421,31 @@
     if (t.key !== getTodayKey() || !t.start) return 300;
     return Math.max(0, 300 - Math.floor((Date.now() - t.start) / 1000));
   }
+  // Fin del Silencio (26 dic 2026, Juan): se apaga la música, suena el cuenco y la lectura sigue sola con el Texto.
+  function finSilencio() {
+    if (st.timer.done) return;
+    clearInterval(tick);
+    st.timer.done = true;
+    const seguir = st.screen === 'silencio' && st.timer.key === getTodayKey();
+    if (seguir) st.sonando = '';
+    if (typeof tocarPitidoFinal === 'function') g(() => tocarPitidoFinal());
+    if (seguir) silencioVoz(5, () => { if (st.screen !== 'silencio') return; g(() => marcarPaso(0)); ir('texto'); sonarPaso('texto'); });
+    pintar();
+  }
   function iniciarTimer() {
     const key = getTodayKey();
     if (st.timer.key === key && st.timer.start) return;
     st.timer = { key: key, start: Date.now(), done: false };
     if (typeof prepararAvisoTimer === 'function') g(() => prepararAvisoTimer());
+    // La música arranca con el contador (quien la pausa aquí no la vuelve a oír sola). El toque deja lista la voz.
+    if (st.screen === 'silencio') {
+      if (!st.sonando && pref('stars_sil_mus', '1') !== '0') st.sonando = 'Spirit';
+      // Cuenta también con un audio mudo de 5 minutos: si se bloquea la pantalla, el conteo llega al final y la lectura arranca.
+      silencioVoz(300, finSilencio);
+    }
     clearInterval(tick);
     tick = setInterval(() => {
-      if (timerRestante() <= 0) {
-        clearInterval(tick);
-        st.timer.done = true;
-        if (typeof tocarPitidoFinal === 'function') g(() => tocarPitidoFinal());
-      }
+      if (timerRestante() <= 0) finSilencio();
       pintar();
     }, 1000);
     pintar();
@@ -592,7 +605,7 @@
   function hablar(clave, textoFn) {
     const fn = (desde) => {
       const conIndice = typeof desde === 'number';
-      if (!conIndice && st.speak === clave) { callarVoz(); pintar(); return; }
+      if (!conIndice && st.speak === clave) { corrido = false; callarVoz(); pintar(); return; }
       const crudo = textoFn();
       const partes = Array.isArray(crudo) ? crudo : [{ t: crudo }];
       // Para preparar los audios de la semana: entrega los textos tal como se leen, sin hablar.
@@ -619,10 +632,52 @@
     fn.clave = clave; fn.txt = textoFn;
     return fn;
   }
+  /* LECTURA DE CORRIDO (26 dic 2026, Juan: «sin que yo tenga que parar la bicicleta»): al terminar un paso,
+     la voz lo marca y sigue sola con el siguiente: Texto → Análisis → Reflexión → Sembrar → Profundizar →
+     Día sembrado. En Reflexión quedan 8 segundos para pensar la pregunta. ❚❚ o salir del paso la detiene.
+     La pausa es un audio en silencio por el mismo reproductor: así el celular no corta la lectura. */
+  let lecFn = null, corrido = false;
+  const mudos = {};
+  function audioMudo(seg) {
+    if (mudos[seg]) return mudos[seg];
+    const n = 8000 * seg, b = new Uint8Array(44 + n).fill(128), v = new DataView(b.buffer);
+    const tx = (o, t) => { for (let k = 0; k < t.length; k++) b[o + k] = t.charCodeAt(k); };
+    tx(0, 'RIFF'); v.setUint32(4, 36 + n, true); tx(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true); tx(36, 'data'); v.setUint32(40, n, true);
+    return (mudos[seg] = URL.createObjectURL(new Blob([b], { type: 'audio/wav' })));
+  }
+  function silencioVoz(seg, luego) {
+    if (!vozAudio) vozAudio = new Audio();
+    const gen = vozGen;
+    vozAudio.onended = vozAudio.onerror = () => { if (gen === vozGen) luego(); };
+    vozAudio.src = audioMudo(seg);
+    const p = vozAudio.play();
+    if (p && p.catch) p.catch(() => {});
+  }
+  function sonarPaso(id, intento) {
+    if (st.screen !== id) return;
+    if (lecFn && lecFn.paso === id && !pendiente) { lecFn(); if (st.speak) return; }
+    if ((intento || 0) < 30) setTimeout(() => sonarPaso(id, (intento || 0) + 1), 120);
+  }
+  function corridoSigue(clave) {
+    const i = STEP_IDS.indexOf(clave);
+    if (i > 0 && st.screen === clave) {
+      if (i === 3 || i === 4) guardarTextoDiario(i);
+      g(() => marcarPaso(i));
+      corrido = i === 4;
+      const sig = i < 4 ? STEP_IDS[i + 1] : 'profundizar';
+      ir(sig, i === 4 ? { pfDesde: 'siembra' } : {});
+      sonarPaso(sig);
+    } else if (/^pf\|/.test(clave) && corrido && st.screen === 'profundizar') { corrido = false; ir('completo'); }
+  }
   function lecIr(i) {
     if (!lec || lec.gen !== vozGen) return;
     if (i < 0) i = 0;
-    if (i >= lec.cola.length) { callarVoz(); pintar(); return; }
+    if (i >= lec.cola.length) {
+      const fin = lec.clave;
+      if (fin === 'reflexion' && !lec.pausa) { lec.pausa = true; silencioVoz(8, () => lecIr(i)); return; }
+      callarVoz(); corridoSigue(fin); pintar(); return;
+    }
     lec.i = i;
     const c = lec.cola[i];
     if (c.pt.antes) c.pt.antes();
@@ -1317,7 +1372,11 @@
     const hoyAct = getActualTodayKey();
     const weekA = semana.map((f, i) => {
       const k = dateToKey(f);
-      return { d: ['L', 'M', 'M', 'J', 'V', 'S', 'D'][i], n: String(f.getDate()), cls: g(() => isDayComplete(k), false) ? 'done' : (k === hoyAct ? 'today' : '') };
+      // 26 dic 2026 (Juan): tocar un día de «Tu racha» cambia todo el Paso Diario a ese día; el calendario se abre con su propio renglón.
+      const falta = k > hoyAct && !window.ADMIN_MODE;
+      return { d: ['L', 'M', 'M', 'J', 'V', 'S', 'D'][i], n: String(f.getDate()), l: fechaLarga(k) + (k === hoyAct ? ', hoy' : '') + (k === key ? ', el que estás viendo' : ''),
+        cls: (g(() => isDayComplete(k), false) ? 'done' : (k === hoyAct ? 'today' : '')) + (k === key && k !== hoyAct ? ' ve' : '') + (falta ? ' fut' : ''),
+        ver: () => { if (falta) aviso('Ese día todavía no está disponible'); else abrirDia(k); } };
     });
 
     const notas = d.notasRaw.map((n) => ({ ref: n.referencia || '', en: n.texto_en || '', es: n.texto_es || '', nbla: n.texto_nbla || '', exp: n.explicacion || '' }));
@@ -1513,11 +1572,13 @@
       };
     }
     const claveActual = oirClave || (esLeer ? mainId : '');
-    if (st.speak && st.speak !== claveActual) callarVoz();
+    if (st.speak && st.speak !== claveActual) { corrido = false; callarVoz(); }
     const oyendo = Boolean(oirClave) && st.speak === oirClave;
     const oirGo = hablar(oirClave, oirTexto);
     const lecOkPaso = esLeer && vozCompleta(LEER[mainId][0], key);
     const lecOkOir = Boolean(oirClave) && vozCompleta(oirGo, '');
+    lecFn = esLeer ? LEER[mainId][0] : (mainId === 'profundizar' ? oirGo : null);
+    if (lecFn) lecFn.paso = mainId;
     lecDisp = lecOkPaso ? LEER[mainId][0] : (lecOkOir ? oirGo : null);
     const oir = {
       hay: lecOkOir, go: oirGo, on: oyendo ? 'on' : '',
@@ -1575,6 +1636,8 @@
       notas: notas, nota5: notas.length ? notas[notas.length - 1].exp : '',
       fraseC: CC[diaN % 5], profC: CC[(diaN + 2) % 5],
       fraseIG: () => tocarFrase('imagen', key, () => (isA ? descargarFraseA('9:16', fv, d, logoA) : descargarFraseA('9:16', estiloFrase2027(diaN % 5), d, PAPEL))),
+      fraseFeed: () => tocarFrase('feed', key, () => (isA ? descargarFraseA('3:4', fv, d, logoA) : descargarFraseA('3:4', estiloFrase2027(diaN % 5), d, PAPEL))),
+      fraseHisT: listaFrase('imagen', key) ? 'Guardar' : 'Historia', fraseFeedT: listaFrase('feed', key) ? 'Guardar' : 'Feed', fraseVidC: st.video ? st.video.txt : (listaFrase('video', key) ? 'Guardar' : 'Video'),
       fraseVideo: () => tocarFrase('video', key, () => (isA ? videoFraseA(fv, d, logoA) : videoFraseA(estiloFrase2027(diaN % 5), d, PAPEL))),
       fraseImgTxt: listaFrase('imagen', key) ? 'Guardar imagen' : 'Descargar imagen', fraseIgTxt: listaFrase('imagen', key) ? 'Guardar imagen' : 'Descargar para Instagram',
       fraseIgB: listaFrase('imagen', key) ? 'Guardar imagen' : 'Para Instagram', fraseImgSub: listaFrase('imagen', key) ? 'Lista: toca para guardarla' : 'Historia 9:16',
@@ -1591,8 +1654,9 @@
         prev: () => controlMusica('prev'), next: () => controlMusica('next'), pp: () => controlMusica('pp'), pausa: st.ytPausa, suena: !st.ytPausa, ppTxt: st.ytPausa ? 'Reanudar' : 'Pausar',
         tA: minSeg(st.ytT), tT: minSeg(st.ytD), w: 'width: ' + (st.ytD ? Math.min(100, st.ytT / st.ytD * 100) : 0).toFixed(1) + '%', seek: (e) => controlMusica('seek', e),
         shuf: () => controlMusica('shuf'), loop: () => controlMusica('loop'), shufCls: st.ytShuf ? 'on' : '', loopCls: st.ytLoop ? 'on' : '', toggle: () => { st.cancAbierta = !st.cancAbierta; pintar(); }, items: st.canciones.map((c, i) => ({ t: c.t || 'Cargando…', img: c.img, cls: i === st.cancionIdx ? 'on' : '', go: () => elegirCancion(i) })) },
-      musSil: { on: silOn, cls: silOn ? 'on' : '', ico: silOn ? '❚❚' : '▶', toggle: () => tocar('Spirit') },
+      musSil: { on: silOn, cls: silOn ? 'on' : '', ico: silOn ? '❚❚' : '▶', toggle: () => { setPref('stars_sil_mus', silOn ? '0' : '1'); tocar('Spirit'); } },
       pfSug: { hay: Boolean(sugOtro), t: sugCap ? sugCap.libro + ' ' + sugCap.capitulo : '', go: () => { if (sugCap) abrirCapitulo(sugCap.libro, sugCap.capitulo); } },
+      pfDeSembrar: () => { guardarTextoDiario(4); go.profundizar(); },
       pfVolver: { t: pfIdx >= 0 ? 'Volver a ' + S_NAMES[pfIdx] : 'Volver al Paso Diario', d: pfIdx >= 0 ? 'A ' + S_NAMES[pfIdx] : 'Al Paso Diario', go: pfIdx >= 0 ? () => ir(STEP_IDS[pfIdx]) : go.hoy },
       mapa: mapa, mapaTxt: mapa.libros + (mapa.libros === 1 ? ' libro empezado' : ' libros empezados') + (mapa.completos ? ' · ' + mapa.completos + (mapa.completos === 1 ? ' completo' : ' completos') : ''),
       capSemMeta: capSemMeta,
@@ -1620,7 +1684,7 @@
       diaOn: luz === 'dia' ? 'on' : '', luzN: luz === 'dia' ? '' : 'on',
       luzTxt: luz === 'dia' ? 'Activado · toca para volver a noche' : 'Desactivado · toca para cambiar',
       soporte: () => abrir(SOPORTE), lhscol: () => abrir(LHSCOL),
-      adminBar: () => { if (typeof toggleAdminBar === 'function') toggleAdminBar(true); },
+      adminBar: () => { if (window.STARS_ADMIN_ABRIR) window.STARS_ADMIN_ABRIR(); },
       esAdmin: Boolean(window.ADMIN_MODE),
       hayElegir: modelosVisibles().length > 1,
       lmode: { diario: st.lmode === 'profundo' ? '' : 'on', profundo: st.lmode === 'profundo' ? 'on' : '' },
@@ -1900,7 +1964,7 @@
     const frase = limpiarFrase(d.frase);
     if (!frase) return null;
     const W = 1080;
-    const H = formato === '9:16' ? 1920 : 1080;
+    const H = formato === '9:16' ? 1920 : (formato === '3:4' ? 1440 : 1080);   // 3:4 = el feed de Instagram (26 dic 2026)
     if (e.atc) return prepararFraseAtc('«' + frase + '»', W, H, formato, e, d);
     try {
       await Promise.all([
@@ -1909,7 +1973,7 @@
       ]);
     } catch (_) { /* se usa la letra de respaldo */ }
     const C = 150;
-    const top = formato === '9:16' ? 190 : 100;
+    const top = formato === '9:16' ? 190 : (formato === '3:4' ? 130 : 100);
     const img = await cargarImagen(logoSrc);
     let estrella = null;
     if (img) {
@@ -1924,8 +1988,8 @@
     // Frase: el tamaño se ajusta para que quepa
     const medir = document.createElement('canvas').getContext('2d');
     const maxW = W - 200;
-    const zonaAlto = formato === '9:16' ? 900 : 500;
-    let size = formato === '9:16' ? 108 : 84;
+    const zonaAlto = formato === '9:16' ? 900 : (formato === '3:4' ? 720 : 500);
+    let size = formato === '1:1' ? 84 : 108;
     let lineas = [];
     const partir = (fs) => {
       medir.font = 'italic 400 ' + fs + 'px "Cormorant Garamond", Georgia, serif';
@@ -1954,8 +2018,8 @@
   async function prepararFraseAtc(frase, W, H, formato, e, d) {
     try { await Promise.all([document.fonts.load('700 90px "Bricolage Grotesque"', frase), document.fonts.load('600 38px "Bricolage Grotesque"')]); } catch (_) { /* letra de respaldo */ }
     const medir = document.createElement('canvas').getContext('2d');
-    const zona = formato === '9:16' ? 980 : 460;
-    let size = formato === '9:16' ? 112 : 84;
+    const zona = formato === '9:16' ? 980 : (formato === '3:4' ? 700 : 460);
+    let size = formato === '1:1' ? 84 : 112;
     let lineas = [];
     for (;;) {
       medir.font = '700 ' + size + 'px ' + LETRA_ATC;
@@ -1980,14 +2044,15 @@
     const ver = (ini, dur) => (fijo ? 1 : suave((t - ini) / dur));
     const X = 85;
     const alto = P.formato === '9:16';
-    const arriba = alto ? 200 : 70;
-    const abajo = alto ? H - 200 : H - 80;
+    const feed = P.formato === '3:4';
+    const arriba = alto ? 200 : (feed ? 90 : 70);
+    const abajo = alto ? H - 200 : H - (feed ? 100 : 80);
     cx.globalAlpha = 1; cx.filter = 'none'; cx.textAlign = 'left'; cx.textBaseline = 'alphabetic';
     cx.fillStyle = e.bg; cx.fillRect(0, 0, W, H);
     cx.fillStyle = e.ink;
     // Comillas grandes: suben a su lugar
     const q = ver(0.2, 0.9);
-    const qs = alto ? 420 : 300;
+    const qs = alto ? 420 : (feed ? 380 : 300);
     cx.globalAlpha = 0.25 * q;
     espaciar(cx, 0);
     cx.font = '700 ' + qs + 'px Georgia, serif';
@@ -2140,7 +2205,7 @@
   async function guardarArchivo(blob, nombre, msg, tipo, key) {
     const f = archivoCompartible(blob, nombre);
     if (!f) { descargarEnlace(blob, nombre, msg); return; }
-    if (tipo === 'imagen') {
+    if (tipo !== 'video') {
       try { await navigator.share({ files: [f] }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
     }
     st.listoFrase = { tipo: tipo, key: key, exp: expActual(), f: f, blob: blob, nombre: nombre, msg: msg };
@@ -2164,10 +2229,10 @@
     const cv = document.createElement('canvas');
     cv.width = P.W; cv.height = P.H;
     dibujarFrase(cv.getContext('2d'), P);
-    const nombre = 'frase-stars-' + key + '-' + (formato === '9:16' ? 'historia' : 'imagen') + '.png';
+    const nombre = 'frase-stars-' + key + '-' + (formato === '9:16' ? 'historia' : 'feed') + '.png';
     cv.toBlob((blob) => {
       if (!blob) { aviso('No se pudo preparar la imagen'); return; }
-      guardarArchivo(blob, nombre, 'Imagen guardada en Descargas', 'imagen', key);
+      guardarArchivo(blob, nombre, 'Imagen guardada en Descargas', formato === '9:16' ? 'imagen' : 'feed', key);
     }, 'image/png');
   }
 

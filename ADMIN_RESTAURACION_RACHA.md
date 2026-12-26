@@ -1,5 +1,10 @@
 # Restauración excepcional de racha
 
+> **26 dic 2026:** la barra `⚙ ADMIN` se reemplazó por la llavecita en la esquina de Ajustes
+> (`rediseno/admin.js`). Flujo actual: correo de la persona → su calendario → tocar uno o varios días →
+> Restaurar → confirmar. El servidor acepta `fechas` (hasta 62, nunca futuras) y la acción `calendario`,
+> que solo dice qué días cuentan. Queda una auditoría por cada día.
+
 La herramienta administrativa disponible en la barra `⚙ ADMIN` puede restaurar
 cualquier día de cualquier cuenta identificada por correo. No exige que existan
 pasos previos ni que el día esté marcado como inválido. Al confirmar, registra

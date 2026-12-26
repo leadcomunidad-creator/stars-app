@@ -117,11 +117,11 @@
      <button onClick="{{ go.frase }}"><span class="ic">“</span><strong>Frase</strong><span class="meta">para hoy</span></button>
     </div>
    </section>
-   <button class="card rachacard" onClick="{{ go.racha }}">
+   <div class="card rachacard">
     <span class="rtop"><span class="h3">Tu racha</span><span class="meta"><b>{{ racha }}</b> días · ★ {{ estrellas }} para restaurar</span></span>
-    <span class="week"><sc-for list="{{ weekA }}" as="w" hint-placeholder-count="7"><span class="day {{ w.cls }}">{{ w.d }}<i>{{ w.n }}</i></span></sc-for></span>
-    <span class="meta">Calendario y días guardados ›</span>
-   </button>
+    <span class="week"><sc-for list="{{ weekA }}" as="w" hint-placeholder-count="7"><button class="day {{ w.cls }}" onClick="{{ w.ver }}" aria-label="{{ w.l }}">{{ w.d }}<i>{{ w.n }}</i></button></sc-for></span>
+    <button class="meta rcal" onClick="{{ go.racha }}">Calendario y días guardados ›</button>
+   </div>
    <sc-if value="{{ d.hayBlog }}" hint-placeholder-val="{{ true }}"><button class="semcap blogcap" onClick="{{ abrirBlog }}"><span class="blogcap-q" aria-hidden="true">“</span><span class="semcap-k">{{ d.blogK }}</span><strong class="semcap-t">{{ d.blogT }}</strong><sc-if value="{{ d.blogSub }}" hint-placeholder-val="{{ false }}"><span class="semcap-m">{{ d.blogSub }}</span></sc-if><span class="semcap-go">{{ d.blogGo }} <span aria-hidden="true">↗</span></span></button></sc-if>
   </div>
   <div class="hoyb only-b">
@@ -141,11 +141,11 @@
      <button onClick="{{ go.frase }}"><span class="ic">“</span><strong>Frase</strong><span class="meta">para hoy</span></button>
     </div>
    </section>
-   <button class="card rachacard" onClick="{{ go.racha }}">
+   <div class="card rachacard">
     <span class="rtop"><span class="h3">Tu racha</span><span class="meta"><b>{{ racha }}</b> días · ★ {{ estrellas }} para restaurar</span></span>
-    <span class="week"><sc-for list="{{ weekA }}" as="w" hint-placeholder-count="7"><span class="day {{ w.cls }}">{{ w.d }}<i>{{ w.n }}</i></span></sc-for></span>
-    <span class="meta">Calendario y días guardados ›</span>
-   </button>
+    <span class="week"><sc-for list="{{ weekA }}" as="w" hint-placeholder-count="7"><button class="day {{ w.cls }}" onClick="{{ w.ver }}" aria-label="{{ w.l }}">{{ w.d }}<i>{{ w.n }}</i></button></sc-for></span>
+    <button class="meta rcal" onClick="{{ go.racha }}">Calendario y días guardados ›</button>
+   </div>
    <button class="casacard" onClick="{{ abrirBlog }}"><img src="{{ casa.img }}" alt=""><span class="tx"><span class="k">{{ casa.k }}</span><strong>{{ casa.t }}</strong></span><span class="fl" aria-hidden="true">→</span></button>
   </div>
  <sc-if value="{{ avisoIphone }}" hint-placeholder-val="{{ false }}"><button class="card blogline aviso-iphone" onClick="{{ cerrarAvisoIphone }}" aria-label="Cerrar el aviso"><span><span class="meta" style="display: block">STARS a todo color</span><strong class="h3">¿Tienes iPhone? Te sugerimos borrarla e instalarla de nuevo</strong></span><span class="chev" aria-hidden="true">✕</span></button></sc-if>
@@ -378,7 +378,6 @@
      <figure class="pull"><div class="label">Idea central</div><blockquote class="quote">{{ d.idea }}</blockquote></figure>
      <div class="read drop"><sc-for list="{{ d.ana }}" as="p" hint-placeholder-count="3"><p>{{ p }}</p></sc-for></div>
      <sc-if value="{{ d.atc }}" hint-placeholder-val="{{ false }}"><p class="label ana-cierre">Él vino a ser tu vida.</p></sc-if>
-     <button class="card extra" onClick="{{ go.profundizar }}"><span class="ic c3">A+</span><span style="flex: 1; text-align: left"><strong class="h3" style="display: block">¿Quieres ir más profundo?</strong><span class="meta">Profundizar texto · notas exegéticas de {{ d.ref }}</span></span><span class="chev">›</span></button>
     </div></sc-if>
 
     <sc-if value="{{ m.reflexion }}" hint-placeholder-val="{{ false }}"><div class="reflexionstep">
@@ -389,6 +388,7 @@
     <sc-if value="{{ m.siembra }}" hint-placeholder-val="{{ false }}"><div class="siembrastep">
      <div class="practice semcard {{ semVarios }}"><ol class="sem-steps"><sc-for list="{{ semPasos }}" as="p"><li><span class="sn">{{ p.n }}</span><p class="ptext"><sc-for list="{{ p.segs }}" as="s"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ false }}">{{ s.t }}</sc-if><sc-if value="{{ s.q }}" hint-placeholder-val="{{ false }}"><em class="pq">«{{ s.t }}»</em></sc-if><sc-if value="{{ s.b }}" hint-placeholder-val="{{ false }}"><b class="pb">{{ s.t }}</b></sc-if></sc-for></p></li></sc-for></ol><sc-if value="{{ semHayNota }}" hint-placeholder-val="{{ false }}"><p class="ptext sem-nota"><sc-for list="{{ semNota }}" as="s"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ false }}">{{ s.t }}</sc-if><sc-if value="{{ s.q }}" hint-placeholder-val="{{ false }}"><em class="pq">«{{ s.t }}»</em></sc-if><sc-if value="{{ s.b }}" hint-placeholder-val="{{ false }}"><b class="pb">{{ s.t }}</b></sc-if></sc-for></p></sc-if></div>
      <div class="diarybox"><label class="label mut" for="semA">Mi paso de hoy</label><textarea id="semA" data-dia="{{ diarioDia }}" class="field" style="min-height: 90px" placeholder="Un paso concreto y posible para hoy.">{{ semTexto }}</textarea><sc-if value="{{ semEstado }}" hint-placeholder-val="{{ false }}"><span class="meta" role="status">{{ semEstado }}</span></sc-if></div>
+     <button class="card extra" onClick="{{ pfDeSembrar }}"><span class="ic c3">A+</span><span style="flex: 1; text-align: left"><strong class="h3" style="display: block">¿Quieres ir más profundo?</strong><span class="meta">Profundizar texto · notas exegéticas de {{ d.ref }}</span></span><span class="chev">›</span></button>
     </div></sc-if>
     <div class="stepcta endcta"><div class="steprow"><sc-if value="{{ stepAnt.hay }}" hint-placeholder-val="{{ true }}"><button class="btn ghost stepback" onClick="{{ stepAnt.go }}" aria-label="Volver a {{ stepAnt.n }}">‹ {{ stepAnt.n }}</button></sc-if><button class="btn block" onClick="{{ stepNext }}">✓ {{ stepBtn }}</button></div><span class="meta">{{ stepMeta }}</span></div>
    </div>
@@ -456,14 +456,14 @@
 <div class="wrap stack" style="padding-top: 52px; padding-bottom: 32px">
  <button class="label" style="text-align: left" onClick="{{ go.hoy }}">‹ Paso Diario · Frase para hoy</button>
  <div class="{{ fraseCls }}" style="{{ fraseSt }}"><span class="fs-top"><span class="lgo fs-lgo" aria-hidden="true"><span class="o o1"></span><span class="o o2"></span><span class="o o3"></span><span class="o o4"></span><span class="o o5"></span><img src="{{ logoA }}" alt=""></span><span>STARS</span></span><p class="quote fs-q">{{ fraseQ }}</p><span class="fs-ref">{{ d.ref }} · @lhscol</span></div>
- <div class="fs-acts"><button class="btn block" onClick="{{ fraseIG }}">{{ fraseIgTxt }}</button><button class="{{ fraseVideoCls }}" onClick="{{ fraseVideo }}"><span aria-hidden="true">▶</span> {{ fraseVideoTxt }}</button></div>
+ <div class="fr3"><p class="label mut">Descargar para Instagram</p><div><button class="" onClick="{{ fraseIG }}" aria-label="Descargar para historias"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"></rect></svg><span>{{ fraseHisT }}</span></button><button class="" onClick="{{ fraseFeed }}" aria-label="Descargar para el feed"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2.5"></rect></svg><span>{{ fraseFeedT }}</span></button><button class="{{ fraseVidOn }}" onClick="{{ fraseVideo }}" aria-label="Descargar en video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg><span>{{ fraseVidC }}</span></button></div></div>
 </div>
 </div>
 <div class="only-b mx">
 <div class="wrap mx-in">
  <button class="mx-back" onClick="{{ go.hoy }}">‹ Paso Diario · Frase para hoy</button>
  <div class="mx-story {{ fraseC }}"><span class="sq">“</span><p class="ft">{{ d.frase }}</p><span class="fm">{{ d.ref }}</span><span class="fb">STARS · @lhscol</span></div>
- <div class="mx-dl"><button class="mx-dlb" onClick="{{ fraseIG }}"><span class="rd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg></span><span><strong>{{ fraseIgB }}</strong><span>{{ fraseImgSub }}</span></span></button><button class="mx-dlb {{ fraseVidOn }}" onClick="{{ fraseVideo }}"><span class="rd"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2.5"></rect><path d="M16 10.5l5-3v9l-5-3z"></path></svg></span><span><strong>{{ fraseVidB }}</strong><span>{{ fraseVidSub }}</span></span></button></div>
+ <div class="fr3"><p class="label mut">Descargar para Instagram</p><div><button class="" onClick="{{ fraseIG }}" aria-label="Descargar para historias"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"></rect></svg><span>{{ fraseHisT }}</span></button><button class="" onClick="{{ fraseFeed }}" aria-label="Descargar para el feed"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2.5"></rect></svg><span>{{ fraseFeedT }}</span></button><button class="{{ fraseVidOn }}" onClick="{{ fraseVideo }}" aria-label="Descargar en video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"></path></svg><span>{{ fraseVidC }}</span></button></div></div>
 </div>
 </div>
 </sc-if>
@@ -735,7 +735,7 @@
 <sc-if value="{{ m.config }}" hint-placeholder-val="{{ false }}">
 <div class="only-a"><div class="wrap cfc">
  <button class="label narrow-only" style="align-self: flex-start" onClick="{{ go.hoy }}">‹ Paso Diario</button>
- <header class="cfc-h">
+ <header class="cfc-h"><sc-if value="{{ esAdmin }}"><button class="llv en-a" onClick="{{ adminBar }}" aria-label="Administración"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"></circle><path d="M11 12l9-9M17 6l3 3M15 8l2 2"></path></svg></button></sc-if>
   <span class="lgo cfc-lg" aria-hidden="true"><span class="o o1"></span><span class="o o2"></span><span class="o o3"></span><span class="o o4"></span><span class="o o5"></span><img src="{{ logoA }}" alt=""></span>
   <span class="label">{{ cfgTitle }}</span>
   <h1 class="cfc-n">{{ nombre }}</h1>
@@ -773,11 +773,10 @@
   </section>
  </div>
  <button class="cfc-out" onClick="{{ go.landing }}">Cerrar sesión</button>
- <sc-if value="{{ esAdmin }}"><button class="cfc-adm" onClick="{{ adminBar }}">Administración: cambiar la fecha, restaurar rachas e informe de la rifa ›</button></sc-if>
 </div></div>
 <div class="only-b mx"><div class="wrap mx-in cfb">
  <button class="mx-back narrow-only" onClick="{{ go.hoy }}">‹ Paso Diario</button>
- <header class="cfb-h"><strong class="mx-big">{{ cfgTitle }}</strong><span class="cfb-me"><span class="avatar">{{ inicial }}</span>{{ nombre }}</span></header>
+ <header class="cfb-h"><strong class="mx-big">{{ cfgTitle }}</strong><span class="cfb-me"><span class="avatar">{{ inicial }}</span>{{ nombre }}<sc-if value="{{ esAdmin }}"><button class="llv " onClick="{{ adminBar }}" aria-label="Administración"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"></circle><path d="M11 12l9-9M17 6l3 3M15 8l2 2"></path></svg></button></sc-if></span></header>
  <sc-if value="{{ hayElegir }}" hint-placeholder-val="{{ true }}"><section class="mx-block c-tinta cfb-exp"><span class="mx-k">Experiencia · nuevo</span><strong class="cfb-big">¿Cómo quieres vivir STARS?</strong><span class="cfb-seg"><button class="{{ expOn.moderna }}" onClick="{{ setExp.moderna }}">A Todo Color</button><button class="{{ expOn.clasica }}" onClick="{{ setExp.clasica }}">El Buen Camino</button></span><span class="mx-k">Tu progreso y tu racha se mantienen al cambiar.</span></section></sc-if>
  <div class="cfb-g">
   <div class="cb c-analisis cb-apodo"><span class="k">Tu nombre</span><strong>¿Cómo quieres que te llamemos?</strong><span class="s">Lo verás en el saludo de cada día. Vacío = nombre de tu cuenta.</span><span class="vb-f"><input id="apodoB" maxlength="30" placeholder="{{ apodoVer }}" aria-label="Cómo quieres que te llamemos"><button class="pill dark" onClick="{{ apodoGuardar }}">Guardar</button></span></div>
@@ -794,7 +793,6 @@
   <button class="cf3-lh" onClick="{{ lhscol }}"><i class="i-lh"><svg class="casa" viewBox="66 30 380 380" aria-hidden="true"><path d="M120 236L256 128L392 236" stroke-width="30"></path><path d="M150 218V352H362V218" stroke-width="30" stroke-linecap="butt"></path><path d="M336 192V150" stroke-width="30"></path><path d="M324 118c-9-10 9-18 0-28s9-18 0-28" stroke-width="12"></path><path d="M348 118c-9-10 9-18 0-28s9-18 0-28" stroke-width="12"></path><path d="M96 300H225L240 268L262 340L286 252L299 300H416" stroke-width="20"></path></svg></i><strong>La HouSe</strong><span>Visita nuestra página</span></button>
   <button class="cf3-out" onClick="{{ go.landing }}"><i class="i-out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H6v14h4"></path><path d="M14 8l4 4-4 4M18 12H10"></path></svg></i><strong>Cerrar sesión</strong><span>Salir de tu cuenta</span></button>
  </div>
- <sc-if value="{{ esAdmin }}"><button class="cfb-adm" onClick="{{ adminBar }}">Administración: cambiar la fecha, restaurar rachas e informe de la rifa ›</button></sc-if>
 </div></div>
 </sc-if>
 
