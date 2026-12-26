@@ -1678,7 +1678,7 @@
       diaOn: luz === 'dia' ? 'on' : '', luzN: luz === 'dia' ? '' : 'on',
       luzTxt: luz === 'dia' ? 'Activado · toca para volver a noche' : 'Desactivado · toca para cambiar',
       soporte: () => abrir(SOPORTE), lhscol: () => abrir(LHSCOL),
-      adminBar: () => { if (typeof toggleAdminBar === 'function') toggleAdminBar(true); },
+      adminBar: () => { if (window.STARS_ADMIN_ABRIR) window.STARS_ADMIN_ABRIR(); },
       esAdmin: Boolean(window.ADMIN_MODE),
       hayElegir: modelosVisibles().length > 1,
       lmode: { diario: st.lmode === 'profundo' ? '' : 'on', profundo: st.lmode === 'profundo' ? 'on' : '' },

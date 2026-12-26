@@ -1587,7 +1587,6 @@
 .cfb-r span{grid-column:1;font:400 13px/18px var(--f-ui);color:var(--ink-muted)}
 .cfb-r i{grid-column:2;grid-row:1 / span 2;font-style:normal;color:var(--ink-muted)}
 .cfb-r.out strong{color:var(--danger)}
-.cfb-adm{font:400 13px/19px var(--f-ui);color:var(--ink-muted)}
 /* —— 2026 · PIN: sereno, dorado, números en Cormorant —— */
 .pna{display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:44px;padding-bottom:40px}
 .pna-back{align-self:flex-start;margin-bottom:16px}
@@ -1744,7 +1743,6 @@
 .cfc-list span{grid-column:1;font:400 13px/18px var(--f-ui);color:var(--ink-muted)}
 .cfc-list i{grid-column:2;grid-row:1 / span 2;font-style:normal;color:var(--accent-ink)}
 .cfc-out{align-self:center;font:500 15px/20px var(--f-ui);color:var(--danger);min-height:44px;padding:0 20px !important;border-radius:999px;border:1px solid color-mix(in srgb,var(--danger) 40%,transparent) !important}
-.cfc-adm{font:400 12px/18px var(--f-ui);color:var(--ink-muted);text-align:center}
 @container (max-width: 420px){.cfc-n{font-size:46px;line-height:50px}.cfc-c{padding:18px}.cfc-tm{gap:4px}.cfc-sw > i{width:38px;height:38px}}
 .cfc-pv.a .pl > i{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent)}
 .cfc-pv.a .pl > i:nth-child(3),.cfc-pv.a .bt{background:var(--accent)}
@@ -2454,3 +2452,8 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 @keyframes enEstrella{from{opacity:0;transform:rotate(-60deg) scale(.4)}to{opacity:1;transform:rotate(10deg) scale(1)}}
 @keyframes enTitila{0%,100%{opacity:1}50%{opacity:.25}}
 @media (prefers-reduced-motion: reduce){.ent27 *{animation:none !important}}
+/* La llavecita de administración, en la esquina de Ajustes (26 dic 2026). Solo la ve la cuenta administradora. */
+.llv{width:44px;height:44px;display:grid !important;place-items:center;border-radius:14px;flex:none;color:var(--ink) !important}
+.llv > svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.frame.b .llv{background:#ff7f57 !important;color:#1b2145 !important}
+.llv.en-a{position:absolute;top:0;right:0;color:var(--accent-ink) !important;border:1px solid var(--line-strong) !important}

@@ -87,6 +87,60 @@ function createCase({ user, data, date }) {
   return { fecha: date, completado: completed, invalido: invalidated, restaurado: restored, elegible: true, mensaje: message };
 }
 
+function hoyBogota() {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Bogota' }).format(new Date());
+}
+
+// 26 dic 2026: varias fechas a la vez. La app vieja sigue mandando una sola en «fecha».
+export function cleanDates(body, hoy = hoyBogota()) {
+  const lista = Array.isArray(body?.fechas) ? body.fechas : [body?.fecha];
+  const fechas = [...new Set(lista.map(cleanDate))].sort();
+  if (!fechas.length) throw requestError('Elige al menos un día.');
+  if (fechas.length > 62) throw requestError('Son demasiados días a la vez: máximo 62.');
+  if (fechas[fechas.length - 1] > hoy) throw requestError('No se puede restaurar un día que todavía no ha llegado.');
+  return fechas;
+}
+
+// Solo dice qué días cuentan para la racha. No devuelve nada de lo que la persona escribió.
+export function calendario(data) {
+  const fechas = new Set();
+  Object.keys(data).forEach(k => { const m = /^pasos_(\d{4}-\d{2}-\d{2})$/.exec(k); if (m) fechas.add(m[1]); });
+  const dias = {};
+  fechas.forEach(f => {
+    const n = [0, 1, 2, 3, 4].filter(p => data[`pasos_${f}`]?.[p] === '1').length;
+    const cuenta = n === 5 && (!data.racha_invalidos?.[f] || Boolean(data.racha_restaurados?.[f]));
+    if (cuenta) dias[f] = data.racha_restaurados?.[f] || data.racha_excepciones_admin?.[f] ? 'restaurado' : 'completo';
+    else if (n) dias[f] = 'falta';
+  });
+  return dias;
+}
+
+// Los mapas se escriben completos con update(): con set+merge Firestore no borra las fechas quitadas,
+// y un día inválido seguía sin contar cuando la persona tenía otros días inválidos.
+export function cambiosRestauracion(fresh, fechas, { now, adminUid, auditorias, reponerEstrella }) {
+  const invalid = { ...(fresh.racha_invalidos || {}) };
+  const restored = { ...(fresh.racha_restaurados || {}) };
+  const reviews = { ...(fresh.racha_revisiones || {}) };
+  const overrides = { ...(fresh.racha_excepciones_admin || {}) };
+  const cambios = {};
+  fechas.forEach(date => {
+    delete invalid[date];
+    delete restored[date];
+    cambios[`pasos_${date}`] = { ...(fresh[`pasos_${date}`] || {}), 0: '1', 1: '1', 2: '1', 3: '1', 4: '1' };
+    reviews[date] = { revisadoEn: now, motivo: 'restauracion_administrativa_excepcional', auditoriaId: auditorias[date] };
+    overrides[date] = { restauradoEn: now, auditoriaId: auditorias[date], administradorUid: adminUid };
+  });
+  const estrellas = Math.max(0, Number.parseInt(fresh.racha_estrellas, 10) || 0);
+  return {
+    ...cambios,
+    racha_invalidos: invalid,
+    racha_restaurados: restored,
+    racha_revisiones: reviews,
+    racha_excepciones_admin: overrides,
+    ...(reponerEstrella ? { racha_estrellas: estrellas + 1 } : {})
+  };
+}
+
 export default async function handler(req) {
   if (req.method !== 'POST') return json({ error: 'Método no permitido.' }, 405);
 
@@ -98,9 +152,10 @@ export default async function handler(req) {
       throw requestError('La solicitud no tiene un formato válido.');
     }
     const action = String(body?.action || '');
-    if (!['revisar', 'restaurar'].includes(action)) throw requestError('Acción no permitida.');
+    if (!['revisar', 'restaurar', 'calendario'].includes(action)) throw requestError('Acción no permitida.');
     const email = cleanEmail(body?.email);
-    const date = cleanDate(body?.fecha);
+    const fechas = action === 'calendario' ? [] : cleanDates(body);
+    const date = fechas[0];
     const admin = await requireAdmin(req);
     const auth = getAuth(admin.app);
     const target = await auth.getUserByEmail(email).catch(() => null);
@@ -111,12 +166,20 @@ export default async function handler(req) {
     const snapshot = await userRef.get();
     if (!snapshot.exists) throw requestError('La cuenta no tiene datos de STARS para revisar.', 404);
     const current = snapshot.data() || {};
-    const casePreview = createCase({ user: target, data: current, date });
+
+    if (action === 'calendario') {
+      return json({
+        persona: { email: target.email || email, nombre: target.displayName || '' },
+        estrellas: Math.max(0, Number.parseInt(current.racha_estrellas, 10) || 0),
+        hoy: hoyBogota(),
+        dias: calendario(current)
+      });
+    }
 
     if (action === 'revisar') {
       return json({
         persona: { email: target.email || email, uid: target.uid },
-        caso: casePreview
+        caso: createCase({ user: target, data: current, date })
       });
     }
 
@@ -124,7 +187,8 @@ export default async function handler(req) {
     const reason = String(body?.motivo || '').trim();
     if (reason.length > 500) throw requestError('La nota no puede superar 500 caracteres.');
 
-    const auditRef = db.collection('auditoria_racha').doc();
+    const refs = Object.fromEntries(fechas.map(f => [f, db.collection('auditoria_racha').doc()]));
+    const auditorias = Object.fromEntries(fechas.map(f => [f, refs[f].id]));
     const now = Date.now();
     const reponerEstrella = body?.reponerEstrella === true;
     let estrellasAntes = 0;
@@ -135,40 +199,19 @@ export default async function handler(req) {
       const fresh = freshSnapshot.data() || {};
       estrellasAntes = Math.max(0, Number.parseInt(fresh.racha_estrellas, 10) || 0);
       estrellasDespues = estrellasAntes + (reponerEstrella ? 1 : 0);
-      const invalid = { ...(fresh.racha_invalidos || {}) };
-      delete invalid[date];
-      const restored = { ...(fresh.racha_restaurados || {}) };
-      delete restored[date];
-      const steps = { ...(fresh[`pasos_${date}`] || {}) };
-      [0, 1, 2, 3, 4].forEach(step => { steps[step] = '1'; });
-      const reviews = { ...(fresh.racha_revisiones || {}) };
-      reviews[date] = {
-        revisadoEn: now,
-        motivo: 'restauracion_administrativa_excepcional',
-        auditoriaId: auditRef.id
-      };
-      const overrides = { ...(fresh.racha_excepciones_admin || {}) };
-      overrides[date] = { restauradoEn: now, auditoriaId: auditRef.id, administradorUid: admin.adminUid };
-
-      transaction.set(userRef, {
-        [`pasos_${date}`]: steps,
-        racha_invalidos: invalid,
-        racha_restaurados: restored,
-        racha_revisiones: reviews,
-        racha_excepciones_admin: overrides,
-        ...(reponerEstrella ? { racha_estrellas: estrellasDespues } : {})
-      }, { merge: true });
-      transaction.set(auditRef, {
+      transaction.update(userRef, cambiosRestauracion(fresh, fechas, { now, adminUid: admin.adminUid, auditorias, reponerEstrella }));
+      fechas.forEach((f, i) => transaction.set(refs[f], {
         tipo: 'correccion_racha_excepcional',
-        fechaAfectada: date,
+        fechaAfectada: f,
+        ...(fechas.length > 1 ? { fechasDelGrupo: fechas } : {}),
         nota: reason || null,
         administradoEn: now,
         administrador: { uid: admin.adminUid, email: admin.adminEmail },
         persona: { uid: target.uid, email: target.email || email },
         antes: {
-          invalido: Boolean(fresh.racha_invalidos?.[date]),
-          restauradoConEstrella: Boolean(fresh.racha_restaurados?.[date]),
-          completado: allStepsComplete(fresh, date),
+          invalido: Boolean(fresh.racha_invalidos?.[f]),
+          restauradoConEstrella: Boolean(fresh.racha_restaurados?.[f]),
+          completado: allStepsComplete(fresh, f),
           estrellas: estrellasAntes
         },
         despues: {
@@ -176,12 +219,12 @@ export default async function handler(req) {
           restauradoConEstrella: false,
           completado: true,
           estrellas: estrellasDespues,
-          estrellaRepuesta: reponerEstrella
+          estrellaRepuesta: reponerEstrella && i === 0
         }
-      });
+      }));
     });
 
-    return json({ ok: true, auditoriaId: auditRef.id, fecha: date, estrellaRepuesta: reponerEstrella, estrellasAntes, estrellasDespues });
+    return json({ ok: true, auditoriaId: auditorias[date], fecha: date, fechas, estrellaRepuesta: reponerEstrella, estrellasAntes, estrellasDespues });
   } catch (error) {
     console.error('restaurar-racha-excepcional', error);
     return json({ error: error?.message || 'No se pudo procesar la corrección.' }, error?.status || 500);

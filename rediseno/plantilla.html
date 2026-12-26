@@ -735,7 +735,7 @@
 <sc-if value="{{ m.config }}" hint-placeholder-val="{{ false }}">
 <div class="only-a"><div class="wrap cfc">
  <button class="label narrow-only" style="align-self: flex-start" onClick="{{ go.hoy }}">‹ Paso Diario</button>
- <header class="cfc-h">
+ <header class="cfc-h"><sc-if value="{{ esAdmin }}"><button class="llv en-a" onClick="{{ adminBar }}" aria-label="Administración"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"></circle><path d="M11 12l9-9M17 6l3 3M15 8l2 2"></path></svg></button></sc-if>
   <span class="lgo cfc-lg" aria-hidden="true"><span class="o o1"></span><span class="o o2"></span><span class="o o3"></span><span class="o o4"></span><span class="o o5"></span><img src="{{ logoA }}" alt=""></span>
   <span class="label">{{ cfgTitle }}</span>
   <h1 class="cfc-n">{{ nombre }}</h1>
@@ -773,11 +773,10 @@
   </section>
  </div>
  <button class="cfc-out" onClick="{{ go.landing }}">Cerrar sesión</button>
- <sc-if value="{{ esAdmin }}"><button class="cfc-adm" onClick="{{ adminBar }}">Administración: cambiar la fecha, restaurar rachas e informe de la rifa ›</button></sc-if>
 </div></div>
 <div class="only-b mx"><div class="wrap mx-in cfb">
  <button class="mx-back narrow-only" onClick="{{ go.hoy }}">‹ Paso Diario</button>
- <header class="cfb-h"><strong class="mx-big">{{ cfgTitle }}</strong><span class="cfb-me"><span class="avatar">{{ inicial }}</span>{{ nombre }}</span></header>
+ <header class="cfb-h"><strong class="mx-big">{{ cfgTitle }}</strong><span class="cfb-me"><span class="avatar">{{ inicial }}</span>{{ nombre }}<sc-if value="{{ esAdmin }}"><button class="llv " onClick="{{ adminBar }}" aria-label="Administración"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"></circle><path d="M11 12l9-9M17 6l3 3M15 8l2 2"></path></svg></button></sc-if></span></header>
  <sc-if value="{{ hayElegir }}" hint-placeholder-val="{{ true }}"><section class="mx-block c-tinta cfb-exp"><span class="mx-k">Experiencia · nuevo</span><strong class="cfb-big">¿Cómo quieres vivir STARS?</strong><span class="cfb-seg"><button class="{{ expOn.moderna }}" onClick="{{ setExp.moderna }}">A Todo Color</button><button class="{{ expOn.clasica }}" onClick="{{ setExp.clasica }}">El Buen Camino</button></span><span class="mx-k">Tu progreso y tu racha se mantienen al cambiar.</span></section></sc-if>
  <div class="cfb-g">
   <div class="cb c-analisis cb-apodo"><span class="k">Tu nombre</span><strong>¿Cómo quieres que te llamemos?</strong><span class="s">Lo verás en el saludo de cada día. Vacío = nombre de tu cuenta.</span><span class="vb-f"><input id="apodoB" maxlength="30" placeholder="{{ apodoVer }}" aria-label="Cómo quieres que te llamemos"><button class="pill dark" onClick="{{ apodoGuardar }}">Guardar</button></span></div>
@@ -794,7 +793,6 @@
   <button class="cf3-lh" onClick="{{ lhscol }}"><i class="i-lh"><svg class="casa" viewBox="66 30 380 380" aria-hidden="true"><path d="M120 236L256 128L392 236" stroke-width="30"></path><path d="M150 218V352H362V218" stroke-width="30" stroke-linecap="butt"></path><path d="M336 192V150" stroke-width="30"></path><path d="M324 118c-9-10 9-18 0-28s9-18 0-28" stroke-width="12"></path><path d="M348 118c-9-10 9-18 0-28s9-18 0-28" stroke-width="12"></path><path d="M96 300H225L240 268L262 340L286 252L299 300H416" stroke-width="20"></path></svg></i><strong>La HouSe</strong><span>Visita nuestra página</span></button>
   <button class="cf3-out" onClick="{{ go.landing }}"><i class="i-out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H6v14h4"></path><path d="M14 8l4 4-4 4M18 12H10"></path></svg></i><strong>Cerrar sesión</strong><span>Salir de tu cuenta</span></button>
  </div>
- <sc-if value="{{ esAdmin }}"><button class="cfb-adm" onClick="{{ adminBar }}">Administración: cambiar la fecha, restaurar rachas e informe de la rifa ›</button></sc-if>
 </div></div>
 </sc-if>
 
