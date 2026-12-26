@@ -117,11 +117,11 @@
      <button onClick="{{ go.frase }}"><span class="ic">“</span><strong>Frase</strong><span class="meta">para hoy</span></button>
     </div>
    </section>
-   <button class="card rachacard" onClick="{{ go.racha }}">
+   <div class="card rachacard">
     <span class="rtop"><span class="h3">Tu racha</span><span class="meta"><b>{{ racha }}</b> días · ★ {{ estrellas }} para restaurar</span></span>
-    <span class="week"><sc-for list="{{ weekA }}" as="w" hint-placeholder-count="7"><span class="day {{ w.cls }}">{{ w.d }}<i>{{ w.n }}</i></span></sc-for></span>
-    <span class="meta">Calendario y días guardados ›</span>
-   </button>
+    <span class="week"><sc-for list="{{ weekA }}" as="w" hint-placeholder-count="7"><button class="day {{ w.cls }}" onClick="{{ w.ver }}" aria-label="{{ w.l }}">{{ w.d }}<i>{{ w.n }}</i></button></sc-for></span>
+    <button class="meta rcal" onClick="{{ go.racha }}">Calendario y días guardados ›</button>
+   </div>
    <sc-if value="{{ d.hayBlog }}" hint-placeholder-val="{{ true }}"><button class="semcap blogcap" onClick="{{ abrirBlog }}"><span class="blogcap-q" aria-hidden="true">“</span><span class="semcap-k">{{ d.blogK }}</span><strong class="semcap-t">{{ d.blogT }}</strong><sc-if value="{{ d.blogSub }}" hint-placeholder-val="{{ false }}"><span class="semcap-m">{{ d.blogSub }}</span></sc-if><span class="semcap-go">{{ d.blogGo }} <span aria-hidden="true">↗</span></span></button></sc-if>
   </div>
   <div class="hoyb only-b">
@@ -141,11 +141,11 @@
      <button onClick="{{ go.frase }}"><span class="ic">“</span><strong>Frase</strong><span class="meta">para hoy</span></button>
     </div>
    </section>
-   <button class="card rachacard" onClick="{{ go.racha }}">
+   <div class="card rachacard">
     <span class="rtop"><span class="h3">Tu racha</span><span class="meta"><b>{{ racha }}</b> días · ★ {{ estrellas }} para restaurar</span></span>
-    <span class="week"><sc-for list="{{ weekA }}" as="w" hint-placeholder-count="7"><span class="day {{ w.cls }}">{{ w.d }}<i>{{ w.n }}</i></span></sc-for></span>
-    <span class="meta">Calendario y días guardados ›</span>
-   </button>
+    <span class="week"><sc-for list="{{ weekA }}" as="w" hint-placeholder-count="7"><button class="day {{ w.cls }}" onClick="{{ w.ver }}" aria-label="{{ w.l }}">{{ w.d }}<i>{{ w.n }}</i></button></sc-for></span>
+    <button class="meta rcal" onClick="{{ go.racha }}">Calendario y días guardados ›</button>
+   </div>
    <button class="casacard" onClick="{{ abrirBlog }}"><img src="{{ casa.img }}" alt=""><span class="tx"><span class="k">{{ casa.k }}</span><strong>{{ casa.t }}</strong></span><span class="fl" aria-hidden="true">→</span></button>
   </div>
  <sc-if value="{{ avisoIphone }}" hint-placeholder-val="{{ false }}"><button class="card blogline aviso-iphone" onClick="{{ cerrarAvisoIphone }}" aria-label="Cerrar el aviso"><span><span class="meta" style="display: block">STARS a todo color</span><strong class="h3">¿Tienes iPhone? Te sugerimos borrarla e instalarla de nuevo</strong></span><span class="chev" aria-hidden="true">✕</span></button></sc-if>

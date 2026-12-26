@@ -2457,3 +2457,10 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 .llv > svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .frame.b .llv{background:#ff7f57 !important;color:#1b2145 !important}
 .llv.en-a{position:absolute;top:0;right:0;color:var(--accent-ink) !important;border:1px solid var(--line-strong) !important}
+/* «Tu racha»: cada día se toca y abre ese día (26 dic 2026) */
+.rachacard .day{display:flex !important;flex:1;min-width:0;min-height:52px;padding:2px 0 !important;justify-content:flex-start;text-align:center !important}
+.rachacard .day.ve > i{outline:2px solid var(--ink);outline-offset:2px}
+.rachacard .day.fut > i{opacity:.45}
+.rachacard .rcal{align-self:flex-start;min-height:44px;margin:-8px 0 -12px;padding:0 12px 0 0 !important}
+[data-theme^="b-"] .hoyb > .rachacard .day.ve > i{outline-color:var(--tinta)}
+[data-theme^="b-"] .hoyb > .rachacard .rcal{color:var(--tinta)}

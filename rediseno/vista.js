@@ -1372,7 +1372,11 @@
     const hoyAct = getActualTodayKey();
     const weekA = semana.map((f, i) => {
       const k = dateToKey(f);
-      return { d: ['L', 'M', 'M', 'J', 'V', 'S', 'D'][i], n: String(f.getDate()), cls: g(() => isDayComplete(k), false) ? 'done' : (k === hoyAct ? 'today' : '') };
+      // 26 dic 2026 (Juan): tocar un día de «Tu racha» cambia todo el Paso Diario a ese día; el calendario se abre con su propio renglón.
+      const falta = k > hoyAct && !window.ADMIN_MODE;
+      return { d: ['L', 'M', 'M', 'J', 'V', 'S', 'D'][i], n: String(f.getDate()), l: fechaLarga(k) + (k === hoyAct ? ', hoy' : '') + (k === key ? ', el que estás viendo' : ''),
+        cls: (g(() => isDayComplete(k), false) ? 'done' : (k === hoyAct ? 'today' : '')) + (k === key && k !== hoyAct ? ' ve' : '') + (falta ? ' fut' : ''),
+        ver: () => { if (falta) aviso('Ese día todavía no está disponible'); else abrirDia(k); } };
     });
 
     const notas = d.notasRaw.map((n) => ({ ref: n.referencia || '', en: n.texto_en || '', es: n.texto_es || '', nbla: n.texto_nbla || '', exp: n.explicacion || '' }));
