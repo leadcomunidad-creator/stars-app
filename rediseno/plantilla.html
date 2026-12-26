@@ -378,7 +378,6 @@
      <figure class="pull"><div class="label">Idea central</div><blockquote class="quote">{{ d.idea }}</blockquote></figure>
      <div class="read drop"><sc-for list="{{ d.ana }}" as="p" hint-placeholder-count="3"><p>{{ p }}</p></sc-for></div>
      <sc-if value="{{ d.atc }}" hint-placeholder-val="{{ false }}"><p class="label ana-cierre">Él vino a ser tu vida.</p></sc-if>
-     <button class="card extra" onClick="{{ go.profundizar }}"><span class="ic c3">A+</span><span style="flex: 1; text-align: left"><strong class="h3" style="display: block">¿Quieres ir más profundo?</strong><span class="meta">Profundizar texto · notas exegéticas de {{ d.ref }}</span></span><span class="chev">›</span></button>
     </div></sc-if>
 
     <sc-if value="{{ m.reflexion }}" hint-placeholder-val="{{ false }}"><div class="reflexionstep">
@@ -389,6 +388,7 @@
     <sc-if value="{{ m.siembra }}" hint-placeholder-val="{{ false }}"><div class="siembrastep">
      <div class="practice semcard {{ semVarios }}"><ol class="sem-steps"><sc-for list="{{ semPasos }}" as="p"><li><span class="sn">{{ p.n }}</span><p class="ptext"><sc-for list="{{ p.segs }}" as="s"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ false }}">{{ s.t }}</sc-if><sc-if value="{{ s.q }}" hint-placeholder-val="{{ false }}"><em class="pq">«{{ s.t }}»</em></sc-if><sc-if value="{{ s.b }}" hint-placeholder-val="{{ false }}"><b class="pb">{{ s.t }}</b></sc-if></sc-for></p></li></sc-for></ol><sc-if value="{{ semHayNota }}" hint-placeholder-val="{{ false }}"><p class="ptext sem-nota"><sc-for list="{{ semNota }}" as="s"><sc-if value="{{ s.plain }}" hint-placeholder-val="{{ false }}">{{ s.t }}</sc-if><sc-if value="{{ s.q }}" hint-placeholder-val="{{ false }}"><em class="pq">«{{ s.t }}»</em></sc-if><sc-if value="{{ s.b }}" hint-placeholder-val="{{ false }}"><b class="pb">{{ s.t }}</b></sc-if></sc-for></p></sc-if></div>
      <div class="diarybox"><label class="label mut" for="semA">Mi paso de hoy</label><textarea id="semA" data-dia="{{ diarioDia }}" class="field" style="min-height: 90px" placeholder="Un paso concreto y posible para hoy.">{{ semTexto }}</textarea><sc-if value="{{ semEstado }}" hint-placeholder-val="{{ false }}"><span class="meta" role="status">{{ semEstado }}</span></sc-if></div>
+     <button class="card extra" onClick="{{ pfDeSembrar }}"><span class="ic c3">A+</span><span style="flex: 1; text-align: left"><strong class="h3" style="display: block">¿Quieres ir más profundo?</strong><span class="meta">Profundizar texto · notas exegéticas de {{ d.ref }}</span></span><span class="chev">›</span></button>
     </div></sc-if>
     <div class="stepcta endcta"><div class="steprow"><sc-if value="{{ stepAnt.hay }}" hint-placeholder-val="{{ true }}"><button class="btn ghost stepback" onClick="{{ stepAnt.go }}" aria-label="Volver a {{ stepAnt.n }}">‹ {{ stepAnt.n }}</button></sc-if><button class="btn block" onClick="{{ stepNext }}">✓ {{ stepBtn }}</button></div><span class="meta">{{ stepMeta }}</span></div>
    </div>

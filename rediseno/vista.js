@@ -421,18 +421,31 @@
     if (t.key !== getTodayKey() || !t.start) return 300;
     return Math.max(0, 300 - Math.floor((Date.now() - t.start) / 1000));
   }
+  // Fin del Silencio (26 dic 2026, Juan): se apaga la música, suena el cuenco y la lectura sigue sola con el Texto.
+  function finSilencio() {
+    if (st.timer.done) return;
+    clearInterval(tick);
+    st.timer.done = true;
+    const seguir = st.screen === 'silencio' && st.timer.key === getTodayKey();
+    if (seguir) st.sonando = '';
+    if (typeof tocarPitidoFinal === 'function') g(() => tocarPitidoFinal());
+    if (seguir) silencioVoz(5, () => { if (st.screen !== 'silencio') return; g(() => marcarPaso(0)); ir('texto'); sonarPaso('texto'); });
+    pintar();
+  }
   function iniciarTimer() {
     const key = getTodayKey();
     if (st.timer.key === key && st.timer.start) return;
     st.timer = { key: key, start: Date.now(), done: false };
     if (typeof prepararAvisoTimer === 'function') g(() => prepararAvisoTimer());
+    // La música arranca con el contador (quien la pausa aquí no la vuelve a oír sola). El toque deja lista la voz.
+    if (st.screen === 'silencio') {
+      if (!st.sonando && pref('stars_sil_mus', '1') !== '0') st.sonando = 'Spirit';
+      // Cuenta también con un audio mudo de 5 minutos: si se bloquea la pantalla, el conteo llega al final y la lectura arranca.
+      silencioVoz(300, finSilencio);
+    }
     clearInterval(tick);
     tick = setInterval(() => {
-      if (timerRestante() <= 0) {
-        clearInterval(tick);
-        st.timer.done = true;
-        if (typeof tocarPitidoFinal === 'function') g(() => tocarPitidoFinal());
-      }
+      if (timerRestante() <= 0) finSilencio();
       pintar();
     }, 1000);
     pintar();
@@ -592,7 +605,7 @@
   function hablar(clave, textoFn) {
     const fn = (desde) => {
       const conIndice = typeof desde === 'number';
-      if (!conIndice && st.speak === clave) { callarVoz(); pintar(); return; }
+      if (!conIndice && st.speak === clave) { corrido = false; callarVoz(); pintar(); return; }
       const crudo = textoFn();
       const partes = Array.isArray(crudo) ? crudo : [{ t: crudo }];
       // Para preparar los audios de la semana: entrega los textos tal como se leen, sin hablar.
@@ -619,10 +632,52 @@
     fn.clave = clave; fn.txt = textoFn;
     return fn;
   }
+  /* LECTURA DE CORRIDO (26 dic 2026, Juan: «sin que yo tenga que parar la bicicleta»): al terminar un paso,
+     la voz lo marca y sigue sola con el siguiente: Texto → Análisis → Reflexión → Sembrar → Profundizar →
+     Día sembrado. En Reflexión quedan 8 segundos para pensar la pregunta. ❚❚ o salir del paso la detiene.
+     La pausa es un audio en silencio por el mismo reproductor: así el celular no corta la lectura. */
+  let lecFn = null, corrido = false;
+  const mudos = {};
+  function audioMudo(seg) {
+    if (mudos[seg]) return mudos[seg];
+    const n = 8000 * seg, b = new Uint8Array(44 + n).fill(128), v = new DataView(b.buffer);
+    const tx = (o, t) => { for (let k = 0; k < t.length; k++) b[o + k] = t.charCodeAt(k); };
+    tx(0, 'RIFF'); v.setUint32(4, 36 + n, true); tx(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true); tx(36, 'data'); v.setUint32(40, n, true);
+    return (mudos[seg] = URL.createObjectURL(new Blob([b], { type: 'audio/wav' })));
+  }
+  function silencioVoz(seg, luego) {
+    if (!vozAudio) vozAudio = new Audio();
+    const gen = vozGen;
+    vozAudio.onended = vozAudio.onerror = () => { if (gen === vozGen) luego(); };
+    vozAudio.src = audioMudo(seg);
+    const p = vozAudio.play();
+    if (p && p.catch) p.catch(() => {});
+  }
+  function sonarPaso(id, intento) {
+    if (st.screen !== id) return;
+    if (lecFn && lecFn.paso === id && !pendiente) { lecFn(); if (st.speak) return; }
+    if ((intento || 0) < 30) setTimeout(() => sonarPaso(id, (intento || 0) + 1), 120);
+  }
+  function corridoSigue(clave) {
+    const i = STEP_IDS.indexOf(clave);
+    if (i > 0 && st.screen === clave) {
+      if (i === 3 || i === 4) guardarTextoDiario(i);
+      g(() => marcarPaso(i));
+      corrido = i === 4;
+      const sig = i < 4 ? STEP_IDS[i + 1] : 'profundizar';
+      ir(sig, i === 4 ? { pfDesde: 'siembra' } : {});
+      sonarPaso(sig);
+    } else if (/^pf\|/.test(clave) && corrido && st.screen === 'profundizar') { corrido = false; ir('completo'); }
+  }
   function lecIr(i) {
     if (!lec || lec.gen !== vozGen) return;
     if (i < 0) i = 0;
-    if (i >= lec.cola.length) { callarVoz(); pintar(); return; }
+    if (i >= lec.cola.length) {
+      const fin = lec.clave;
+      if (fin === 'reflexion' && !lec.pausa) { lec.pausa = true; silencioVoz(8, () => lecIr(i)); return; }
+      callarVoz(); corridoSigue(fin); pintar(); return;
+    }
     lec.i = i;
     const c = lec.cola[i];
     if (c.pt.antes) c.pt.antes();
@@ -1513,11 +1568,13 @@
       };
     }
     const claveActual = oirClave || (esLeer ? mainId : '');
-    if (st.speak && st.speak !== claveActual) callarVoz();
+    if (st.speak && st.speak !== claveActual) { corrido = false; callarVoz(); }
     const oyendo = Boolean(oirClave) && st.speak === oirClave;
     const oirGo = hablar(oirClave, oirTexto);
     const lecOkPaso = esLeer && vozCompleta(LEER[mainId][0], key);
     const lecOkOir = Boolean(oirClave) && vozCompleta(oirGo, '');
+    lecFn = esLeer ? LEER[mainId][0] : (mainId === 'profundizar' ? oirGo : null);
+    if (lecFn) lecFn.paso = mainId;
     lecDisp = lecOkPaso ? LEER[mainId][0] : (lecOkOir ? oirGo : null);
     const oir = {
       hay: lecOkOir, go: oirGo, on: oyendo ? 'on' : '',
@@ -1591,8 +1648,9 @@
         prev: () => controlMusica('prev'), next: () => controlMusica('next'), pp: () => controlMusica('pp'), pausa: st.ytPausa, suena: !st.ytPausa, ppTxt: st.ytPausa ? 'Reanudar' : 'Pausar',
         tA: minSeg(st.ytT), tT: minSeg(st.ytD), w: 'width: ' + (st.ytD ? Math.min(100, st.ytT / st.ytD * 100) : 0).toFixed(1) + '%', seek: (e) => controlMusica('seek', e),
         shuf: () => controlMusica('shuf'), loop: () => controlMusica('loop'), shufCls: st.ytShuf ? 'on' : '', loopCls: st.ytLoop ? 'on' : '', toggle: () => { st.cancAbierta = !st.cancAbierta; pintar(); }, items: st.canciones.map((c, i) => ({ t: c.t || 'Cargando…', img: c.img, cls: i === st.cancionIdx ? 'on' : '', go: () => elegirCancion(i) })) },
-      musSil: { on: silOn, cls: silOn ? 'on' : '', ico: silOn ? '❚❚' : '▶', toggle: () => tocar('Spirit') },
+      musSil: { on: silOn, cls: silOn ? 'on' : '', ico: silOn ? '❚❚' : '▶', toggle: () => { setPref('stars_sil_mus', silOn ? '0' : '1'); tocar('Spirit'); } },
       pfSug: { hay: Boolean(sugOtro), t: sugCap ? sugCap.libro + ' ' + sugCap.capitulo : '', go: () => { if (sugCap) abrirCapitulo(sugCap.libro, sugCap.capitulo); } },
+      pfDeSembrar: () => { guardarTextoDiario(4); go.profundizar(); },
       pfVolver: { t: pfIdx >= 0 ? 'Volver a ' + S_NAMES[pfIdx] : 'Volver al Paso Diario', d: pfIdx >= 0 ? 'A ' + S_NAMES[pfIdx] : 'Al Paso Diario', go: pfIdx >= 0 ? () => ir(STEP_IDS[pfIdx]) : go.hoy },
       mapa: mapa, mapaTxt: mapa.libros + (mapa.libros === 1 ? ' libro empezado' : ' libros empezados') + (mapa.completos ? ' · ' + mapa.completos + (mapa.completos === 1 ? ' completo' : ' completos') : ''),
       capSemMeta: capSemMeta,
