@@ -2084,7 +2084,7 @@
     cx.globalAlpha = 0.6 * ver(fin + 0.4, 0.6);
     cx.font = '600 32px ' + LETRA_ATC;
     espaciar(cx, 3.8);
-    cx.fillText('STARS · @lhscol', X, abajo);
+    cx.fillText('STARS · @starsapp.co', X, abajo);
     espaciar(cx, 0);
     if (!fijo) {
       cx.globalAlpha = 0.18; cx.fillRect(X, H - 130, W - 2 * X, 6);
@@ -2172,7 +2172,7 @@
     cx.fillRect(W / 2 - ancho / 2, y + 10, ancho, 3);
     cx.fillStyle = e.mut;
     cx.font = '400 32px Outfit, sans-serif';
-    cx.fillText((P.d.ref ? P.d.ref + '  ·  ' : '') + '@lhscol', W / 2, H - (P.formato === '9:16' ? 190 : 105));
+    cx.fillText((P.d.ref ? P.d.ref + '  ·  ' : '') + '@starsapp.co', W / 2, H - (P.formato === '9:16' ? 190 : 105));
     // En el video, una línea fina abajo que se llena en los 15 segundos (como en la bienvenida)
     if (!fijo) {
       const bx = 140;
