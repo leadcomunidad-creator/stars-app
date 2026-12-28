@@ -92,7 +92,7 @@
 <div class="app">
  <header class="topbar only-a wide-only"><div class="brand"><span class="lgo" aria-hidden="true"><span class="o o1"></span><span class="o o2"></span><span class="o o3"></span><span class="o o4"></span><span class="o o5"></span><img src="{{ logoA }}" alt=""></span><span>STARS</span></div><nav class="tnav"><button class="{{ nav.diario }}" onClick="{{ go.hoy }}">Paso Diario</button><button class="{{ nav.profundo }}" onClick="{{ go.estudio }}">Paso Profundo</button><button class="{{ nav.musica }}" onClick="{{ go.musica }}">Música</button></nav><div class="btnrow" style="align-items: center"><button class="chip" onClick="{{ go.racha }}"><b>{{ racha }}</b> días</button><button class="avatar" onClick="{{ go.config }}" aria-label="Configuración">{{ inicial }}</button></div></header>
  <div class="app-row">
-  <nav class="rail only-b wide-only"><span class="lgo rl" role="img" aria-label="STARS"><span class="o o1"></span><span class="o o2"></span><span class="o o3"></span><span class="o o4"></span><span class="o o5"></span><img src="{{ railStar }}" alt=""></span><button class="{{ nav.diario }}" onClick="{{ go.hoy }}">Paso Diario</button><button class="{{ nav.profundo }}" onClick="{{ go.estudio }}">Paso Profundo</button><button class="{{ nav.musica }}" onClick="{{ go.musica }}">Música</button><button class="avatar" onClick="{{ go.config }}" aria-label="Ajustes">{{ inicial }}</button></nav>
+  <nav class="rail only-b wide-only"><span class="lgo rl" role="img" aria-label="STARS"><span class="o o1"></span><span class="o o2"></span><span class="o o3"></span><span class="o o4"></span><span class="o o5"></span><img src="{{ railStar }}" alt=""></span><span class="railn">STARS</span><button class="{{ nav.diario }}" onClick="{{ go.hoy }}">Paso Diario</button><button class="{{ nav.profundo }}" onClick="{{ go.estudio }}">Paso Profundo</button><button class="{{ nav.musica }}" onClick="{{ go.musica }}">Música</button><button class="avatar" onClick="{{ go.config }}" aria-label="Ajustes">{{ inicial }}</button></nav>
   <main class="content">
 <div class="ws {{ wsCls }}">
 <aside class="ws-left">
@@ -124,8 +124,8 @@
    <sc-if value="{{ d.hayBlog }}" hint-placeholder-val="{{ true }}"><button class="semcap blogcap" onClick="{{ abrirBlog }}"><span class="blogcap-q" aria-hidden="true">“</span><span class="semcap-k">{{ d.blogK }}</span><strong class="semcap-t">{{ d.blogT }}</strong><sc-if value="{{ d.blogSub }}" hint-placeholder-val="{{ false }}"><span class="semcap-m">{{ d.blogSub }}</span></sc-if><span class="semcap-go">{{ d.blogGo }} <span aria-hidden="true">↗</span></span></button></sc-if>
   </div>
   <div class="hoyb only-b">
-   <div><div class="hola27"><b>{{ hola }}</b> <span>{{ fechaLarga }}</span></div><h1 class="h1" style="margin-top: 6px">{{ saludo }}</h1></div>
-   <sc-if value="{{ novAviso }}" hint-placeholder-val="{{ false }}"><button class="nov27" onClick="{{ go.novedades }}"><b>Novedades de esta semana</b><span aria-hidden="true">›</span></button></sc-if>
+   <div><div class="hola27"><b>{{ hola }}</b> <span>{{ fechaLarga }}</span></div><h1 class="h1" style="margin-top: 6px">{{ saludo }}</h1>
+   <sc-if value="{{ novAviso }}" hint-placeholder-val="{{ false }}"><button class="nov27" onClick="{{ go.novedades }}"><b>Novedades de esta semana</b><span aria-hidden="true">›</span></button></sc-if></div>
    <section class="todaycard">
     <span class="mk"><span class="{{ markCls }}" style="width: 92px; height: 92px"><img class="base" src="{{ star }}" alt=""><img class="lit" src="{{ star }}" alt=""></span></span>
     <div class="label">Paso diario · {{ d.temporada }}</div><div class="ttl">{{ d.titulo }}</div><div class="ref">{{ d.ref }}</div>
@@ -322,7 +322,7 @@
 
 </aside>
 <section class="ws-main">
-<div class="wsbar wide-only"><span class="label mut">Espacio de trabajo</span><span class="h3">{{ wsTitle }}</span><span class="btnrow"><button class="iconbtn" onClick="{{ fontMenos }}" aria-label="Reducir letra">A−</button><button class="iconbtn" onClick="{{ fontMas }}" aria-label="Aumentar letra">A+</button></span></div>
+<div class="wsbar wide-only"><span class="label mut">Espacio de trabajo</span><span class="h3">{{ wsTitle }}</span><span class="btnrow"><button class="iconbtn" onClick="{{ fontMenos }}" aria-label="Reducir letra">A−</button><button class="iconbtn" onClick="{{ fontMas }}" aria-label="Aumentar letra">A+</button><button class="avatar only-b" onClick="{{ go.config }}" aria-label="Ajustes">{{ inicial }}</button></span></div>
 <sc-if value="{{ m.hoyMain }}" hint-placeholder-val="{{ false }}">
 <div class="wrap stack" style="padding-top: 32px; padding-bottom: 40px; gap: 22px">
  <section class="hoyhero">

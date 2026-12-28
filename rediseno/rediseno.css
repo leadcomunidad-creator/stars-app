@@ -2472,3 +2472,5 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 .fr3 button:active{background:var(--accent-tint)}
 .fr3 button.on{pointer-events:none;opacity:.7}
 .fr3 svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.railn{font:800 17px/1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 12px}.frame.b .rail>.avatar{display:none !important}.frame.b .wsbar .btnrow{align-items:center}.frame.a .wsbar .avatar{display:none !important}.nov27{margin-top:18px}
+.frame.b .mtop.narrow-only{padding-top:calc(14px + env(safe-area-inset-top,0px))}
