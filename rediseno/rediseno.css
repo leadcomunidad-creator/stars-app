@@ -52,7 +52,9 @@
 .botnav{display:flex;justify-content:space-around;padding:10px 8px 24px;border-top:1px solid var(--line);background:var(--bg);flex:none}
 .botnav > button{display:flex;flex-direction:column;align-items:center;gap:5px;font:500 11px/1 var(--f-ui);color:var(--ink-muted);min-width:64px;min-height:44px;text-align:center}
 .botnav > button.on{color:var(--accent-ink)}
-.frame.b .botnav{margin:0 16px 22px;border:0;background:var(--ink);border-radius:999px;padding:8px}
+.frame.b .botnav{position:relative;margin:15px 16px 22px;border:0;background:var(--ink);border-radius:999px;padding:8px}
+/* 28-dic-2026 (Juan): la barra respira por arriba y una línea marca dónde termina el contenido */
+.frame.b .botnav::before{content:"";position:absolute;left:-16px;right:-16px;top:-15px;height:1.5px;background:var(--line-strong)}
 .frame.b .botnav > button{flex:1;flex-direction:row;justify-content:center;gap:6px;padding:12px 0;border-radius:999px;font:600 13px/1 var(--f-ui);color:var(--bg);opacity:.75;min-height:0}
 .frame.b .botnav > button.on{background:var(--bg);color:var(--ink);opacity:1}
 .frame.b .botnav .ico{display:none}
