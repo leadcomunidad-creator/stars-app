@@ -52,7 +52,9 @@
 .botnav{display:flex;justify-content:space-around;padding:10px 8px 24px;border-top:1px solid var(--line);background:var(--bg);flex:none}
 .botnav > button{display:flex;flex-direction:column;align-items:center;gap:5px;font:500 11px/1 var(--f-ui);color:var(--ink-muted);min-width:64px;min-height:44px;text-align:center}
 .botnav > button.on{color:var(--accent-ink)}
-.frame.b .botnav{margin:0 16px 22px;border:0;background:var(--ink);border-radius:999px;padding:8px}
+.frame.b .botnav{position:relative;margin:15px 16px 22px;border:0;background:var(--ink);border-radius:999px;padding:8px}
+/* 28-dic-2026 (Juan): la barra respira por arriba y una línea marca dónde termina el contenido */
+.frame.b .botnav::before{content:"";position:absolute;left:-16px;right:-16px;top:-15px;height:1.5px;background:var(--line-strong)}
 .frame.b .botnav > button{flex:1;flex-direction:row;justify-content:center;gap:6px;padding:12px 0;border-radius:999px;font:600 13px/1 var(--f-ui);color:var(--bg);opacity:.75;min-height:0}
 .frame.b .botnav > button.on{background:var(--bg);color:var(--ink);opacity:1}
 .frame.b .botnav .ico{display:none}
@@ -123,6 +125,9 @@
 .mark > img{width:100%;height:100%}
 .mark > .base{opacity:.16}
 .mark > .lit{position:absolute;inset:0;-webkit-mask-image:conic-gradient(#000 0 var(--deg),transparent var(--deg));mask-image:conic-gradient(#000 0 var(--deg),transparent var(--deg))}
+/* 28-dic-2026 (Juan): estrella rellena; cada paso terminado pinta su pétalo con su color */
+.frame.b .mark.d0 > .lit{display:none}.frame.b .mark > .lit{-webkit-mask-image:none;mask-image:none}
+.frame.b .mark.d1 > .lit{content:url(/rediseno/img/estrella-pasos-1.svg)}.frame.b .mark.d2 > .lit{content:url(/rediseno/img/estrella-pasos-2.svg)}.frame.b .mark.d3 > .lit{content:url(/rediseno/img/estrella-pasos-3.svg)}.frame.b .mark.d4 > .lit{content:url(/rediseno/img/estrella-pasos-4.svg)}.frame.b .mark.d5 > .lit{content:url(/rediseno/img/estrella-pasos-5.svg)}
 .d0{--deg:0deg}.d1{--deg:72deg}.d2{--deg:144deg}.d3{--deg:216deg}.d4{--deg:288deg}.d5{--deg:360deg}
 /* 23 dic 2026: con los 5 pasos hechos no va la máscara; dejaba una rayita vertical en la punta de arriba */
 .d5 > .lit{-webkit-mask-image:none;mask-image:none}
@@ -163,6 +168,7 @@
 .frame.b .todaycard .ttl{font-size:27px;line-height:30px;max-width:calc(100% - 110px)}
 .todaycard .ref{font:italic 400 17px/24px var(--f-r);color:var(--ink-soft)}
 .todaycard > .mk{position:absolute;right:16px;top:30px}
+@media(min-width:600px) and (max-width:999px){.frame.b .todaycard > .ttl{padding-right:102px;text-wrap:balance}}
 .segs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:16px 0 8px}
 .segs > span{height:4px;border-radius:2px;background:var(--line)}
 .segs > span.done{background:var(--accent)}
@@ -2393,9 +2399,9 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 [data-theme="b-noche"] .rail>button{opacity:1}
 [data-theme="b-noche"] .rail>button.on{background:#1b2145;color:#f2ede4}
 [data-theme="b-noche"] .rail>.avatar{background:#1b2145!important;color:#f2ede4!important}
-[data-theme="b-noche"] .rail img{content:url(/rediseno/img/estrella-azul-v2.png)}
+[data-theme="b-noche"] .rail img{content:url(/rediseno/img/estrella-azul-v3.png)}
 [data-theme="b-noche"] :is(.todaycard,.hoyhero){--bg:#f2ede4;--surface:#f9f6f0;--surface-raised:#fcfaf6;--line:#dcd7d0;--line-strong:#7e819b;--ink:#1b2145;--ink-soft:#3b4166;--ink-muted:#5c6080;--accent-ink:#22686c;color:#1b2145;background:#f2ede4!important}
-[data-theme="b-noche"] :is(.todaycard,.hoyhero) img{content:url(/rediseno/img/estrella-azul-v2.png)}
+[data-theme="b-noche"] :is(.todaycard,.hoyhero) img{content:url(/rediseno/img/estrella-azul-v3.png)}
 [data-theme="b-noche"] .todaycard .mp{--surface:#f2ede4}
 .frame[data-theme="b-noche"][data-theme] .todaycard .mp.locked{background:color-mix(in srgb,var(--c) 55%,#f2ede4)!important;color:#1b2145!important}
 .frame[data-theme="b-noche"][data-theme] .todaycard .mp.locked>b{color:#1b2145!important;opacity:.75}
