@@ -1715,7 +1715,7 @@
       videosFun: expActual() === 'moderna' && st.screen === 'config' ? (buscarVideosFun(), VIDEOS_FUNCIONES).filter((v) => vidFunHay[v.f]).map((v) => ({ n: v.n, ver: () => { st.vidFun = v.f; ir('video', { vidDesde: 'config' }); } })) : [],
       ldTag: isA0 ? 'Disfruta el Buen Camino.' : 'Mayor que mi realidad… es Su Verdad',
       ldStar: isA0 ? logoA : star,
-      entCls: (v.splash ? 'espera' : 'lista') + (letraLista ? ' letra' : ''),
+      entCls: (v.splash ? 'espera' : 'lista') + (letraLista ? ' letra' : '') + (st.abre ? ' abre' + (st.abre === 2 ? ' larga' : '') : ''),
       cieloEnt: pintarCielo,
       splQ: isA0 ? '«Disfruta el Buen Camino.»' : 'Mayor que mi\u00a0realidad… es\u00a0Su\u00a0Verdad',
       anio: String(key).slice(0, 4), pieLink: () => abrir('https://lhscolweb.netlify.app/'), pieIG: () => abrir('https://instagram.com/lhscol'), pieStaff: () => abrir('https://lhscolweb.netlify.app/staff'),
@@ -2444,6 +2444,7 @@
       if (antes !== '1') st.screen = 'landing';
     }
     render(valores());
+    if (nueva && st.screen === 'splash') { abreDesde = Date.now(); abrirEstrella(1); }
     // El nombre gigante espera su letra (máximo 2 segundos) para no aparecer con otra y cortarse.
     const t0 = Date.now();
     (function esperarLetra() {
@@ -2532,14 +2533,43 @@
     ir(tocaElegir() ? 'elegir' : pantallaInicial());
   }
   let alEntrar = null;
+  let cruza = 0, abreDesde = Date.now();
+  const QUIETO = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Mide dónde está la estrella de la puerta y a dónde va: el centro de la pantalla.
+  function abrirEstrella(modo) {
+    const est = document.querySelector('.ent27 .en-est'), gr = est && est.parentElement;
+    if (est) {
+      const G = gr.getBoundingClientRect(), c = getComputedStyle(est), w = parseFloat(c.width), h = parseFloat(c.height);
+      const z = G.width / gr.offsetWidth || 1, x = G.right - (parseFloat(c.right) + w / 2) * z, y = G.top + (h / 2) * z;
+      const meta = Math.min(innerWidth * 0.76, innerHeight * 0.52), r = document.documentElement.style;
+      r.setProperty('--ex', (innerWidth / 2 - x) / z + 'px'); r.setProperty('--ey', (innerHeight * 0.45 - y) / z + 'px'); r.setProperty('--ez', meta / (w * z));
+    }
+    st.abre = modo; pintar();
+  }
+  // El inicio aparece debajo mientras el cielo se desvanece.
+  function despedir() {
+    const e = document.querySelector('.ent27');
+    if (!e || QUIETO || !e.animate) return;
+    const c = e.cloneNode(true), s = c.querySelector('.en-est'), v = e.querySelector('.en-est');
+    if (s && v) { s.style.animation = 'none'; s.style.transform = getComputedStyle(v).transform; }
+    c.classList.add('adios'); document.getElementById('rd-root').appendChild(c);
+    c.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 280, fill: 'forwards' }).onfinish = () => c.remove();
+  }
   function sesion(s, desdeLanding) {
     st.sesion = s;
     setPref('stars_rd_dentro', s === 'fuera' ? '0' : '1');
     if (expActual() === 'moderna') {
-      if (s === 'fuera') { ir('landing'); return; }
+      if (s === 'fuera') { clearTimeout(cruza); cruza = 0; st.abre = 0; ir('landing'); return; }
+      if (cruza) return;
       if (st.screen === 'splash' || st.screen === 'landing') {
-        ir(tocaElegir() ? 'elegir' : pantallaInicial());
-        if (alEntrar) { const abrir = alEntrar; alEntrar = null; abrir(); }
+        // La transición (28 dic 2026): la estrella crece y gira. 2 segundos al ingresar; corta si ya tenía su cuenta.
+        if (st.screen === 'landing') { abreDesde = Date.now(); abrirEstrella(2); }
+        const falta = (st.abre === 2 ? (QUIETO ? 300 : 2000) : (QUIETO ? 0 : 900)) - (Date.now() - abreDesde);
+        cruza = setTimeout(() => {
+          cruza = 0; despedir(); st.abre = 0;
+          ir(tocaElegir() ? 'elegir' : pantallaInicial());
+          if (alEntrar) { const abrir = alEntrar; alEntrar = null; abrir(); }
+        }, Math.max(0, falta));
       } else pintar();
       return;
     }

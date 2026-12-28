@@ -2445,6 +2445,11 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 }
 @media(max-height:500px) and (min-width:540px){.ent27{grid-template-rows:calc(56px + var(--sup)) minmax(0,1fr) calc(40px + var(--inf))}.en-cielo{bottom:calc(40px + var(--inf))}.en-hd{height:calc(56px + var(--sup))}.en-le{font-size:.16em}.en-btn.en-ancho{margin-top:16px;height:46px}.en-es{margin-top:0}}
 @keyframes enAparece{from{opacity:0}to{opacity:1}}
+/* La transición: se van las letras, la estrella crece, llega al centro y gira. */
+.ent27.abre :is(.en-hd,.en-tx,.en-piso){visibility:hidden}.ent27.abre .en-cielo{bottom:0}.ent27.abre .en-es{z-index:2;overflow:visible;contain:none}
+.ent27.abre .en-est{z-index:2;animation:enViva .9s cubic-bezier(.35,.1,.2,1) both}.ent27.abre.larga .en-est{animation-duration:2s}
+.ent27.adios{z-index:60;pointer-events:none}.ent27.adios *{animation:none!important}
+@keyframes enViva{from{transform:translate(0,0) scale(1) rotate(10deg)}to{transform:translate(var(--ex,0),var(--ey,0)) scale(var(--ez,2)) rotate(370deg)}}
 @keyframes enSube{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 @keyframes enEstrella{from{opacity:0;transform:rotate(-60deg) scale(.4)}to{opacity:1;transform:rotate(10deg) scale(1)}}
 @keyframes enTitila{0%,100%{opacity:1}50%{opacity:.25}}

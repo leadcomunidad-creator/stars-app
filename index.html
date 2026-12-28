@@ -2787,6 +2787,8 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
   const auth  = getAuth(app);
   const db    = getFirestore(app);
   const provider = new GoogleAuthProvider();
+  provider.setCustomParameters({ prompt: 'select_account' }); // «Elige una cuenta», igual en STARS, THE WAY y BOOKCLUB
+  auth.languageCode = 'es';
 
   // ── Ref del usuario actual ──
   let _uid = null;
@@ -3319,7 +3321,7 @@ try{
   if(rdQ.get('app')!=='actual' && (rdLanzado || localStorage.getItem('stars_rd')==='1')){
     window.__STARS_REDISENO=true;
     var rdCss=document.createElement('style');rdCss.id='rd-pre-css';
-    rdCss.textContent='html.rd-on #app-root,html.rd-on #login-screen{display:none!important}html.rd-on,html.rd-on body{background:#12110f}';
+    rdCss.textContent='html.rd-on #app-root,html.rd-on #login-screen{display:none!important}html.rd-on,html.rd-on body{background:'+(Date.now()>=new Date(2027,0,1).getTime()?'#1b2145':'#12110f')+'}';
     document.head.appendChild(rdCss);document.documentElement.classList.add('rd-on');
     var rdS=document.createElement('script');rdS.src='/rediseno/rediseno.js?v=4';
     rdS.onerror=function(){document.documentElement.classList.remove('rd-on');};
