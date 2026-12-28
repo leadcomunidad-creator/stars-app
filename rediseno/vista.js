@@ -1940,7 +1940,9 @@
   })();
   function anteriorActiva() { return pref('stars_rd_anterior', '') === '1' && ahoraModelo() < ANTERIOR_HASTA; }
   function lanzados() { return atcLanzado() ? (anteriorActiva() ? ['clasica'] : ['moderna']) : ['clasica']; }
-  function modelosVisibles() { return (window.ADMIN_MODE && !atcLanzado()) ? ['clasica', 'moderna'] : lanzados(); }
+  /* 28 dic 2026 (Juan): el aparato donde el administrador ya escogió A Todo Color la abre así desde el primer instante,
+     con la entrada nueva, sin esperar a que se confirme la cuenta. Al público nunca se le guarda «moderna» antes del 1-ene. */
+  function modelosVisibles() { return ((window.ADMIN_MODE || pref('stars_rd_exp', '') === 'moderna') && !atcLanzado()) ? ['clasica', 'moderna'] : lanzados(); }
   function expActual() { const v = modelosVisibles(); const L = lanzados(); return v.indexOf(st.exp) >= 0 ? st.exp : L[L.length - 1]; }
   function tocaElegir() { return !st.exp && modelosVisibles().length > 1; }
   function cambiarExp(e) { if (modelosVisibles().indexOf(e) < 0) return; st.exp = e; setPref('stars_rd_exp', e); pintar(); }

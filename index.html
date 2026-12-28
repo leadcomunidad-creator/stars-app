@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <meta name="theme-color" content="#0a0a0a">
-<script>/* 28-dic-2026: desde 2027 la app abre en azul noche, sin el instante negro */if(Date.now()>=new Date(2027,0,1).getTime()&&!/[?&]app=actual/.test(location.search)){document.head.insertAdjacentHTML('beforeend','<style>html,html body{background:#1b2145!important}</style>');document.querySelector('meta[name=theme-color]').content='#1b2145'}</script>
+<script>/* 28-dic-2026: desde 2027 la app abre en azul noche, sin el instante negro */var atcYa=false;try{atcYa=Date.now()>=new Date(2027,0,1).getTime()||localStorage.getItem('stars_rd_exp')==='moderna'/* el aparato de Juan ya la ve */}catch(e){}if(atcYa&&!/[?&]app=actual/.test(location.search)){document.head.insertAdjacentHTML('beforeend','<style>html,html body{background:#1b2145!important}</style>');document.querySelector('meta[name=theme-color]').content='#1b2145'}</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="STARS">
@@ -3348,7 +3348,7 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
 @media(max-height:500px) and (min-width:540px){.ent27{grid-template-rows:calc(56px + var(--sup)) minmax(0,1fr) calc(40px + var(--inf))}.en-cielo{bottom:calc(40px + var(--inf))}.en-hd{height:calc(56px + var(--sup))}.en-le{font-size:.16em}.en-btn.en-ancho{margin-top:16px;height:46px}.en-es{margin-top:0}}
 #pre27{position:fixed;z-index:9999}#pre27 *{animation:none!important}#pre27 :is(.en-hd,.en-tx,.en-piso){visibility:hidden}</style>
 <div id="pre27" class="ent27" aria-hidden="true" hidden style="display:none"><div class="en-hd"></div><div class="en-tx"><p class="en-wm">STARS</p><p class="en-le">Mayor que mi realidad… <span>es Su Verdad</span></p><span class="en-btn en-ancho">Empezar hoy</span></div><div class="en-es"><div class="en-gr"><svg class="en-tel" viewBox="30 60 330 340" fill="none" aria-hidden="true"><path d="M205 236L128 396M205 236V396M205 236L284 396" stroke="#F2EDE4" stroke-width="15" stroke-linecap="round"></path><path d="M164 322H246" stroke="#F2EDE4" stroke-width="9"></path><g transform="translate(205 214) rotate(-33)"><rect x="-172" y="-17" width="60" height="34" rx="7" fill="#E6B24C" stroke="#1B2145" stroke-width="7" stroke-linejoin="round"></rect><rect x="-124" y="-27" width="120" height="54" rx="8" fill="#F2EDE4" stroke="#1B2145" stroke-width="7" stroke-linejoin="round"></rect><rect x="-14" y="-38" width="150" height="76" rx="8" fill="#FF7F57" stroke="#1B2145" stroke-width="7" stroke-linejoin="round"></rect><rect x="126" y="-49" width="42" height="98" rx="10" fill="#F2EDE4" stroke="#1B2145" stroke-width="7" stroke-linejoin="round"></rect><path d="M12-38V38" stroke="#1B2145" stroke-width="6"></path></g><circle cx="205" cy="226" r="19" fill="#E6B24C" stroke="#1B2145" stroke-width="7" stroke-linejoin="round"></circle></svg><img class="en-est" src="/rediseno/img/estrella-petalos.png" alt=""></div></div><div class="en-piso"></div></div>
-<script>(function(){var d=document.getElementById('pre27'),s=document.getElementById('pre27c'),v=false;try{v=Date.now()>=new Date(2027,0,1).getTime()&&!/[?&]app=actual/.test(location.search)&&localStorage.getItem('stars_rd_dentro')==='1'}catch(e){}
+<script>(function(){var d=document.getElementById('pre27'),s=document.getElementById('pre27c'),v=false;try{v=atcYa&&!/[?&]app=actual/.test(location.search)&&localStorage.getItem('stars_rd_dentro')==='1'}catch(e){}
 window.quitaPre27=function(){if(d)d.remove();if(s)s.remove();d=s=null};if(!v)return quitaPre27();s.media='all';d.hidden=false;d.style.display='';setTimeout(quitaPre27,9000)})()</script>
 <script>
 /* Rediseño: desde el lunes 30 de noviembre de 2026 (12:00 a. m., hora del aparato) es la app para todos.
@@ -3363,7 +3363,7 @@ try{
   if(rdQ.get('app')!=='actual' && (rdLanzado || localStorage.getItem('stars_rd')==='1')){
     window.__STARS_REDISENO=true;
     var rdCss=document.createElement('style');rdCss.id='rd-pre-css';
-    rdCss.textContent='html.rd-on #app-root,html.rd-on #login-screen{display:none!important}html.rd-on,html.rd-on body{background:'+(Date.now()>=new Date(2027,0,1).getTime()?'#1b2145':'#12110f')+'}';
+    rdCss.textContent='html.rd-on #app-root,html.rd-on #login-screen{display:none!important}html.rd-on,html.rd-on body{background:'+(atcYa?'#1b2145':'#12110f')+'}';
     document.head.appendChild(rdCss);document.documentElement.classList.add('rd-on');
     var rdS=document.createElement('script');rdS.src='/rediseno/rediseno.js?v=4';
     rdS.onerror=function(){document.documentElement.classList.remove('rd-on');};
