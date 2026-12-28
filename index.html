@@ -3206,6 +3206,8 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
       await signInWithPopup(auth, provider);
     } catch(e){
       console.error('Login error', e);
+      if(['auth/popup-closed-by-user','auth/cancelled-popup-request','auth/user-cancelled'].includes(e && e.code)) return;
+      if(window.CUENTA27) window.CUENTA27.aviso(window.CUENTA27.FALLO);
       const errorEl=document.getElementById('login-error');
       if(errorEl) errorEl.textContent = 'Error al iniciar sesión. Intenta de nuevo.';
     }

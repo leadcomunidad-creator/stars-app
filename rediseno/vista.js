@@ -1325,7 +1325,7 @@
         const mirar = setInterval(() => {
           if (st.sesion === 'esperando' && Date.now() - t < 4500) return;
           clearInterval(mirar);
-          if (st.sesion === 'fuera') go.splash();
+          if (st.sesion === 'fuera') go.splash(); else if (st.sesion === 'esperando') CUENTA27.aviso(CUENTA27.FALLO);
         }, 100);
         return;
       }
@@ -1336,7 +1336,7 @@
     go.video = () => ir('video', { vidDesde: st.screen });
     go.pin = abrirDiario;
     go.diario = abrirDiario;
-    go.landing = () => { if (confirm('¿Cerrar sesión en este dispositivo?')) cerrarSesion(); };
+    go.landing = () => CUENTA27.cerrar('#6CC0C4', () => cerrarSesion());
 
     const v = { landing: screen === 'landing', splash: screen === 'splash', elegir: screen === 'elegir', video: screen === 'video' };
     // Entrada 2027 (24 dic 2026): la bienvenida y la entrada son la misma pantalla. La de El Buen Camino queda hasta el 31 de diciembre.
