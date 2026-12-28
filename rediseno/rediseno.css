@@ -168,7 +168,7 @@
 .frame.b .todaycard .ttl{font-size:27px;line-height:30px;max-width:calc(100% - 110px)}
 .todaycard .ref{font:italic 400 17px/24px var(--f-r);color:var(--ink-soft)}
 .todaycard > .mk{position:absolute;right:16px;top:30px}
-.frame.b .todaycard > .ttl{padding-right:102px;text-wrap:balance}
+@media(min-width:600px) and (max-width:999px){.frame.b .todaycard > .ttl{padding-right:102px;text-wrap:balance}}
 .segs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:16px 0 8px}
 .segs > span{height:4px;border-radius:2px;background:var(--line)}
 .segs > span.done{background:var(--accent)}
