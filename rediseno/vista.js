@@ -2443,6 +2443,7 @@
       const antes = pref('stars_rd_dentro', '') || (pref('stars_rd', '') === '1' ? '1' : '0');
       if (antes !== '1') st.screen = 'landing';
     }
+    if (nueva && st.screen === 'splash') st.abre = 1;
     render(valores());
     if (nueva && st.screen === 'splash') { abreDesde = Date.now(); abrirEstrella(1); }
     // El nombre gigante espera su letra (máximo 2 segundos) para no aparecer con otra y cortarse.
@@ -2537,23 +2538,33 @@
   const QUIETO = matchMedia('(prefers-reduced-motion: reduce)').matches;
   // Mide dónde está la estrella de la puerta y a dónde va: el centro de la pantalla.
   function abrirEstrella(modo) {
-    const est = document.querySelector('.ent27 .en-est'), gr = est && est.parentElement;
+    const est = document.querySelector('.ent27:not(#pre27) .en-est'), gr = est && est.parentElement;
     if (est) {
       const G = gr.getBoundingClientRect(), c = getComputedStyle(est), w = parseFloat(c.width), h = parseFloat(c.height);
       const z = G.width / gr.offsetWidth || 1, x = G.right - (parseFloat(c.right) + w / 2) * z, y = G.top + (h / 2) * z;
-      const meta = Math.min(innerWidth * 0.76, innerHeight * 0.52), r = document.documentElement.style;
-      r.setProperty('--ex', (innerWidth / 2 - x) / z + 'px'); r.setProperty('--ey', (innerHeight * 0.45 - y) / z + 'px'); r.setProperty('--ez', meta / (w * z));
+      // Que la estrella grande no tape el telescopio: encima de él, o a su izquierda en pantallas anchas.
+      const tel = gr.querySelector('.en-tel').getBoundingClientRect(), ancha = tel.left > innerWidth * 0.4;
+      const meta = Math.min(innerWidth * 0.76, innerHeight * 0.52, ancha ? tel.left * 0.8 : tel.top - 40), r = document.documentElement.style;
+      const mx = ancha ? tel.left / 2 : innerWidth / 2, my = ancha ? innerHeight * 0.48 : Math.min(innerHeight * 0.45, tel.top - 16 - meta * 0.47);
+      r.setProperty('--ex', (mx - x) / z + 'px'); r.setProperty('--ey', (my - y) / z + 'px'); r.setProperty('--ez', meta / (w * z));
     }
     st.abre = modo; pintar();
+    // El dibujo quieto que se ve mientras carga se quita cuando el de verdad ya está en pantalla.
+    if (window.quitaPre27) (function mira(n) {
+      const i = document.querySelector('.ent27:not(#pre27) .en-est');
+      if (n < 40 && !(i && i.complete && i.naturalWidth)) { setTimeout(() => mira(n + 1), 25); return; }
+      const ya = () => requestAnimationFrame(() => setTimeout(window.quitaPre27, 120));
+      if (i && i.decode) i.decode().then(ya, ya); else ya();
+    })(0);
   }
-  // El inicio aparece debajo mientras el cielo se desvanece.
+  // El inicio aparece debajo mientras el cielo sube como un telón.
   function despedir() {
-    const e = document.querySelector('.ent27');
+    const e = document.querySelector('.ent27:not(#pre27)');
     if (!e || QUIETO || !e.animate) return;
     const c = e.cloneNode(true), s = c.querySelector('.en-est'), v = e.querySelector('.en-est');
     if (s && v) { s.style.animation = 'none'; s.style.transform = getComputedStyle(v).transform; }
     c.classList.add('adios'); document.getElementById('rd-root').appendChild(c);
-    c.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 280, fill: 'forwards' }).onfinish = () => c.remove();
+    c.animate([{ transform: 'none' }, { transform: 'translateY(-100%)' }], { duration: 650, easing: 'cubic-bezier(.6,0,.2,1)', fill: 'forwards' }).onfinish = () => c.remove();
   }
   function sesion(s, desdeLanding) {
     st.sesion = s;
@@ -2562,9 +2573,10 @@
       if (s === 'fuera') { clearTimeout(cruza); cruza = 0; st.abre = 0; ir('landing'); return; }
       if (cruza) return;
       if (st.screen === 'splash' || st.screen === 'landing') {
-        // La transición (28 dic 2026): la estrella crece y gira. 2 segundos al ingresar; corta si ya tenía su cuenta.
+        // La transición (28 dic 2026): la estrella crece y gira. El mismo ritmo de THE WAY y BOOKCLUB, recién ingrese o ya tenga su cuenta:
+        // quieta 0,5 s, se mueve 2,2 s y descansa 0,7 s. Al volver, parte de lo quieto ya pasó mientras cargaba (#pre27).
         if (st.screen === 'landing') { abreDesde = Date.now(); abrirEstrella(2); }
-        const falta = (st.abre === 2 ? (QUIETO ? 300 : 2000) : (QUIETO ? 0 : 900)) - (Date.now() - abreDesde);
+        const falta = (QUIETO ? 300 : st.abre === 2 ? 3400 : 3150) - (Date.now() - abreDesde);
         cruza = setTimeout(() => {
           cruza = 0; despedir(); st.abre = 0;
           ir(tocaElegir() ? 'elegir' : pantallaInicial());
