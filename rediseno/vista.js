@@ -350,7 +350,10 @@
   function saludoDelDia(key, nombre, hora) {
     const p = String(key || '').split('-').map(Number);
     const dia = p.length === 3 ? Math.round(Date.UTC(p[0], p[1] - 1, p[2]) / 86400000) : 0;
-    const par = SALUDOS[((dia % SALUDOS.length) + SALUDOS.length) % SALUDOS.length];
+    const n = ((dia % SALUDOS.length) + SALUDOS.length) % SALUDOS.length;
+    const par = SALUDOS[n];
+    // Modelo 2027 (28 dic 2026): el nombre va arriba («Hola, Ana.»), igual que en THE WAY y BOOKCLUB; aquí, la frase sin nombre.
+    if (expActual() === 'moderna') { nombre = ''; if (n === 0) return SALUDOS[2][1]; if (n === 7) return 'Sin prisa.'; }
     const h = hora < 12 ? 'Buenos días' : (hora < 19 ? 'Buenas tardes' : 'Buenas noches');
     return (nombre ? par[0] : par[1]).replace('{n}', nombre).replace('{h}', h);
   }
@@ -1312,8 +1315,20 @@
       if (!st.exp) { st.exp = expActual(); setPref('stars_rd_exp', st.exp); }
       ir(desdeEntrada ? pantallaInicial() : 'hoy');
     };
+    // Las Novedades ya no salen solas al entrar (28 dic 2026): son un aviso en el inicio, que se quita al abrirlas.
+    if (expActual() === 'moderna') go.novedades = () => { g(() => window.FB.setNovedadesRachaVista()); ir('novedades'); };
     // En la landing, «Mis pasos» y «Entrar» abren el inicio de sesión con Google.
     go.splash = () => {
+      // Tocó antes de saber si ya hay sesión: apenas se sepa, abre Google (o entra solo, si la había).
+      if (st.sesion === 'esperando' && st.screen === 'landing') {
+        const t = Date.now();
+        const mirar = setInterval(() => {
+          if (st.sesion === 'esperando' && Date.now() - t < 4500) return;
+          clearInterval(mirar);
+          if (st.sesion === 'fuera') go.splash();
+        }, 100);
+        return;
+      }
       if (st.sesion === 'fuera') { if (typeof loginConGoogle === 'function') loginConGoogle(); return; }
       ir('splash');
     };
@@ -1594,6 +1609,8 @@
       wsTitle: mainId === 'hoyMain' ? 'Hoy' : (mainId === 'musicaMain' ? 'Música' : (m.step ? S_NAMES[sIdx] : '')),
       star: star, starDone: isA ? logoA : star, starSplash: isA ? logoA : star, logoA: logoA, railStar: PAPEL,  // el riel siempre es oscuro (21-12: el logo se perdía de día)
       inicial: (nombreVer.charAt(0) || '·').toUpperCase(), nombre: nombreVer,
+      hola: nombre ? 'Hola, ' + nombre + '.' : 'Hola.',
+      novAviso: expActual() === 'moderna' && !g(() => novedadesRachaYaVistas(), true),
       saludo: saludoDelDia(g(() => getActualTodayKey(), key), nombre, hora),
       apodoVer: String(perfil.apodo || '').trim() || (String(perfil.nombre || '').trim().split(/\s+/)[0] || 'Tu nombre'),
       apodoGuardar: guardarApodo,
@@ -1698,7 +1715,7 @@
       videosFun: expActual() === 'moderna' && st.screen === 'config' ? (buscarVideosFun(), VIDEOS_FUNCIONES).filter((v) => vidFunHay[v.f]).map((v) => ({ n: v.n, ver: () => { st.vidFun = v.f; ir('video', { vidDesde: 'config' }); } })) : [],
       ldTag: isA0 ? 'Disfruta el Buen Camino.' : 'Mayor que mi realidad… es Su Verdad',
       ldStar: isA0 ? logoA : star,
-      entCls: (v.splash ? 'espera' : 'lista') + (letraLista ? ' letra' : ''),
+      entCls: (v.splash ? 'espera' : 'lista') + (letraLista ? ' letra' : '') + (st.abre ? ' abre' + (st.abre === 2 ? ' larga' : '') : ''),
       cieloEnt: pintarCielo,
       splQ: isA0 ? '«Disfruta el Buen Camino.»' : 'Mayor que mi\u00a0realidad… es\u00a0Su\u00a0Verdad',
       anio: String(key).slice(0, 4), pieLink: () => abrir('https://lhscolweb.netlify.app/'), pieIG: () => abrir('https://instagram.com/lhscol'), pieStaff: () => abrir('https://lhscolweb.netlify.app/staff'),
@@ -1856,7 +1873,8 @@
   }
   function pantallaInicial() {
     if (g(() => avisoRifaPendiente(), null)) return 'rifa';
-    if (expActual() === 'clasica' && !pref('stars_rd_video', '')) { setPref('stars_rd_video', hoyReal()); st.vidDesde = 'inicio'; return 'video'; }
+    if (expActual() === 'moderna') return 'hoy';
+    if (!pref('stars_rd_video', '')) { setPref('stars_rd_video', hoyReal()); st.vidDesde = 'inicio'; return 'video'; }
     const vistas = g(() => novedadesRachaYaVistas(), true);
     if (!vistas && pref('stars_rd_video', '') !== hoyReal() && sessionStorage.getItem('stars_rd_nov') !== '1') {
       try { sessionStorage.setItem('stars_rd_nov', '1'); } catch (_) { /* nada */ }
@@ -1922,7 +1940,9 @@
   })();
   function anteriorActiva() { return pref('stars_rd_anterior', '') === '1' && ahoraModelo() < ANTERIOR_HASTA; }
   function lanzados() { return atcLanzado() ? (anteriorActiva() ? ['clasica'] : ['moderna']) : ['clasica']; }
-  function modelosVisibles() { return (window.ADMIN_MODE && !atcLanzado()) ? ['clasica', 'moderna'] : lanzados(); }
+  /* 28 dic 2026 (Juan): el aparato donde el administrador ya escogió A Todo Color la abre así desde el primer instante,
+     con la entrada nueva, sin esperar a que se confirme la cuenta. Al público nunca se le guarda «moderna» antes del 1-ene. */
+  function modelosVisibles() { return ((window.ADMIN_MODE || pref('stars_rd_exp', '') === 'moderna') && !atcLanzado()) ? ['clasica', 'moderna'] : lanzados(); }
   function expActual() { const v = modelosVisibles(); const L = lanzados(); return v.indexOf(st.exp) >= 0 ? st.exp : L[L.length - 1]; }
   function tocaElegir() { return !st.exp && modelosVisibles().length > 1; }
   function cambiarExp(e) { if (modelosVisibles().indexOf(e) < 0) return; st.exp = e; setPref('stars_rd_exp', e); pintar(); }
@@ -2411,11 +2431,23 @@
     const params = new URLSearchParams(location.search);
     const enlace = params.get('study') || params.get('read');
     const em = enlace && /^(.+)_(\d+)$/.exec(enlace);
-    if (em) {
+    const nueva = expActual() === 'moderna';
+    if (em && nueva) {
+      const libro = em[1].replace(/_/g, ' ');
+      alEntrar = () => { if (params.get('study')) abrirCapitulo(libro, parseInt(em[2], 10)); else abrirLector(libro, parseInt(em[2], 10)); };
+    } else if (em) {
       const libro = em[1].replace(/_/g, ' ');
       setTimeout(() => { if (params.get('study')) abrirCapitulo(libro, parseInt(em[2], 10)); else abrirLector(libro, parseInt(em[2], 10)); }, 9200);
     }
+    // Entrada 2027 (28 dic 2026, igual en las tres apps): sin sesión, la puerta con sus botones desde el primer momento;
+    // con sesión, no hay puerta ni animación: apenas se confirma la cuenta, abre el inicio.
+    if (nueva) {
+      const antes = pref('stars_rd_dentro', '') || (pref('stars_rd', '') === '1' ? '1' : '0');
+      if (antes !== '1') st.screen = 'landing';
+    }
+    if (nueva && st.screen === 'splash') st.abre = 1;
     render(valores());
+    if (nueva && st.screen === 'splash') { abreDesde = Date.now(); abrirEstrella(1); }
     // El nombre gigante espera su letra (máximo 2 segundos) para no aparecer con otra y cortarse.
     const t0 = Date.now();
     (function esperarLetra() {
@@ -2425,7 +2457,7 @@
     })();
     setTimeout(() => { if (!letraLista) { letraLista = true; pintar(); } }, 2200);
     // Bienvenida: 9 segundos o hasta que toque la pantalla. La primera vez, elegir modelo.
-    setTimeout(() => { if (st.screen === 'splash') salirBienvenida(); }, 9000);
+    if (!nueva) setTimeout(() => { if (st.screen === 'splash') salirBienvenida(); }, 9000);
   }
 
   /* ── Cielo estrellado de la entrada 2027 ──
@@ -2503,8 +2535,58 @@
     if (f) setPref('stars_rd_frase', f);
     ir(tocaElegir() ? 'elegir' : pantallaInicial());
   }
+  let alEntrar = null;
+  let cruza = 0, abreDesde = Date.now();
+  const QUIETO = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Mide dónde está la estrella de la puerta y a dónde va: el centro de la pantalla.
+  function abrirEstrella(modo) {
+    const est = document.querySelector('.ent27:not(#pre27) .en-est'), gr = est && est.parentElement;
+    if (est) {
+      const G = gr.getBoundingClientRect(), c = getComputedStyle(est), w = parseFloat(c.width), h = parseFloat(c.height);
+      const z = G.width / gr.offsetWidth || 1, x = G.right - (parseFloat(c.right) + w / 2) * z, y = G.top + (h / 2) * z;
+      // Que la estrella grande no tape el telescopio: encima de él, o a su izquierda en pantallas anchas.
+      const tel = gr.querySelector('.en-tel').getBoundingClientRect(), ancha = tel.left > innerWidth * 0.4;
+      const meta = Math.min(innerWidth * 0.76, innerHeight * 0.52, ancha ? tel.left * 0.8 : tel.top - 40), r = document.documentElement.style;
+      const mx = ancha ? tel.left / 2 : innerWidth / 2, my = ancha ? innerHeight * 0.48 : Math.min(innerHeight * 0.45, tel.top - 16 - meta * 0.47);
+      r.setProperty('--ex', (mx - x) / z + 'px'); r.setProperty('--ey', (my - y) / z + 'px'); r.setProperty('--ez', meta / (w * z));
+    }
+    st.abre = modo; pintar();
+    // El dibujo quieto que se ve mientras carga se quita cuando el de verdad ya está en pantalla.
+    if (window.quitaPre27) (function mira(n) {
+      const i = document.querySelector('.ent27:not(#pre27) .en-est');
+      if (n < 40 && !(i && i.complete && i.naturalWidth)) { setTimeout(() => mira(n + 1), 25); return; }
+      const ya = () => requestAnimationFrame(() => setTimeout(window.quitaPre27, 120));
+      if (i && i.decode) i.decode().then(ya, ya); else ya();
+    })(0);
+  }
+  // El inicio aparece debajo mientras el cielo sube como un telón.
+  function despedir() {
+    const e = document.querySelector('.ent27:not(#pre27)');
+    if (!e || QUIETO || !e.animate) return;
+    const c = e.cloneNode(true), s = c.querySelector('.en-est'), v = e.querySelector('.en-est');
+    if (s && v) { s.style.animation = 'none'; s.style.transform = getComputedStyle(v).transform; }
+    c.classList.add('adios'); document.getElementById('rd-root').appendChild(c);
+    c.animate([{ transform: 'none' }, { transform: 'translateY(-100%)' }], { duration: 650, easing: 'cubic-bezier(.6,0,.2,1)', fill: 'forwards' }).onfinish = () => c.remove();
+  }
   function sesion(s, desdeLanding) {
     st.sesion = s;
+    setPref('stars_rd_dentro', s === 'fuera' ? '0' : '1');
+    if (expActual() === 'moderna') {
+      if (s === 'fuera') { clearTimeout(cruza); cruza = 0; st.abre = 0; ir('landing'); return; }
+      if (cruza) return;
+      if (st.screen === 'splash' || st.screen === 'landing') {
+        // La transición (28 dic 2026): la estrella crece y gira. El mismo ritmo de THE WAY y BOOKCLUB, recién ingrese o ya tenga su cuenta:
+        // quieta 0,5 s, se mueve 2,2 s y descansa 0,7 s. Al volver, parte de lo quieto ya pasó mientras cargaba (#pre27).
+        if (st.screen === 'landing') { abreDesde = Date.now(); abrirEstrella(2); }
+        const falta = (QUIETO ? 300 : st.abre === 2 ? 3400 : 3150) - (Date.now() - abreDesde);
+        cruza = setTimeout(() => {
+          cruza = 0; despedir(); st.abre = 0;
+          ir(tocaElegir() ? 'elegir' : pantallaInicial());
+          if (alEntrar) { const abrir = alEntrar; alEntrar = null; abrir(); }
+        }, Math.max(0, falta));
+      } else pintar();
+      return;
+    }
     if (desdeLanding && st.screen !== 'splash') ir(tocaElegir() ? 'elegir' : pantallaInicial());
     else pintar();
   }
