@@ -2485,3 +2485,13 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 .fr3 svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .railn{font:800 17px/1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 12px}.frame.b .rail>.avatar{display:none !important}.frame.b .wsbar .btnrow{align-items:center}.frame.a .wsbar .avatar{display:none !important}.nov27{margin-top:18px}
 .frame.b .mtop.narrow-only{padding-top:calc(14px + env(safe-area-inset-top,0px))}
+/* 29 dic 2026 (Juan): la música de Silencio se escoge ahí mismo; ▶ en Silencio y en la oración de cierre. */
+.sil-listas{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;width:100%;max-width:460px;margin:12px auto 0}
+.sil-listas > button{min-height:44px;padding:0 16px !important;border-radius:999px;border:1px solid var(--line-strong) !important;font:600 14px/1 var(--f-ui);color:var(--ink)}
+.sil-listas > button.on{background:var(--accent);border-color:var(--accent) !important;color:var(--on-accent)}
+.frame.b .stepmain .sil-listas > button{border-color:currentColor !important;color:inherit}
+.frame.b .stepmain .sil-listas > button.on{background:var(--on-accent);border-color:var(--on-accent) !important;color:var(--step-silencio)}
+.frame.b .herospeak.st-silencio{color:var(--step-silencio)}
+.cierre-oir{width:100%}
+@container (max-width: 480px){.sil-listas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.sil-listas > button{padding:0 !important;text-align:center;justify-content:center}}
+.frame.b[data-theme="b-noche"] .cierre-oir .speak.oir,[data-theme="b-noche"] .frame.b .cierre-oir .speak.oir{background:var(--accent) !important;color:var(--tinta)}

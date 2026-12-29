@@ -95,6 +95,13 @@
     const m = l ? /list=([\w-]+)/.exec(l.url) : null;
     return m ? m[1] : '';
   }
+  /* La lista que suena en Silencio la escoge cada persona y queda guardada (29 dic 2026, Juan). Spirit, si no ha escogido. */
+  function silLista() { const n = pref('stars_sil_lista', 'Spirit'); return PLAYLISTS.some((l) => l.n === n) ? n : 'Spirit'; }
+  // En Silencio cada día empieza con una canción distinta: el largo de la lista se recuerda desde la primera vez.
+  function cancionDelDia(largo) {
+    const p = String(getTodayKey()).split('-').map(Number);
+    return largo > 2 ? 1 + Math.round(Date.UTC(p[0], p[1] - 1, p[2]) / 86400000) % (largo - 1) : 0;
+  }
   let candado = null;
   async function pantallaEncendida(si) {
     try {
@@ -114,7 +121,7 @@
         usada = true;
         if (c.__lista !== n) {
           c.__lista = n;
-          c.innerHTML = '<iframe src="https://www.youtube.com/embed/videoseries?list=' + listaId(n) + '&autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=' + encodeURIComponent(location.origin) + '" title="' + n + '" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+          c.innerHTML = '<iframe src="https://www.youtube.com/embed/videoseries?list=' + listaId(n) + (st.screen === 'silencio' && cancionDelDia(Number(pref('stars_largo_' + n, '0'))) ? '&index=' + cancionDelDia(Number(pref('stars_largo_' + n, '0'))) : '') + '&autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=' + encodeURIComponent(location.origin) + '" title="' + n + '" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
           conectarReproductor(c.querySelector('iframe'), n);
         }
       } else if (c.__lista) { c.__lista = ''; c.innerHTML = ''; }
@@ -148,6 +155,9 @@
       if (ids.length && !st.canciones.length && repro.lista === n) {
         st.canciones = ids.slice(0, 60).map((id) => ({ id: id, t: '', img: 'https://i.ytimg.com/vi/' + id + '/mqdefault.jpg' }));
         nombresCanciones(n);
+        const sinLargo = pref('stars_largo_' + n, '') === '';
+        setPref('stars_largo_' + n, String(ids.length));
+        if (sinLargo && st.screen === 'silencio' && cancionDelDia(ids.length)) g(() => p.playVideoAt(cancionDelDia(ids.length)));
       }
       const i = g(() => p.getPlaylistIndex(), -1);
       const pausa = g(() => p.getPlayerState(), 1) === 2;
@@ -417,6 +427,90 @@
     };
   }
 
+  /* ENLACES HABLADOS (29 dic 2026, Juan: «que no se sienta frío»): frases que solo se oyen y unen un paso con el
+     siguiente. Son fijas y rotan por día (cada grupo tiene un largo distinto, para que la combinación cambie);
+     se graban una sola vez. Si una no tiene audio, ese día sale otra que sí lo tenga. */
+  const ENLACES = {
+    apertura: [
+      'Qué bueno que estás aquí. Empecemos en silencio. Acompáñame en esta oración.',
+      'Espero que tengas un buen día. Antes de seguir, hagamos una pausa y oremos.',
+      'Gracias por sacar este momento. ¿Qué tal si empezamos con el silencio de hoy? Oremos.',
+      'Hoy empezamos otra vez, sin prisa. Respira, y acompáñame en esta oración.',
+      'Qué alegría encontrarnos hoy. Comencemos hablando con Dios.',
+      'Como sea que llegues hoy, Dios está contigo. Oremos.',
+      'Este momento es para ti y para Dios. Empecemos con una oración.',
+      'Deja por un momento lo que estabas haciendo. Vamos a orar.',
+      'Un día nuevo, y Dios ya está contigo. Acompáñame en esta oración.',
+      'Qué bueno encontrarnos otra vez. Empecemos despacio, con esta oración.'],
+    silencio: [
+      'Ahora te invito a aquietar tu corazón mientras escuchas la música.',
+      'Quédate un momento en silencio con Él. La música te acompaña.',
+      'Toma estos cinco minutos para estar con Dios. No tienes que decir nada.',
+      'Respira. Deja que tu alma descanse mientras suena la música.',
+      'Quédate aquí, en silencio. Él está contigo.',
+      'Tómate este tiempo sin prisa. Aquieta tu corazón en Su presencia.'],
+    texto: [
+      'Te invito a leer el texto de hoy.',
+      'Leamos juntos el texto de hoy.',
+      'Con el corazón más quieto, vayamos al texto de hoy.',
+      'Ahora escuchemos lo que dice la Palabra.',
+      'Abramos la Biblia. Este es el texto de hoy.',
+      'Vamos a leer el texto en dos versiones. Escúchalo sin prisa.',
+      'Este es el texto que nos acompaña hoy.'],
+    analisis: [
+      'Ahora miremos de cerca lo que acabamos de leer.',
+      'Analicemos juntos el texto de hoy.',
+      'Veamos con calma qué nos dice este texto.',
+      'Quedémonos un poco más en este texto.',
+      'Hay mucho en estas palabras. Vamos a verlas despacio.',
+      'Entremos un poco más en lo que leímos.'],
+    reflexion: [
+      'Ahora llevemos esto a tu vida. Escucha esta pregunta.',
+      'Después de oír todo esto, hay una pregunta para ti.',
+      'Hagamos una pausa para pensar en esto.',
+      'Te dejo una pregunta. Respóndela con sinceridad, delante de Dios.',
+      'Piensa en tu propia vida por un momento.',
+      'Esta es la pregunta de hoy. Respóndela sin prisa.',
+      'Habla con Dios sobre esta pregunta.'],
+    siembra: [
+      'Ahora sembremos lo que recibimos hoy.',
+      '¿Cómo se ve esto en tu día? Te propongo algo sencillo.',
+      'Llevemos esta verdad a algo concreto.',
+      'Antes de terminar, hay una práctica para hoy.',
+      'Que esto te acompañe durante el día. Esta es la práctica de hoy.',
+      'Ya casi terminamos. Te invito a hacer esto hoy.'],
+    cierre: [
+      '¿Qué tal si cerramos con esta oración?',
+      'Terminemos como empezamos: hablando con Dios.',
+      'Cerremos este tiempo con una oración.',
+      'Acompáñame en esta última oración.',
+      'Antes de irte, oremos juntos.',
+      'Démosle gracias a Dios por este momento. Oremos.',
+      'Hagamos nuestra esta oración.'],
+    despedida: [
+      'Amén. Te invito a descargar la frase de hoy y compartirla con alguien. Nos vemos mañana.',
+      'Amén. Si quieres seguir, abre el capítulo del día. Nos vemos mañana.',
+      'Amén. Comparte la frase de hoy con alguien que la necesite. Hasta mañana.',
+      'Amén. Si tienes un momento más, profundiza en el texto o lee el capítulo del día. Nos vemos mañana.',
+      'Amén. Que tengas un buen día. Dios va contigo. Nos vemos mañana.',
+      'Amén. Guarda este día si quieres volver a él, y comparte la frase con alguien. Hasta mañana.']
+  };
+  function enlace(grupo) {
+    let l = ENLACES[grupo];
+    // Quien apagó la música de Silencio no oye que «la música lo acompaña».
+    if (grupo === 'silencio' && pref('stars_sil_mus', '1') === '0') l = l.filter((t) => !/música/.test(t));
+    const con = l.filter((t) => audioVoz('silencio', t));
+    if (con.length) l = con;
+    const p = String(getTodayKey()).split('-').map(Number);
+    const dia = Math.round(Date.UTC(p[0], p[1] - 1, p[2]) / 86400000);
+    return { t: l[((dia % l.length) + l.length) % l.length], enlace: true };
+  }
+  // «Hola, Ana.» suena si ese nombre está grabado; si no, «Hola.».
+  function holaVoz(nombre) {
+    const con = nombre ? 'Hola, ' + nombre.charAt(0).toUpperCase() + nombre.slice(1).toLowerCase() + '.' : '';
+    return { t: con && audioVoz('silencio', con) ? con : 'Hola.', enlace: true };
+  }
+
   /* ── temporizador de Silencio (5 min) ── */
   let tick = null;
   function timerRestante() {
@@ -442,7 +536,7 @@
     if (typeof prepararAvisoTimer === 'function') g(() => prepararAvisoTimer());
     // La música arranca con el contador (quien la pausa aquí no la vuelve a oír sola). El toque deja lista la voz.
     if (st.screen === 'silencio') {
-      if (!st.sonando && pref('stars_sil_mus', '1') !== '0') st.sonando = 'Spirit';
+      if (pref('stars_sil_mus', '1') !== '0') st.sonando = silLista();
       // Cuenta también con un audio mudo de 5 minutos: si se bloquea la pantalla, el conteo llega al final y la lectura arranca.
       silencioVoz(300, finSilencio);
     }
@@ -535,7 +629,7 @@
     return h.toString(16).padStart(8, '0') + '-' + b.length.toString(16);
   }
   function audioVoz(clave, t) {
-    if (!/^(texto|analisis|reflexion|siembra|pf\|)/.test(clave) || !vozIdx) return '';
+    if (!/^(silencio|completo|texto|analisis|reflexion|siembra|pf\|)/.test(clave) || !vozIdx) return '';
     const voz = VOZ_STARS;
     const hay = (x) => { const h = huellaVoz(x); return vozIdx[voz] && vozIdx[voz][h] ? VOZ_DIR + voz + '/' + h + '.mp3' : ''; };
     // 24 dic 2026 (Juan): el nombre se escribe STARS, sin puntos. Lo grabado antes se reconoce por
@@ -565,7 +659,7 @@
     try { partes = p.h.txt(); } catch (e) { return; }
     partes = Array.isArray(partes) ? partes : [{ t: partes }];
     if (!partes.length) return;
-    vozListo[p.k] = partes.some((x) => audioVoz(p.h.clave, x.t));  // 21-12: basta con una parte grabada; lo que falta se salta en silencio
+    vozListo[p.k] = partes.some((x) => !x.enlace && audioVoz(p.h.clave, x.t));  // 21-12: basta con una parte grabada; lo que falta se salta en silencio
     if (vozListo[p.k]) pintar();
   }
   /* Partes para el lector tomadas de lo que se ve en pantalla (8 dic 2026): cada bloque visible
@@ -608,7 +702,7 @@
   function hablar(clave, textoFn) {
     const fn = (desde) => {
       const conIndice = typeof desde === 'number';
-      if (!conIndice && st.speak === clave) { corrido = false; callarVoz(); pintar(); return; }
+      if (!conIndice && st.speak === clave) { callarVoz(); pintar(); return; }
       const crudo = textoFn();
       const partes = Array.isArray(crudo) ? crudo : [{ t: crudo }];
       // Para preparar los audios de la semana: entrega los textos tal como se leen, sin hablar.
@@ -619,7 +713,9 @@
         const src = audioVoz(clave, pt.t);
         if (src) cola.push({ t: pt.t, pt: pt, src: src, k: k });
       });
-      if (!cola.length) return;
+      // Los enlaces no suenan solos: si lo del día no está grabado, no hay lectura.
+      if (!cola.some((c) => !c.pt.enlace)) return;
+      if (clave === 'silencio') { st.sonando = ''; if (typeof prepararAvisoTimer === 'function') g(() => prepararAvisoTimer()); }
       let inicio = 0;
       if (conIndice) { const x = cola.findIndex((c) => c.k >= desde); inicio = x < 0 ? 0 : x; }
       else if (clave === 'texto' && st.ver === 'msg') {
@@ -636,10 +732,10 @@
     return fn;
   }
   /* LECTURA DE CORRIDO (26 dic 2026, Juan: «sin que yo tenga que parar la bicicleta»): al terminar un paso,
-     la voz lo marca y sigue sola con el siguiente: Texto → Análisis → Reflexión → Sembrar → Profundizar →
-     Día sembrado. En Reflexión quedan 8 segundos para pensar la pregunta. ❚❚ o salir del paso la detiene.
+     la voz lo marca y sigue sola con el siguiente. 29 dic 2026 (Juan): saludo y oración → Silencio con música →
+     Texto → Análisis → Reflexión → Sembrar → Día sembrado. Profundizar ya no entra en la cadena: se abre desde Día sembrado. En Reflexión quedan 8 segundos para pensar la pregunta. ❚❚ o salir del paso la detiene.
      La pausa es un audio en silencio por el mismo reproductor: así el celular no corta la lectura. */
-  let lecFn = null, corrido = false;
+  let lecFn = null;
   const mudos = {};
   function audioMudo(seg) {
     if (mudos[seg]) return mudos[seg];
@@ -664,14 +760,21 @@
   }
   function corridoSigue(clave) {
     const i = STEP_IDS.indexOf(clave);
-    if (i > 0 && st.screen === clave) {
+    if (i === 0 && st.screen === 'silencio') {
+      const t = st.timer;
+      if (t.key === getTodayKey() && t.start) {
+        // El conteo ya venía corriendo: vuelve la música y sigue por donde iba. Si ya terminó, pasa al Texto.
+        if (t.done || timerRestante() <= 0) { g(() => marcarPaso(0)); ir('texto'); sonarPaso('texto'); return; }
+        if (pref('stars_sil_mus', '1') !== '0') st.sonando = silLista();
+        silencioVoz(Math.max(1, timerRestante()), finSilencio);
+      } else iniciarTimer();
+    } else if (i > 0 && st.screen === clave) {
       if (i === 3 || i === 4) guardarTextoDiario(i);
       g(() => marcarPaso(i));
-      corrido = i === 4;
-      const sig = i < 4 ? STEP_IDS[i + 1] : 'profundizar';
-      ir(sig, i === 4 ? { pfDesde: 'siembra' } : {});
+      const sig = i < 4 ? STEP_IDS[i + 1] : 'completo';
+      ir(sig);
       sonarPaso(sig);
-    } else if (/^pf\|/.test(clave) && corrido && st.screen === 'profundizar') { corrido = false; ir('completo'); }
+    }
   }
   function lecIr(i) {
     if (!lec || lec.gen !== vozGen) return;
@@ -1079,9 +1182,9 @@
       const kD = claveCap(d.destino.libro, d.destino.capitulo);
       const avD = Math.min(g(() => getEstudioMaxSec(kD), 0) || 0, 9);
       // Terminado o empezado: se muestra como está, no como «Estación 1 de 10» (23 dic 2026).
-      if (g(() => isCapLeido(d.destino.libro, d.destino.capitulo), false)) sigue = { t: d.destino.libro + ' ' + d.destino.capitulo, sub: 'El capítulo de la semana', meta: 'Completado · 100%', btn: 'Volver al estudio', av: 10, ref: { libro: d.destino.libro, cap: d.destino.capitulo }, abrir: () => abrirCapitulo(d.destino.libro, d.destino.capitulo) };
-      else if (avD) sigue = { t: d.destino.libro + ' ' + d.destino.capitulo, sub: 'El capítulo de la semana', meta: 'Estación ' + (avD + 1) + ' de 10 · ' + ESTACIONES[avD], btn: 'Continuar con ' + ESTACIONES[avD], av: avD, ref: { libro: d.destino.libro, cap: d.destino.capitulo }, abrir: () => abrirCapitulo(d.destino.libro, d.destino.capitulo) };
-      else sigue = { t: d.destino.libro + ' ' + d.destino.capitulo, sub: 'El capítulo de la semana', meta: 'Estación 1 de 10 · ' + ESTACIONES[0], btn: 'Empezar el estudio', av: 0, ref: { libro: d.destino.libro, cap: d.destino.capitulo }, abrir: () => abrirCapitulo(d.destino.libro, d.destino.capitulo) };
+      if (g(() => isCapLeido(d.destino.libro, d.destino.capitulo), false)) sigue = { t: d.destino.libro + ' ' + d.destino.capitulo, sub: 'El capítulo del día', meta: 'Completado · 100%', btn: 'Volver al estudio', av: 10, ref: { libro: d.destino.libro, cap: d.destino.capitulo }, abrir: () => abrirCapitulo(d.destino.libro, d.destino.capitulo) };
+      else if (avD) sigue = { t: d.destino.libro + ' ' + d.destino.capitulo, sub: 'El capítulo del día', meta: 'Estación ' + (avD + 1) + ' de 10 · ' + ESTACIONES[avD], btn: 'Continuar con ' + ESTACIONES[avD], av: avD, ref: { libro: d.destino.libro, cap: d.destino.capitulo }, abrir: () => abrirCapitulo(d.destino.libro, d.destino.capitulo) };
+      else sigue = { t: d.destino.libro + ' ' + d.destino.capitulo, sub: 'El capítulo del día', meta: 'Estación 1 de 10 · ' + ESTACIONES[0], btn: 'Empezar el estudio', av: 0, ref: { libro: d.destino.libro, cap: d.destino.capitulo }, abrir: () => abrirCapitulo(d.destino.libro, d.destino.capitulo) };
     } else {
       sigue = { t: 'Paso Profundo', sub: 'Elige un capítulo para empezar', meta: '', btn: 'Elegir capítulo', av: 0, abrir: () => ir('capitulo', { lastMode: 'capitulo' }) };
     }
@@ -1332,7 +1435,7 @@
       if (st.sesion === 'fuera') { if (typeof loginConGoogle === 'function') loginConGoogle(); return; }
       ir('splash');
     };
-    go.profundizar = () => ir('profundizar', { pfDesde: STEP_IDS.indexOf(st.screen) >= 0 ? st.screen : (st.screen === 'profundizar' ? st.pfDesde : 'hoy') });
+    go.profundizar = () => ir('profundizar', { pfDesde: STEP_IDS.indexOf(st.screen) >= 0 ? st.screen : (st.screen === 'profundizar' ? st.pfDesde : (st.screen === 'completo' ? 'completo' : 'hoy')) });
     go.video = () => ir('video', { vidDesde: st.screen });
     go.pin = abrirDiario;
     go.diario = abrirDiario;
@@ -1408,6 +1511,8 @@
     });
     const guardado = g(() => estaEnBancoStars(key), false);
 
+    const perfilVoz = g(() => (window.FB && window.FB.perfil && window.FB.perfil()) || {}, {}) || {};
+    const nombreVoz = String(perfilVoz.apodo || perfilVoz.nombre || '').trim().split(/\s+/)[0] || '';
     // 22 dic 2026 (Juan, REGLAS_DE_VOZ_STARS.md): Texto se lee corrido y anuncia siempre la versión: «Lucas 1:35–37,
     // NBLA», el pasaje; el selector pasa solo a MSG; «Lucas 1:35–37, The Message», el pasaje, y para ahí. El título
     // grande no se lee. Si la persona tiene MSG puesto (una columna a la vez), ▶ arranca en The Message.
@@ -1420,13 +1525,14 @@
       const anuncio = { t: d.ref + ', ' + (v === 'msg' ? 'The Message' : 'NBLA') + '.', el: rotulo, antes: antes, ver: v };
       return [anuncio].concat(els.map((e, k) => ({ t: textoVoz(e), el: () => colVoz(v)[k] || null, antes: antes, ver: v })));
     };
-    const hablarTexto = hablar('texto', () => partesCol('nbla').concat(partesCol('msg')));
-    // 22 dic 2026 (Juan): Silencio no se graba ni se lee, y no lleva ▶.
-    const hablarAna = hablar('analisis', () => partesDom('.analisisstep .pull blockquote, .analisisstep .read > p'));
+    const hablarTexto = hablar('texto', () => [enlace('texto')].concat(partesCol('nbla'), partesCol('msg')));
+    // 29 dic 2026 (Juan, cambia lo del 22): Silencio lleva ▶. Saluda, lee la oración, invita a aquietarse y ahí arranca la música.
+    const hablarSil = hablar('silencio', () => [holaVoz(nombreVoz), enlace('apertura')].concat(partesDom('.silencio .prayer'), [enlace('silencio')]));
+    const hablarAna = hablar('analisis', () => [enlace('analisis')].concat(partesDom('.analisisstep .pull blockquote, .analisisstep .read > p')));
     // 10 dic 2026: lector también en Reflexión (la pregunta) y Sembrar (los pasos de la práctica).
-    const hablarRef = hablar('reflexion', () => partesDom('.reflexionstep .bigq'));
-    const hablarSem = hablar('siembra', () => partesDom('.siembrastep .sem-steps .ptext, .siembrastep .sem-nota'));
-    const LEER = { texto: [hablarTexto, 'Escuchar el pasaje'], analisis: [hablarAna, 'Escuchar el análisis'], reflexion: [hablarRef, 'Escuchar la reflexión'], siembra: [hablarSem, 'Escuchar la práctica de hoy'] };
+    const hablarRef = hablar('reflexion', () => [enlace('reflexion')].concat(partesDom('.reflexionstep .bigq')));
+    const hablarSem = hablar('siembra', () => [enlace('siembra')].concat(partesDom('.siembrastep .sem-steps .ptext, .siembrastep .sem-nota')));
+    const LEER = { silencio: [hablarSil, 'Escuchar la oración'], texto: [hablarTexto, 'Escuchar el pasaje'], analisis: [hablarAna, 'Escuchar el análisis'], reflexion: [hablarRef, 'Escuchar la reflexión'], siembra: [hablarSem, 'Escuchar la práctica de hoy'] };
     const esLeer = Boolean(LEER[mainId]);
     const hablando = st.speak === mainId;
 
@@ -1509,13 +1615,14 @@
     /* Música */
     const plAll = PLAYLISTS.map((l, i) => ({
       sz: l.n === 'Spirit' ? 'tall' : '', no: '0' + (i + 1), mom: PL_MOM[l.n], n: l.n, d: l.d, k: PL_KEY[l.n], cc: PL_CC[l.n],
-      cls: st.pl === l.n ? 'on' : '', spirit: l.n === 'Spirit',
+      cls: st.pl === l.n ? 'on' : '', spirit: l.n === silLista(),
       pick: () => { if (st.pl === l.n) tocar(l.n); else { st.pl = l.n; if (st.sonando) st.sonando = l.n; pintar(); } },
       open: () => abrir(l.url),
       sonando: st.sonando === l.n, quieto: st.sonando !== l.n,
       play: () => tocar(l.n), playTxt: st.sonando === l.n ? 'Pausar' : 'Escuchar', estado: st.sonando === l.n ? 'Sonando' : 'Lista'
     }));
-    const silOn = st.sonando === 'Spirit' && mainId === 'silencio';
+    const silN = silLista();
+    const silOn = st.sonando === silN && mainId === 'silencio';
     const plSel = plAll.filter((l) => l.n === st.pl)[0] || plAll[1];
 
     // Nombre de quien inició sesión (9 dic 2026). Sin nombre en la cuenta, el saludo va sin nombre.
@@ -1537,8 +1644,12 @@
     let oirClave = '';
     let oirTexto = () => '';
     let oirQue = 'el estudio';
-    // Día sembrado: sin voz ni ▶, tampoco en la oración de cierre (Juan, 22 dic 2026).
-    if (mainId === 'profundizar') {
+    if (mainId === 'completo') {
+      // 29 dic 2026 (Juan, cambia lo del 22): Día sembrado cierra con la oración y una despedida.
+      oirClave = 'completo';
+      oirQue = 'la oración de cierre';
+      oirTexto = () => [enlace('cierre')].concat(partesDom('.dca-cierre .quote, .dcb-cierre > p'), [enlace('despedida')]);
+    } else if (mainId === 'profundizar') {
       oirClave = 'pf|' + key;
       oirQue = 'Profundizar';
       oirTexto = () => {
@@ -1587,12 +1698,12 @@
       };
     }
     const claveActual = oirClave || (esLeer ? mainId : '');
-    if (st.speak && st.speak !== claveActual) { corrido = false; callarVoz(); }
+    if (st.speak && st.speak !== claveActual) callarVoz();
     const oyendo = Boolean(oirClave) && st.speak === oirClave;
     const oirGo = hablar(oirClave, oirTexto);
     const lecOkPaso = esLeer && vozCompleta(LEER[mainId][0], key);
-    const lecOkOir = Boolean(oirClave) && vozCompleta(oirGo, '');
-    lecFn = esLeer ? LEER[mainId][0] : (mainId === 'profundizar' ? oirGo : null);
+    const lecOkOir = Boolean(oirClave) && vozCompleta(oirGo, key);
+    lecFn = esLeer ? LEER[mainId][0] : (mainId === 'profundizar' || mainId === 'completo' ? oirGo : null);
     if (lecFn) lecFn.paso = mainId;
     lecDisp = lecOkPaso ? LEER[mainId][0] : (lecOkOir ? oirGo : null);
     const oir = {
@@ -1631,7 +1742,7 @@
       cerrarAvisoIphone: () => { setPref('stars_aviso_iphone', '1'); pintar(); },
       casa: casaCard(),
       abrirBlog: () => { if (expActual() === 'moderna') { window.open(casaCard().url, '_blank', 'noopener'); return; } if (typeof abrirBlog === 'function') abrirBlog(); },
-      capSemana: d.destino ? d.destino.libro + ' ' + d.destino.capitulo : 'el capítulo',
+      capSemana: d.destino ? (d.destino.libro === 'Salmos' ? 'Salmo' : d.destino.libro) + ' ' + d.destino.capitulo : 'el capítulo',
       openFil: () => { if (d.destino) abrirCapitulo(d.destino.libro, d.destino.capitulo); else aviso('No se pudo identificar el capítulo de hoy'); },
       stepCls: 's' + (sIdx + 1), stepL: S_LET[sIdx], stepNum: String(sIdx + 1), stepName: S_NAMES[sIdx],
       stepSub: ['Preparar el corazón', 'Lectura del pasaje', 'Profundidad del texto', 'Pregunta personal', 'Práctica del día'][sIdx],
@@ -1671,10 +1782,10 @@
         prev: () => controlMusica('prev'), next: () => controlMusica('next'), pp: () => controlMusica('pp'), pausa: st.ytPausa, suena: !st.ytPausa, ppTxt: st.ytPausa ? 'Reanudar' : 'Pausar',
         tA: minSeg(st.ytT), tT: minSeg(st.ytD), w: 'width: ' + (st.ytD ? Math.min(100, st.ytT / st.ytD * 100) : 0).toFixed(1) + '%', seek: (e) => controlMusica('seek', e),
         shuf: () => controlMusica('shuf'), loop: () => controlMusica('loop'), shufCls: st.ytShuf ? 'on' : '', loopCls: st.ytLoop ? 'on' : '', toggle: () => { st.cancAbierta = !st.cancAbierta; pintar(); }, items: st.canciones.map((c, i) => ({ t: c.t || 'Cargando…', img: c.img, cls: i === st.cancionIdx ? 'on' : '', go: () => elegirCancion(i) })) },
-      musSil: { on: silOn, cls: silOn ? 'on' : '', ico: silOn ? '❚❚' : '▶', toggle: () => { setPref('stars_sil_mus', silOn ? '0' : '1'); tocar('Spirit'); } },
+      musSil: { n: silN, on: silOn,
+        listas: PLAYLISTS.map((l) => ({ n: l.n, cls: 'c-sl' + (l.n === silN ? ' on' : ''), sel: l.n === silN ? 'true' : 'false', go: () => { setPref('stars_sil_lista', l.n); if (st.sonando) st.sonando = l.n; pintar(); } })), cls: silOn ? 'on' : '', ico: silOn ? '❚❚' : '▶', toggle: () => { setPref('stars_sil_mus', silOn ? '0' : '1'); tocar(silN); } },
       pfSug: { hay: Boolean(sugOtro), t: sugCap ? sugCap.libro + ' ' + sugCap.capitulo : '', go: () => { if (sugCap) abrirCapitulo(sugCap.libro, sugCap.capitulo); } },
-      pfDeSembrar: () => { guardarTextoDiario(4); go.profundizar(); },
-      pfVolver: { t: pfIdx >= 0 ? 'Volver a ' + S_NAMES[pfIdx] : 'Volver al Paso Diario', d: pfIdx >= 0 ? 'A ' + S_NAMES[pfIdx] : 'Al Paso Diario', go: pfIdx >= 0 ? () => ir(STEP_IDS[pfIdx]) : go.hoy },
+      pfVolver: st.pfDesde === 'completo' ? { t: 'Volver al cierre del día', d: 'Al cierre del día', go: go.completo } : { t: pfIdx >= 0 ? 'Volver a ' + S_NAMES[pfIdx] : 'Volver al Paso Diario', d: pfIdx >= 0 ? 'A ' + S_NAMES[pfIdx] : 'Al Paso Diario', go: pfIdx >= 0 ? () => ir(STEP_IDS[pfIdx]) : go.hoy },
       mapa: mapa, mapaTxt: mapa.libros + (mapa.libros === 1 ? ' libro empezado' : ' libros empezados') + (mapa.completos ? ' · ' + mapa.completos + (mapa.completos === 1 ? ' completo' : ' completos') : ''),
       capSemMeta: capSemMeta,
       guardarDia: () => { g(() => toggleBancoDiaActivo()); pintar(); },
