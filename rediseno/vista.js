@@ -616,6 +616,9 @@
      con la voz grabada de STARS (Algieba; desde el 21 dic 2026 solo esta voz, decisión de Juan del 15-12). Cada audio se
      reconoce por la huella de su texto; si un párrafo no tiene audio, lo lee la voz del celular. */
   const VOZ_STARS = 'Algieba';
+  // PRUEBA (30 dic 2026, Juan): el 23 de diciembre suena con la voz gratis de Google, completo y con enlaces, SOLO en la
+  // cuenta de Juan. Los demás siguen oyendo la voz aprobada. Al decidir, quitar vozDelDia y la carpeta AlgiebaGratis.
+  const vozDelDia = () => (window.ADMIN_MODE && g(() => getTodayKey(), '') === '2026-12-23' ? 'AlgiebaGratis' : VOZ_STARS);
   const VOZ_DIR = '/audio-voz/';
   let vozIdx = null, vozAudio = null;
   function cargarIndiceVoz() {
@@ -630,7 +633,7 @@
   }
   function audioVoz(clave, t) {
     if (!/^(silencio|completo|texto|analisis|reflexion|siembra|pf\|)/.test(clave) || !vozIdx) return '';
-    const voz = VOZ_STARS;
+    const voz = vozDelDia();
     const hay = (x) => { const h = huellaVoz(x); return vozIdx[voz] && vozIdx[voz][h] ? VOZ_DIR + voz + '/' + h + '.mp3' : ''; };
     // 24 dic 2026 (Juan): el nombre se escribe STARS, sin puntos. Lo grabado antes se reconoce por
     // la huella del texto con puntos: si no aparece, se busca con las formas anteriores.
@@ -647,7 +650,7 @@
   function vozCompleta(h, extra) {
     if (h && h.clave && typeof window.__vozCosecha === 'function') return true;  // preparar audios: mostrar todo
     if (!h || !h.clave || !vozIdx) return false;
-    const k = h.clave + '|' + (extra || '') + '|' + st.ver;
+    const k = h.clave + '|' + (extra || '') + '|' + st.ver + '|' + vozDelDia();
     if (k in vozListo) return vozListo[k];
     vozPend = { k: k, h: h };
     return false;
