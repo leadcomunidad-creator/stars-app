@@ -5,27 +5,29 @@
   ],
   "jewels": [
     {
-      "explanation": "La armonía entre el pueblo de Dios posee valor espiritual y belleza visible. La NBLA destaca que los hermanos habitan juntos, indicando una convivencia sostenida. MSG hace explícita la amplitud de la familia mediante «hermanos y hermanas» y expresa el asombro que produce verlos llevarse bien. El texto no afirma que toda diferencia deba desaparecer; celebra relaciones ordenadas por el amor y la pertenencia común.",
+      "explanation": "«Llevarse bien» es lo que una mamá les pide a los hijos en el asiento de atrás. Peterson baja la armonía a la vida de la casa. También nombra a las hermanas, que en el hebreo estaban incluidas. En esas mesas también estaban ellas.",
       "id": "salmos133-joya-01",
       "msg": {
-        "en": "“How wonderful, how beautiful, when brothers and sisters get along!”",
-        "es": "“¡Qué maravilloso, qué hermoso, cuando los hermanos y las hermanas se llevan bien!”"
+        "en": "\"How wonderful, how beautiful, when brothers and sisters get along!\"",
+        "es": "\"¡Qué maravilloso, qué hermoso, cuando los hermanos y las hermanas se llevan bien!\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "salmos133-nbla-01b"
+          ],
           "verseId": "salmos133-nbla-01"
         }
       ],
       "order": 1,
-      "range": "1"
+      "range": "1-3"
     },
     {
-      "explanation": "La armonía corresponde a la vocación consagrada de la comunidad. La NBLA conserva la imagen del óleo precioso sobre Aarón, mientras MSG identifica claramente su función como aceite de unción. La metáfora no enseña que la unidad produzca por sí misma la santidad ni sustituya la obra del Espíritu; muestra que la vida reconciliada es coherente con la vocación santa del pueblo.",
+      "explanation": "El aceite de la unción tenía una receta propia: mirra, canela, caña aromática, casia y aceite de oliva (Éxodo 30:23-25). No se podía copiar para uso personal. Peterson dice que es costoso, y lo es. La unidad entre hermanos huele así de bien y vale así de caro.",
       "id": "salmos133-joya-02",
       "msg": {
-        "en": "“It’s like costly anointing oil”",
-        "es": "“Es como un aceite de unción de gran valor”"
+        "en": "\"It’s like costly anointing oil\"",
+        "es": "\"Es como un aceite de unción de gran valor\""
       },
       "nblaRefs": [
         {
@@ -39,11 +41,11 @@
       "range": "1-3"
     },
     {
-      "explanation": "La armonía debe alcanzar toda la comunidad. La NBLA enfatiza el movimiento descendente del aceite hasta las vestiduras, mientras MSG hace visible su extensión sobre la ropa sacerdotal. La imagen confronta una reconciliación reservada para los líderes o para la apariencia pública: la unidad debe tocar todas las relaciones y niveles de la vida común.",
+      "explanation": "La palabra hebrea para «borde» significa «boca», la abertura de la ropa. Por eso Peterson habla del cuello, y otros piensan en el ruedo. En los dos casos el aceite sigue bajando. El poeta parece divertirse viéndolo correr. Hay de sobra, y nadie corre a limpiarlo.",
       "id": "salmos133-joya-03",
       "msg": {
-        "en": "“flowing down the collar of his priestly robes.”",
-        "es": "“y llega hasta el cuello de sus vestiduras sacerdotales.”"
+        "en": "\"flowing down the collar of his priestly robes.\"",
+        "es": "\"y llega hasta el cuello de sus vestiduras sacerdotales.\""
       },
       "nblaRefs": [
         {
@@ -57,11 +59,11 @@
       "range": "1-3"
     },
     {
-      "explanation": "La armonía crea condiciones donde la vida puede ser renovada y dar fruto. La NBLA conecta poéticamente el rocío abundante de Hermón con Sión, mientras MSG resalta su descenso refrescante. La imagen no describe una transferencia meteorológica literal; comunica que Dios puede llevar frescura y fecundidad a Su pueblo mediante relaciones reconciliadas.",
+      "explanation": "El rocío no hace ruido. Cae de noche, cuando nadie está mirando, y en la mañana todo amanece mojado. Así llega muchas veces la reconciliación: un saludo que vuelve, un plato que alguien guardó. The Message y la NBLA conservan la misma imagen imposible, un norte que refresca al sur.",
       "id": "salmos133-joya-04",
       "msg": {
-        "en": "“It’s like the dew on Mount Hermon flowing down the slopes of Zion.”",
-        "es": "“Es como el rocío del monte Hermón que desciende por las laderas de Sión.”"
+        "en": "\"It’s like the dew on Mount Hermon flowing down the slopes of Zion.\"",
+        "es": "\"Es como el rocío del monte Hermón que desciende por las laderas de Sión.\""
       },
       "nblaRefs": [
         {
@@ -75,11 +77,11 @@
       "range": "1-3"
     },
     {
-      "explanation": "La bendición y la vida proceden del mandato soberano de Dios. La NBLA identifica directamente al SEÑOR como quien ordena la bendición, mientras MSG presenta esa acción con la fuerza de un decreto de vida permanente. El texto no convierte la unidad humana en causa automática de salvación; afirma que la convivencia armoniosa corresponde al lugar donde el propósito vivificante de Dios se hace visible.",
+      "explanation": "Peterson añade un «sí» que suena a alguien que asiente con la cabeza. Se ha acordado de una mesa, de unas caras. El «allí» está en las dos versiones, y es la palabra para subrayar. Dios escogió un lugar donde derramar Su bendición, y ese lugar tiene varias sillas.",
       "id": "salmos133-joya-05",
       "msg": {
-        "en": "“that’s where GOD commands the blessing, ordains eternal life.”",
-        "es": "“es allí donde DIOS ordena la bendición y decreta vida para siempre.”"
+        "en": "\"Yes, that’s where GOD commands the blessing,\"",
+        "es": "\"Sí, es allí donde DIOS ordena la bendición\""
       },
       "nblaRefs": [
         {
@@ -126,21 +128,34 @@
   ],
   "nblaVerses": [
     {
+      "clauses": [
+        {
+          "id": "salmos133-nbla-01a",
+          "order": 1,
+          "text": "Miren cuán bueno y cuán agradable es"
+        },
+        {
+          "id": "salmos133-nbla-01b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Que los hermanos habiten juntos en armonía."
+        }
+      ],
       "id": "salmos133-nbla-01",
-      "number": 1,
-      "text": "Miren cuán bueno y cuán agradable es\nQue los hermanos habiten juntos en armonía."
+      "number": 1
     },
     {
       "clauses": [
         {
           "id": "salmos133-nbla-02a",
           "order": 1,
-          "text": "Es como el óleo precioso sobre la cabeza"
+          "text": "Es como el óleo precioso sobre la cabeza,"
         },
         {
           "id": "salmos133-nbla-02b",
           "order": 2,
-          "text": ",\nEl cual desciende sobre la barba,\nLa barba de Aarón,"
+          "separatorBefore": "\n",
+          "text": "El cual desciende sobre la barba,\nLa barba de Aarón,"
         },
         {
           "id": "salmos133-nbla-02c",
@@ -157,12 +172,19 @@
         {
           "id": "salmos133-nbla-03a",
           "order": 1,
-          "text": "Es como el rocío de Hermón,\nQue desciende sobre los montes de Sión"
+          "text": "Es como el rocío de Hermón,\nQue desciende sobre los montes de Sión;"
         },
         {
           "id": "salmos133-nbla-03b",
           "order": 2,
-          "text": ";\nPorque allí mandó el SEÑOR la bendición, la vida para siempre."
+          "separatorBefore": "\n",
+          "text": "Porque allí mandó el SEÑOR la bendición,"
+        },
+        {
+          "id": "salmos133-nbla-03c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "la vida para siempre."
         }
       ],
       "id": "salmos133-nbla-03",

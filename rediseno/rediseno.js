@@ -7,7 +7,7 @@
   if (window.__STARS_REDISENO_MONTADO) return;
   window.__STARS_REDISENO_MONTADO = true;
 
-  const V = '70';
+  const V = '71';
   const BASE = '/rediseno/';
   const apagados = [];
 
@@ -118,9 +118,12 @@
   async function iniciar() {
     cargarCss('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500&family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap');
     cargarCss(BASE + 'rediseno.css?v=' + V);
+    cargarCss(BASE + 'constelacion.css?v=' + V);
     const [plantilla] = await Promise.all([
       fetch(BASE + 'plantilla.html?v=' + V, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error('plantilla'); return r.text(); }),
-      cargarScript('cuenta27.js').then(() => cargarScript('motor.js')).then(() => cargarScript('vista.js'))
+      cargarScript('cuenta27.js').then(() => cargarScript('motor.js')).then(() => cargarScript('vista.js')),
+      cargarScript('constelacion.js').catch(() => {}),   // si no carga, la app abre sin esa pestaña
+      cargarScript('bienvenida27.js').catch(() => {})   // si no carga, la app abre como siempre
     ]);
     esconderAppActual();
     const raiz = document.createElement('div');

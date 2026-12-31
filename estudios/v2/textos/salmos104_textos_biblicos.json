@@ -5,85 +5,83 @@
   ],
   "jewels": [
     {
-      "explanation": "La creación manifiesta la majestad del Dios que permanece por encima de ella. La NBLA presenta la luz como manto y los cielos como cortina extendida por el Señor. MSG vuelve la imagen más cotidiana al mostrarlo vestido de sol y usando el cielo como tienda. La poesía no describe literalmente el cuerpo de Dios; comunica Su gloria y soberanía mediante elementos creados.",
+      "explanation": "La niña abrió la cortina de la abuela ciega. «¿Qué me pusiste?», dijo la abuela, y se tocó los brazos. «El sol», dijo la niña. «Me queda», dijo ella.",
       "id": "salmos104-joya-01",
       "msg": {
-        "en": "“Dressed up in sunshine, and all heaven stretched out for your tent.”",
-        "es": "“envuelto en luz de sol, con todo el cielo extendido como Tu tienda.”"
+        "en": "\"Dressed up in sunshine\"",
+        "es": "\"envuelto en luz de sol\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "salmos104-nbla-02a"
+          ],
           "verseId": "salmos104-nbla-02"
         }
       ],
       "order": 1,
-      "range": "1-2"
+      "range": "2"
     },
     {
-      "explanation": "Dios convierte el agua en provisión para comunidades enteras de vida. La NBLA afirma que Él hace brotar los manantiales y los dirige entre los montes. MSG presenta los ríos como corrientes iniciadas y enviadas por Dios. La imagen no elimina los procesos naturales; los reconoce como parte del orden providencial del Creador.",
+      "explanation": "Iban a tumbar el árbol a las ocho. El obrero subió con la sierra y bajó con la sierra. «Hay gente», dijo.",
       "id": "salmos104-joya-02",
       "msg": {
-        "en": "“You started the springs and rivers, sent them flowing among the hills.”",
-        "es": "“Hiciste brotar manantiales y ríos; los enviaste a correr entre las colinas.”"
+        "en": "\"the stork at home in the treetop\"",
+        "es": "\"la cigüeña está en casa en la copa de los árboles\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
-          "verseId": "salmos104-nbla-10"
+          "clauseIds": [
+            "salmos104-nbla-17b"
+          ],
+          "verseId": "salmos104-nbla-17"
         }
       ],
       "order": 2,
-      "range": "10-12"
+      "range": "17"
     },
     {
-      "explanation": "La provisión divina incluye alimento, fortaleza y alegría. La NBLA conecta el cultivo humano con lo que Dios hace brotar de la tierra. MSG enfatiza pastoralmente que el grano y el vino llegan como dones que sostienen y alegran. El texto no legitima el exceso ni la irresponsabilidad; sitúa los bienes de la creación dentro de la gratitud y el uso ordenado.",
+      "explanation": "A las dos de la mañana el bebé rugía. El papá, en pijama, con el tetero en la muñeca, dijo: «Ya va, jefe». Y se le vio que estaba contento.",
       "id": "salmos104-joya-03",
       "msg": {
-        "en": "“Oh yes, God brings grain from the land, wine to make people happy,”",
-        "es": "“Sí, Dios hace brotar grano de la tierra y vino para alegrar a la gente;”"
+        "en": "\"clamoring to God for their supper\"",
+        "es": "\"clamando a Dios por su cena\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos104-nbla-14b"
+            "salmos104-nbla-21b"
           ],
-          "verseId": "salmos104-nbla-14"
-        },
-        {
-          "clauseIds": [
-            "salmos104-nbla-15a"
-          ],
-          "verseId": "salmos104-nbla-15"
+          "verseId": "salmos104-nbla-21"
         }
       ],
       "order": 3,
-      "range": "14-15"
+      "range": "21"
     },
     {
-      "explanation": "La diversidad de la creación procede de la sabiduría de Dios y no del caos sin propósito. La NBLA afirma directamente que todas Sus obras fueron hechas con sabiduría. MSG personifica esa sabiduría como una compañía cercana al Creador. La imagen ayuda a percibir intención y belleza, pero no debe usarse por sí sola para construir una doctrina independiente de la Sabiduría.",
+      "explanation": "El capitán apagó el motor. La ballena dio tres vueltas alrededor del barco y se fue. «¿Qué quería?», preguntó un turista. «Nada», dijo el capitán. «¿No la vio?».",
       "id": "salmos104-joya-04",
       "msg": {
-        "en": "“You made it all, with Wisdom at your side,”",
-        "es": "“Lo hiciste todo, con la Sabiduría a Tu lado;”"
+        "en": "\"Leviathan, your pet dragon, romps in them\"",
+        "es": "\"Leviatán, Tu dragón mascota, juega en ellas\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos104-nbla-24b"
+            "salmos104-nbla-26b"
           ],
-          "verseId": "salmos104-nbla-24"
+          "verseId": "salmos104-nbla-26"
         }
       ],
       "order": 4,
-      "range": "24"
+      "range": "26"
     },
     {
-      "explanation": "Toda criatura vive de la generosidad de Dios. La NBLA muestra que Su mano abierta produce saciedad. MSG acerca la escena al presentar a los seres vivos comiendo directamente de ella. La imagen no promete que cada criatura estará libre de escasez o sufrimiento en un mundo quebrantado; proclama que Dios continúa siendo la fuente última de toda provisión.",
+      "explanation": "Llegaba al parque con el pan en el bolsillo y se sentaba. No hacía ruido. Las palomas ya venían en camino. Un día fue sin pan, y vinieron igual.",
       "id": "salmos104-joya-05",
       "msg": {
-        "en": "“you open your hand and they eat from it.”",
-        "es": "“abres la mano y comen de ella.”"
+        "en": "\"you open your hand and they eat from it\"",
+        "es": "\"abres la mano y comen de ella\""
       },
       "nblaRefs": [
         {
@@ -94,43 +92,7 @@
         }
       ],
       "order": 5,
-      "range": "27-28"
-    },
-    {
-      "explanation": "La vida depende del Espíritu de Dios. La NBLA vincula Su envío con la creación y renovación de la tierra. MSG convierte esa acción en el brote inmediato de vida. El texto muestra al Espíritu como dador de vida; no enseña que cada ciclo biológico constituya una nueva salvación espiritual, aunque sí prepara el lenguaje bíblico de renovación y nueva creación.",
-      "id": "salmos104-joya-06",
-      "msg": {
-        "en": "“Send out your Spirit and they spring to life—”",
-        "es": "“Envías Tu Espíritu y vuelven a la vida:”"
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos104-nbla-30a"
-          ],
-          "verseId": "salmos104-nbla-30"
-        }
-      ],
-      "order": 6,
-      "range": "29-30"
-    },
-    {
-      "explanation": "Dios no contempla Sus obras con indiferencia. La NBLA expresa el deseo de que el Señor se alegre en ellas. MSG lo comunica como el disfrute del Creador ante Su mundo. La frase no atribuye a Dios una necesidad emocional dependiente de la creación; celebra que Sus obras son buenas y corresponden a Su sabiduría y propósito.",
-      "id": "salmos104-joya-07",
-      "msg": {
-        "en": "“Let GOD enjoy his creation!”",
-        "es": "“¡Que DIOS disfrute de Su creación!”"
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos104-nbla-31b"
-          ],
-          "verseId": "salmos104-nbla-31"
-        }
-      ],
-      "order": 7,
-      "range": "31"
+      "range": "28"
     }
   ],
   "meta": {
@@ -351,9 +313,20 @@
       "text": "Bendice, alma mía, al SEÑOR.\nSEÑOR, Dios mío, cuán grande eres;\nTe has vestido de esplendor y de majestad,"
     },
     {
+      "clauses": [
+        {
+          "id": "salmos104-nbla-02a",
+          "order": 1,
+          "text": "Cubriéndote de luz como con un manto"
+        },
+        {
+          "id": "salmos104-nbla-02b",
+          "order": 2,
+          "text": ",\nExtendiendo los cielos como una cortina."
+        }
+      ],
       "id": "salmos104-nbla-02",
-      "number": 2,
-      "text": "Cubriéndote de luz como con un manto,\nExtendiendo los cielos como una cortina."
+      "number": 2
     },
     {
       "id": "salmos104-nbla-03",
@@ -428,21 +401,9 @@
       "number": 14
     },
     {
-      "clauses": [
-        {
-          "id": "salmos104-nbla-15a",
-          "order": 1,
-          "text": "Y vino que alegra el corazón del hombre,"
-        },
-        {
-          "id": "salmos104-nbla-15b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Para que haga brillar con aceite su rostro,\nY alimento que fortalece el corazón del hombre."
-        }
-      ],
       "id": "salmos104-nbla-15",
-      "number": 15
+      "number": 15,
+      "text": "Y vino que alegra el corazón del hombre,\nPara que haga brillar con aceite su rostro,\nY alimento que fortalece el corazón del hombre."
     },
     {
       "id": "salmos104-nbla-16",
@@ -450,9 +411,21 @@
       "text": "Los árboles del SEÑOR se sacian,\nLos cedros del Líbano que Él plantó,"
     },
     {
+      "clauses": [
+        {
+          "id": "salmos104-nbla-17a",
+          "order": 1,
+          "text": "Donde hacen sus nidos las aves,"
+        },
+        {
+          "id": "salmos104-nbla-17b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Y la cigüeña, cuya morada está en los cipreses."
+        }
+      ],
       "id": "salmos104-nbla-17",
-      "number": 17,
-      "text": "Donde hacen sus nidos las aves,\nY la cigüeña, cuya morada está en los cipreses."
+      "number": 17
     },
     {
       "id": "salmos104-nbla-18",
@@ -470,9 +443,21 @@
       "text": "Tú ordenas la oscuridad y se hace de noche,\nEn ella andan todas las bestias del bosque."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos104-nbla-21a",
+          "order": 1,
+          "text": "Rugen los leoncillos tras su presa,"
+        },
+        {
+          "id": "salmos104-nbla-21b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Y buscan de Dios su comida."
+        }
+      ],
       "id": "salmos104-nbla-21",
-      "number": 21,
-      "text": "Rugen los leoncillos tras su presa,\nY buscan de Dios su comida."
+      "number": 21
     },
     {
       "id": "salmos104-nbla-22",
@@ -485,27 +470,9 @@
       "text": "Sale el hombre a su trabajo,\nY a su labor hasta el atardecer."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos104-nbla-24a",
-          "order": 1,
-          "text": "¡Cuán numerosas son Tus obras, oh SEÑOR!"
-        },
-        {
-          "id": "salmos104-nbla-24b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Con sabiduría las has hecho todas;"
-        },
-        {
-          "id": "salmos104-nbla-24c",
-          "order": 3,
-          "separatorBefore": "\n",
-          "text": "Llena está la tierra de Tus posesiones."
-        }
-      ],
       "id": "salmos104-nbla-24",
-      "number": 24
+      "number": 24,
+      "text": "¡Cuán numerosas son Tus obras, oh SEÑOR!\nCon sabiduría las has hecho todas;\nLlena está la tierra de Tus posesiones."
     },
     {
       "id": "salmos104-nbla-25",
@@ -513,9 +480,21 @@
       "text": "He allí el mar, grande y anchuroso,\nEn el cual se mueve un sinnúmero\nDe animales tanto pequeños como grandes."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos104-nbla-26a",
+          "order": 1,
+          "text": "Allí surcan las naves,"
+        },
+        {
+          "id": "salmos104-nbla-26b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Y el Leviatán que hiciste para que jugara en él."
+        }
+      ],
       "id": "salmos104-nbla-26",
-      "number": 26,
-      "text": "Allí surcan las naves,\nY el Leviatán que hiciste para que jugara en él."
+      "number": 26
     },
     {
       "id": "salmos104-nbla-27",
@@ -545,38 +524,14 @@
       "text": "Escondes Tu rostro, se turban;\nLes quitas el aliento, expiran,\nY vuelven al polvo."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos104-nbla-30a",
-          "order": 1,
-          "text": "Envías Tu Espíritu, son creados,"
-        },
-        {
-          "id": "salmos104-nbla-30b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Y renuevas la superficie de la tierra."
-        }
-      ],
       "id": "salmos104-nbla-30",
-      "number": 30
+      "number": 30,
+      "text": "Envías Tu Espíritu, son creados,\nY renuevas la superficie de la tierra."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos104-nbla-31a",
-          "order": 1,
-          "text": "¡Sea para siempre la gloria del SEÑOR!"
-        },
-        {
-          "id": "salmos104-nbla-31b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "¡Alégrese el SEÑOR en sus obras!"
-        }
-      ],
       "id": "salmos104-nbla-31",
-      "number": 31
+      "number": 31,
+      "text": "¡Sea para siempre la gloria del SEÑOR!\n¡Alégrese el SEÑOR en sus obras!"
     },
     {
       "id": "salmos104-nbla-32",

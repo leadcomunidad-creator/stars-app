@@ -1,0 +1,535 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "El conductor de la ruta escolar contaba cabezas antes de arrancar. Faltaba una. Apagó el bus, se bajó y la encontró dormida debajo del rodadero.",
+      "id": "1-pedro1-joya-01",
+      "msg": {
+        "en": "\"Not one is missing, not one forgotten\"",
+        "es": "\"No falta ninguno, ninguno ha sido olvidado\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-pedro1-nbla-01b"
+          ],
+          "verseId": "1-pedro1-nbla-01"
+        },
+        {
+          "clauseIds": [
+            "1-pedro1-nbla-02a"
+          ],
+          "verseId": "1-pedro1-nbla-02"
+        }
+      ],
+      "order": 1,
+      "range": "1-2"
+    },
+    {
+      "explanation": "La casa no tenía techo todavía. Esa noche metieron una mesa, cuatro butacos y una vela, y comieron debajo de las estrellas, en la que iba a ser la sala.",
+      "id": "1-pedro1-joya-02",
+      "msg": {
+        "en": "\"the future starts now!\"",
+        "es": "\"¡y el futuro empieza ahora!\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-pedro1-nbla-03b"
+          ],
+          "verseId": "1-pedro1-nbla-03"
+        }
+      ],
+      "order": 2,
+      "range": "3-5"
+    },
+    {
+      "explanation": "Iban once en la camioneta, con lluvia, rumbo al aeropuerto. Nadie conocía al nieto. En el kilómetro cuarenta ya le habían inventado una canción.",
+      "id": "1-pedro1-joya-03",
+      "msg": {
+        "en": "\"with laughter and singing\"",
+        "es": "\"con risas y cantos\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-pedro1-nbla-08b"
+          ],
+          "verseId": "1-pedro1-nbla-08"
+        }
+      ],
+      "order": 3,
+      "range": "8-9"
+    },
+    {
+      "explanation": "Le entregó la argolla y ella vio la fecha de la factura. Era de tres años antes. De la semana en que se conocieron.",
+      "id": "1-pedro1-joya-04",
+      "msg": {
+        "en": "\"this was no afterthought\"",
+        "es": "\"esto no se le ocurrió a última hora\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-pedro1-nbla-20b"
+          ],
+          "verseId": "1-pedro1-nbla-20"
+        }
+      ],
+      "order": 4,
+      "range": "18-21"
+    },
+    {
+      "explanation": "El río se llevó el puente, la escuela y la tienda. A la semana los niños volvieron a la orilla. El río seguía cantando lo mismo.",
+      "id": "1-pedro1-joya-05",
+      "msg": {
+        "en": "\"God’s Word goes on and on forever\"",
+        "es": "\"la Palabra de Dios sigue y sigue para siempre\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-pedro1-nbla-23b"
+          ],
+          "verseId": "1-pedro1-nbla-23"
+        }
+      ],
+      "order": 5,
+      "range": "22-25"
+    }
+  ],
+  "meta": {
+    "book": "1 Pedro",
+    "bookId": "1-pedro",
+    "chapter": 1,
+    "studyId": "1-pedro-1"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "1-pedro1-msg-01",
+      "msg": {
+        "en": "I, Peter, am an apostle on assignment by Jesus, the Messiah, writing to exiles scattered to the four winds. Not one is missing, not one forgotten. God the Father has his eye on each of you, and has determined by the work of the Spirit to keep you obedient through the sacrifice of Jesus. May everything good from God be yours!",
+        "es": "Yo, Pedro, soy apóstol, enviado por Jesús, el Mesías, y les escribo a los exiliados regados a los cuatro vientos. No falta ninguno, ninguno ha sido olvidado. Dios el Padre tiene Sus ojos puestos en cada uno de ustedes, y ha decidido, por la obra del Espíritu, mantenerlos obedientes por medio del sacrificio de Jesús. ¡Que todo lo bueno que viene de Dios sea de ustedes!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "3-5",
+      "id": "1-pedro1-msg-02",
+      "msg": {
+        "en": "What a God we have! And how fortunate we are to have him, this Father of our Master Jesus! Because Jesus was raised from the dead, we’ve been given a brand-new life and have everything to live for, including a future in heaven—and the future starts now! God is keeping careful watch over us and the future. The Day is coming when you’ll have it all—life healed and whole.",
+        "es": "¡Qué Dios el que tenemos! ¡Y qué afortunados somos de tenerlo, a este Padre de nuestro Maestro Jesús! Porque Jesús fue levantado de los muertos, nos han dado una vida nuevecita y tenemos todo por qué vivir, incluido un futuro en el cielo, ¡y el futuro empieza ahora! Dios nos está cuidando muy de cerca, a nosotros y al futuro. Viene el Día en que lo tendrán todo: la vida sanada y completa."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-03"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-04"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-05"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "6-7",
+      "id": "1-pedro1-msg-03",
+      "msg": {
+        "en": "I know how great this makes you feel, even though you have to put up with every kind of aggravation in the meantime. Pure gold put in the fire comes out of it proved pure; genuine faith put through this suffering comes out proved genuine. When Jesus wraps this all up, it’s your faith, not your gold, that God will have on display as evidence of his victory.",
+        "es": "Yo sé lo bien que esto los hace sentir, aunque mientras tanto tengan que aguantar toda clase de molestias. El oro puro que se mete al fuego sale probado como puro; la fe genuina que pasa por este sufrimiento sale probada como genuina. Cuando Jesús le dé cierre a todo esto, será la fe de ustedes, no su oro, lo que Dios tendrá en exhibición como prueba de Su victoria."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-07"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "8-9",
+      "id": "1-pedro1-msg-04",
+      "msg": {
+        "en": "You never saw him, yet you love him. You still don’t see him, yet you trust him—with laughter and singing. Because you kept on believing, you’ll get what you’re looking forward to: total salvation.",
+        "es": "Ustedes nunca lo han visto, y sin embargo lo aman. Todavía no lo ven, y sin embargo confían en Él, con risas y cantos. Porque siguieron creyendo, recibirán lo que están esperando: la salvación total."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-09"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "10-12",
+      "id": "1-pedro1-msg-05",
+      "msg": {
+        "en": "The prophets who told us this was coming asked a lot of questions about this gift of life God was preparing. The Messiah’s Spirit let them in on some of it—that the Messiah would experience suffering, followed by glory. They clamored to know who and when. All they were told was that they were serving you, you who by orders from heaven have now heard for yourselves—through the Holy Spirit—the Message of those prophecies fulfilled. Do you realize how fortunate you are? Angels would have given anything to be in on this!",
+        "es": "Los profetas que nos dijeron que esto venía hicieron muchas preguntas sobre este regalo de vida que Dios estaba preparando. El Espíritu del Mesías les contó una parte: que el Mesías pasaría por el sufrimiento, y que después vendría la gloria. Pedían a gritos saber quién y cuándo. Lo único que les dijeron fue que los estaban sirviendo a ustedes, a ustedes que, por órdenes del cielo, ya oyeron con sus propios oídos, por medio del Espíritu Santo, el Mensaje de esas profecías cumplidas. ¿Se dan cuenta de lo afortunados que son? ¡Los ángeles habrían dado cualquier cosa por estar en esto!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-11"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-12"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "13-16",
+      "id": "1-pedro1-msg-06",
+      "msg": {
+        "en": "So roll up your sleeves, put your mind in gear, be totally ready to receive the gift that’s coming when Jesus arrives. Don’t lazily slip back into those old grooves of evil, doing just what you feel like doing. You didn’t know any better then; you do now. As obedient children, let yourselves be pulled into a way of life shaped by God’s life, a life energetic and blazing with holiness. God said, “I am holy; you be holy.”",
+        "es": "Así que arremánguense, pongan a andar la mente, estén del todo listos para recibir el regalo que viene cuando Jesús llegue. No se dejen resbalar por pereza a esos viejos surcos del mal, haciendo solo lo que les provoca. En ese entonces no sabían otra cosa; ahora sí. Como hijos obedientes, déjense llevar a una manera de vivir moldeada por la vida de Dios, una vida llena de energía y encendida de santidad. Dios dijo: «Yo soy santo; sean santos ustedes»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-14"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-16"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "17",
+      "id": "1-pedro1-msg-07",
+      "msg": {
+        "en": "You call out to God for help and he helps—he’s a good Father that way. But don’t forget, he’s also a responsible Father, and won’t let you get by with sloppy living.",
+        "es": "Ustedes le piden ayuda a Dios y Él ayuda; en eso es un buen Padre. Pero no lo olviden: también es un Padre responsable, y no los va a dejar vivir de cualquier manera."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-17"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "18-21",
+      "id": "1-pedro1-msg-08",
+      "msg": {
+        "en": "Your life is a journey you must travel with a deep consciousness of God. It cost God plenty to get you out of that dead-end, empty-headed life you grew up in. He paid with Christ’s sacred blood, you know. He died like an unblemished, sacrificial lamb. And this was no afterthought. Even though it has only lately—at the end of the ages—become public knowledge, God always knew he was going to do this for you. It’s because of this sacrificed Messiah, whom God then raised from the dead and glorified, that you trust God, that you know you have a future in God.",
+        "es": "La vida de ustedes es un viaje que tienen que hacer con una honda conciencia de Dios. A Dios le costó muchísimo sacarlos de esa vida sin salida y sin sentido en la que crecieron. Pagó con la sangre sagrada de Cristo, ya saben. Él murió como un cordero sin defecto, entregado en sacrificio. Y esto no se le ocurrió a última hora. Aunque hace muy poco, al final de los tiempos, se supo públicamente, Dios siempre supo que iba a hacer esto por ustedes. Es por este Mesías sacrificado, a quien Dios después levantó de los muertos y glorificó, que ustedes confían en Dios y saben que tienen un futuro en Dios."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-18"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-19"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-21"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "22-25",
+      "id": "1-pedro1-msg-09",
+      "msg": {
+        "en": "Now that you’ve cleaned up your lives by following the truth, love one another as if your lives depended on it. Your new life is not like your old life. Your old birth came from mortal sperm; your new birth comes from God’s living Word. Just think: a life conceived by God himself! That’s why the prophet said,\nThe old life is a grass life,\nits beauty as short-lived as wildflowers;\nGrass dries up, flowers droop,\nGod’s Word goes on and on forever.\nThis is the Word that conceived the new life in you.",
+        "es": "Ahora que han limpiado su vida siguiendo la verdad, ámense unos a otros como si la vida dependiera de eso. La vida nueva de ustedes no es como la vieja. Su primer nacimiento vino de semilla mortal; el nuevo viene de la Palabra viva de Dios. Imagínense: ¡una vida concebida por Dios mismo! Por eso dijo el profeta:\nLa vida vieja es una vida de hierba,\nsu belleza dura tan poco como las flores del campo;\nla hierba se seca, las flores se doblan,\nla Palabra de Dios sigue y sigue para siempre.\nEsta es la Palabra que concibió la vida nueva en ustedes."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-22"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-23"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-24"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-pedro1-nbla-25"
+        }
+      ],
+      "order": 9
+    }
+  ],
+  "nblaVerses": [
+    {
+      "clauses": [
+        {
+          "id": "1-pedro1-nbla-01a",
+          "order": 1,
+          "text": "Pedro, apóstol de Jesucristo:\nA los expatriados, de la dispersión en el Ponto, Galacia, Capadocia, Asia y Bitinia,"
+        },
+        {
+          "id": "1-pedro1-nbla-01b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "elegidos"
+        }
+      ],
+      "id": "1-pedro1-nbla-01",
+      "number": 1
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-pedro1-nbla-02a",
+          "order": 1,
+          "text": "según el previo conocimiento de Dios Padre"
+        },
+        {
+          "id": "1-pedro1-nbla-02b",
+          "order": 2,
+          "text": ", por la obra santificadora del Espíritu, para obedecer a Jesucristo y ser rociados con Su sangre: Que la gracia y la paz les sean multiplicadas a ustedes."
+        }
+      ],
+      "id": "1-pedro1-nbla-02",
+      "number": 2
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-pedro1-nbla-03a",
+          "order": 1,
+          "text": "Bendito sea el Dios y Padre de nuestro Señor Jesucristo, quien según Su gran misericordia,"
+        },
+        {
+          "id": "1-pedro1-nbla-03b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "nos ha hecho nacer de nuevo a una esperanza viva"
+        },
+        {
+          "id": "1-pedro1-nbla-03c",
+          "order": 3,
+          "text": ", mediante la resurrección de Jesucristo de entre los muertos,"
+        }
+      ],
+      "id": "1-pedro1-nbla-03",
+      "number": 3
+    },
+    {
+      "id": "1-pedro1-nbla-04",
+      "number": 4,
+      "text": "para obtener una herencia incorruptible, inmaculada, y que no se marchitará, reservada en los cielos para ustedes."
+    },
+    {
+      "id": "1-pedro1-nbla-05",
+      "number": 5,
+      "text": "Mediante la fe ustedes son protegidos por el poder de Dios, para la salvación que está preparada para ser revelada en el último tiempo."
+    },
+    {
+      "id": "1-pedro1-nbla-06",
+      "number": 6,
+      "text": "En lo cual ustedes se regocijan grandemente, aunque ahora, por un poco de tiempo si es necesario, sean afligidos con diversas pruebas,"
+    },
+    {
+      "id": "1-pedro1-nbla-07",
+      "number": 7,
+      "text": "para que la prueba de la fe de ustedes, más preciosa que el oro que perece, aunque probado por fuego, sea hallada que resulta en alabanza, gloria y honor en la revelación de Jesucristo;"
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-pedro1-nbla-08a",
+          "order": 1,
+          "text": "a quien sin haber visto, ustedes lo aman, y a quien ahora no ven, pero creen en Él, y se regocijan grandemente"
+        },
+        {
+          "id": "1-pedro1-nbla-08b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "con gozo inefable y lleno de gloria,"
+        }
+      ],
+      "id": "1-pedro1-nbla-08",
+      "number": 8
+    },
+    {
+      "id": "1-pedro1-nbla-09",
+      "number": 9,
+      "text": "obteniendo, como resultado de su fe, la salvación de sus almas."
+    },
+    {
+      "id": "1-pedro1-nbla-10",
+      "number": 10,
+      "text": "Acerca de esta salvación, los profetas que profetizaron de la gracia que vendría a ustedes, diligentemente inquirieron y averiguaron,"
+    },
+    {
+      "id": "1-pedro1-nbla-11",
+      "number": 11,
+      "text": "procurando saber qué persona o tiempo indicaba el Espíritu de Cristo dentro de ellos, al predecir los sufrimientos de Cristo y las glorias que seguirían."
+    },
+    {
+      "id": "1-pedro1-nbla-12",
+      "number": 12,
+      "text": "A ellos les fue revelado que no se servían a sí mismos, sino a ustedes, en estas cosas que ahora les han sido anunciadas mediante los que les predicaron el evangelio por el Espíritu Santo enviado del cielo; cosas a las cuales los ángeles anhelan mirar."
+    },
+    {
+      "id": "1-pedro1-nbla-13",
+      "number": 13,
+      "text": "Por tanto, preparen su entendimiento para la acción. Sean sobrios en espíritu, pongan su esperanza completamente en la gracia que se les traerá en la revelación de Jesucristo."
+    },
+    {
+      "id": "1-pedro1-nbla-14",
+      "number": 14,
+      "text": "Como hijos obedientes, no se conformen a los deseos que antes tenían en su ignorancia,"
+    },
+    {
+      "id": "1-pedro1-nbla-15",
+      "number": 15,
+      "text": "sino que así como Aquel que los llamó es Santo, así también sean ustedes santos en toda su manera de vivir."
+    },
+    {
+      "id": "1-pedro1-nbla-16",
+      "number": 16,
+      "text": "Porque escrito está: «SEAN SANTOS, PORQUE YO SOY SANTO»."
+    },
+    {
+      "id": "1-pedro1-nbla-17",
+      "number": 17,
+      "text": "Y si invocan como Padre a Aquel que imparcialmente juzga según la obra de cada uno, condúzcanse con temor durante el tiempo de su peregrinación."
+    },
+    {
+      "id": "1-pedro1-nbla-18",
+      "number": 18,
+      "text": "Ustedes saben que no fueron redimidos de su vana manera de vivir heredada de sus padres con cosas perecederas como oro o plata,"
+    },
+    {
+      "id": "1-pedro1-nbla-19",
+      "number": 19,
+      "text": "sino con sangre preciosa, como de un cordero sin tacha y sin mancha: la sangre de Cristo."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-pedro1-nbla-20a",
+          "order": 1,
+          "text": "Porque"
+        },
+        {
+          "id": "1-pedro1-nbla-20b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Él estaba preparado desde antes de la fundación del mundo"
+        },
+        {
+          "id": "1-pedro1-nbla-20c",
+          "order": 3,
+          "text": ", pero se ha manifestado en estos últimos tiempos por amor a ustedes."
+        }
+      ],
+      "id": "1-pedro1-nbla-20",
+      "number": 20
+    },
+    {
+      "id": "1-pedro1-nbla-21",
+      "number": 21,
+      "text": "Por medio de Él son creyentes en Dios, que lo resucitó de entre los muertos y le dio gloria, de manera que la fe y esperanza de ustedes sean en Dios."
+    },
+    {
+      "id": "1-pedro1-nbla-22",
+      "number": 22,
+      "text": "Puesto que en obediencia a la verdad ustedes han purificado sus almas para un amor sincero de hermanos, ámense unos a otros entrañablemente, de corazón puro."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-pedro1-nbla-23a",
+          "order": 1,
+          "text": "Pues han nacido de nuevo, no de una simiente corruptible, sino de una que es incorruptible, es decir, mediante"
+        },
+        {
+          "id": "1-pedro1-nbla-23b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "la palabra de Dios que vive y permanece."
+        }
+      ],
+      "id": "1-pedro1-nbla-23",
+      "number": 23
+    },
+    {
+      "id": "1-pedro1-nbla-24",
+      "number": 24,
+      "text": "Porque:\n«TODA CARNE ES COMO LA HIERBA,\nY TODA SU GLORIA COMO LA FLOR DE LA HIERBA.\nSÉCASE LA HIERBA,\nCÁESE LA FLOR,"
+    },
+    {
+      "id": "1-pedro1-nbla-25",
+      "number": 25,
+      "text": "PERO LA PALABRA DEL SEÑOR PERMANECE PARA SIEMPRE».\nEsa es la palabra que a ustedes les fue predicada."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

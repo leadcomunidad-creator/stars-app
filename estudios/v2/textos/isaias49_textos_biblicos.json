@@ -1,0 +1,553 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "El albañil pasa en bus frente al edificio que hizo y no hay ninguna placa con su nombre. Mira la ventana del cuarto piso. Hay una luz prendida, y alguien está bañando a un niño.",
+      "id": "isaias49-joya-01",
+      "msg": {
+        "en": "\"I’ve nothing to show for a life of hard work.\"",
+        "es": "\"No tengo nada que mostrar de una vida de trabajo duro.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias49-nbla-04b"
+          ],
+          "verseId": "isaias49-nbla-04"
+        }
+      ],
+      "order": 1,
+      "range": "4"
+    },
+    {
+      "explanation": "Una mesa de plástico en la berma, un toldo, un letrero torcido que dice «caldo». El que venía de Babilonia a pie llega con los zapatos rotos. «Siéntese», le dicen, y no le cobran.",
+      "id": "isaias49-joya-02",
+      "msg": {
+        "en": "\"There’ll be foodstands along all the roads\"",
+        "es": "\"Habrá puestos de comida a lo largo de todos los caminos\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias49-nbla-09b"
+          ],
+          "verseId": "isaias49-nbla-09"
+        }
+      ],
+      "order": 2,
+      "range": "8-12"
+    },
+    {
+      "explanation": "Ella se despierta un segundo antes de que llore. Nadie sabe cómo hace. Dios dice que eso, multiplicado por algo que no cabe en la cabeza, es Él pensando en ti.",
+      "id": "isaias49-joya-03",
+      "msg": {
+        "en": "\"Can a mother forget the infant at her breast\"",
+        "es": "\"¿Puede una madre olvidar al bebé que tiene al pecho\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias49-nbla-15a"
+          ],
+          "verseId": "isaias49-nbla-15"
+        }
+      ],
+      "order": 3,
+      "range": "15-18"
+    },
+    {
+      "explanation": "La profesora jubilada cumplió ochenta. Pensaba comerse un ponqué con la vecina. Sonó el timbre, y volvió a sonar. A las cinco tenía cuarenta señores calvos cantando en el andén.",
+      "id": "isaias49-joya-04",
+      "msg": {
+        "en": "\"How did these children get here?\"",
+        "es": "\"¿Cómo llegaron aquí estos hijos?\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias49-nbla-21b"
+          ],
+          "verseId": "isaias49-nbla-21"
+        }
+      ],
+      "order": 4,
+      "range": "19-21"
+    },
+    {
+      "explanation": "En el patio del colegio, un niño arrinconado contra la malla siente que el grandote deja de mirarlo a él. Está mirando algo que hay detrás, y más arriba.",
+      "id": "isaias49-joya-05",
+      "msg": {
+        "en": "\"I’m the one who’s on your side\"",
+        "es": "\"Yo soy el que está de tu lado\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias49-nbla-25b"
+          ],
+          "verseId": "isaias49-nbla-25"
+        }
+      ],
+      "order": 5,
+      "range": "24-26"
+    }
+  ],
+  "meta": {
+    "book": "Isaías",
+    "bookId": "isaias",
+    "chapter": 49,
+    "studyId": "isaias-49"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-3",
+      "id": "isaias49-msg-01",
+      "msg": {
+        "en": "Listen, far-flung islands,\npay attention, faraway people:\nGOD put me to work from the day I was born.\nThe moment I entered the world he named me.\nHe gave me speech that would cut and penetrate.\nHe kept his hand on me to protect me.\nHe made me his straight arrow\nand hid me in his quiver.\nHe said to me, “You’re my dear servant,\nIsrael, through whom I’ll shine.”",
+        "es": "Escuchen, islas remotas,\npresten atención, gente lejana:\nDIOS me puso a trabajar desde el día en que nací.\nEn el momento en que entré al mundo me puso nombre.\nMe dio un habla que corta y penetra.\nMantuvo Su mano sobre mí para protegerme.\nMe hizo Su flecha recta\ny me escondió en Su aljaba.\nMe dijo: «Tú eres Mi querido siervo,\nIsrael, por medio de quien brillaré»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-02"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-03"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "4",
+      "id": "isaias49-msg-02",
+      "msg": {
+        "en": "But I said, “I’ve worked for nothing.\nI’ve nothing to show for a life of hard work.\nNevertheless, I’ll let GOD have the last word.\nI’ll let him pronounce his verdict.”",
+        "es": "Pero yo dije: «He trabajado para nada.\nNo tengo nada que mostrar de una vida de trabajo duro.\nSin embargo, dejaré que DIOS tenga la última palabra.\nDejaré que Él dé Su veredicto»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-04"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "5-6",
+      "id": "isaias49-msg-03",
+      "msg": {
+        "en": "“And now,” GOD says,\nthis God who took me in hand\nfrom the moment of birth to be his servant,\nTo bring Jacob back home to him,\nto set a reunion for Israel—\nWhat an honor for me in GOD’S eyes!\nThat God should be my strength!\nHe says, “But that’s not a big enough job for my servant—\njust to recover the tribes of Jacob,\nmerely to round up the strays of Israel.\nI’m setting you up as a light for the nations\nso that my salvation becomes global!”",
+        "es": "«Y ahora», dice DIOS,\neste Dios que me tomó de la mano\ndesde el momento de nacer para ser Su siervo,\npara traer a Jacob de regreso a casa, a Él,\npara preparar un reencuentro para Israel\n(¡qué honor para mí a los ojos de DIOS!\n¡Que Dios sea mi fuerza!),\ndice: «Pero ese no es un trabajo suficientemente grande para Mi siervo,\nsolo recuperar a las tribus de Jacob,\napenas recoger a los extraviados de Israel.\n¡Te estoy poniendo como luz para las naciones,\npara que Mi salvación sea global!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-06"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "7",
+      "id": "isaias49-msg-04",
+      "msg": {
+        "en": "GOD, Redeemer of Israel, The Holy of Israel,\nsays to the despised one, kicked around by the nations,\nslave labor to the ruling class:\n“Kings will see, get to their feet—the princes, too—\nand then fall on their faces in homage\nBecause of GOD, who has faithfully kept his word,\nThe Holy of Israel, who has chosen you.”",
+        "es": "DIOS, Redentor de Israel, el Santo de Israel,\nle dice al despreciado, al que las naciones patean de un lado a otro,\nal esclavo de la clase gobernante:\n«Los reyes verán, se pondrán de pie, y los príncipes también,\ny luego caerán rostro en tierra para rendir homenaje,\na causa de DIOS, que ha cumplido fielmente Su palabra,\nel Santo de Israel, que te ha escogido»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-07"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "8-12",
+      "id": "isaias49-msg-05",
+      "msg": {
+        "en": "GOD also says:\n“When the time’s ripe, I answer you.\nWhen victory’s due, I help you.\nI form you and use you\nto reconnect the people with me,\nTo put the land in order,\nto resettle families on the ruined properties.\nI tell prisoners, ‘Come on out. You’re free!’\nand those huddled in fear, ‘It’s all right. It’s safe now.’\nThere’ll be foodstands along all the roads,\npicnics on all the hills—\nNobody hungry, nobody thirsty,\nshade from the sun, shelter from the wind,\nFor the Compassionate One guides them,\ntakes them to the best springs.\nI’ll make all my mountains into roads,\nturn them into a superhighway.\nLook: These coming from far countries,\nand those, out of the north,\nThese streaming in from the west,\nand those from all the way down the Nile!”",
+        "es": "DIOS también dice:\n«Cuando el tiempo está maduro, te respondo.\nCuando llega la hora de la victoria, te ayudo.\nTe formo y te uso\npara volver a conectar al pueblo conmigo,\npara poner la tierra en orden,\npara que las familias vuelvan a vivir en las propiedades arruinadas.\nLes digo a los presos: “Salgan. ¡Son libres!”,\ny a los que se acurrucan de miedo: “Todo está bien. Ya no hay peligro”.\nHabrá puestos de comida a lo largo de todos los caminos,\nalmuerzos al aire libre en todas las colinas;\nnadie con hambre, nadie con sed,\nsombra contra el sol, refugio contra el viento,\nporque el Compasivo los guía,\nlos lleva a los mejores manantiales.\nConvertiré todas Mis montañas en caminos,\nlas volveré una gran autopista.\nMiren: ¡estos vienen de países lejanos,\ny aquellos, del norte;\nestos llegan en ríos desde el occidente,\ny aquellos, desde el fondo del Nilo!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-11"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-12"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "13",
+      "id": "isaias49-msg-06",
+      "msg": {
+        "en": "Heavens, raise the roof! Earth, wake the dead!\nMountains, send up cheers!\nGOD has comforted his people.\nHe has tenderly nursed his beaten-up, beaten-down people.",
+        "es": "¡Cielos, que se caiga el techo! ¡Tierra, despierta a los muertos!\n¡Montañas, lancen vivas!\nDIOS ha consolado a Su pueblo.\nHa cuidado con ternura a Su pueblo golpeado y abatido."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-13"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "14",
+      "id": "isaias49-msg-07",
+      "msg": {
+        "en": "But Zion said, “I don’t get it. GOD has left me.\nMy Master has forgotten I even exist.”",
+        "es": "Pero Sión dijo: «No entiendo. DIOS me ha dejado.\nMi Señor se ha olvidado hasta de que existo»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-14"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "15-18",
+      "id": "isaias49-msg-08",
+      "msg": {
+        "en": "“Can a mother forget the infant at her breast,\nwalk away from the baby she bore?\nBut even if mothers forget,\nI’d never forget you—never.\nLook, I’ve written your names on the backs of my hands.\nThe walls you’re rebuilding are never out of my sight.\nYour builders are faster than your wreckers.\nThe demolition crews are gone for good.\nLook up, look around, look well!\nSee them all gathering, coming to you?\nAs sure as I am the living God”—GOD’S Decree—\n“you’re going to put them on like so much jewelry,\nyou’re going to use them to dress up like a bride.",
+        "es": "«¿Puede una madre olvidar al bebé que tiene al pecho,\nalejarse del niño que dio a luz?\nPero aunque las madres se olvidaran,\nYo nunca te olvidaría, nunca.\nMira, he escrito tus nombres en el dorso de Mis manos.\nLos muros que estás reconstruyendo nunca se me pierden de vista.\nTus constructores son más rápidos que tus destructores.\nLas cuadrillas de demolición se fueron para siempre.\n¡Levanta la vista, mira alrededor, mira bien!\n¿Los ves a todos reunirse y venir hacia ti?\nTan cierto como que Yo soy el Dios vivo», decreto de DIOS,\n«te los vas a poner como si fueran joyas,\nlos vas a usar para vestirte como una novia."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-16"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-17"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-18"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "19-21",
+      "id": "isaias49-msg-09",
+      "msg": {
+        "en": "“And your ruined land?\nYour devastated, decimated land?\nFilled with more people than you know what to do with!\nAnd your barbarian enemies, a fading memory.\nThe children born in your exile will be saying,\n‘It’s getting too crowded here. I need more room.’\nAnd you’ll say to yourself,\n‘Where on earth did these children come from?\nI lost everything, had nothing, was exiled and penniless.\nSo who reared these children?\nHow did these children get here?’”",
+        "es": "»¿Y tu tierra arruinada?\n¿Tu tierra devastada, diezmada?\n¡Llena de más gente de la que sabes dónde poner!\nY tus enemigos bárbaros, un recuerdo que se borra.\nLos hijos nacidos en tu destierro estarán diciendo:\n“Aquí ya no cabemos. Necesito más espacio”.\nY tú te dirás:\n“¿De dónde salieron estos hijos?\nYo lo perdí todo, no tenía nada, estaba desterrada y sin un centavo.\n¿Quién crió entonces a estos hijos?\n¿Cómo llegaron aquí estos hijos?”»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-19"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-21"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "22-23",
+      "id": "isaias49-msg-10",
+      "msg": {
+        "en": "The Master, GOD, says:\n“Look! I signal to the nations,\nI raise my flag to summon the people.\nHere they’ll come: women carrying your little boys in their arms,\nmen carrying your little girls on their shoulders.\nKings will be your babysitters,\nprincesses will be your nursemaids.\nThey’ll offer to do all your drudge work—\nscrub your floors, do your laundry.\nYou’ll know then that I am GOD.\nNo one who hopes in me ever regrets it.”",
+        "es": "El Señor, DIOS, dice:\n«¡Mira! Les hago señas a las naciones,\nlevanto Mi bandera para llamar a los pueblos.\nAquí vendrán: mujeres con tus niños en los brazos,\nhombres con tus niñas en los hombros.\nLos reyes te cuidarán a los niños,\nlas princesas serán tus nodrizas.\nSe ofrecerán para hacer todo tu trabajo pesado,\nrestregar tus pisos, lavar tu ropa.\nEntonces sabrás que Yo soy DIOS.\nNadie que espera en Mí se arrepiente jamás»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-22"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-23"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "24-26",
+      "id": "isaias49-msg-11",
+      "msg": {
+        "en": "Can plunder be retrieved from a giant,\nprisoners of war gotten back from a tyrant?\nBut GOD says, “Even if a giant grips the plunder\nand a tyrant holds my people prisoner,\nI’m the one who’s on your side,\ndefending your cause, rescuing your children.\nAnd your enemies, crazed and desperate, will turn on themselves,\nkilling each other in a frenzy of self-destruction.\nThen everyone will know that I, GOD,\nhave saved you—I, the Mighty One of Jacob.”",
+        "es": "¿Se le puede quitar el botín a un gigante,\nse pueden recuperar los prisioneros de un tirano?\nPero DIOS dice: «Aunque un gigante agarre el botín\ny un tirano tenga prisionero a Mi pueblo,\nYo soy el que está de tu lado,\ndefendiendo tu causa, rescatando a tus hijos.\nY tus enemigos, enloquecidos y desesperados, se volverán contra sí mismos,\nmatándose unos a otros en un frenesí de autodestrucción.\nEntonces todos sabrán que Yo, DIOS,\nte he salvado; Yo, el Poderoso de Jacob»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-24"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-25"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias49-nbla-26"
+        }
+      ],
+      "order": 11
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "isaias49-nbla-01",
+      "number": 1,
+      "text": "Escúchenme, islas,\nY atiendan, pueblos lejanos.\nEl SEÑOR me llamó desde el seno materno,\nDesde las entrañas de Mi madre mencionó Mi nombre."
+    },
+    {
+      "id": "isaias49-nbla-02",
+      "number": 2,
+      "text": "Ha hecho Mi boca como espada afilada,\nEn la sombra de Su mano me ha escondido.\nMe ha hecho también como flecha escogida,\nEn Su aljaba me ha escondido."
+    },
+    {
+      "id": "isaias49-nbla-03",
+      "number": 3,
+      "text": "Y me dijo: «Tú eres Mi siervo, Israel,\nEn quien Yo mostraré Mi gloria»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias49-nbla-04a",
+          "order": 1,
+          "text": "Y Yo dije: «En vano he trabajado,"
+        },
+        {
+          "id": "isaias49-nbla-04b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "En vanidad y en nada he gastado Mis fuerzas"
+        },
+        {
+          "id": "isaias49-nbla-04c",
+          "order": 3,
+          "text": ";\nPero Mi derecho está en el SEÑOR,\nY Mi recompensa con Mi Dios»."
+        }
+      ],
+      "id": "isaias49-nbla-04",
+      "number": 4
+    },
+    {
+      "id": "isaias49-nbla-05",
+      "number": 5,
+      "text": "Y ahora dice el SEÑOR (el que me formó desde el seno materno para ser Su siervo,\nPara hacer que Jacob vuelva a Él y que Israel se reúna con Él,\nPorque honrado soy a los ojos del SEÑOR\nY Mi Dios ha sido Mi fortaleza),"
+    },
+    {
+      "id": "isaias49-nbla-06",
+      "number": 6,
+      "text": "Dice Él: «Poca cosa es que Tú seas Mi siervo,\nPara levantar las tribus de Jacob y para restaurar a los que quedaron de Israel.\nTambién te haré luz de las naciones,\nPara que Mi salvación alcance hasta los confines de la tierra»."
+    },
+    {
+      "id": "isaias49-nbla-07",
+      "number": 7,
+      "text": "Así dice el SEÑOR, el Redentor de Israel, el Santo suyo,\nAl despreciado, al aborrecido de la nación,\nAl siervo de gobernantes:\n«Lo verán reyes y se levantarán,\nPríncipes, y se postrarán,\nA causa del SEÑOR que es fiel,\nDel Santo de Israel que te ha escogido»."
+    },
+    {
+      "id": "isaias49-nbla-08",
+      "number": 8,
+      "text": "Así dice el SEÑOR: «En tiempo propicio te he respondido,\nEn día de salvación te he ayudado.\nTe guardaré y te daré por pacto del pueblo,\nPara restaurar la tierra, para repartir las heredades asoladas,"
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias49-nbla-09a",
+          "order": 1,
+          "text": "Para decir a los presos: “Salgan”;\nA los que están en tinieblas: “Muéstrense”."
+        },
+        {
+          "id": "isaias49-nbla-09b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Por los caminos pastarán"
+        },
+        {
+          "id": "isaias49-nbla-09c",
+          "order": 3,
+          "text": ",\nY en todas las alturas desoladas tendrán sus pastos."
+        }
+      ],
+      "id": "isaias49-nbla-09",
+      "number": 9
+    },
+    {
+      "id": "isaias49-nbla-10",
+      "number": 10,
+      "text": "No pasarán hambre ni sed,\nNo los herirá el calor abrasador ni el sol,\nPorque el que tiene compasión de ellos los guiará,\nY los conducirá a manantiales de aguas."
+    },
+    {
+      "id": "isaias49-nbla-11",
+      "number": 11,
+      "text": "Convertiré todos Mis montes en camino,\nY Mis calzadas serán levantadas."
+    },
+    {
+      "id": "isaias49-nbla-12",
+      "number": 12,
+      "text": "Miren, estos vendrán de lejos;\nOtros del norte y del occidente,\nY aquellos de la tierra de Sinim»."
+    },
+    {
+      "id": "isaias49-nbla-13",
+      "number": 13,
+      "text": "Griten de júbilo, cielos, y regocíjate, tierra.\nProrrumpan, montes, en gritos de alegría,\nPorque el SEÑOR ha consolado a Su pueblo,\nY de Sus afligidos tendrá compasión."
+    },
+    {
+      "id": "isaias49-nbla-14",
+      "number": 14,
+      "text": "Pero Sión dijo: «El SEÑOR me ha abandonado,\nEl Señor se ha olvidado de mí»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias49-nbla-15a",
+          "order": 1,
+          "text": "¿Puede una mujer olvidar a su niño de pecho"
+        },
+        {
+          "id": "isaias49-nbla-15b",
+          "order": 2,
+          "text": ",\nSin compadecerse del hijo de sus entrañas?\nAunque ella se olvidara, Yo no te olvidaré."
+        }
+      ],
+      "id": "isaias49-nbla-15",
+      "number": 15
+    },
+    {
+      "id": "isaias49-nbla-16",
+      "number": 16,
+      "text": "En las palmas de Mis manos, te he grabado;\nTus muros están constantemente delante de Mí."
+    },
+    {
+      "id": "isaias49-nbla-17",
+      "number": 17,
+      "text": "Tus edificadores se apresuran;\nTus destructores y tus devastadores\nSe alejarán de ti."
+    },
+    {
+      "id": "isaias49-nbla-18",
+      "number": 18,
+      "text": "Levanta en derredor tus ojos y mira:\nTodos ellos se reúnen, vienen a ti.\n«Vivo Yo», declara el SEÑOR,\n«Que a todos ellos como joyas te los pondrás, y te adornarás con ellos como una novia."
+    },
+    {
+      "id": "isaias49-nbla-19",
+      "number": 19,
+      "text": "En cuanto a tus lugares desiertos y desolados y tu tierra arruinada,\nAhora serás ciertamente demasiado estrecha para los moradores,\nY tus devoradores estarán muy lejos."
+    },
+    {
+      "id": "isaias49-nbla-20",
+      "number": 20,
+      "text": "Todavía te dirán al oído los hijos de los que fuiste privada:\n“El lugar es muy estrecho para mí;\nHazme sitio para que yo more aquí”."
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias49-nbla-21a",
+          "order": 1,
+          "text": "Y dirás en tu corazón:\n“¿Quién me ha dado estos?\nPues yo había sido privada de mis hijos,\nY era estéril, desterrada y errante.\nY a estos, ¿quién los ha criado?\nYo había sido dejada sola;"
+        },
+        {
+          "id": "isaias49-nbla-21b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Y estos, ¿dónde estaban?”»."
+        }
+      ],
+      "id": "isaias49-nbla-21",
+      "number": 21
+    },
+    {
+      "id": "isaias49-nbla-22",
+      "number": 22,
+      "text": "Así dice el Señor DIOS:\n«Levantaré hacia las naciones Mi mano,\nY hacia los pueblos alzaré Mi estandarte.\nTraerán a tus hijos en brazos,\nY tus hijas en hombros serán llevadas."
+    },
+    {
+      "id": "isaias49-nbla-23",
+      "number": 23,
+      "text": "Reyes serán tus tutores,\nY sus princesas, tus nodrizas.\nRostro en tierra te rendirán homenaje\nY el polvo de tus pies lamerán.\nY sabrás que Yo soy el SEÑOR,\nY que no se avergonzarán los que esperan en Mí."
+    },
+    {
+      "id": "isaias49-nbla-24",
+      "number": 24,
+      "text": "»¿Se le podrá quitar la presa al poderoso,\nO rescatar al cautivo del tirano?»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias49-nbla-25a",
+          "order": 1,
+          "text": "Ciertamente así dice el SEÑOR:\n«Aun los cautivos del poderoso serán recobrados,\nY rescatada será la presa del tirano."
+        },
+        {
+          "id": "isaias49-nbla-25b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Con el que luche contigo Yo lucharé"
+        },
+        {
+          "id": "isaias49-nbla-25c",
+          "order": 3,
+          "text": ",\nY salvaré a tus hijos."
+        }
+      ],
+      "id": "isaias49-nbla-25",
+      "number": 25
+    },
+    {
+      "id": "isaias49-nbla-26",
+      "number": 26,
+      "text": "Haré comer a tus opresores su propia carne,\nY como si fuera vino dulce, con su sangre se embriagarán.\nY toda carne sabrá que Yo, el SEÑOR, soy tu Salvador\nY tu Redentor, el Poderoso de Jacob»."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

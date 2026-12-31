@@ -5,11 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "Dios concede al Rey una posición de autoridad y honor extraordinarios. La NBLA fija la imagen bíblica de sentarse a la diestra del Señor. MSG hace visible esa cercanía mediante la escena del trono compartido. Esta expansión no debe entenderse como si existieran dos divinidades rivales; comunica la participación singular del Rey mesiánico en el gobierno de Dios.",
+      "explanation": "El conductor de la grúa abrió la puerta del lado y botó al piso unos papeles. «Súbase», le dijo a la señora del carro varado. Ella miró sus zapatos con barro. «Súbase», volvió a decir.",
       "id": "salmos110-joya-01",
       "msg": {
-        "en": "“Sit alongside me here on my throne”",
-        "es": "“Siéntate aquí, junto a Mí, en Mi trono,”"
+        "en": "\"Sit alongside me here on my throne\"",
+        "es": "\"Siéntate aquí, junto a Mí, en Mi trono\""
       },
       "nblaRefs": [
         {
@@ -23,47 +23,47 @@
       "range": "1"
     },
     {
-      "explanation": "El gobierno del Rey forma un pueblo dispuesto y consagrado. La NBLA afirma que las personas se ofrecen voluntariamente en el día de Su poder y dentro del esplendor de la santidad. MSG convierte esa consagración en la imagen de una comunidad resplandeciente con armadura santa. La imagen no autoriza militarismo religioso; representa disponibilidad, pertenencia y preparación para servir al Rey.",
+      "explanation": "La directora entró al salón de los que nadie quería. Volaban papeles. Se sentó en el escritorio, peló una mandarina y empezó a repartir los cascos.",
       "id": "salmos110-joya-02",
       "msg": {
-        "en": "“Your people will freely join you, resplendent in holy armor”",
-        "es": "“Tu pueblo se unirá a Ti voluntariamente, resplandeciente con armadura santa,”"
+        "en": "\"though surrounded by enemies!\"",
+        "es": "\"aunque estés rodeado de enemigos!\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos110-nbla-03a"
+            "salmos110-nbla-02b"
+          ],
+          "verseId": "salmos110-nbla-02"
+        }
+      ],
+      "order": 2,
+      "range": "2"
+    },
+    {
+      "explanation": "El que barría la calle pensó que iba a ser él, con su escoba, como siempre. A las cinco y media había dieciséis vecinos con recogedor. Ninguno sabía quién había avisado.",
+      "id": "salmos110-joya-03",
+      "msg": {
+        "en": "\"at the fresh break of day\"",
+        "es": "\"al despuntar de un nuevo día\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos110-nbla-03b"
           ],
           "verseId": "salmos110-nbla-03"
         }
       ],
-      "order": 2,
+      "order": 3,
       "range": "3"
     },
     {
-      "explanation": "El sacerdocio del Rey descansa en una decisión irreversible de Dios. La NBLA presenta un juramento del cual el Señor no se retractará. MSG vuelve esa certeza cercana al afirmar que Dios dio Su palabra y no la retirará. La permanencia del sacerdocio no depende de la fidelidad cambiante de una institución humana, sino del compromiso firme de Dios.",
-      "id": "salmos110-joya-03",
-      "msg": {
-        "en": "“GOD gave his word and he won’t take it back:”",
-        "es": "“DIOS dio Su palabra y no la retirará:”"
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos110-nbla-04a"
-          ],
-          "verseId": "salmos110-nbla-04"
-        }
-      ],
-      "order": 3,
-      "range": "4"
-    },
-    {
-      "explanation": "Dios establece un sacerdocio que no termina con la muerte ni depende de la descendencia levítica. La NBLA fija su duración eterna y su relación con el orden de Melquisedec. MSG destaca pastoralmente su permanencia. El texto no concede a cualquier líder el título de sacerdote eterno; el Nuevo Testamento aplica esta declaración de manera particular a Cristo.",
+      "explanation": "La abuela tenía una lista pegada en el espejo. El nieto preso estaba de primero. «Ya salió, abuela», le dijeron. «Entonces lo dejo ahí, dando gracias», dijo.",
       "id": "salmos110-joya-04",
       "msg": {
-        "en": "“you’re the permanent priest, the Melchizedek priest.”",
-        "es": "“eres el sacerdote permanente, el sacerdote según Melquisedec.”"
+        "en": "\"you’re the permanent priest\"",
+        "es": "\"eres el sacerdote permanente\""
       },
       "nblaRefs": [
         {
@@ -77,15 +77,17 @@
       "range": "4"
     },
     {
-      "explanation": "El Rey concluye Su camino en fortaleza, vindicación y victoria. La NBLA conserva la imagen del gobernante que bebe en el camino y después levanta la cabeza. MSG interpreta pastoralmente esa exaltación como la acción del Dios que establece a Su Rey en el trono. La expresión ayuda a comunicar la victoria, pero el detalle del «Hacedor de reyes» pertenece a la expansión de MSG y no debe reemplazar la imagen concreta de NBLA.",
+      "explanation": "El último de la carrera entró cuando estaban desarmando la meta. Se agachó en la llave a tomar agua. Se paró, se secó la boca con la camiseta, y cruzó.",
       "id": "salmos110-joya-05",
       "msg": {
-        "en": "“The King-Maker put his King on the throne; the True King rules with head held high!”",
-        "es": "“El Hacedor de reyes puso a Su Rey en el trono; ¡el Rey verdadero gobierna con la cabeza en alto!”"
+        "en": "\"rules with head held high!\"",
+        "es": "\"gobierna con la cabeza en alto!\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "salmos110-nbla-07b"
+          ],
           "verseId": "salmos110-nbla-07"
         }
       ],
@@ -162,22 +164,32 @@
         {
           "id": "salmos110-nbla-01b",
           "order": 2,
-          "text": "Siéntate a Mi diestra,"
+          "text": "Siéntate a Mi diestra"
         },
         {
           "id": "salmos110-nbla-01c",
           "order": 3,
-          "separatorBefore": "\n",
-          "text": "Hasta que ponga a Tus enemigos por estrado de Tus pies»."
+          "text": ",\nHasta que ponga a Tus enemigos por estrado de Tus pies»."
         }
       ],
       "id": "salmos110-nbla-01",
       "number": 1
     },
     {
+      "clauses": [
+        {
+          "id": "salmos110-nbla-02a",
+          "order": 1,
+          "text": "El SEÑOR extenderá desde Sión Tu poderoso cetro, diciendo:\n«"
+        },
+        {
+          "id": "salmos110-nbla-02b",
+          "order": 2,
+          "text": "Domina en medio de Tus enemigos»."
+        }
+      ],
       "id": "salmos110-nbla-02",
-      "number": 2,
-      "text": "El SEÑOR extenderá desde Sión Tu poderoso cetro, diciendo:\n«Domina en medio de Tus enemigos»."
+      "number": 2
     },
     {
       "clauses": [
@@ -190,7 +202,12 @@
           "id": "salmos110-nbla-03b",
           "order": 2,
           "separatorBefore": " ",
-          "text": "desde el seno de la aurora;\nTu juventud es para Ti como el rocío."
+          "text": "desde el seno de la aurora"
+        },
+        {
+          "id": "salmos110-nbla-03c",
+          "order": 3,
+          "text": ";\nTu juventud es para Ti como el rocío."
         }
       ],
       "id": "salmos110-nbla-03",
@@ -201,13 +218,18 @@
         {
           "id": "salmos110-nbla-04a",
           "order": 1,
-          "text": "El SEÑOR ha jurado y no se retractará:"
+          "text": "El SEÑOR ha jurado y no se retractará:\n«"
         },
         {
           "id": "salmos110-nbla-04b",
           "order": 2,
+          "text": "Tú eres sacerdote para siempre"
+        },
+        {
+          "id": "salmos110-nbla-04c",
+          "order": 3,
           "separatorBefore": "\n",
-          "text": "«Tú eres sacerdote para siempre\nSegún el orden de Melquisedec»."
+          "text": "Según el orden de Melquisedec»."
         }
       ],
       "id": "salmos110-nbla-04",
@@ -224,9 +246,21 @@
       "text": "Juzgará entre las naciones,\nLas llenará de cadáveres,\nQuebrantará cabezas sobre la ancha tierra."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos110-nbla-07a",
+          "order": 1,
+          "text": "Él beberá del arroyo en el camino;"
+        },
+        {
+          "id": "salmos110-nbla-07b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Por tanto levantará la cabeza."
+        }
+      ],
       "id": "salmos110-nbla-07",
-      "number": 7,
-      "text": "Él beberá del arroyo en el camino;\nPor tanto levantará la cabeza."
+      "number": 7
     }
   ],
   "schemaVersion": "1.0.0",

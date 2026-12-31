@@ -5,26 +5,8 @@
   ],
   "jewels": [
     {
-      "explanation": "La oración bíblica permite nombrar el peligro sin maquillarlo. NBLA fija el sentido como una petición directa de liberación dirigida a Dios; MSG conserva esa misma verdad y la vuelve inmediata con el grito «¡Dios mío!». El punto no es que toda oposición personal convierta automáticamente al otro en enemigo de Dios, sino que una amenaza real puede llevarse con absoluta franqueza ante Él.",
+      "explanation": "El niño jaló la cobija a las tres de la mañana. Había algo en el patio. El papá se asomó en calzoncillos, con una escoba. Era la camisa de él, colgada, saludando.",
       "id": "salmos59-joya-01",
-      "msg": {
-        "en": "\"My God! Rescue me from my enemies\"",
-        "es": "\"¡Dios mío! Rescátame de mis enemigos\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos59-nbla-01a"
-          ],
-          "verseId": "salmos59-nbla-01"
-        }
-      ],
-      "order": 1,
-      "range": "1"
-    },
-    {
-      "explanation": "David apela a la intervención de Dios porque se encuentra humanamente expuesto. NBLA deja claro que «despierta» es lenguaje de súplica: David pide ayuda y atención, no está enseñando que Dios duerma o ignore literalmente lo que ocurre. MSG conserva la fuerza emocional de alguien que necesita que la justicia divina se haga visible ahora.",
-      "id": "salmos59-joya-02",
       "msg": {
         "en": "\"Wake up and see for yourself!\"",
         "es": "\"¡Despierta y míralo tú mismo!\""
@@ -37,51 +19,69 @@
           "verseId": "salmos59-nbla-04"
         }
       ],
-      "order": 2,
+      "order": 1,
       "range": "4-5"
     },
     {
-      "explanation": "La confianza de David tiene un objeto definido: Dios mismo. NBLA expresa esa seguridad mediante la imagen firme del baluarte; MSG traduce pastoralmente esa estabilidad como alguien con quien siempre se puede contar. La confianza no depende de que David pueda controlar a sus perseguidores, sino de que el carácter de Dios permanezca estable.",
-      "id": "salmos59-joya-03",
+      "explanation": "A las siete ladraba uno en la esquina, y a las siete y cuarto ladraban treinta. Alguien investigó. El primero le estaba ladrando a una bolsa.",
+      "id": "salmos59-joya-02",
       "msg": {
-        "en": "\"I can always count on you.\"",
-        "es": "\"siempre puedo contar contigo.\""
+        "en": "\"They howl like coyotes\"",
+        "es": "\"aúllan como coyotes\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos59-nbla-09b"
+            "salmos59-nbla-06b"
           ],
-          "verseId": "salmos59-nbla-09"
+          "verseId": "salmos59-nbla-06"
+        }
+      ],
+      "order": 2,
+      "range": "6-7"
+    },
+    {
+      "explanation": "El hermano grande la correteaba con la máscara de monstruo. Ella se metió detrás de la abuela. La abuela miró al monstruo, le bajó la máscara y le limpió la nariz.",
+      "id": "salmos59-joya-03",
+      "msg": {
+        "en": "\"But you, GOD, break out laughing\"",
+        "es": "\"Pero tú, DIOS, te echas a reír\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos59-nbla-08a"
+          ],
+          "verseId": "salmos59-nbla-08"
         }
       ],
       "order": 3,
-      "range": "8-10"
+      "range": "8"
     },
     {
-      "explanation": "El horizonte de la oración supera la seguridad individual de David. NBLA establece el centro teológico: el juicio debe hacer visible que Dios gobierna. MSG amplía la escena hacia un mundo que observa ese gobierno. El texto no autoriza a usar el juicio divino como instrumento para satisfacer resentimientos privados; lo relaciona con la vindicación pública del reinado justo de Dios.",
+      "explanation": "La mamá siempre recogía de última. Un día la niña salió temprano, por una fiebre, sin avisar a nadie, y ella estaba en la reja. «Pasaba por aquí», dijo. Trabajaba al otro lado de la ciudad.",
       "id": "salmos59-joya-04",
       "msg": {
-        "en": "\"Then all the world will see that God rules well in Jacob\"",
-        "es": "\"Entonces el mundo entero verá que Dios gobierna bien en Jacob\""
+        "en": "\"shows up on time\"",
+        "es": "\"llega justo a tiempo\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos59-nbla-13b"
+            "salmos59-nbla-10b"
           ],
-          "verseId": "salmos59-nbla-13"
+          "verseId": "salmos59-nbla-10"
         }
       ],
       "order": 4,
-      "range": "11-13"
+      "range": "10"
     },
     {
-      "explanation": "David termina interpretando su historia desde la fidelidad de Dios, no desde la actividad de sus enemigos. NBLA nombra a Dios como baluarte y refugio precisamente «en el día de mi angustia»; MSG hace tangible esa misma verdad describiéndolo como un lugar seguro donde esconderse. El refugio de Dios no significa ausencia de angustia, sino presencia protectora dentro de ella.",
+      "explanation": "El gallo de la vereda cantaba desafinado. Le trajeron uno nuevo, de concurso. Ese día nadie se levantó.",
       "id": "salmos59-joya-05",
       "msg": {
-        "en": "\"For you’ve been a safe place for me, a good place to hide.\"",
-        "es": "\"porque has sido un lugar seguro para mí, un buen sitio donde esconderme.\""
+        "en": "\"shouting at cockcrow your largesse\"",
+        "es": "\"al canto del gallo proclamo a gritos tu generosidad\""
       },
       "nblaRefs": [
         {
@@ -92,7 +92,7 @@
         }
       ],
       "order": 5,
-      "range": "16-17"
+      "range": "16"
     }
   ],
   "meta": {
@@ -269,21 +269,9 @@
   ],
   "nblaVerses": [
     {
-      "clauses": [
-        {
-          "id": "salmos59-nbla-01a",
-          "order": 1,
-          "text": "Líbrame de mis enemigos, Dios mío;"
-        },
-        {
-          "id": "salmos59-nbla-01b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Ponme a salvo en lo alto, lejos de los que se levantan contra mí."
-        }
-      ],
       "id": "salmos59-nbla-01",
-      "number": 1
+      "number": 1,
+      "text": "Líbrame de mis enemigos, Dios mío;\nPonme a salvo en lo alto, lejos de los que se levantan contra mí."
     },
     {
       "id": "salmos59-nbla-02",
@@ -318,9 +306,26 @@
       "text": "Tú, SEÑOR, Dios de los ejércitos, Dios de Israel,\nDespierta para castigar a todas las naciones;\nNo tengas piedad de ningún malvado traidor. (Selah)"
     },
     {
+      "clauses": [
+        {
+          "id": "salmos59-nbla-06a",
+          "order": 1,
+          "text": "Regresan al anochecer,"
+        },
+        {
+          "id": "salmos59-nbla-06b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "aúllan como perros"
+        },
+        {
+          "id": "salmos59-nbla-06c",
+          "order": 3,
+          "text": ",\nY rondan por la ciudad."
+        }
+      ],
       "id": "salmos59-nbla-06",
-      "number": 6,
-      "text": "Regresan al anochecer, aúllan como perros,\nY rondan por la ciudad."
+      "number": 6
     },
     {
       "id": "salmos59-nbla-07",
@@ -328,31 +333,47 @@
       "text": "Mira, echan espuma por la boca;\nHay espadas en sus labios,\nPues dicen: «¿Quién oye?»."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos59-nbla-08a",
+          "order": 1,
+          "text": "Pero Tú, oh SEÑOR, te ríes de ellos"
+        },
+        {
+          "id": "salmos59-nbla-08b",
+          "order": 2,
+          "text": ";\nTe burlas de todas las naciones."
+        }
+      ],
       "id": "salmos59-nbla-08",
-      "number": 8,
-      "text": "Pero Tú, oh SEÑOR, te ríes de ellos;\nTe burlas de todas las naciones."
+      "number": 8
+    },
+    {
+      "id": "salmos59-nbla-09",
+      "number": 9,
+      "text": "A causa de su fuerza esperaré en Ti,\nPorque Dios es mi baluarte."
     },
     {
       "clauses": [
         {
-          "id": "salmos59-nbla-09a",
+          "id": "salmos59-nbla-10a",
           "order": 1,
-          "text": "A causa de su fuerza esperaré en Ti,"
+          "text": "Mi Dios en Su misericordia"
         },
         {
-          "id": "salmos59-nbla-09b",
+          "id": "salmos59-nbla-10b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Porque Dios es mi baluarte."
+          "separatorBefore": " ",
+          "text": "vendrá a mi encuentro"
+        },
+        {
+          "id": "salmos59-nbla-10c",
+          "order": 3,
+          "text": ";\nDios me permitirá verme victorioso sobre mis enemigos."
         }
       ],
-      "id": "salmos59-nbla-09",
-      "number": 9
-    },
-    {
       "id": "salmos59-nbla-10",
-      "number": 10,
-      "text": "Mi Dios en Su misericordia vendrá a mi encuentro;\nDios me permitirá verme victorioso sobre mis enemigos."
+      "number": 10
     },
     {
       "id": "salmos59-nbla-11",
@@ -365,27 +386,9 @@
       "text": "Por el pecado de su boca y la palabra de sus labios,\nSean presos en su orgullo,\nY a causa de las maldiciones y mentiras que profieren."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos59-nbla-13a",
-          "order": 1,
-          "text": "Acábalos en Tu furor, acábalos, para que ya no existan;"
-        },
-        {
-          "id": "salmos59-nbla-13b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Para que los hombres sepan que Dios gobierna en Jacob"
-        },
-        {
-          "id": "salmos59-nbla-13c",
-          "order": 3,
-          "separatorBefore": "\n",
-          "text": "Hasta los confines de la tierra. (Selah)"
-        }
-      ],
       "id": "salmos59-nbla-13",
-      "number": 13
+      "number": 13,
+      "text": "Acábalos en Tu furor, acábalos, para que ya no existan;\nPara que los hombres sepan que Dios gobierna en Jacob\nHasta los confines de la tierra. (Selah)"
     },
     {
       "id": "salmos59-nbla-14",
@@ -402,13 +405,18 @@
         {
           "id": "salmos59-nbla-16a",
           "order": 1,
-          "text": "Pero yo cantaré de Tu poder;\nSí, gozoso cantaré por la mañana Tu misericordia;"
+          "text": "Pero yo cantaré de Tu poder;\nSí,"
         },
         {
           "id": "salmos59-nbla-16b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Porque Tú has sido mi baluarte\nY refugio en el día de mi angustia."
+          "separatorBefore": " ",
+          "text": "gozoso cantaré por la mañana Tu misericordia"
+        },
+        {
+          "id": "salmos59-nbla-16c",
+          "order": 3,
+          "text": ";\nPorque Tú has sido mi baluarte\nY refugio en el día de mi angustia."
         }
       ],
       "id": "salmos59-nbla-16",

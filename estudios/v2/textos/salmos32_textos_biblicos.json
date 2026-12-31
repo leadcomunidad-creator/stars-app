@@ -5,15 +5,17 @@
   ],
   "jewels": [
     {
-      "explanation": "El perdón de Dios concede una condición nueva al pecador. La NBLA fija la verdad mediante las acciones de perdonar y cubrir. MSG la vuelve visible con las imágenes de comenzar nuevamente y tener una cuenta limpia. Estas imágenes no significan que el pecado haya sido insignificante, sino que Dios ha removido la culpa que impedía la comunión.",
+      "explanation": "«Slate» era la pizarra de la tienda, donde el tendero anotaba lo que cada vecino debía. Peterson imagina a alguien que pasa un trapo mojado y borra todo. La NBLA conserva la imagen del culto, un pecado cubierto por la sangre de otro. Una nos deja ver el resultado, y la otra nos recuerda cuánto costó.",
       "id": "salmos32-joya-01",
       "msg": {
-        "en": "“you get a fresh start, your slate’s wiped clean.”",
-        "es": "“Recibes un nuevo comienzo; tu cuenta queda completamente limpia.”"
+        "en": "\"you get a fresh start, your slate’s wiped clean.\"",
+        "es": "\"Recibes un nuevo comienzo; tu cuenta queda completamente limpia.\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "salmos32-nbla-01b"
+          ],
           "verseId": "salmos32-nbla-01"
         }
       ],
@@ -21,27 +23,11 @@
       "range": "1"
     },
     {
-      "explanation": "La reconciliación une la gracia de Dios con la honestidad humana. La NBLA afirma que Dios no imputa la iniquidad y que ya no existe engaño interior. MSG expresa la misma relación como una vida donde Dios no mantiene cargos pendientes y la persona deja de esconderse. La transparencia no produce el perdón por mérito, pero es la postura propia de quien lo recibe.",
+      "explanation": "El hebreo dice «mis huesos», y ahí coincide The Message. Los huesos son lo que nos mantiene en pie. Guardar todo por dentro parece una manera de sostenerse, de que nadie nos vea caer. David cuenta que por ese camino se le estaba acabando justamente lo que lo sostenía.",
       "id": "salmos32-joya-02",
       "msg": {
-        "en": "“GOD holds nothing against you and you’re holding nothing back from him.”",
-        "es": "“DIOS no tiene nada en tu contra y tú no le ocultas nada.”"
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
-          "verseId": "salmos32-nbla-02"
-        }
-      ],
-      "order": 2,
-      "range": "2"
-    },
-    {
-      "explanation": "El pecado oculto puede consumir integralmente a una persona. La NBLA identifica con precisión que David calló su pecado y experimentó desgaste corporal. MSG hace visible esa desintegración mediante la imagen de huesos convertidos en polvo. El texto describe la experiencia particular de David y no autoriza a atribuir toda enfermedad al pecado oculto.",
-      "id": "salmos32-joya-03",
-      "msg": {
-        "en": "“When I kept it all inside, my bones turned to powder,”",
-        "es": "“Mientras lo guardé todo por dentro, mis huesos se volvieron polvo”"
+        "en": "\"When I kept it all inside, my bones turned to powder,\"",
+        "es": "\"Mientras lo guardé todo por dentro, mis huesos se volvieron polvo\""
       },
       "nblaRefs": [
         {
@@ -51,15 +37,15 @@
           "verseId": "salmos32-nbla-03"
         }
       ],
-      "order": 3,
+      "order": 2,
       "range": "3"
     },
     {
-      "explanation": "La confesión comienza cuando termina el encubrimiento. La NBLA establece que David manifestó su pecado y dejó de esconder su iniquidad. MSG comunica el alivio de sacar a la luz aquello que había permanecido encerrado. Confesar no significa divulgar indiscriminadamente la vida privada, sino presentar la verdad completa ante Dios y asumir responsablemente lo que corresponda.",
-      "id": "salmos32-joya-04",
+      "explanation": "En inglés son seis palabras muy cortas, casi un suspiro. Suena a cuando por fin uno llora. La NBLA nos dice a quién se lo contó: «Te manifesté». Desahogarse con cualquiera alivia un rato. David encontró descanso porque se lo dijo al único que podía perdonarlo.",
+      "id": "salmos32-joya-03",
       "msg": {
-        "en": "“Then I let it all out;”",
-        "es": "“Entonces lo saqué todo;”"
+        "en": "\"Then I let it all out;\"",
+        "es": "\"Entonces lo saqué todo;\""
       },
       "nblaRefs": [
         {
@@ -69,15 +55,15 @@
           "verseId": "salmos32-nbla-05"
         }
       ],
-      "order": 4,
+      "order": 3,
       "range": "5"
     },
     {
-      "explanation": "Dios no solo perdona; rodea al perdonado con la celebración de Su rescate. La NBLA fija la imagen central de cánticos de liberación alrededor de David. MSG la vuelve tangible como guirnaldas de hosannas colocadas sobre quien ha sido rescatado. La imagen comunica celebración y honra, pero la doctrina permanece anclada en que Dios preserva y libera.",
-      "id": "salmos32-joya-05",
+      "explanation": "Peterson pone a David en una isla, recibido con collares de flores. Un hombre que esperaba un castigo se encuentra con una bienvenida. La NBLA dice que los cantos lo rodean. ¿Quién está cantando? Quizá el mismo Dios, contento de tenerlo de vuelta. Sofonías también lo oyó cantar por Su pueblo (Sofonías 3:17).",
+      "id": "salmos32-joya-04",
       "msg": {
-        "en": "“throws garlands of hosannas around my neck.”",
-        "es": "“me cuelga al cuello guirnaldas de hosannas.”"
+        "en": "\"throws garlands of hosannas around my neck.\"",
+        "es": "\"me cuelga al cuello guirnaldas de hosannas.\""
       },
       "nblaRefs": [
         {
@@ -87,33 +73,15 @@
           "verseId": "salmos32-nbla-07"
         }
       ],
-      "order": 5,
+      "order": 4,
       "range": "7"
     },
     {
-      "explanation": "La dirección de Dios es personal, atenta y clara. La NBLA revela que Dios aconseja con Sus ojos puestos en la persona. MSG presenta esa atención como una conversación franca, cara a cara. La imagen no debe interpretarse físicamente; expresa el cuidado consciente con el que Dios guía a quien se dispone a aprender.",
-      "id": "salmos32-joya-06",
+      "explanation": "La NBLA nos ubica en el centro de un círculo. Peterson nos hace girar para comprobarlo. Miro atrás, hacia lo que hice, y ahí está Su amor. Miro adelante y también está. El que vivía pendiente de que no lo descubrieran ahora se encuentra, por donde mire, con que lo quieren.",
+      "id": "salmos32-joya-05",
       "msg": {
-        "en": "“I’m looking you in the eye and giving it to you straight:”",
-        "es": "“te miro directamente a los ojos y te hablo con toda franqueza:”"
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos32-nbla-08b"
-          ],
-          "verseId": "salmos32-nbla-08"
-        }
-      ],
-      "order": 6,
-      "range": "8"
-    },
-    {
-      "explanation": "La misericordia de Dios rodea a quien deposita su confianza en Él. La NBLA establece que la respuesta humana es confiar y la acción divina es rodear con misericordia. MSG comunica esa realidad como descubrir el amor de Dios en cada dirección. No significa que toda circunstancia será agradable, sino que ninguna circunstancia coloca al creyente fuera del alcance de Su misericordia.",
-      "id": "salmos32-joya-07",
-      "msg": {
-        "en": "“GOD -affirmers find themselves loved every time they turn around.”",
-        "es": "“quienes le dicen sí a DIOS descubren que Su amor los rodea cada vez que vuelven la mirada.”"
+        "en": "\"find themselves loved every time they turn around.\"",
+        "es": "\"descubren que Su amor los rodea cada vez que vuelven la mirada.\""
       },
       "nblaRefs": [
         {
@@ -123,7 +91,7 @@
           "verseId": "salmos32-nbla-10"
         }
       ],
-      "order": 7,
+      "order": 5,
       "range": "10"
     }
   ],
@@ -302,9 +270,21 @@
   ],
   "nblaVerses": [
     {
+      "clauses": [
+        {
+          "id": "salmos32-nbla-01a",
+          "order": 1,
+          "text": "¡Cuán bienaventurado es aquel cuya transgresión es perdonada,"
+        },
+        {
+          "id": "salmos32-nbla-01b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Cuyo pecado es cubierto!"
+        }
+      ],
       "id": "salmos32-nbla-01",
-      "number": 1,
-      "text": "¡Cuán bienaventurado es aquel cuya transgresión es perdonada,\nCuyo pecado es cubierto!"
+      "number": 1
     },
     {
       "id": "salmos32-nbla-02",
@@ -338,13 +318,13 @@
         {
           "id": "salmos32-nbla-05a",
           "order": 1,
-          "text": "Te manifesté mi pecado,\nY no encubrí mi iniquidad."
+          "text": "Te manifesté mi pecado,"
         },
         {
           "id": "salmos32-nbla-05b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Dije: «Confesaré mis transgresiones al SEÑOR»;\nY Tú perdonaste la culpa de mi pecado. (Selah)"
+          "text": "Y no encubrí mi iniquidad.\nDije: «Confesaré mis transgresiones al SEÑOR»;\nY Tú perdonaste la culpa de mi pecado. (Selah)"
         }
       ],
       "id": "salmos32-nbla-05",
@@ -379,21 +359,9 @@
       "number": 7
     },
     {
-      "clauses": [
-        {
-          "id": "salmos32-nbla-08a",
-          "order": 1,
-          "text": "Yo te haré saber y te enseñaré el camino en que debes andar;"
-        },
-        {
-          "id": "salmos32-nbla-08b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Te aconsejaré con Mis ojos puestos en ti."
-        }
-      ],
       "id": "salmos32-nbla-08",
-      "number": 8
+      "number": 8,
+      "text": "Yo te haré saber y te enseñaré el camino en que debes andar;\nTe aconsejaré con Mis ojos puestos en ti."
     },
     {
       "id": "salmos32-nbla-09",
@@ -405,13 +373,13 @@
         {
           "id": "salmos32-nbla-10a",
           "order": 1,
-          "text": "Muchos son los dolores del impío,"
+          "text": "Muchos son los dolores del impío,\nPero al que confía en el SEÑOR,"
         },
         {
           "id": "salmos32-nbla-10b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Pero al que confía en el SEÑOR, la misericordia lo rodeará."
+          "separatorBefore": " ",
+          "text": "la misericordia lo rodeará."
         }
       ],
       "id": "salmos32-nbla-10",

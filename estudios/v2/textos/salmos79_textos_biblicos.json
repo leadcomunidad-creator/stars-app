@@ -5,25 +5,25 @@
   ],
   "jewels": [
     {
-      "explanation": "La Escritura reconoce que la destrucción material y comunitaria tiene un peso espiritual real. La NBLA fija la condición de Jerusalén como una ciudad en ruinas, mientras MSG hace visible el montón de escombros dejado por los invasores. La imagen no permite reducir toda crisis institucional a este episodio histórico, pero sí legitima el duelo cuando espacios, memorias y vidas son violentamente destruidos.",
+      "explanation": "El noticiero dijo «varias personas» y pasó al fútbol. En una casa una mujer se quedó de pie frente a la pantalla, diciendo un nombre. Uno solo. Completo, con los dos apellidos.",
       "id": "salmos79-joya-01",
       "msg": {
-        "en": "\"left Jerusalem a pile of rubble!\"",
-        "es": "\"dejaron Jerusalén convertida en un montón de escombros.\""
+        "en": "\"like buckets of water\"",
+        "es": "\"como baldes de agua\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos79-nbla-01b"
+            "salmos79-nbla-03a"
           ],
-          "verseId": "salmos79-nbla-01"
+          "verseId": "salmos79-nbla-03"
         }
       ],
       "order": 1,
-      "range": "1-4"
+      "range": "3"
     },
     {
-      "explanation": "La fe puede preguntar cuánto durará el sufrimiento sin abandonar la relación con Dios. La NBLA dirige la pregunta hacia la duración de Su ira, y MSG expresa el agotamiento de una comunidad que ya no sabe cuánto más puede soportar. El texto no ofrece una fecha inmediata para el final de la crisis; muestra que la espera puede llevarse honestamente delante del Señor.",
+      "explanation": "En la pared del cuarto llevaba la cuenta con palitos. Se le acabó la pared. Siguió por el techo, acostado, con un lápiz de ojos que le prestó la hermana.",
       "id": "salmos79-joya-02",
       "msg": {
         "en": "\"How long do we have to put up with this, GOD?\"",
@@ -38,14 +38,14 @@
         }
       ],
       "order": 2,
-      "range": "5-7"
+      "range": "5"
     },
     {
-      "explanation": "La compasión de Dios es la esperanza de quienes han llegado al límite de sus fuerzas. La NBLA presenta a la comunidad abatida pidiendo que la misericordia salga pronto a su encuentro. MSG convierte esa desesperación en la imagen de alguien que ya no tiene más cuerda de la cual sostenerse. La ampliación no enseña que Dios siempre responderá según la urgencia humana, pero confirma que podemos pedirle que se apresure.",
+      "explanation": "Se quedó en el piso del baño porque el piso estaba fresco. El perro abrió la puerta con el hocico, dio dos vueltas y se le acostó encima de los pies.",
       "id": "salmos79-joya-03",
       "msg": {
-        "en": "\"Hurry up and help us; we’re at the end of our rope.\"",
-        "es": "\"Apresúrate a ayudarnos; estamos al límite.\""
+        "en": "\"we’re at the end of our rope\"",
+        "es": "\"estamos al límite\""
       },
       "nblaRefs": [
         {
@@ -56,43 +56,43 @@
         }
       ],
       "order": 3,
-      "range": "8-10"
+      "range": "8"
     },
     {
-      "explanation": "La salvación del pueblo está vinculada con la gloria del nombre de Dios. La NBLA fija el fundamento de la petición: el Señor debe actuar por Su propio nombre. MSG vuelve visible la dimensión pública del conflicto al hablar de Su reputación. La frase no significa que Dios dependa de la opinión humana; expresa que las naciones están interpretando los acontecimientos y que la restauración revelará quién es realmente el Dios de salvación.",
+      "explanation": "El vecino de celda no hablaba español. Por las noches suspiraba. Desde el otro lado de la pared él le contestaba con un golpecito. En un año tuvieron una conversación larguísima.",
       "id": "salmos79-joya-04",
       "msg": {
-        "en": "\"Your reputation is on the line.\"",
-        "es": "\"Tu reputación está en juego.\""
+        "en": "\"Give groaning prisoners a hearing\"",
+        "es": "\"Escucha a los prisioneros que gimen\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos79-nbla-09b"
+            "salmos79-nbla-11a"
           ],
-          "verseId": "salmos79-nbla-09"
+          "verseId": "salmos79-nbla-11"
         }
       ],
       "order": 4,
-      "range": "8-10"
+      "range": "11"
     },
     {
-      "explanation": "El pacto permite que una comunidad devastada continúe llamándose pueblo de Dios. La NBLA utiliza la imagen pastoral de las ovejas de Su prado, mientras MSG hace explícitos el amor y el cuidado que sostienen esa identidad. La frase no elimina la disciplina ni las consecuencias del pecado; afirma que la última intención del Pastor no es abandonar para siempre a Su rebaño.",
+      "explanation": "Le dieron un plátano y dijo gracias. Le dieron la cuchara y dijo gracias. Le quitaron el babero y dijo gracias. Tenía año y medio, y no sabía otra palabra.",
       "id": "salmos79-joya-05",
       "msg": {
-        "en": "\"Then we, your people, the ones you love and care for,\"",
-        "es": "\"Entonces nosotros, Tu pueblo, los que amas y cuidas,\""
+        "en": "\"will thank you over and over and over\"",
+        "es": "\"te daremos gracias una y otra y otra vez\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos79-nbla-13a"
+            "salmos79-nbla-13b"
           ],
           "verseId": "salmos79-nbla-13"
         }
       ],
       "order": 5,
-      "range": "11-13"
+      "range": "13"
     }
   ],
   "meta": {
@@ -201,21 +201,9 @@
   ],
   "nblaVerses": [
     {
-      "clauses": [
-        {
-          "id": "salmos79-nbla-01a",
-          "order": 1,
-          "text": "Oh Dios, las naciones han invadido Tu heredad;\nHan profanado Tu santo templo;"
-        },
-        {
-          "id": "salmos79-nbla-01b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Han dejado a Jerusalén en ruinas."
-        }
-      ],
       "id": "salmos79-nbla-01",
-      "number": 1
+      "number": 1,
+      "text": "Oh Dios, las naciones han invadido Tu heredad;\nHan profanado Tu santo templo;\nHan dejado a Jerusalén en ruinas."
     },
     {
       "id": "salmos79-nbla-02",
@@ -223,9 +211,21 @@
       "text": "Han dado los cadáveres de Tus siervos por comida a las aves del cielo,\nLa carne de Tus santos a las fieras de la tierra."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos79-nbla-03a",
+          "order": 1,
+          "text": "Como agua han derramado su sangre"
+        },
+        {
+          "id": "salmos79-nbla-03b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "alrededor de Jerusalén;\nY no hubo quien les diera sepultura."
+        }
+      ],
       "id": "salmos79-nbla-03",
-      "number": 3,
-      "text": "Como agua han derramado su sangre alrededor de Jerusalén;\nY no hubo quien les diera sepultura."
+      "number": 3
     },
     {
       "id": "salmos79-nbla-04",
@@ -237,13 +237,13 @@
         {
           "id": "salmos79-nbla-05a",
           "order": 1,
-          "text": "¿Hasta cuándo, SEÑOR? ¿Estarás enojado para siempre?"
+          "text": "¿Hasta cuándo, SEÑOR?"
         },
         {
           "id": "salmos79-nbla-05b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "¿Arderán como fuego Tus celos?"
+          "separatorBefore": " ",
+          "text": "¿Estarás enojado para siempre?\n¿Arderán como fuego Tus celos?"
         }
       ],
       "id": "salmos79-nbla-05",
@@ -264,40 +264,22 @@
         {
           "id": "salmos79-nbla-08a",
           "order": 1,
-          "text": "No recuerdes contra nosotros las iniquidades de nuestros antepasados;"
+          "text": "No recuerdes contra nosotros las iniquidades de nuestros antepasados;\nVenga pronto a nuestro encuentro Tu compasión,"
         },
         {
           "id": "salmos79-nbla-08b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Venga pronto a nuestro encuentro Tu compasión,\nPorque estamos muy abatidos."
+          "text": "Porque estamos muy abatidos."
         }
       ],
       "id": "salmos79-nbla-08",
       "number": 8
     },
     {
-      "clauses": [
-        {
-          "id": "salmos79-nbla-09a",
-          "order": 1,
-          "text": "Ayúdanos, oh Dios de nuestra salvación,"
-        },
-        {
-          "id": "salmos79-nbla-09b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Por la gloria de Tu nombre;"
-        },
-        {
-          "id": "salmos79-nbla-09c",
-          "order": 3,
-          "separatorBefore": "\n",
-          "text": "Líbranos y perdona nuestros pecados por amor de Tu nombre."
-        }
-      ],
       "id": "salmos79-nbla-09",
-      "number": 9
+      "number": 9,
+      "text": "Ayúdanos, oh Dios de nuestra salvación,\nPor la gloria de Tu nombre;\nLíbranos y perdona nuestros pecados por amor de Tu nombre."
     },
     {
       "id": "salmos79-nbla-10",
@@ -305,9 +287,20 @@
       "text": "¿Por qué han de decir las naciones: «¿Dónde está su Dios?».\nSea notoria entre las naciones, a nuestra vista,\nLa venganza por la sangre derramada de Tus siervos."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos79-nbla-11a",
+          "order": 1,
+          "text": "Llegue a Tu presencia el gemido del cautivo"
+        },
+        {
+          "id": "salmos79-nbla-11b",
+          "order": 2,
+          "text": ";\nConforme a la grandeza de Tu poder preserva a los condenados a muerte."
+        }
+      ],
       "id": "salmos79-nbla-11",
-      "number": 11,
-      "text": "Llegue a Tu presencia el gemido del cautivo;\nConforme a la grandeza de Tu poder preserva a los condenados a muerte."
+      "number": 11
     },
     {
       "id": "salmos79-nbla-12",
@@ -325,7 +318,12 @@
           "id": "salmos79-nbla-13b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Te daremos gracias para siempre;\nA todas las generaciones hablaremos de Tu alabanza."
+          "text": "Te daremos gracias para siempre"
+        },
+        {
+          "id": "salmos79-nbla-13c",
+          "order": 3,
+          "text": ";\nA todas las generaciones hablaremos de Tu alabanza."
         }
       ],
       "id": "salmos79-nbla-13",

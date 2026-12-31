@@ -1,0 +1,327 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "Le mostraron la ecografía, y la oyó por el teléfono, y vio las fotos. En la puerta le pusieron la nieta en los brazos. «Ah», dijo la señora, «pesa».",
+      "id": "1-juan1-joya-01",
+      "msg": {
+        "en": "\"verified it with our own hands\"",
+        "es": "\"lo comprobamos con nuestras propias manos\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-juan1-nbla-01b"
+          ],
+          "verseId": "1-juan1-nbla-01"
+        }
+      ],
+      "order": 1,
+      "range": "1-2"
+    },
+    {
+      "explanation": "Había visto esa película nueve veces. La décima la vio de lado, mirándole la cara a su hermana, que no sabía lo que venía.",
+      "id": "1-juan1-joya-02",
+      "msg": {
+        "en": "\"Your joy will double our joy!\"",
+        "es": "\"¡La alegría de ustedes duplicará la nuestra!\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-juan1-nbla-04b"
+          ],
+          "verseId": "1-juan1-nbla-04"
+        }
+      ],
+      "order": 2,
+      "range": "3-4"
+    },
+    {
+      "explanation": "La niña metió la linterna debajo de la cama del abuelo buscando monstruos. Había unas pantuflas, un dominó y una caja de galletas con el nombre de ella.",
+      "id": "1-juan1-joya-03",
+      "msg": {
+        "en": "\"there’s not a trace of darkness in him\"",
+        "es": "\"no hay en Él ni rastro de oscuridad\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-juan1-nbla-05b"
+          ],
+          "verseId": "1-juan1-nbla-05"
+        }
+      ],
+      "order": 3,
+      "range": "5"
+    },
+    {
+      "explanation": "El muchacho llamó a las tres de la mañana desde una estación de policía. «Ya voy», dijo el papá. Llegó en pijama. Traía una chaqueta de más.",
+      "id": "1-juan1-joya-04",
+      "msg": {
+        "en": "\"he won’t let us down\"",
+        "es": "\"Él no nos va a fallar\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-juan1-nbla-09b"
+          ],
+          "verseId": "1-juan1-nbla-09"
+        }
+      ],
+      "order": 4,
+      "range": "8-10"
+    },
+    {
+      "explanation": "«¿Quién rompió la lámpara?». Se demoró todo el almuerzo. «Yo», dijo, y repitió arroz.",
+      "id": "1-juan1-joya-05",
+      "msg": {
+        "en": "\"if we admit our sins\"",
+        "es": "\"si reconocemos nuestros pecados\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-juan1-nbla-09a"
+          ],
+          "verseId": "1-juan1-nbla-09"
+        }
+      ],
+      "order": 5,
+      "range": "8-10"
+    }
+  ],
+  "meta": {
+    "book": "1 Juan",
+    "bookId": "1-juan",
+    "chapter": 1,
+    "studyId": "1-juan-1"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "1-juan1-msg-01",
+      "msg": {
+        "en": "From the very first day, we were there, taking it all in—we heard it with our own ears, saw it with our own eyes, verified it with our own hands. The Word of Life appeared right before our eyes; we saw it happen! And now we’re telling you in most sober prose that what we witnessed was, incredibly, this: The infinite Life of God himself took shape before us.",
+        "es": "Desde el primer día estuvimos ahí, sin perdernos nada: lo oímos con nuestros propios oídos, lo vimos con nuestros propios ojos, lo comprobamos con nuestras propias manos. La Palabra de Vida apareció justo delante de nosotros; ¡lo vimos pasar! Y ahora les contamos, con las palabras más sobrias, que lo que presenciamos fue, por increíble que parezca, esto: la Vida infinita de Dios mismo tomó forma ante nosotros."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan1-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan1-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "3-4",
+      "id": "1-juan1-msg-02",
+      "msg": {
+        "en": "We saw it, we heard it, and now we’re telling you so you can experience it along with us, this experience of communion with the Father and his Son, Jesus Christ. Our motive for writing is simply this: We want you to enjoy this, too. Your joy will double our joy!",
+        "es": "Lo vimos, lo oímos, y ahora se lo contamos para que lo vivan junto con nosotros, esta experiencia de comunión con el Padre y con Su Hijo, Jesucristo. El motivo por el que escribimos es sencillo: queremos que ustedes también disfruten de esto. ¡La alegría de ustedes duplicará la nuestra!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan1-nbla-03"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan1-nbla-04"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "5",
+      "id": "1-juan1-msg-03",
+      "msg": {
+        "en": "This, in essence, is the message we heard from Christ and are passing on to you: God is light, pure light; there’s not a trace of darkness in him.",
+        "es": "Este es, en esencia, el mensaje que le oímos a Cristo y que les pasamos a ustedes: Dios es luz, pura luz; no hay en Él ni rastro de oscuridad."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan1-nbla-05"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "6-7",
+      "id": "1-juan1-msg-04",
+      "msg": {
+        "en": "If we claim that we experience a shared life with him and continue to stumble around in the dark, we’re obviously lying through our teeth—we’re not living what we claim. But if we walk in the light, God himself being the light, we also experience a shared life with one another, as the sacrificed blood of Jesus, God’s Son, purges all our sin.",
+        "es": "Si decimos que compartimos la vida con Él y seguimos dando tumbos en la oscuridad, es obvio que mentimos con todos los dientes: no vivimos lo que decimos. Pero si caminamos en la luz, y Dios mismo es la luz, también compartimos la vida unos con otros, mientras la sangre sacrificada de Jesús, el Hijo de Dios, limpia todo nuestro pecado."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan1-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan1-nbla-07"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "8-10",
+      "id": "1-juan1-msg-05",
+      "msg": {
+        "en": "If we claim that we’re free of sin, we’re only fooling ourselves. A claim like that is errant nonsense. On the other hand, if we admit our sins—make a clean breast of them—he won’t let us down; he’ll be true to himself. He’ll forgive our sins and purge us of all wrongdoing. If we claim that we’ve never sinned, we out-and-out contradict God—make a liar out of him. A claim like that only shows off our ignorance of God.",
+        "es": "Si decimos que estamos libres de pecado, solo nos engañamos a nosotros mismos. Decir eso es un disparate. En cambio, si reconocemos nuestros pecados, si los decimos con toda franqueza, Él no nos va a fallar; será fiel a lo que Él es. Perdonará nuestros pecados y nos limpiará de todo lo malo que hemos hecho. Si decimos que nunca hemos pecado, contradecimos a Dios de frente y lo hacemos quedar como mentiroso. Decir eso solo muestra lo poco que conocemos a Dios."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan1-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan1-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan1-nbla-10"
+        }
+      ],
+      "order": 5
+    }
+  ],
+  "nblaVerses": [
+    {
+      "clauses": [
+        {
+          "id": "1-juan1-nbla-01a",
+          "order": 1,
+          "text": "Lo que existía desde el principio, lo que hemos oído, lo que hemos visto con nuestros propios ojos, lo que hemos contemplado y"
+        },
+        {
+          "id": "1-juan1-nbla-01b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "lo que han tocado nuestras manos"
+        },
+        {
+          "id": "1-juan1-nbla-01c",
+          "order": 3,
+          "text": ", esto escribimos acerca del Verbo de vida."
+        }
+      ],
+      "id": "1-juan1-nbla-01",
+      "number": 1
+    },
+    {
+      "id": "1-juan1-nbla-02",
+      "number": 2,
+      "text": "Y la vida se manifestó. Nosotros la hemos visto, y damos testimonio y les anunciamos a ustedes la vida eterna que estaba con el Padre y se manifestó a nosotros."
+    },
+    {
+      "id": "1-juan1-nbla-03",
+      "number": 3,
+      "text": "Lo que hemos visto y oído les proclamamos también a ustedes, para que también ustedes tengan comunión con nosotros. En verdad nuestra comunión es con el Padre y con Su Hijo Jesucristo."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-juan1-nbla-04a",
+          "order": 1,
+          "text": "Les escribimos estas cosas"
+        },
+        {
+          "id": "1-juan1-nbla-04b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "para que nuestro gozo sea completo."
+        }
+      ],
+      "id": "1-juan1-nbla-04",
+      "number": 4
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-juan1-nbla-05a",
+          "order": 1,
+          "text": "Y este es el mensaje que hemos oído de Él y que les anunciamos: Dios es Luz, y"
+        },
+        {
+          "id": "1-juan1-nbla-05b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "en Él no hay ninguna tiniebla."
+        }
+      ],
+      "id": "1-juan1-nbla-05",
+      "number": 5
+    },
+    {
+      "id": "1-juan1-nbla-06",
+      "number": 6,
+      "text": "Si decimos que tenemos comunión con Él, pero andamos en tinieblas, mentimos y no practicamos la verdad."
+    },
+    {
+      "id": "1-juan1-nbla-07",
+      "number": 7,
+      "text": "Pero si andamos en la Luz, como Él está en la Luz, tenemos comunión los unos con los otros, y la sangre de Jesús Su Hijo nos limpia de todo pecado."
+    },
+    {
+      "id": "1-juan1-nbla-08",
+      "number": 8,
+      "text": "Si decimos que no tenemos pecado, nos engañamos a nosotros mismos y la verdad no está en nosotros."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-juan1-nbla-09a",
+          "order": 1,
+          "text": "Si confesamos nuestros pecados"
+        },
+        {
+          "id": "1-juan1-nbla-09b",
+          "order": 2,
+          "text": ", Él es fiel y justo para perdonarnos"
+        },
+        {
+          "id": "1-juan1-nbla-09c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "los pecados y para limpiarnos de toda maldad."
+        }
+      ],
+      "id": "1-juan1-nbla-09",
+      "number": 9
+    },
+    {
+      "id": "1-juan1-nbla-10",
+      "number": 10,
+      "text": "Si decimos que no hemos pecado, lo hacemos a Él mentiroso y Su palabra no está en nosotros."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

@@ -5,45 +5,47 @@
   ],
   "jewels": [
     {
-      "explanation": "La maldad puede dominar una circunstancia, pero la misericordia de Dios conserva la autoridad final. La NBLA establece su constancia; MSG expresa pastoralmente que esa misericordia termina imponiéndose sobre la arrogancia del destructor. La frase no promete que todo daño desaparecerá inmediatamente, sino que el mal nunca desplaza a Dios del gobierno de la historia.",
+      "explanation": "La tía solo dijo: «¿Vas a repetir?». La niña tenía once años y la cuchara en el aire. Hoy tiene cincuenta y tres, y en las fiestas sigue diciendo que ya comió.",
       "id": "salmos52-joya-01",
       "msg": {
-        "en": "“God’s mercy carries the day.”",
-        "es": "“La misericordia de Dios termina prevaleciendo.”"
+        "en": "\"your tongue cuts razor-sharp\"",
+        "es": "\"tu lengua corta como una navaja afilada\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos52-nbla-01b"
+            "salmos52-nbla-02b"
           ],
-          "verseId": "salmos52-nbla-01"
-        }
-      ],
-      "order": 1,
-      "range": "1-4"
-    },
-    {
-      "explanation": "Las palabras pueden producir destrucción deliberada. La NBLA confirma que la lengua de Doeg trama y que el engaño se ha convertido en una obra cuidadosamente elaborada. MSG vuelve visible la peligrosidad de esa lengua mediante la imagen de una navaja afilada. El texto no enseña que toda palabra equivocada sea equivalente a asesinato, sino que la mentira intencional puede servir directamente a sistemas de violencia.",
-      "id": "salmos52-joya-02",
-      "msg": {
-        "en": "“your tongue cuts razor-sharp, artisan in lies.”",
-        "es": "“tu lengua corta como una navaja afilada, artesano del engaño.”"
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
           "verseId": "salmos52-nbla-02"
         }
       ],
-      "order": 2,
-      "range": "1-4"
+      "order": 1,
+      "range": "1-2"
     },
     {
-      "explanation": "La fuerza del mal carece de permanencia delante de Dios. La NBLA establece la sentencia de desarraigo; MSG conserva la misma imagen y enfatiza que la remoción será completa. El juicio responde al contraste del salmo: quien construyó su vida arrancando la seguridad de otros descubrirá que él mismo no posee raíces capaces de sostenerlo.",
+      "explanation": "Vendía los pollitos teñidos y juraba que salían así del huevo. Llovió. Quedaron catorce pollitos amarillos, un charco rosado y un señor mirando para otro lado.",
+      "id": "salmos52-joya-02",
+      "msg": {
+        "en": "\"you call black white\"",
+        "es": "\"llamas blanco a lo negro\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos52-nbla-03b"
+          ],
+          "verseId": "salmos52-nbla-03"
+        }
+      ],
+      "order": 2,
+      "range": "3"
+    },
+    {
+      "explanation": "Cortó la maleza a ras durante diez veranos. En el once se arrodilló y metió la mano. Lo que salió era más largo que el jardín.",
       "id": "salmos52-joya-03",
       "msg": {
-        "en": "“Pull you up by the roots from the land of life.”",
-        "es": "“te arrancará de raíz de la tierra de los vivientes.”"
+        "en": "\"Pull you up by the roots\"",
+        "es": "\"te arrancará de raíz\""
       },
       "nblaRefs": [
         {
@@ -57,11 +59,11 @@
       "range": "5"
     },
     {
-      "explanation": "El problema decisivo de Doeg es el refugio que escogió. La NBLA define su negativa a hacer de Dios su seguridad y su confianza en las riquezas. MSG traduce esa elección mediante un lenguaje directo y cotidiano. El texto no condena simplemente la posesión de recursos; denuncia la confianza que reemplaza a Dios y usa la abundancia para fortalecer el mal.",
+      "explanation": "Apostó el sueldo a uno que se llamaba Relámpago. Relámpago llegó de último y, al pasar por la tribuna, se detuvo a comer.",
       "id": "salmos52-joya-04",
       "msg": {
-        "en": "“trusted in big money”",
-        "es": "“confió en su gran fortuna”"
+        "en": "\"Big Man bet on the wrong horse\"",
+        "es": "\"apostó por el caballo equivocado\""
       },
       "nblaRefs": [
         {
@@ -72,19 +74,19 @@
         }
       ],
       "order": 4,
-      "range": "6-7"
+      "range": "7"
     },
     {
-      "explanation": "La verdadera estabilidad proviene de permanecer en la presencia de Dios. La NBLA fija la imagen del olivo verde; MSG añade la sensación de crecimiento y vigor. David no afirma que sea indestructible por naturaleza, sino que su vida permanece porque está arraigada en la misericordia de Dios.",
+      "explanation": "Al bisabuelo le dijeron que para qué sembraba eso, si a los ochenta no lo iba a ver. «Por el olor», dijo. Tenía las uñas negras.",
       "id": "salmos52-joya-05",
       "msg": {
-        "en": "“And I’m an olive tree, growing green in God’s house.”",
-        "es": "“Pero yo soy como un olivo, verde y vigoroso en la casa de Dios.”"
+        "en": "\"I’m an olive tree, growing green\"",
+        "es": "\"yo soy como un olivo, verde y vigoroso\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos52-nbla-08a"
+            "salmos52-nbla-08b"
           ],
           "verseId": "salmos52-nbla-08"
         }
@@ -194,31 +196,53 @@
   ],
   "nblaVerses": [
     {
+      "id": "salmos52-nbla-01",
+      "number": 1,
+      "text": "¿Por qué te glorías del mal, oh poderoso?\nLa misericordia de Dios es constante."
+    },
+    {
       "clauses": [
         {
-          "id": "salmos52-nbla-01a",
+          "id": "salmos52-nbla-02a",
           "order": 1,
-          "text": "¿Por qué te glorías del mal, oh poderoso?"
+          "text": "Tu lengua trama destrucción"
         },
         {
-          "id": "salmos52-nbla-01b",
+          "id": "salmos52-nbla-02b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "La misericordia de Dios es constante."
+          "text": "Como afilada navaja"
+        },
+        {
+          "id": "salmos52-nbla-02c",
+          "order": 3,
+          "text": ", oh artífice de engaño."
         }
       ],
-      "id": "salmos52-nbla-01",
-      "number": 1
-    },
-    {
       "id": "salmos52-nbla-02",
-      "number": 2,
-      "text": "Tu lengua trama destrucción\nComo afilada navaja, oh artífice de engaño."
+      "number": 2
     },
     {
+      "clauses": [
+        {
+          "id": "salmos52-nbla-03a",
+          "order": 1,
+          "text": "Amas el mal más que el bien,"
+        },
+        {
+          "id": "salmos52-nbla-03b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "La mentira más que decir lo que es justo"
+        },
+        {
+          "id": "salmos52-nbla-03c",
+          "order": 3,
+          "text": ". (Selah)"
+        }
+      ],
       "id": "salmos52-nbla-03",
-      "number": 3,
-      "text": "Amas el mal más que el bien,\nLa mentira más que decir lo que es justo. (Selah)"
+      "number": 3
     },
     {
       "id": "salmos52-nbla-04",
@@ -230,19 +254,18 @@
         {
           "id": "salmos52-nbla-05a",
           "order": 1,
-          "text": "Pero Dios te destruirá para siempre;\nTe arrebatará y te arrancará de tu tienda,"
+          "text": "Pero Dios te destruirá para siempre;\nTe arrebatará y te arrancará de tu tienda,\nY"
         },
         {
           "id": "salmos52-nbla-05b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Y te desarraigará de la tierra de los vivientes."
+          "separatorBefore": " ",
+          "text": "te desarraigará de la tierra de los vivientes"
         },
         {
           "id": "salmos52-nbla-05c",
           "order": 3,
-          "separatorBefore": " ",
-          "text": "(Selah)"
+          "text": ". (Selah)"
         }
       ],
       "id": "salmos52-nbla-05",
@@ -258,13 +281,13 @@
         {
           "id": "salmos52-nbla-07a",
           "order": 1,
-          "text": "«Ese es el hombre que no quiso hacer de Dios su refugio,"
+          "text": "«Ese es el hombre que no quiso hacer de Dios su refugio,\nSino que"
         },
         {
           "id": "salmos52-nbla-07b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Sino que confió en la abundancia de sus riquezas"
+          "separatorBefore": " ",
+          "text": "confió en la abundancia de sus riquezas"
         },
         {
           "id": "salmos52-nbla-07c",
@@ -281,13 +304,18 @@
         {
           "id": "salmos52-nbla-08a",
           "order": 1,
-          "text": "Pero yo soy como olivo verde en la casa de Dios;"
+          "text": "Pero"
         },
         {
           "id": "salmos52-nbla-08b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "En la misericordia de Dios confío eternamente y para siempre."
+          "separatorBefore": " ",
+          "text": "yo soy como olivo verde en la casa de Dios"
+        },
+        {
+          "id": "salmos52-nbla-08c",
+          "order": 3,
+          "text": ";\nEn la misericordia de Dios confío eternamente y para siempre."
         }
       ],
       "id": "salmos52-nbla-08",

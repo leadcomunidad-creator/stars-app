@@ -5,15 +5,17 @@
   ],
   "jewels": [
     {
-      "explanation": "La comunión cristiana comienza recibiendo a quienes Dios ha unido a Cristo, aunque todavía no compartan nuestras conclusiones. La NBLA establece que la acogida no debe convertirse en una oportunidad para juzgar opiniones. MSG vuelve visible esa acogida mediante la imagen de los brazos abiertos. El límite es importante: Pablo habla de asuntos discutibles de conciencia, no de llamar aceptable lo que contradice claramente el evangelio.",
+      "explanation": "Hay un señor que no soporta las fiestas. Uno cree que es amargado. Un día cuenta cómo eran las fiestas en su casa, cuando el papá llegaba. Desde entonces uno le baja el volumen sin que lo pida.",
       "id": "romanos14-joya-01",
       "msg": {
-        "en": "“Welcome with open arms fellow believers who don’t see things the way you do.”",
-        "es": "“Reciban con los brazos abiertos a los creyentes que no ven las cosas como ustedes.”"
+        "en": "\"Remember, they have their own history to deal with. Treat them gently.\"",
+        "es": "\"Recuerden que cada uno carga con su propia historia. Trátenlos con delicadeza.\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "romanos14-nbla-01a"
+          ],
           "verseId": "romanos14-nbla-01"
         }
       ],
@@ -21,11 +23,11 @@
       "range": "1"
     },
     {
-      "explanation": "Dios es quien concede pertenencia y recibe a Sus siervos. La NBLA fija el fundamento teológico: el otro ha sido aceptado por Dios. MSG convierte esa verdad en una mesa donde ambos son invitados. La imagen no significa que todas las creencias sean igualmente verdaderas; significa que las diferencias sobre alimentos no autorizan a expulsar de la comunión a quien el Señor recibió.",
+      "explanation": "En las familias grandes siempre hay dos que no se pasan. La abuela los sienta frente a frente, porque es su mesa y los quiere a los dos. Se sirve la sopa, y ella los mira comer.",
       "id": "romanos14-joya-02",
       "msg": {
-        "en": "“God, after all, invited them both to the table.”",
-        "es": "“Después de todo, Dios invitó a ambos a la mesa.”"
+        "en": "\"God, after all, invited them both to the table.\"",
+        "es": "\"Después de todo, Dios invitó a ambos a la mesa.\""
       },
       "nblaRefs": [
         {
@@ -39,88 +41,58 @@
       "range": "2-4"
     },
     {
-      "explanation": "La conciencia del creyente pertenece al Señor. La NBLA declara que la vida y la muerte están bajo Su posesión; MSG muestra que esa rendición de cuentas atraviesa toda la existencia y nos libera de la tiranía mutua. Esto no elimina la responsabilidad comunitaria ni la corrección bíblica, pero impide que una persona se convierta en dueña de la conciencia de otra.",
+      "explanation": "Peterson metió el brócoli en la Biblia, y se nota que se divirtió. Uno da gracias por la carne, el otro por la verdura, y arriba se oyen dos «gracias» que suenan igual. El menú no pasa del techo.",
       "id": "romanos14-joya-03",
       "msg": {
-        "en": "“It’s God we are answerable to—all the way from life to death and everything in between—not each other.”",
-        "es": "“Es a Dios a quien rendimos cuentas —desde la vida hasta la muerte y en todo lo que hay entre ambas—, no unos ante otros.”"
+        "en": "\"thank God for broccoli\"",
+        "es": "\"denle gracias por el brócoli\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "romanos14-nbla-08b"
+            "romanos14-nbla-06b"
           ],
-          "verseId": "romanos14-nbla-08"
+          "verseId": "romanos14-nbla-06"
         }
       ],
       "order": 3,
       "range": "6-9"
     },
     {
-      "explanation": "El juicio final pertenece a Dios y llama a cada persona a una responsabilidad humilde sobre su propia vida. La NBLA afirma que cada uno dará cuenta de sí mismo; MSG traduce esa responsabilidad en la imagen cotidiana de tener las manos llenas. La frase no promueve indiferencia ante el pecado del otro, sino que confronta la crítica condescendiente y la pretensión de ocupar el tribunal divino.",
+      "explanation": "En ese «de lo que ya es» está toda la ternura. Peterson sabe que el de al lado viene cargado, aunque salude sonriendo. Quizá lo que podemos hacer hoy por él es correr la silla para que pase.",
       "id": "romanos14-joya-04",
       "msg": {
-        "en": "“You’ve got your hands full just taking care of your own life before God.”",
-        "es": "“Ya tienes las manos llenas cuidando tu propia vida delante de Dios.”"
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
-          "verseId": "romanos14-nbla-12"
-        }
-      ],
-      "order": 4,
-      "range": "10-12"
-    },
-    {
-      "explanation": "El valor del hermano está determinado por la entrega de Cristo. La NBLA limita el uso de la libertad mediante el precio de la cruz; MSG obliga a mirar la controversia dietaria desde la dignidad de una persona por quien Jesús murió. Ninguna preferencia o derecho secundario debe tratarse como más importante que la obra redentora de Cristo en el otro.",
-      "id": "romanos14-joya-05",
-      "msg": {
-        "en": "“These, remember, are persons for whom Christ died.”",
-        "es": "“Recuerden: estas son personas por quienes Cristo murió.”"
+        "en": "\"that you don’t get in the way of someone else, making life more difficult than it already is\"",
+        "es": "\"no atravesarse en el camino de otra persona ni hacerle la vida más difícil de lo que ya es\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "romanos14-nbla-15b"
+            "romanos14-nbla-13b"
           ],
-          "verseId": "romanos14-nbla-15"
+          "verseId": "romanos14-nbla-13"
         }
       ],
-      "order": 5,
-      "range": "15-16"
+      "order": 4,
+      "range": "13-14"
     },
     {
-      "explanation": "El Reino de Dios se reconoce por la obra del Espíritu y no por la elevación de asuntos secundarios al centro de la fe. La NBLA nombra justicia, paz y gozo como sus frutos; MSG desenmascara lo absurdo de reducir el Reino a lo que entra en el estómago. La expresión pastoral no resta importancia a la obediencia, sino que restaura la prioridad de aquello que Dios está formando en Su pueblo.",
-      "id": "romanos14-joya-06",
+      "explanation": "Tres verbos, y ninguno es nuestro. Él ordena, Él junta los pedazos, Él pone la alegría al final, como el que deja la guinda. Estábamos peleando por la receta, y la torta ya la estaba haciendo Otro.",
+      "id": "romanos14-joya-05",
       "msg": {
-        "en": "“God’s kingdom isn’t a matter of what you put in your stomach, for goodness’ sake.”",
-        "es": "“El Reino de Dios no es cuestión de lo que se meten en el estómago, por favor.”"
+        "en": "\"It’s what God does with your life as he sets it right, puts it together, and completes it with joy.\"",
+        "es": "\"Se trata de lo que Dios hace con su vida cuando la pone en orden, la integra y la completa con alegría.\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "romanos14-nbla-17b"
+          ],
           "verseId": "romanos14-nbla-17"
         }
       ],
-      "order": 6,
+      "order": 5,
       "range": "17-18"
-    },
-    {
-      "explanation": "La comunidad debe dirigir su energía hacia la paz y la construcción del otro. La NBLA define la meta como edificación mutua; MSG destaca la decisión deliberada de invertir fuerzas en llevarse bien. La paz bíblica no evita toda conversación difícil ni sacrifica la verdad, pero se niega a usar la verdad, la libertad o la comida como herramientas para derribar la obra de Dios.",
-      "id": "romanos14-joya-07",
-      "msg": {
-        "en": "“So let’s agree to use all our energy in getting along with each other.”",
-        "es": "“Así que pongámonos de acuerdo en usar toda nuestra energía para llevarnos bien.”"
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
-          "verseId": "romanos14-nbla-19"
-        }
-      ],
-      "order": 7,
-      "range": "19-21"
     }
   ],
   "meta": {
@@ -335,9 +307,20 @@
   ],
   "nblaVerses": [
     {
+      "clauses": [
+        {
+          "id": "romanos14-nbla-01a",
+          "order": 1,
+          "text": "Acepten al que es débil en la fe"
+        },
+        {
+          "id": "romanos14-nbla-01b",
+          "order": 2,
+          "text": ", pero no para juzgar sus opiniones."
+        }
+      ],
       "id": "romanos14-nbla-01",
-      "number": 1,
-      "text": "Acepten al que es débil en la fe, pero no para juzgar sus opiniones."
+      "number": 1
     },
     {
       "id": "romanos14-nbla-02",
@@ -372,9 +355,21 @@
       "text": "Uno juzga que un día es superior a otro, otro juzga iguales todos los días. Cada cual esté plenamente convencido según su propio sentir."
     },
     {
+      "clauses": [
+        {
+          "id": "romanos14-nbla-06a",
+          "order": 1,
+          "text": "El que guarda cierto día, para el Señor lo guarda. El que come, para el Señor come, pues da gracias a Dios; y"
+        },
+        {
+          "id": "romanos14-nbla-06b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "el que no come, para el Señor se abstiene, y da gracias a Dios."
+        }
+      ],
       "id": "romanos14-nbla-06",
-      "number": 6,
-      "text": "El que guarda cierto día, para el Señor lo guarda. El que come, para el Señor come, pues da gracias a Dios; y el que no come, para el Señor se abstiene, y da gracias a Dios."
+      "number": 6
     },
     {
       "id": "romanos14-nbla-07",
@@ -382,21 +377,9 @@
       "text": "Porque ninguno de nosotros vive para sí mismo, y ninguno muere para sí mismo."
     },
     {
-      "clauses": [
-        {
-          "id": "romanos14-nbla-08a",
-          "order": 1,
-          "text": "Pues si vivimos, para el Señor vivimos, y si morimos, para el Señor morimos."
-        },
-        {
-          "id": "romanos14-nbla-08b",
-          "order": 2,
-          "separatorBefore": " ",
-          "text": "Por tanto, ya sea que vivamos o que muramos, del Señor somos."
-        }
-      ],
       "id": "romanos14-nbla-08",
-      "number": 8
+      "number": 8,
+      "text": "Pues si vivimos, para el Señor vivimos, y si morimos, para el Señor morimos. Por tanto, ya sea que vivamos o que muramos, del Señor somos."
     },
     {
       "id": "romanos14-nbla-09",
@@ -419,9 +402,21 @@
       "text": "De modo que cada uno de nosotros dará a Dios cuenta de sí mismo."
     },
     {
+      "clauses": [
+        {
+          "id": "romanos14-nbla-13a",
+          "order": 1,
+          "text": "Por tanto, ya no nos juzguemos los unos a los otros, sino más bien decidan esto:"
+        },
+        {
+          "id": "romanos14-nbla-13b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "no poner obstáculo o piedra de tropiezo al hermano."
+        }
+      ],
       "id": "romanos14-nbla-13",
-      "number": 13,
-      "text": "Por tanto, ya no nos juzguemos los unos a los otros, sino más bien decidan esto: no poner obstáculo o piedra de tropiezo al hermano."
+      "number": 13
     },
     {
       "id": "romanos14-nbla-14",
@@ -429,21 +424,9 @@
       "text": "Yo sé, y estoy convencido en el Señor Jesús, de que nada es inmundo en sí mismo; pero para el que estima que algo es inmundo, para él lo es."
     },
     {
-      "clauses": [
-        {
-          "id": "romanos14-nbla-15a",
-          "order": 1,
-          "text": "Porque si por causa de la comida tu hermano se entristece, ya no andas conforme al amor."
-        },
-        {
-          "id": "romanos14-nbla-15b",
-          "order": 2,
-          "separatorBefore": " ",
-          "text": "No destruyas con tu comida a aquel por quien Cristo murió."
-        }
-      ],
       "id": "romanos14-nbla-15",
-      "number": 15
+      "number": 15,
+      "text": "Porque si por causa de la comida tu hermano se entristece, ya no andas conforme al amor. No destruyas con tu comida a aquel por quien Cristo murió."
     },
     {
       "id": "romanos14-nbla-16",
@@ -451,9 +434,21 @@
       "text": "Por tanto, no permitan que se hable mal de lo que para ustedes es bueno."
     },
     {
+      "clauses": [
+        {
+          "id": "romanos14-nbla-17a",
+          "order": 1,
+          "text": "Porque"
+        },
+        {
+          "id": "romanos14-nbla-17b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "el reino de Dios no es comida ni bebida, sino justicia y paz y gozo en el Espíritu Santo."
+        }
+      ],
       "id": "romanos14-nbla-17",
-      "number": 17,
-      "text": "Porque el reino de Dios no es comida ni bebida, sino justicia y paz y gozo en el Espíritu Santo."
+      "number": 17
     },
     {
       "id": "romanos14-nbla-18",

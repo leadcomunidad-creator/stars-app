@@ -5,11 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "La pertenencia al pacto sostiene la lamentación del pueblo. La NBLA identifica a la comunidad como las ovejas que pastorea Dios, y MSG hace explícita la cercanía de esa relación: son Sus propias ovejas. La imagen no garantiza inmunidad frente al sufrimiento, pero permite pedir que el Pastor no trate como extraños a quienes llevan Su nombre.",
+      "explanation": "El primer día de colegio se agarró de la reja y vio irse el carro. Pensó que era para toda la vida. A la vuelta de la esquina el carro estaba parado, con el papá llorando adentro.",
       "id": "salmos74-joya-01",
       "msg": {
-        "en": "\"We’re your very own sheep\"",
-        "es": "\"Somos Tus propias ovejas\""
+        "en": "\"You walked off and left us, and never looked back\"",
+        "es": "\"Te marchaste y nos dejaste sin volver siquiera la mirada\""
       },
       "nblaRefs": [
         {
@@ -23,7 +23,7 @@
       "range": "1"
     },
     {
-      "explanation": "La oración invita a Dios a mirar directamente la devastación. La NBLA presenta al Señor dirigiendo Sus pasos hacia las ruinas; MSG convierte esa petición en una visita al lugar del desastre. No se afirma que Dios ignore literalmente lo sucedido, sino que la comunidad pide una presencia activa que contemple, juzgue y responda a la destrucción.",
+      "explanation": "La señora del seguro venía a tomar unas fotos. La dueña le quitó la cámara, le cogió el brazo y le dijo: «Primero venga le muestro dónde se sentaba él».",
       "id": "salmos74-joya-02",
       "msg": {
         "en": "\"Come and visit the site of disaster\"",
@@ -38,47 +38,29 @@
         }
       ],
       "order": 2,
-      "range": "2-3"
+      "range": "3"
     },
     {
-      "explanation": "El ataque contra el santuario es una profanación deliberada del lugar dedicado al nombre de Dios. La NBLA fija la realidad histórica de una destrucción hasta los cimientos, y MSG conserva su violencia concreta. El texto no convierte cada daño a un edificio religioso en una repetición exacta de este episodio, pero sí muestra que la pérdida de un espacio de adoración puede producir un duelo espiritual legítimo.",
+      "explanation": "En la sala de espera de la terminal cancelaron todo. Preguntaban en una ventanilla y los mandaban a la otra. Un niño puso una tercera ventanilla con una maleta. «Yo tampoco sé», decía, y se le hizo fila.",
       "id": "salmos74-joya-03",
       "msg": {
-        "en": "\"They burned your holy place to the ground\"",
-        "es": "\"Quemaron Tu lugar santo hasta los cimientos\""
+        "en": "\"no one who knows what’s going on\"",
+        "es": "\"nadie que sepa qué está pasando\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos74-nbla-07a"
+            "salmos74-nbla-09b"
           ],
-          "verseId": "salmos74-nbla-07"
+          "verseId": "salmos74-nbla-09"
         }
       ],
       "order": 3,
-      "range": "4-8"
+      "range": "9"
     },
     {
-      "explanation": "El reinado de Dios antecede y sobrevive a la catástrofe presente. La NBLA establece que Él es Rey desde la antigüedad; MSG lo expresa como una realidad vigente desde el principio. La confesión no niega las ruinas, sino que impide interpretar la destrucción del santuario como la derrota definitiva del Señor.",
+      "explanation": "Al ciego le preguntaron si no le daba miedo salir tan tarde. Se rio. Dijo que él conocía al dueño de las dos jornadas.",
       "id": "salmos74-joya-04",
-      "msg": {
-        "en": "\"God is my King from the very start\"",
-        "es": "\"Dios es mi Rey desde el principio\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos74-nbla-12a"
-          ],
-          "verseId": "salmos74-nbla-12"
-        }
-      ],
-      "order": 4,
-      "range": "9-17"
-    },
-    {
-      "explanation": "Toda la creación permanece bajo la autoridad de Dios. La NBLA declara Su propiedad sobre el día y la noche, mientras MSG conserva la misma afirmación con una cadencia directa. Si Dios gobierna los ritmos fundamentales del mundo, el poder de los invasores es real pero limitado; no puede ocupar el lugar del Creador.",
-      "id": "salmos74-joya-05",
       "msg": {
         "en": "\"You own the day, you own the night\"",
         "es": "\"Tuyo es el día, Tuya es la noche\""
@@ -91,44 +73,26 @@
           "verseId": "salmos74-nbla-16"
         }
       ],
+      "order": 4,
+      "range": "16"
+    },
+    {
+      "explanation": "Las que se habían quedado sin casa ensayaban los jueves en un garaje. No tenían director. Entraban a destiempo, y la que se demoraba en entrar era siempre la que más duro cantaba.",
+      "id": "salmos74-joya-05",
+      "msg": {
+        "en": "\"make them a choir that sings your praises\"",
+        "es": "\"conviértelas en un coro que cante Tus alabanzas\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos74-nbla-21b"
+          ],
+          "verseId": "salmos74-nbla-21"
+        }
+      ],
       "order": 5,
-      "range": "9-17"
-    },
-    {
-      "explanation": "La esperanza de la comunidad descansa en el compromiso de Dios con Su pueblo. MSG habla de las promesas, y la NBLA precisa que la petición apela al pacto. Esa ancla impide tratar la oración como un reclamo basado en preferencias humanas: el pueblo pide que Dios actúe conforme a la relación y a las obligaciones que Él mismo estableció.",
-      "id": "salmos74-joya-06",
-      "msg": {
-        "en": "\"Remember your promises\"",
-        "es": "\"Recuerda Tus promesas\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos74-nbla-20a"
-          ],
-          "verseId": "salmos74-nbla-20"
-        }
-      ],
-      "order": 6,
-      "range": "18-21"
-    },
-    {
-      "explanation": "La lamentación culmina pidiendo una intervención pública de Dios. La NBLA fija la petición de que Él se levante y defienda Su causa; MSG mantiene su urgencia mediante la imagen de ponerse de pie. No es una orden arrogante destinada a controlar a Dios, sino el clamor de una comunidad que entrega al Juez la defensa de Su nombre y de quienes sufren bajo la violencia.",
-      "id": "salmos74-joya-07",
-      "msg": {
-        "en": "\"stand up for yourself!\"",
-        "es": "\"¡defiende Tu propia causa!\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos74-nbla-22a"
-          ],
-          "verseId": "salmos74-nbla-22"
-        }
-      ],
-      "order": 7,
-      "range": "22-23"
+      "range": "21"
     }
   ],
   "meta": {
@@ -303,13 +267,19 @@
         {
           "id": "salmos74-nbla-01a",
           "order": 1,
-          "text": "Oh Dios, ¿por qué nos has rechazado para siempre?\n¿Por qué se enciende Tu ira contra"
+          "text": "Oh Dios,"
         },
         {
           "id": "salmos74-nbla-01b",
           "order": 2,
           "separatorBefore": " ",
-          "text": "las ovejas de Tu prado?"
+          "text": "¿por qué nos has rechazado para siempre?"
+        },
+        {
+          "id": "salmos74-nbla-01c",
+          "order": 3,
+          "separatorBefore": "\n",
+          "text": "¿Por qué se enciende Tu ira contra las ovejas de Tu prado?"
         }
       ],
       "id": "salmos74-nbla-01",
@@ -352,20 +322,9 @@
       "text": "Y ahora, toda su obra de talla\nHacen pedazos con hachas y martillos."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos74-nbla-07a",
-          "order": 1,
-          "text": "Han quemado Tu santuario hasta los cimientos"
-        },
-        {
-          "id": "salmos74-nbla-07b",
-          "order": 2,
-          "text": ";\nHan profanado la morada de Tu nombre."
-        }
-      ],
       "id": "salmos74-nbla-07",
-      "number": 7
+      "number": 7,
+      "text": "Han quemado Tu santuario hasta los cimientos;\nHan profanado la morada de Tu nombre."
     },
     {
       "id": "salmos74-nbla-08",
@@ -373,9 +332,21 @@
       "text": "Dijeron en su corazón: «Arrasémoslos por completo».\nHan quemado todos los santuarios de Dios en la tierra."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos74-nbla-09a",
+          "order": 1,
+          "text": "No vemos nuestras señales;\nYa no queda profeta,"
+        },
+        {
+          "id": "salmos74-nbla-09b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Ni hay entre nosotros quien sepa hasta cuándo."
+        }
+      ],
       "id": "salmos74-nbla-09",
-      "number": 9,
-      "text": "No vemos nuestras señales;\nYa no queda profeta,\nNi hay entre nosotros quien sepa hasta cuándo."
+      "number": 9
     },
     {
       "id": "salmos74-nbla-10",
@@ -388,20 +359,9 @@
       "text": "¿Por qué retiras Tu mano, Tu diestra?\n¡Sácala de dentro de Tu seno, destrúyelos!"
     },
     {
-      "clauses": [
-        {
-          "id": "salmos74-nbla-12a",
-          "order": 1,
-          "text": "Con todo, Dios es mi rey desde la antigüedad"
-        },
-        {
-          "id": "salmos74-nbla-12b",
-          "order": 2,
-          "text": ",\nEl que hace obras de salvación en medio de la tierra."
-        }
-      ],
       "id": "salmos74-nbla-12",
-      "number": 12
+      "number": 12,
+      "text": "Con todo, Dios es mi rey desde la antigüedad,\nEl que hace obras de salvación en medio de la tierra."
     },
     {
       "id": "salmos74-nbla-13",
@@ -450,41 +410,31 @@
       "text": "No entregues a las fieras el alma de Tu tórtola;\nNo olvides para siempre la vida de Tus afligidos."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos74-nbla-20a",
-          "order": 1,
-          "text": "Mira el pacto, SEÑOR"
-        },
-        {
-          "id": "salmos74-nbla-20b",
-          "order": 2,
-          "text": ",\nPorque los lugares tenebrosos de la tierra están llenos de moradas de violencia."
-        }
-      ],
       "id": "salmos74-nbla-20",
-      "number": 20
-    },
-    {
-      "id": "salmos74-nbla-21",
-      "number": 21,
-      "text": "No vuelva avergonzado el oprimido;\nAlaben Tu nombre el afligido y el necesitado."
+      "number": 20,
+      "text": "Mira el pacto, SEÑOR,\nPorque los lugares tenebrosos de la tierra están llenos de moradas de violencia."
     },
     {
       "clauses": [
         {
-          "id": "salmos74-nbla-22a",
+          "id": "salmos74-nbla-21a",
           "order": 1,
-          "text": "Levántate, oh Dios, defiende Tu causa"
+          "text": "No vuelva avergonzado el oprimido;"
         },
         {
-          "id": "salmos74-nbla-22b",
+          "id": "salmos74-nbla-21b",
           "order": 2,
-          "text": ";\nAcuérdate de cómo el necio te injuria todo el día."
+          "separatorBefore": "\n",
+          "text": "Alaben Tu nombre el afligido y el necesitado."
         }
       ],
+      "id": "salmos74-nbla-21",
+      "number": 21
+    },
+    {
       "id": "salmos74-nbla-22",
-      "number": 22
+      "number": 22,
+      "text": "Levántate, oh Dios, defiende Tu causa;\nAcuérdate de cómo el necio te injuria todo el día."
     },
     {
       "id": "salmos74-nbla-23",

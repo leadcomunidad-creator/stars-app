@@ -5,29 +5,29 @@
   ],
   "jewels": [
     {
-      "explanation": "El gobierno recto nace de contemplar la misericordia y la justicia de Dios. La NBLA establece estas dos realidades como el contenido de la alabanza. MSG las presenta como la canción que debe acompañar constantemente la vida del rey. La imagen no convierte el liderazgo en una experiencia musical; comunica que el carácter de Dios debe convertirse en el tema dominante de sus decisiones.",
+      "explanation": "Al profesor le dieron la medalla al más paciente. La hija aplaudió desde la segunda fila. En el carro él la colgó en el espejo. Ella no dijo nada, y él la descolgó.",
       "id": "salmos101-joya-01",
       "msg": {
-        "en": "“My theme song is God’s love and justice,”",
-        "es": "“Mi canción de cabecera habla del amor y la justicia de Dios,”"
+        "en": "\"I’m doing it at home, where it counts\"",
+        "es": "\"lo estoy haciendo en casa, donde realmente cuenta\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos101-nbla-01a"
+            "salmos101-nbla-02c"
           ],
-          "verseId": "salmos101-nbla-01"
+          "verseId": "salmos101-nbla-02"
         }
       ],
       "order": 1,
-      "range": "1"
+      "range": "2"
     },
     {
-      "explanation": "La integridad se comprueba de manera decisiva en la vida privada. La NBLA ubica el compromiso dentro de la casa y en el corazón del rey. MSG hace visible el peso de ese escenario al afirmar que allí es donde realmente cuenta. La frase no disminuye la responsabilidad pública; establece que ninguna reputación puede sustituir un carácter coherente en el hogar.",
+      "explanation": "Puso la mesa para dos, como cada viernes. Se enfrió la sopa. La calentó. Cuando fue a cerrar la ventana, vio que en la calle alguien estaba buscando el número.",
       "id": "salmos101-joya-02",
       "msg": {
-        "en": "“and I’m doing it at home, where it counts.”",
-        "es": "“y lo estoy haciendo en casa, donde realmente cuenta.”"
+        "en": "\"how long before you show up?\"",
+        "es": "\"¿cuánto falta para que vengas?\""
       },
       "nblaRefs": [
         {
@@ -41,11 +41,29 @@
       "range": "2"
     },
     {
-      "explanation": "La calumnia destruye la confianza y no debe recibir protección dentro de un liderazgo justo. La NBLA muestra la seriedad con que el rey debe confrontar al que difama en secreto. MSG convierte esa decisión en la imagen de silenciar al chismoso. La expresión no autoriza censurar críticas legítimas ni impedir denuncias verdaderas; se refiere a detener la difamación que busca dañar al prójimo.",
+      "explanation": "En la pantalla decía «ver más». El pulgar ya iba bajando. Le dio la vuelta al teléfono sobre la mesa y se quedó mirando la mata del comedor. Tenía una hoja nueva.",
       "id": "salmos101-joya-03",
       "msg": {
-        "en": "“I put a gag on the gossip who bad-mouths his neighbor;”",
-        "es": "“Le cierro la boca al chismoso que habla mal de su prójimo;”"
+        "en": "\"I refuse to take a second look\"",
+        "es": "\"No pienso detener la mirada\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos101-nbla-03a"
+          ],
+          "verseId": "salmos101-nbla-03"
+        }
+      ],
+      "order": 3,
+      "range": "3"
+    },
+    {
+      "explanation": "«¿Supiste lo de Ofelia?». La peluquera siguió cortando. «Sí», dijo. «Que hace un arroz muy rico». Y prendió el secador.",
+      "id": "salmos101-joya-04",
+      "msg": {
+        "en": "\"I put a gag on the gossip\"",
+        "es": "\"Le cierro la boca al chismoso\""
       },
       "nblaRefs": [
         {
@@ -55,15 +73,15 @@
           "verseId": "salmos101-nbla-05"
         }
       ],
-      "order": 3,
+      "order": 4,
       "range": "5"
     },
     {
-      "explanation": "El liderazgo sabio busca colaboradores definidos por fidelidad e integridad, no solamente por talento o influencia. La NBLA identifica a los fieles como quienes deben vivir y servir cerca del rey. MSG los describe mediante una expresión cotidiana como personas sencillas y de fiar. Esa imagen no idealiza una clase social; destaca el carácter confiable que debe prevalecer sobre el prestigio.",
-      "id": "salmos101-joya-04",
+      "explanation": "El gerente leyó veinte hojas de vida con diploma. Después bajó al parqueadero y le preguntó al vigilante quién devolvía las cosas perdidas. Anotó un solo nombre.",
+      "id": "salmos101-joya-05",
       "msg": {
-        "en": "“But I have my eye on salt-of-the-earth people—”",
-        "es": "“Pero tengo la mirada puesta en la gente sencilla y de fiar:”"
+        "en": "\"salt-of-the-earth people\"",
+        "es": "\"la gente sencilla y de fiar\""
       },
       "nblaRefs": [
         {
@@ -73,26 +91,8 @@
           "verseId": "salmos101-nbla-06"
         }
       ],
-      "order": 4,
-      "range": "6"
-    },
-    {
-      "explanation": "El engaño descalifica a una persona para ejercer influencia dentro de un gobierno que pretende reflejar la justicia de Dios. La NBLA prohíbe que quien practica el engaño permanezca en la casa real. MSG lo expresa mediante la imagen de alguien que comercia habitualmente con mentiras. El límite se dirige a una práctica persistente, no a la exigencia imposible de colaboradores que nunca hayan fallado.",
-      "id": "salmos101-joya-05",
-      "msg": {
-        "en": "“But no one who traffics in lies gets a job with me;”",
-        "es": "“Pero nadie que trafique con mentiras conseguirá trabajo conmigo;”"
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos101-nbla-07a"
-          ],
-          "verseId": "salmos101-nbla-07"
-        }
-      ],
       "order": 5,
-      "range": "7"
+      "range": "6"
     }
   ],
   "meta": {
@@ -148,32 +148,26 @@
   ],
   "nblaVerses": [
     {
-      "clauses": [
-        {
-          "id": "salmos101-nbla-01a",
-          "order": 1,
-          "text": "La misericordia y la justicia cantaré;"
-        },
-        {
-          "id": "salmos101-nbla-01b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "A Ti, oh SEÑOR, cantaré alabanzas."
-        }
-      ],
       "id": "salmos101-nbla-01",
-      "number": 1
+      "number": 1,
+      "text": "La misericordia y la justicia cantaré;\nA Ti, oh SEÑOR, cantaré alabanzas."
     },
     {
       "clauses": [
         {
           "id": "salmos101-nbla-02a",
           "order": 1,
-          "text": "Prestaré atención al camino de integridad.\n¿Cuándo vendrás, Señor, a mí?"
+          "text": "Prestaré atención al camino de integridad."
         },
         {
           "id": "salmos101-nbla-02b",
           "order": 2,
+          "separatorBefore": "\n",
+          "text": "¿Cuándo vendrás, Señor, a mí?"
+        },
+        {
+          "id": "salmos101-nbla-02c",
+          "order": 3,
           "separatorBefore": "\n",
           "text": "En la integridad de mi corazón andaré dentro de mi casa."
         }
@@ -182,9 +176,20 @@
       "number": 2
     },
     {
+      "clauses": [
+        {
+          "id": "salmos101-nbla-03a",
+          "order": 1,
+          "text": "No pondré cosa indigna delante de mis ojos"
+        },
+        {
+          "id": "salmos101-nbla-03b",
+          "order": 2,
+          "text": ";\nAborrezco la obra de los que se desvían;\nNo se aferrará a mí."
+        }
+      ],
       "id": "salmos101-nbla-03",
-      "number": 3,
-      "text": "No pondré cosa indigna delante de mis ojos;\nAborrezco la obra de los que se desvían;\nNo se aferrará a mí."
+      "number": 3
     },
     {
       "id": "salmos101-nbla-04",
@@ -196,13 +201,12 @@
         {
           "id": "salmos101-nbla-05a",
           "order": 1,
-          "text": "Destruiré al que en secreto calumnia a su prójimo;"
+          "text": "Destruiré al que en secreto calumnia a su prójimo"
         },
         {
           "id": "salmos101-nbla-05b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "No toleraré al de ojos altaneros y de corazón arrogante."
+          "text": ";\nNo toleraré al de ojos altaneros y de corazón arrogante."
         }
       ],
       "id": "salmos101-nbla-05",
@@ -213,34 +217,21 @@
         {
           "id": "salmos101-nbla-06a",
           "order": 1,
-          "text": "Mis ojos estarán sobre los fieles de la tierra, para que moren conmigo;"
+          "text": "Mis ojos estarán sobre los fieles de la tierra"
         },
         {
           "id": "salmos101-nbla-06b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "El que anda en camino de integridad me servirá."
+          "text": ", para que moren conmigo;\nEl que anda en camino de integridad me servirá."
         }
       ],
       "id": "salmos101-nbla-06",
       "number": 6
     },
     {
-      "clauses": [
-        {
-          "id": "salmos101-nbla-07a",
-          "order": 1,
-          "text": "El que practica el engaño no morará en mi casa;"
-        },
-        {
-          "id": "salmos101-nbla-07b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "El que habla mentiras no permanecerá en mi presencia."
-        }
-      ],
       "id": "salmos101-nbla-07",
-      "number": 7
+      "number": 7,
+      "text": "El que practica el engaño no morará en mi casa;\nEl que habla mentiras no permanecerá en mi presencia."
     },
     {
       "id": "salmos101-nbla-08",

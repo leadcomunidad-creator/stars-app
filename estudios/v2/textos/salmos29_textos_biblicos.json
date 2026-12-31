@@ -5,11 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "La gloria del SEÑOR exige una respuesta reverente y completa. La NBLA fija la adoración en la majestad de la santidad; MSG la vuelve corporal mediante la postura firme y la preparación para honrarlo. La imagen no establece un código de vestuario religioso: comunica atención, dignidad y entrega ante Dios.",
+      "explanation": "A la clausura la mamá fue con el vestido de su propio matrimonio, porque no tenía otro. Las demás se codearon. El niño la vio entrar y se subió a la silla: «¡Miren cómo vino!».",
       "id": "salmos29-joya-01",
       "msg": {
-        "en": "\"Stand at attention! Dress your best to honor him!\"",
-        "es": "\"¡Pónganse firmes! ¡Vístanse con lo mejor para honrarlo!\""
+        "en": "\"Dress your best to honor him!\"",
+        "es": "\"¡Vístanse con lo mejor para honrarlo!\""
       },
       "nblaRefs": [
         {
@@ -23,29 +23,47 @@
       "range": "1-2"
     },
     {
-      "explanation": "La voz de Dios gobierna las fuerzas que superan al ser humano. La NBLA identifica directamente la voz del SEÑOR sobre las aguas; MSG intensifica la escena mediante el trueno. El lenguaje no enseña que todo trueno sea un mensaje específico para descifrar, sino que la creación entera permanece bajo la autoridad divina.",
+      "explanation": "Vivían encima de una bolera. A las visitas las hacía saltar cada chuza. El bebé se despertaba los lunes, que cerraban.",
       "id": "salmos29-joya-02",
       "msg": {
-        "en": "\"GOD thunders across the waters,\"",
-        "es": "\"DIOS truena sobre las aguas,\""
+        "en": "\"GOD’S thunder symphonic\"",
+        "es": "\"el trueno de DIOS es sinfónico\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos29-nbla-03a"
+            "salmos29-nbla-04b"
           ],
-          "verseId": "salmos29-nbla-03"
+          "verseId": "salmos29-nbla-04"
         }
       ],
       "order": 2,
-      "range": "3"
+      "range": "3-4"
     },
     {
-      "explanation": "La manifestación del poder divino conduce a la adoración. La NBLA sitúa la respuesta en el templo y la hace universal; MSG la expresa como caer de rodillas y clamar. Esa postura no convierte la emoción intensa en medida de espiritualidad. El punto central es reconocer que toda gloria pertenece al SEÑOR.",
+      "explanation": "El profesor de física no se reía desde 1994. Un martes le salió un gallo en plena fórmula. Se quedó serio dos segundos, y luego se le empezaron a mover los hombros.",
       "id": "salmos29-joya-03",
       "msg": {
+        "en": "\"The mountain ranges skip like spring colts\"",
+        "es": "\"Las cordilleras saltan como potros jóvenes\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos29-nbla-06a"
+          ],
+          "verseId": "salmos29-nbla-06"
+        }
+      ],
+      "order": 3,
+      "range": "5-6"
+    },
+    {
+      "explanation": "Se fue la luz en toda la ciudad y salieron a los balcones a quejarse. Alguien miró para arriba. Se fueron callando de balcón en balcón. Cuando volvió la luz, un edificio entero hizo «ay».",
+      "id": "salmos29-joya-04",
+      "msg": {
         "en": "\"We fall to our knees—we call out, “Glory!”\"",
-        "es": "\"Caemos de rodillas y gritamos: «¡Gloria!».\""
+        "es": "\"Caemos de rodillas y gritamos: «¡Gloria!»\""
       },
       "nblaRefs": [
         {
@@ -55,42 +73,26 @@
           "verseId": "salmos29-nbla-09"
         }
       ],
-      "order": 3,
-      "range": "9"
+      "order": 4,
+      "range": "7-9"
     },
     {
-      "explanation": "Dios reina sobre aquello que parece caótico e incontrolable. La NBLA fija Su posición como Rey durante el diluvio y para siempre; MSG vuelve visible el trono por encima de las aguas. La imagen no promete que el pueblo evitará todo desastre, sino que ninguna fuerza desplaza la soberanía del SEÑOR.",
-      "id": "salmos29-joya-04",
+      "explanation": "El general jubilado hablaba duro hasta para pedir la sal. A la bisnieta recién nacida se la pusieron en el brazo y dijo algo que nadie oyó. Le pidieron que repitiera. No quiso.",
+      "id": "salmos29-joya-05",
       "msg": {
-        "en": "\"Above the floodwaters is GOD’S throne\"",
-        "es": "\"Sobre las aguas desbordadas está el trono de DIOS,\""
+        "en": "\"GOD gives his people peace\"",
+        "es": "\"DIOS da paz a Su pueblo\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos29-nbla-10a"
+            "salmos29-nbla-11b"
           ],
-          "verseId": "salmos29-nbla-10"
-        }
-      ],
-      "order": 4,
-      "range": "10"
-    },
-    {
-      "explanation": "El poder del Rey se orienta al bien de Su pueblo. La NBLA une fuerza, bendición y paz; MSG lo comunica con dos declaraciones directas. La paz no depende de que la tormenta desaparezca inmediatamente, sino de la fidelidad del Dios que fortalece a quienes le pertenecen.",
-      "id": "salmos29-joya-05",
-      "msg": {
-        "en": "\"GOD makes his people strong. GOD gives his people peace.\"",
-        "es": "\"DIOS fortalece a Su pueblo. DIOS da paz a Su pueblo.\""
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
           "verseId": "salmos29-nbla-11"
         }
       ],
       "order": 5,
-      "range": "11"
+      "range": "10-11"
     }
   ],
   "meta": {
@@ -268,26 +270,26 @@
       "number": 2
     },
     {
-      "clauses": [
-        {
-          "id": "salmos29-nbla-03a",
-          "order": 1,
-          "text": "Voz del SEÑOR sobre las aguas."
-        },
-        {
-          "id": "salmos29-nbla-03b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "El Dios de gloria truena,\nEl SEÑOR está sobre las muchas aguas."
-        }
-      ],
       "id": "salmos29-nbla-03",
-      "number": 3
+      "number": 3,
+      "text": "Voz del SEÑOR sobre las aguas.\nEl Dios de gloria truena,\nEl SEÑOR está sobre las muchas aguas."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos29-nbla-04a",
+          "order": 1,
+          "text": "La voz del SEÑOR es poderosa,"
+        },
+        {
+          "id": "salmos29-nbla-04b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "La voz del SEÑOR es majestuosa."
+        }
+      ],
       "id": "salmos29-nbla-04",
-      "number": 4,
-      "text": "La voz del SEÑOR es poderosa,\nLa voz del SEÑOR es majestuosa."
+      "number": 4
     },
     {
       "id": "salmos29-nbla-05",
@@ -295,9 +297,20 @@
       "text": "La voz del SEÑOR rompe los cedros;\nSí, el SEÑOR hace pedazos los cedros del Líbano;"
     },
     {
+      "clauses": [
+        {
+          "id": "salmos29-nbla-06a",
+          "order": 1,
+          "text": "Y como becerro hace saltar al monte Líbano"
+        },
+        {
+          "id": "salmos29-nbla-06b",
+          "order": 2,
+          "text": ";\nY al monte Sirión como cría de búfalo."
+        }
+      ],
       "id": "salmos29-nbla-06",
-      "number": 6,
-      "text": "Y como becerro hace saltar al monte Líbano;\nY al monte Sirión como cría de búfalo."
+      "number": 6
     },
     {
       "id": "salmos29-nbla-07",
@@ -327,26 +340,26 @@
       "number": 9
     },
     {
-      "clauses": [
-        {
-          "id": "salmos29-nbla-10a",
-          "order": 1,
-          "text": "El SEÑOR se sentó como Rey durante el diluvio;"
-        },
-        {
-          "id": "salmos29-nbla-10b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Sí, como Rey se sienta el SEÑOR para siempre."
-        }
-      ],
       "id": "salmos29-nbla-10",
-      "number": 10
+      "number": 10,
+      "text": "El SEÑOR se sentó como Rey durante el diluvio;\nSí, como Rey se sienta el SEÑOR para siempre."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos29-nbla-11a",
+          "order": 1,
+          "text": "El SEÑOR dará fuerza a Su pueblo;"
+        },
+        {
+          "id": "salmos29-nbla-11b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "El SEÑOR bendecirá a Su pueblo con paz."
+        }
+      ],
       "id": "salmos29-nbla-11",
-      "number": 11,
-      "text": "El SEÑOR dará fuerza a Su pueblo;\nEl SEÑOR bendecirá a Su pueblo con paz."
+      "number": 11
     }
   ],
   "schemaVersion": "1.0.0",

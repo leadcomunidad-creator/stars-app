@@ -1,0 +1,384 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "La recién casada le preguntó cómo se hacía para durar cincuenta años. La vecina no contestó. Le estaba quitando las espinas al pescado de don Luis.",
+      "id": "tito2-joya-01",
+      "msg": {
+        "en": "\"By looking at them, the younger women will know how to love\"",
+        "es": "\"Al verlas, las mujeres más jóvenes sabrán cómo amar\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "tito2-nbla-04a"
+          ],
+          "verseId": "tito2-nbla-04"
+        }
+      ],
+      "order": 1,
+      "range": "1-6"
+    },
+    {
+      "explanation": "El letrero decía «No pise el pasto». El jardinero le daba la vuelta completa a la cancha, con la carretilla llena, todos los días.",
+      "id": "tito2-joya-02",
+      "msg": {
+        "en": "\"show them all this by doing it yourself\"",
+        "es": "\"muéstrales todo esto haciéndolo tú mismo\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "tito2-nbla-07a"
+          ],
+          "verseId": "tito2-nbla-07"
+        }
+      ],
+      "order": 2,
+      "range": "7-8"
+    },
+    {
+      "explanation": "La señora que limpiaba las oficinas dejó una flor en un vaso, en el escritorio de uno que habían despedido.",
+      "id": "tito2-joya-03",
+      "msg": {
+        "en": "\"adding luster to the teaching\"",
+        "es": "\"le dará más brillo a la enseñanza\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "tito2-nbla-10b"
+          ],
+          "verseId": "tito2-nbla-10"
+        }
+      ],
+      "order": 3,
+      "range": "9-10"
+    },
+    {
+      "explanation": "Pintó el letrero él mismo y lo colgó afuera de la tienda: «Hoy se borran las cuentas». Se acabó la tiza.",
+      "id": "tito2-joya-04",
+      "msg": {
+        "en": "\"God’s readiness to give and forgive is now public.\"",
+        "es": "\"La disposición de Dios para dar y perdonar ya es pública.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "tito2-nbla-11b"
+          ],
+          "verseId": "tito2-nbla-11"
+        }
+      ],
+      "order": 4,
+      "range": "11-14"
+    },
+    {
+      "explanation": "Tenía sesenta y ocho años y nunca había montado en bicicleta. Se puso el casco del nieto. Le dijo a la esposa que abriera el portón.",
+      "id": "tito2-joya-05",
+      "msg": {
+        "en": "\"This new life is starting right now\"",
+        "es": "\"Esta vida nueva comienza ahora mismo\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "tito2-nbla-12b"
+          ],
+          "verseId": "tito2-nbla-12"
+        }
+      ],
+      "order": 5,
+      "range": "11-14"
+    }
+  ],
+  "meta": {
+    "book": "Tito",
+    "bookId": "tito",
+    "chapter": 2,
+    "studyId": "tito-2"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-6",
+      "id": "tito2-msg-01",
+      "msg": {
+        "en": "Your job is to speak out on the things that make for solid doctrine. Guide older men into lives of temperance, dignity, and wisdom, into healthy faith, love, and endurance. Guide older women into lives of reverence so they end up as neither gossips nor drunks, but models of goodness.\nBy looking at them, the younger women will know how to love their husbands and children, be virtuous and pure, keep a good house, be good wives. We don’t want anyone looking down on God’s Message because of their behavior. Also, guide the young men to live disciplined lives.",
+        "es": "Tu trabajo es hablar de las cosas que forman una enseñanza sólida. Guía a los hombres mayores hacia una vida de moderación, dignidad y sabiduría, hacia una fe, un amor y un aguante saludables. Guía a las mujeres mayores hacia una vida de reverencia, para que no terminen ni chismosas ni borrachas, sino como modelos de bondad.\nAl verlas, las mujeres más jóvenes sabrán cómo amar a sus esposos y a sus hijos, ser virtuosas y puras, llevar bien la casa, ser buenas esposas. No queremos que nadie mire por encima del hombro el Mensaje de Dios por la conducta de ellas. Guía también a los hombres jóvenes para que vivan vidas disciplinadas."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-02"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-03"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-04"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-06"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "7-8",
+      "id": "tito2-msg-02",
+      "msg": {
+        "en": "But mostly, show them all this by doing it yourself, incorruptible in your teaching, your words solid and sane. Then anyone who is dead set against us, when he finds nothing weird or misguided, might eventually come around.",
+        "es": "Pero sobre todo, muéstrales todo esto haciéndolo tú mismo, incorruptible en tu enseñanza, con palabras sólidas y sensatas. Entonces cualquiera que esté empeñado en ir contra nosotros, al no encontrar nada raro ni torcido, tal vez termine por acercarse."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-08"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "9-10",
+      "id": "tito2-msg-03",
+      "msg": {
+        "en": "Guide slaves into being loyal workers, a bonus to their masters—no back talk, no petty thievery. Then their good character will shine through their actions, adding luster to the teaching of our Savior God.",
+        "es": "Guía a los esclavos para que sean trabajadores leales, una ganancia para sus amos: nada de contestar mal, nada de robos pequeños. Entonces su buen carácter brillará en lo que hacen y le dará más brillo a la enseñanza de nuestro Dios Salvador."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-10"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "11-14",
+      "id": "tito2-msg-04",
+      "msg": {
+        "en": "God’s readiness to give and forgive is now public. Salvation’s available for everyone! We’re being shown how to turn our backs on a godless, indulgent life, and how to take on a God-filled, God-honoring life. This new life is starting right now, and is whetting our appetites for the glorious day when our great God and Savior, Jesus Christ, appears. He offered himself as a sacrifice to free us from a dark, rebellious life into this good, pure life, making us a people he can be proud of, energetic in goodness.",
+        "es": "La disposición de Dios para dar y perdonar ya es pública. ¡La salvación está disponible para todos! Se nos está mostrando cómo darle la espalda a una vida sin Dios y entregada a los antojos, y cómo tomar una vida llena de Dios y que honra a Dios. Esta vida nueva comienza ahora mismo, y nos está abriendo el apetito para el día glorioso en que aparezca nuestro gran Dios y Salvador, Jesucristo. Él se ofreció como sacrificio para sacarnos de una vida oscura y rebelde a esta vida buena y pura, y hacer de nosotros un pueblo del que pueda estar orgulloso, lleno de energía para el bien."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-11"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-12"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-14"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "15",
+      "id": "tito2-msg-05",
+      "msg": {
+        "en": "Tell them all this. Build up their courage, and discipline them if they get out of line. You’re in charge. Don’t let anyone put you down.",
+        "es": "Diles todo esto. Levántales el ánimo, y corrígelos si se salen de la raya. Tú estás a cargo. No dejes que nadie te haga menos."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "tito2-nbla-15"
+        }
+      ],
+      "order": 5
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "tito2-nbla-01",
+      "number": 1,
+      "text": "Pero en cuanto a ti, enseña lo que está de acuerdo con la sana doctrina:"
+    },
+    {
+      "id": "tito2-nbla-02",
+      "number": 2,
+      "text": "Los ancianos deben ser sobrios, dignos, prudentes, sanos en la fe, en el amor, en la perseverancia."
+    },
+    {
+      "id": "tito2-nbla-03",
+      "number": 3,
+      "text": "Asimismo, las ancianas deben ser reverentes en su conducta, no calumniadoras ni esclavas de mucho vino. Que enseñen lo bueno,"
+    },
+    {
+      "clauses": [
+        {
+          "id": "tito2-nbla-04a",
+          "order": 1,
+          "text": "para que puedan instruir a las jóvenes"
+        },
+        {
+          "id": "tito2-nbla-04b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "a que amen a sus maridos, a que amen a sus hijos,"
+        }
+      ],
+      "id": "tito2-nbla-04",
+      "number": 4
+    },
+    {
+      "id": "tito2-nbla-05",
+      "number": 5,
+      "text": "a que sean prudentes, puras, hacendosas en el hogar, amables, sujetas a sus maridos, para que la palabra de Dios no sea blasfemada."
+    },
+    {
+      "id": "tito2-nbla-06",
+      "number": 6,
+      "text": "Asimismo, exhorta a los jóvenes a que sean prudentes."
+    },
+    {
+      "clauses": [
+        {
+          "id": "tito2-nbla-07a",
+          "order": 1,
+          "text": "Muéstrate en todo como ejemplo de buenas obras"
+        },
+        {
+          "id": "tito2-nbla-07b",
+          "order": 2,
+          "text": ", con pureza de doctrina, con dignidad,"
+        }
+      ],
+      "id": "tito2-nbla-07",
+      "number": 7
+    },
+    {
+      "id": "tito2-nbla-08",
+      "number": 8,
+      "text": "con palabra sana e irreprochable, a fin de que el adversario se avergüence al no tener nada malo que decir de nosotros."
+    },
+    {
+      "id": "tito2-nbla-09",
+      "number": 9,
+      "text": "Exhorta a los siervos a que se sujeten a sus amos en todo, que sean complacientes, no contradiciendo,"
+    },
+    {
+      "clauses": [
+        {
+          "id": "tito2-nbla-10a",
+          "order": 1,
+          "text": "no defraudando, sino mostrando toda buena fe,"
+        },
+        {
+          "id": "tito2-nbla-10b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "para que adornen la doctrina de Dios nuestro Salvador"
+        },
+        {
+          "id": "tito2-nbla-10c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "en todo respecto."
+        }
+      ],
+      "id": "tito2-nbla-10",
+      "number": 10
+    },
+    {
+      "clauses": [
+        {
+          "id": "tito2-nbla-11a",
+          "order": 1,
+          "text": "Porque"
+        },
+        {
+          "id": "tito2-nbla-11b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "la gracia de Dios se ha manifestado"
+        },
+        {
+          "id": "tito2-nbla-11c",
+          "order": 3,
+          "text": ", trayendo salvación a todos los hombres,"
+        }
+      ],
+      "id": "tito2-nbla-11",
+      "number": 11
+    },
+    {
+      "clauses": [
+        {
+          "id": "tito2-nbla-12a",
+          "order": 1,
+          "text": "enseñándonos, que negando la impiedad y los deseos mundanos,"
+        },
+        {
+          "id": "tito2-nbla-12b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "vivamos en este mundo sobria, justa y piadosamente,"
+        }
+      ],
+      "id": "tito2-nbla-12",
+      "number": 12
+    },
+    {
+      "id": "tito2-nbla-13",
+      "number": 13,
+      "text": "aguardando la esperanza bienaventurada y la manifestación de la gloria de nuestro gran Dios y Salvador Cristo Jesús."
+    },
+    {
+      "id": "tito2-nbla-14",
+      "number": 14,
+      "text": "Él se dio por nosotros, para REDIMIRNOS DE TODA INIQUIDAD y PURIFICAR PARA SÍ UN PUEBLO PARA POSESIÓN SUYA, celoso de buenas obras."
+    },
+    {
+      "id": "tito2-nbla-15",
+      "number": 15,
+      "text": "Esto habla, exhorta y reprende con toda autoridad. Que nadie te menosprecie."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

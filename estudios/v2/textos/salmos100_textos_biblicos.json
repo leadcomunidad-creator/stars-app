@@ -5,11 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "La presencia de Dios convoca a una alegría que se ofrece como respuesta de adoración. La NBLA establece que el servicio al Señor debe realizarse con alegría. MSG vuelve esa actitud visible mediante la imagen de llevar la risa como un regalo. La expresión no exige ocultar el dolor ni convierte la tristeza en falta de fe; comunica que la bondad de Dios abre espacio para un gozo real aun dentro de una vida compleja.",
+      "explanation": "A la fiesta del jefe llevaron vino, un reloj, una planta. La señora del aseo no llevaba nada. Contó lo que le pasó con el perro del tercer piso. El jefe tuvo que sentarse.",
       "id": "salmos100-joya-01",
       "msg": {
-        "en": "“Bring a gift of laughter,”",
-        "es": "“Traigan el regalo de la risa;”"
+        "en": "\"Bring a gift of laughter\"",
+        "es": "\"Traigan el regalo de la risa\""
       },
       "nblaRefs": [
         {
@@ -20,14 +20,14 @@
         }
       ],
       "order": 1,
-      "range": "1-2"
+      "range": "2"
     },
     {
-      "explanation": "Dios es el Creador y nosotros somos Sus criaturas. La NBLA afirma que nuestra existencia procede de Él y no de nosotros mismos. MSG intensifica la diferencia al recordar que tampoco fabricamos a Dios. La frase confronta cualquier intento de diseñar una versión de Dios que confirme nuestros deseos; somos llamados a conocerlo y adorarlo tal como Él se ha revelado.",
+      "explanation": "El niño le mostró a su mamá un muñeco de plastilina. «Lo hice yo», dijo. Después se tocó la nariz y se quedó pensando. «¿Y esta?».",
       "id": "salmos100-joya-02",
       "msg": {
-        "en": "“He made us; we didn’t make him.”",
-        "es": "“Él nos hizo; nosotros no lo hicimos a Él.”"
+        "en": "\"He made us; we didn’t make him\"",
+        "es": "\"Él nos hizo; nosotros no lo hicimos a Él\""
       },
       "nblaRefs": [
         {
@@ -41,11 +41,11 @@
       "range": "3"
     },
     {
-      "explanation": "La identidad del pueblo descansa en la pertenencia y el cuidado de Dios. La NBLA presenta a la comunidad como Su pueblo y las ovejas de Su prado. MSG hace visible la atención del Pastor mediante la expresión «bien cuidadas». Esto no promete ausencia de valles, amenazas o disciplina; afirma que el pueblo nunca queda fuera de la mirada y responsabilidad de su Pastor.",
+      "explanation": "El veterinario revisó una por una. Uñas limpias, lana sin nudos, ninguna cojeaba. «¿Usted duerme?», le preguntó al pastor.",
       "id": "salmos100-joya-03",
       "msg": {
-        "en": "“We’re his people, his well-tended sheep.”",
-        "es": "“Somos Su pueblo, Sus ovejas bien cuidadas.”"
+        "en": "\"his well-tended sheep\"",
+        "es": "\"Sus ovejas bien cuidadas\""
       },
       "nblaRefs": [
         {
@@ -59,11 +59,11 @@
       "range": "3"
     },
     {
-      "explanation": "La gratitud es la postura apropiada para acercarse al Dios que da vida, pertenencia y cuidado. La NBLA ubica la acción de gracias en la entrada al santuario. MSG la vuelve memorable mediante la imagen de una contraseña. La metáfora no significa que el acceso a Dios se gane pronunciando palabras correctas; señala que quien comprende la gracia entra reconociendo el don recibido.",
+      "explanation": "El abuelo se equivocó tres veces con la clave del edificio. El portero le abrió. «Gracias», dijo el abuelo. «Esa era», dijo el portero.",
       "id": "salmos100-joya-04",
       "msg": {
-        "en": "“Enter with the password:”",
-        "es": "“Entren con la contraseña:”"
+        "en": "\"Enter with the password: “Thank you!”\"",
+        "es": "\"Entren con la contraseña: «¡Gracias!»\""
       },
       "nblaRefs": [
         {
@@ -77,11 +77,11 @@
       "range": "4"
     },
     {
-      "explanation": "La fidelidad de Dios no está limitada a una época ni depende de la estabilidad humana. La NBLA extiende Su fidelidad a todas las generaciones. MSG enfatiza su permanencia mediante una expresión repetitiva y absoluta. El texto no garantiza que cada generación responderá fielmente, sino que Dios continuará siendo digno de confianza y sostendrá Su propósito a través del tiempo.",
+      "explanation": "En la foto de 1950 hay una banca con dos novios. En la de hoy, la bisnieta está amarrándose un zapato en la misma banca. Nadie sabe quién la pinta.",
       "id": "salmos100-joya-05",
       "msg": {
-        "en": "“loyal always and ever.”",
-        "es": "“leal siempre y para siempre.”"
+        "en": "\"loyal always and ever\"",
+        "es": "\"leal siempre y para siempre\""
       },
       "nblaRefs": [
         {
@@ -178,13 +178,12 @@
         {
           "id": "salmos100-nbla-02a",
           "order": 1,
-          "text": "Sirvan al SEÑOR con alegría;"
+          "text": "Sirvan al SEÑOR con alegría"
         },
         {
           "id": "salmos100-nbla-02b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Vengan ante Él con cánticos de júbilo."
+          "text": ";\nVengan ante Él con cánticos de júbilo."
         }
       ],
       "id": "salmos100-nbla-02",
@@ -201,13 +200,12 @@
           "id": "salmos100-nbla-03b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Él nos hizo, y no nosotros a nosotros mismos;"
+          "text": "Él nos hizo, y no nosotros a nosotros mismos"
         },
         {
           "id": "salmos100-nbla-03c",
           "order": 3,
-          "separatorBefore": "\n",
-          "text": "Pueblo Suyo somos y ovejas de Su prado."
+          "text": ";\nPueblo Suyo somos y ovejas de Su prado."
         }
       ],
       "id": "salmos100-nbla-03",
@@ -218,13 +216,12 @@
         {
           "id": "salmos100-nbla-04a",
           "order": 1,
-          "text": "Entren por Sus puertas con acción de gracias,"
+          "text": "Entren por Sus puertas con acción de gracias"
         },
         {
           "id": "salmos100-nbla-04b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Y a Sus atrios con alabanza.\nDenle gracias, bendigan Su nombre."
+          "text": ",\nY a Sus atrios con alabanza.\nDenle gracias, bendigan Su nombre."
         }
       ],
       "id": "salmos100-nbla-04",

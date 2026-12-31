@@ -5,45 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "El evangelio comienza con la identidad y la llegada de Jesucristo, no con una técnica de superación. La NBLA precisa que Jesús es el Mesías y el Hijo de Dios; MSG vuelve visible el carácter de anuncio vivo al llamarlo «la buena noticia» y «el Mensaje». La expresión pastoral no debe reducir el evangelio a comunicación inspiradora: su contenido objetivo es la persona y la obra de Jesús.",
+      "explanation": "Peterson pone a hablar a un papá en la tribuna, el día en que su hijo sale a la cancha. Y todavía no ha empezado el partido. Hay personas adultas que siguen esperando que su papá les diga algo así. Aquí está el Padre diciéndolo en voz alta.",
       "id": "marcos1-joya-01",
       "msg": {
-        "en": "\"The good news of Jesus Christ—the Message!—begins here\"",
-        "es": "\"La buena noticia de Jesucristo —¡el Mensaje!— comienza aquí\""
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
-          "verseId": "marcos1-nbla-01"
-        }
-      ],
-      "order": 1,
-      "range": "1-3"
-    },
-    {
-      "explanation": "Jesús trae la obra prometida del Espíritu y supera el ministerio preparatorio de Juan. La NBLA fija la afirmación central: Él bautiza con el Espíritu Santo. MSG expresa pastoralmente el alcance transformador de esa obra como un cambio «de adentro hacia afuera»; esa imagen comunica renovación profunda, pero no debe usarse para definir por sí sola todos los aspectos doctrinales del bautismo con el Espíritu.",
-      "id": "marcos1-joya-02",
-      "msg": {
-        "en": "\"His baptism—a holy baptism by the Holy Spirit—will change you from the inside out.\"",
-        "es": "\"Su bautismo —un bautismo santo por el Espíritu Santo— los transformará de adentro hacia afuera\"."
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "marcos1-nbla-08b"
-          ],
-          "verseId": "marcos1-nbla-08"
-        }
-      ],
-      "order": 2,
-      "range": "7-8"
-    },
-    {
-      "explanation": "La misión de Jesús se sostiene en su identidad filial y en el deleite del Padre. La NBLA conserva la declaración fundamental de filiación y complacencia divina. MSG hace perceptible su calidez al hablar de alguien «marcado por mi amor»; esa expansión ayuda a escuchar la fuerza relacional de la escena, sin alterar la afirmación central de que Jesús es el Hijo amado en quien el Padre se complace.",
-      "id": "marcos1-joya-03",
-      "msg": {
         "en": "\"You are my Son, chosen and marked by my love, pride of my life.\"",
-        "es": "\"Tú eres mi Hijo, elegido y marcado por mi amor, el orgullo de mi vida\"."
+        "es": "\"Tú eres mi Hijo, elegido y marcado por mi amor, el orgullo de mi vida\""
       },
       "nblaRefs": [
         {
@@ -53,15 +19,15 @@
           "verseId": "marcos1-nbla-11"
         }
       ],
-      "order": 3,
+      "order": 1,
       "range": "9-11"
     },
     {
-      "explanation": "Con Jesús, el tiempo esperado por la historia bíblica ha alcanzado su cumplimiento y el Reino se ha acercado. La NBLA fija el sentido temporal y llama al arrepentimiento y a la fe en el evangelio. MSG comunica la urgencia del anuncio mediante «¡Se acabó la espera!» y vuelve el arrepentimiento visible como cambio de vida; la expresión no significa que el Reino ya haya alcanzado toda su consumación, sino que su presencia decisiva ha irrumpido en Jesús.",
-      "id": "marcos1-joya-04",
+      "explanation": "La NBLA suena a un plazo que por fin llegó, y Peterson a una puerta que se abre después de mucho rato en la fila. Es la primera frase de Jesús en este evangelio. Antes de pedir algo, da una noticia. Lo que esperaban sus abuelos estaba parado ahí, hablándoles.",
+      "id": "marcos1-joya-02",
       "msg": {
         "en": "\"Time’s up! God’s kingdom is here. Change your life and believe the Message.\"",
-        "es": "\"¡Se acabó la espera! El Reino de Dios está aquí. Cambien de vida y crean el Mensaje\"."
+        "es": "\"¡Se acabó la espera! El Reino de Dios está aquí. Cambien de vida y crean el Mensaje\""
       },
       "nblaRefs": [
         {
@@ -69,62 +35,58 @@
           "verseId": "marcos1-nbla-15"
         }
       ],
-      "order": 4,
+      "order": 2,
       "range": "14-15"
     },
     {
-      "explanation": "Jesús enseña con una autoridad que le pertenece y que no depende del prestigio de otros intérpretes. La NBLA nombra explícitamente esa autoridad y la contrasta con los escribas. MSG la vuelve audible en el tono «directo» y «seguro» de su enseñanza; esas cualidades describen su expresión, pero la autoridad teológica no nace de una personalidad convincente, sino de quién es Él.",
+      "explanation": "No hay público, ni discurso, ni oración larga. Una señora con fiebre en el cuarto de atrás, y Jesús que entra. Marcos usa para «levantar» el mismo verbo que usará al contar la resurrección. Es un anticipo muy pequeño, en una cama cualquiera.",
+      "id": "marcos1-joya-03",
+      "msg": {
+        "en": "\"He went to her, took her hand, and raised her up.\"",
+        "es": "\"Él se acercó, la tomó de la mano y la levantó.\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "marcos1-nbla-31a"
+          ],
+          "verseId": "marcos1-nbla-31"
+        }
+      ],
+      "order": 3,
+      "range": "29-31"
+    },
+    {
+      "explanation": "Había tenido un día larguísimo. Uno esperaría que durmiera. No fue por disciplina, como quien cumple un horario; iba a encontrarse con el que le había dicho «Hijo» en el río. Uno madruga con gusto cuando alguien lo está esperando.",
+      "id": "marcos1-joya-04",
+      "msg": {
+        "en": "\"While it was still night, way before dawn, he got up and went out to a secluded spot and prayed.\"",
+        "es": "\"Cuando todavía era de noche, mucho antes del amanecer, Jesús se levantó, salió y fue a un lugar apartado para orar.\""
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "marcos1-nbla-35"
+        }
+      ],
+      "order": 4,
+      "range": "35"
+    },
+    {
+      "explanation": "¿Cuánto hacía que nadie tocaba a ese hombre? Quizá años. Todos creían que la impureza se pegaba. En Jesús pasó al contrario: lo que se contagió fue la limpieza. La respuesta es una sola palabra, y es la que el hombre necesitaba oír.",
       "id": "marcos1-joya-05",
       "msg": {
-        "en": "\"They were surprised at his teaching—so forthright, so confident\"",
-        "es": "\"Todos quedaron sorprendidos por su enseñanza: tan directa, tan segura\""
+        "en": "\"Deeply moved, Jesus put out his hand, touched him, and said, “I want to. Be clean.”\"",
+        "es": "\"Profundamente conmovido, Jesús extendió la mano, lo tocó y le dijo: «Quiero. Queda limpio».\""
       },
       "nblaRefs": [
         {
-          "clauseIds": [
-            "marcos1-nbla-22b"
-          ],
-          "verseId": "marcos1-nbla-22"
-        }
-      ],
-      "order": 5,
-      "range": "21-22"
-    },
-    {
-      "explanation": "Jesús conoce el propósito de su misión y no permite que la popularidad local lo encierre en un solo lugar. La NBLA y MSG coinciden en que su salida hacia otros pueblos responde a la razón de su venida: predicar. MSG conserva la frase con una claridad memorable, pero el contexto impide convertirla en una oposición entre predicación y compasión, porque el mismo capítulo muestra que Jesús predica, libera y sana como expresiones inseparables del Reino.",
-      "id": "marcos1-joya-06",
-      "msg": {
-        "en": "\"This is why I’ve come.\"",
-        "es": "\"Para esto he venido\"."
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "marcos1-nbla-38b"
-          ],
-          "verseId": "marcos1-nbla-38"
-        }
-      ],
-      "order": 6,
-      "range": "38-39"
-    },
-    {
-      "explanation": "La limpieza del leproso nace de la autoridad compasiva de Jesús. La NBLA conserva la voluntad declarada y la orden efectiva; MSG las presenta en dos frases breves que hacen sentir la cercanía y decisión del momento. El texto no promete que toda petición de sanidad recibirá idéntica respuesta inmediata, pero sí revela que Jesús no es indiferente ante la impureza, el sufrimiento y la exclusión.",
-      "id": "marcos1-joya-07",
-      "msg": {
-        "en": "\"I want to. Be clean.\"",
-        "es": "\"Quiero. Queda limpio\"."
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "marcos1-nbla-41b"
-          ],
+          "fullVerse": true,
           "verseId": "marcos1-nbla-41"
         }
       ],
-      "order": 7,
-      "range": "41-45"
+      "order": 5,
+      "range": "40-42"
     }
   ],
   "meta": {
@@ -550,21 +512,9 @@
       "text": "Y predicaba, diciendo: «Tras mí viene Uno que es más poderoso que yo, a quien no soy digno de inclinarme y desatar la correa de Sus sandalias."
     },
     {
-      "clauses": [
-        {
-          "id": "marcos1-nbla-08a",
-          "order": 1,
-          "text": "Yo los bauticé a ustedes con agua, pero"
-        },
-        {
-          "id": "marcos1-nbla-08b",
-          "order": 2,
-          "separatorBefore": " ",
-          "text": "Él los bautizará con el Espíritu Santo»."
-        }
-      ],
       "id": "marcos1-nbla-08",
-      "number": 8
+      "number": 8,
+      "text": "Yo los bauticé a ustedes con agua, pero Él los bautizará con el Espíritu Santo»."
     },
     {
       "id": "marcos1-nbla-09",
@@ -643,21 +593,9 @@
       "text": "Entraron* en Capernaúm; y enseguida, en el día de reposo, Jesús entró en la sinagoga y comenzó a enseñar."
     },
     {
-      "clauses": [
-        {
-          "id": "marcos1-nbla-22a",
-          "order": 1,
-          "text": "Y se admiraban de Su enseñanza; porque"
-        },
-        {
-          "id": "marcos1-nbla-22b",
-          "order": 2,
-          "separatorBefore": " ",
-          "text": "les enseñaba como quien tiene autoridad, y no como los escribas."
-        }
-      ],
       "id": "marcos1-nbla-22",
-      "number": 22
+      "number": 22,
+      "text": "Y se admiraban de Su enseñanza; porque les enseñaba como quien tiene autoridad, y no como los escribas."
     },
     {
       "id": "marcos1-nbla-23",
@@ -700,9 +638,20 @@
       "text": "La suegra de Simón estaba en cama con fiebre, y enseguida hablaron* a Jesús de ella."
     },
     {
+      "clauses": [
+        {
+          "id": "marcos1-nbla-31a",
+          "order": 1,
+          "text": "Él se le acercó, y tomándola de la mano la levantó"
+        },
+        {
+          "id": "marcos1-nbla-31b",
+          "order": 2,
+          "text": ", y la fiebre la dejó; y ella les servía."
+        }
+      ],
       "id": "marcos1-nbla-31",
-      "number": 31,
-      "text": "Él se le acercó, y tomándola de la mano la levantó, y la fiebre la dejó; y ella les servía."
+      "number": 31
     },
     {
       "id": "marcos1-nbla-32",
@@ -735,21 +684,9 @@
       "text": "Lo encontraron y le dijeron*: «Todos te buscan»."
     },
     {
-      "clauses": [
-        {
-          "id": "marcos1-nbla-38a",
-          "order": 1,
-          "text": "Jesús les respondió*: «Vamos a otro lugar, a los pueblos vecinos, para que Yo predique también allí,"
-        },
-        {
-          "id": "marcos1-nbla-38b",
-          "order": 2,
-          "separatorBefore": " ",
-          "text": "porque para eso he venido»."
-        }
-      ],
       "id": "marcos1-nbla-38",
-      "number": 38
+      "number": 38,
+      "text": "Jesús les respondió*: «Vamos a otro lugar, a los pueblos vecinos, para que Yo predique también allí, porque para eso he venido»."
     },
     {
       "id": "marcos1-nbla-39",
@@ -762,20 +699,9 @@
       "text": "Un leproso vino* rogando a Jesús, y arrodillándose, le dijo: «Si quieres, puedes limpiarme»."
     },
     {
-      "clauses": [
-        {
-          "id": "marcos1-nbla-41a",
-          "order": 1,
-          "text": "Movido a compasión, extendiendo Jesús la mano, lo tocó y le dijo*: «"
-        },
-        {
-          "id": "marcos1-nbla-41b",
-          "order": 2,
-          "text": "Quiero; sé limpio»."
-        }
-      ],
       "id": "marcos1-nbla-41",
-      "number": 41
+      "number": 41,
+      "text": "Movido a compasión, extendiendo Jesús la mano, lo tocó y le dijo*: «Quiero; sé limpio»."
     },
     {
       "id": "marcos1-nbla-42",

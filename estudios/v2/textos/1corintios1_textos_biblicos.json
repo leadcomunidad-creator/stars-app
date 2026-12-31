@@ -1,0 +1,588 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "La niña va en la bicicleta sin rueditas y grita que no la suelten. El papá hace rato la soltó del sillín. Va corriendo al lado, con las manos abiertas a los dos lados, sin aire, en chanclas.",
+      "id": "1-corintios1-joya-01",
+      "msg": {
+        "en": "\"God himself is right alongside to keep you steady\"",
+        "es": "\"Dios mismo está justo al lado de ustedes para mantenerlos firmes\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-corintios1-nbla-08a"
+          ],
+          "verseId": "1-corintios1-nbla-08"
+        }
+      ],
+      "order": 1,
+      "range": "7-9"
+    },
+    {
+      "explanation": "En el inquilinato hay una sola estufa y siete familias. A las doce hay que ponerse de acuerdo. Alguien corre la olla suya para que quepa la del vecino, y le echa un ojo para que no se le riegue.",
+      "id": "1-corintios1-joya-02",
+      "msg": {
+        "en": "\"cultivating a life in common\"",
+        "es": "\"cultivando una vida en común\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-corintios1-nbla-10b"
+          ],
+          "verseId": "1-corintios1-nbla-10"
+        }
+      ],
+      "order": 2,
+      "range": "10"
+    },
+    {
+      "explanation": "En el divorcio partieron las fotos. Ella se quedó con las de la playa. En una de las de él aparece media torta, un brazo, y la mano de ella soplando las velas con la suya.",
+      "id": "1-corintios1-joya-03",
+      "msg": {
+        "en": "\"Has the Messiah been chopped up in little pieces\"",
+        "es": "\"¿Acaso picaron al Mesías en pedacitos\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-corintios1-nbla-13a"
+          ],
+          "verseId": "1-corintios1-nbla-13"
+        }
+      ],
+      "order": 3,
+      "range": "13-16"
+    },
+    {
+      "explanation": "Le ofrecieron cambiar el letrero de la panadería por uno con luces. El suyo es de lata, lo pintó el papá, y tiene la letra torcida. La gente llega por el olor.",
+      "id": "1-corintios1-joya-04",
+      "msg": {
+        "en": "\"we go right on proclaiming Christ, the Crucified\"",
+        "es": "\"nosotros seguimos proclamando a Cristo, el Crucificado\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-corintios1-nbla-23a"
+          ],
+          "verseId": "1-corintios1-nbla-23"
+        }
+      ],
+      "order": 4,
+      "range": "22-25"
+    },
+    {
+      "explanation": "El profesor entró antes que todos y borró el tablero donde le habían escrito cosas a un niño. Cuando el niño llegó, con la cabeza agachada, había un sol dibujado. Nadie dijo quién.",
+      "id": "1-corintios1-joya-05",
+      "msg": {
+        "en": "\"a clean slate and a fresh start\"",
+        "es": "\"una pizarra limpia y un nuevo comienzo\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-corintios1-nbla-30b"
+          ],
+          "verseId": "1-corintios1-nbla-30"
+        }
+      ],
+      "order": 5,
+      "range": "26-31"
+    }
+  ],
+  "meta": {
+    "book": "1 Corintios",
+    "bookId": "1-corintios",
+    "chapter": 1,
+    "studyId": "1-corintios-1"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "1-corintios1-msg-01",
+      "msg": {
+        "en": "I, Paul, have been called and sent by Jesus, the Messiah, according to God’s plan, along with my friend Sosthenes. I send this letter to you in God’s church at Corinth, believers cleaned up by Jesus and set apart for a God-filled life. I include in my greeting all who call out to Jesus, wherever they live. He’s their Master as well as ours!",
+        "es": "Yo, Pablo, he sido llamado y enviado por Jesús, el Mesías, según el plan de Dios, junto con mi amigo Sóstenes. Les envío esta carta a ustedes, la iglesia de Dios en Corinto, creyentes a quienes Jesús limpió y apartó para una vida llena de Dios. Incluyo en mi saludo a todos los que llaman a Jesús, vivan donde vivan. ¡Él es el Maestro de ellos y también el nuestro!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "3",
+      "id": "1-corintios1-msg-02",
+      "msg": {
+        "en": "May all the gifts and benefits that come from God our Father, and the Master, Jesus Christ, be yours.",
+        "es": "Que todos los regalos y beneficios que vienen de Dios nuestro Padre, y del Maestro, Jesucristo, sean de ustedes."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-03"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "4-6",
+      "id": "1-corintios1-msg-03",
+      "msg": {
+        "en": "Every time I think of you—and I think of you often!—I thank God for your lives of free and open access to God, given by Jesus. There’s no end to what has happened in you—it’s beyond speech, beyond knowledge. The evidence of Christ has been clearly verified in your lives.",
+        "es": "Cada vez que pienso en ustedes (¡y pienso en ustedes a menudo!), le doy gracias a Dios por la vida que llevan, de acceso libre y abierto a Dios, dada por Jesús. No tiene fin lo que ha pasado en ustedes: va más allá de las palabras, más allá del conocimiento. La evidencia de Cristo ha quedado claramente comprobada en sus vidas."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-04"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-06"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "7-9",
+      "id": "1-corintios1-msg-04",
+      "msg": {
+        "en": "Just think—you don’t need a thing, you’ve got it all! All God’s gifts are right in front of you as you wait expectantly for our Master Jesus to arrive on the scene for the Finale. And not only that, but God himself is right alongside to keep you steady and on track until things are all wrapped up by Jesus. God, who got you started in this spiritual adventure, shares with us the life of his Son and our Master Jesus. He will never give up on you. Never forget that.",
+        "es": "Piénsenlo: no les hace falta nada, ¡lo tienen todo! Todos los regalos de Dios están ahí frente a ustedes mientras esperan con ilusión a que nuestro Maestro Jesús llegue a escena para el gran final. Y no solo eso: Dios mismo está justo al lado de ustedes para mantenerlos firmes y en camino hasta que Jesús lo deje todo terminado. Dios, que los inició en esta aventura espiritual, comparte con nosotros la vida de Su Hijo y Maestro nuestro, Jesús. Él nunca se dará por vencido con ustedes. No lo olviden nunca."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-09"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "10",
+      "id": "1-corintios1-msg-05",
+      "msg": {
+        "en": "I have a serious concern to bring up with you, my friends, using the authority of Jesus, our Master. I’ll put it as urgently as I can: You must get along with each other. You must learn to be considerate of one another, cultivating a life in common.",
+        "es": "Tengo una preocupación seria que plantearles, amigos míos, con la autoridad de Jesús, nuestro Maestro. Lo diré con toda la urgencia que puedo: tienen que llevarse bien unos con otros. Tienen que aprender a ser considerados unos con otros, cultivando una vida en común."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-10"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "11-12",
+      "id": "1-corintios1-msg-06",
+      "msg": {
+        "en": "I bring this up because some from Chloe’s family brought a most disturbing report to my attention—that you’re fighting among yourselves! I’ll tell you exactly what I was told: You’re all picking sides, going around saying, “I’m on Paul’s side,” or “I’m for Apollos,” or “Peter is my man,” or “I’m in the Messiah group.”",
+        "es": "Saco esto a relucir porque algunos de la familia de Cloé me trajeron un informe muy preocupante: ¡que ustedes se están peleando entre sí! Les diré exactamente lo que me contaron: todos están tomando partido y andan diciendo: «Yo estoy del lado de Pablo», o «Yo estoy con Apolos», o «Pedro es mi hombre», o «Yo soy del grupo del Mesías»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-11"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-12"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "13-16",
+      "id": "1-corintios1-msg-07",
+      "msg": {
+        "en": "I ask you, “Has the Messiah been chopped up in little pieces so we can each have a relic all our own? Was Paul crucified for you? Was a single one of you baptized in Paul’s name?” I was not involved with any of your baptisms—except for Crispus and Gaius—and on getting this report, I’m sure glad I wasn’t. At least no one can go around saying he was baptized in my name. (Come to think of it, I also baptized Stephanas’s family, but as far as I can recall, that’s it.)",
+        "es": "Yo les pregunto: «¿Acaso picaron al Mesías en pedacitos para que cada uno tenga su propia reliquia? ¿Acaso crucificaron a Pablo por ustedes? ¿Alguno de ustedes fue bautizado en el nombre de Pablo?». Yo no tuve que ver con ninguno de los bautismos de ustedes, salvo los de Crispo y Gayo, y al recibir este informe, de verdad me alegro. Al menos nadie puede andar diciendo que fue bautizado en mi nombre. (Ahora que lo pienso, también bauticé a la familia de Estéfanas, pero hasta donde recuerdo, eso es todo)."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-14"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-16"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "17",
+      "id": "1-corintios1-msg-08",
+      "msg": {
+        "en": "God didn’t send me out to collect a following for myself, but to preach the Message of what he has done, collecting a following for him. And he didn’t send me to do it with a lot of fancy rhetoric of my own, lest the powerful action at the center—Christ on the Cross—be trivialized into mere words.",
+        "es": "Dios no me envió a juntar seguidores para mí, sino a predicar el Mensaje de lo que Él ha hecho, a juntar seguidores para Él. Y no me envió a hacerlo con mucha retórica elegante de mi parte, no fuera que la acción poderosa que está en el centro, Cristo en la cruz, se volviera trivial, simples palabras."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-17"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "18-21",
+      "id": "1-corintios1-msg-09",
+      "msg": {
+        "en": "The Message that points to Christ on the Cross seems like sheer silliness to those hellbent on destruction, but for those on the way of salvation it makes perfect sense. This is the way God works, and most powerfully as it turns out. It’s written,\nI’ll turn conventional wisdom on its head,\nI’ll expose so-called experts as crackpots.\nSo where can you find someone truly wise, truly educated, truly intelligent in this day and age? Hasn’t God exposed it all as pretentious nonsense? Since the world in all its fancy wisdom never had a clue when it came to knowing God, God in his wisdom took delight in using what the world considered dumb—preaching, of all things!—to bring those who trust him into the way of salvation.",
+        "es": "El Mensaje que señala a Cristo en la cruz les parece una pura tontería a los que van decididos hacia la destrucción, pero para los que van por el camino de la salvación tiene todo el sentido. Esta es la manera en que Dios obra, y resulta ser la más poderosa. Está escrito:\nPondré patas arriba la sabiduría de siempre,\ndejaré a los supuestos expertos como unos chiflados.\nEntonces, ¿dónde se puede encontrar a alguien de verdad sabio, de verdad educado, de verdad inteligente en estos tiempos? ¿No ha mostrado Dios que todo eso es una tontería pretenciosa? Como el mundo, con toda su elegante sabiduría, nunca tuvo ni idea a la hora de conocer a Dios, Dios, en Su sabiduría, se dio el gusto de usar lo que el mundo consideraba tonto (¡la predicación, imagínense!) para llevar a los que confían en Él al camino de la salvación."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-18"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-19"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-21"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "22-25",
+      "id": "1-corintios1-msg-10",
+      "msg": {
+        "en": "While Jews clamor for miraculous demonstrations and Greeks go in for philosophical wisdom, we go right on proclaiming Christ, the Crucified. Jews treat this like an anti-miracle—and Greeks pass it off as absurd. But to us who are personally called by God himself—both Jews and Greeks—Christ is God’s ultimate miracle and wisdom all wrapped up in one. Human wisdom is so tinny, so impotent, next to the seeming absurdity of God. Human strength can’t begin to compete with God’s “weakness.”",
+        "es": "Mientras los judíos piden a gritos demostraciones milagrosas y los griegos se van por la sabiduría filosófica, nosotros seguimos proclamando a Cristo, el Crucificado. Los judíos lo tratan como un antimilagro, y los griegos lo descartan por absurdo. Pero para nosotros, los que Dios mismo ha llamado en persona, judíos y griegos por igual, Cristo es el milagro supremo de Dios y toda Su sabiduría en uno solo. La sabiduría humana suena a lata, es muy impotente al lado de lo que parece absurdo en Dios. La fuerza humana ni siquiera puede empezar a competir con la «debilidad» de Dios."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-22"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-23"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-24"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-25"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "26-31",
+      "id": "1-corintios1-msg-11",
+      "msg": {
+        "en": "Take a good look, friends, at who you were when you got called into this life. I don’t see many of “the brightest and the best” among you, not many influential, not many from high-society families. Isn’t it obvious that God deliberately chose men and women that the culture overlooks and exploits and abuses, chose these “nobodies” to expose the hollow pretensions of the “somebodies”? That makes it quite clear that none of you can get by with blowing your own horn before God. Everything that we have—right thinking and right living, a clean slate and a fresh start—comes from God by way of Jesus Christ. That’s why we have the saying, “If you’re going to blow a horn, blow a trumpet for God.”",
+        "es": "Fíjense bien, amigos, en quiénes eran ustedes cuando fueron llamados a esta vida. No veo entre ustedes a muchos de «los mejores y más brillantes», ni a muchos influyentes, ni a muchos de familias de alta sociedad. ¿No es evidente que Dios escogió a propósito a hombres y mujeres que la cultura pasa por alto, explota y maltrata, que escogió a estos «don nadie» para dejar al descubierto las pretensiones huecas de los que se creen «alguien»? Eso deja muy claro que ninguno de ustedes puede salirse con la suya tocando su propia trompeta delante de Dios. Todo lo que tenemos (pensar bien y vivir bien, una pizarra limpia y un nuevo comienzo) viene de Dios por medio de Jesucristo. Por eso tenemos el dicho: «Si vas a tocar la trompeta, tócala por Dios»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-26"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-27"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-28"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-29"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-30"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios1-nbla-31"
+        }
+      ],
+      "order": 11
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "1-corintios1-nbla-01",
+      "number": 1,
+      "text": "Pablo, llamado a ser apóstol de Jesucristo por la voluntad de Dios, y Sóstenes, nuestro hermano,"
+    },
+    {
+      "id": "1-corintios1-nbla-02",
+      "number": 2,
+      "text": "a la iglesia de Dios que está en Corinto, a los que han sido santificados en Cristo Jesús, llamados a ser santos, con todos los que en cualquier parte invocan el nombre de nuestro Señor Jesucristo, Señor de ellos y nuestro:"
+    },
+    {
+      "id": "1-corintios1-nbla-03",
+      "number": 3,
+      "text": "Gracia y paz a ustedes de parte de Dios nuestro Padre y del Señor Jesucristo."
+    },
+    {
+      "id": "1-corintios1-nbla-04",
+      "number": 4,
+      "text": "Siempre doy gracias a mi Dios por ustedes, por la gracia de Dios que les fue dada en Cristo Jesús."
+    },
+    {
+      "id": "1-corintios1-nbla-05",
+      "number": 5,
+      "text": "Porque en todo ustedes fueron enriquecidos en Él, en toda palabra y en todo conocimiento,"
+    },
+    {
+      "id": "1-corintios1-nbla-06",
+      "number": 6,
+      "text": "así como el testimonio acerca de Cristo fue confirmado en ustedes;"
+    },
+    {
+      "id": "1-corintios1-nbla-07",
+      "number": 7,
+      "text": "de manera que nada les falta en ningún don, esperando ansiosamente la revelación de nuestro Señor Jesucristo."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-corintios1-nbla-08a",
+          "order": 1,
+          "text": "Él también los confirmará hasta el fin"
+        },
+        {
+          "id": "1-corintios1-nbla-08b",
+          "order": 2,
+          "text": ", para que sean irreprensibles en el día de nuestro Señor Jesucristo."
+        }
+      ],
+      "id": "1-corintios1-nbla-08",
+      "number": 8
+    },
+    {
+      "id": "1-corintios1-nbla-09",
+      "number": 9,
+      "text": "Fiel es Dios, por medio de quien fueron llamados a la comunión con Su Hijo Jesucristo, nuestro Señor."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-corintios1-nbla-10a",
+          "order": 1,
+          "text": "Les ruego, hermanos, por el nombre de nuestro Señor Jesucristo, que todos se pongan de acuerdo, y que no haya divisiones entre ustedes, sino"
+        },
+        {
+          "id": "1-corintios1-nbla-10b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "que estén enteramente unidos en un mismo sentir"
+        },
+        {
+          "id": "1-corintios1-nbla-10c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "y en un mismo parecer."
+        }
+      ],
+      "id": "1-corintios1-nbla-10",
+      "number": 10
+    },
+    {
+      "id": "1-corintios1-nbla-11",
+      "number": 11,
+      "text": "Porque he sido informado acerca de ustedes, hermanos míos, por los de Cloé, que hay discusiones entre ustedes."
+    },
+    {
+      "id": "1-corintios1-nbla-12",
+      "number": 12,
+      "text": "Me refiero a que cada uno de ustedes dice: «Yo soy de Pablo», otro: «yo de Apolos», otro: «yo de Cefas», y otro: «yo de Cristo»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-corintios1-nbla-13a",
+          "order": 1,
+          "text": "¿Está dividido Cristo?"
+        },
+        {
+          "id": "1-corintios1-nbla-13b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "¿Acaso fue Pablo crucificado por ustedes? ¿O fueron bautizados en el nombre de Pablo?"
+        }
+      ],
+      "id": "1-corintios1-nbla-13",
+      "number": 13
+    },
+    {
+      "id": "1-corintios1-nbla-14",
+      "number": 14,
+      "text": "Doy gracias a Dios que no bauticé a ninguno de ustedes, excepto a Crispo y a Gayo,"
+    },
+    {
+      "id": "1-corintios1-nbla-15",
+      "number": 15,
+      "text": "para que nadie diga que fueron bautizados en mi nombre."
+    },
+    {
+      "id": "1-corintios1-nbla-16",
+      "number": 16,
+      "text": "También bauticé a los de la casa de Estéfanas; por lo demás, no sé si bauticé a algún otro."
+    },
+    {
+      "id": "1-corintios1-nbla-17",
+      "number": 17,
+      "text": "Pues Cristo no me envió a bautizar, sino a predicar el evangelio, no con palabras elocuentes, para que no se haga vana la cruz de Cristo."
+    },
+    {
+      "id": "1-corintios1-nbla-18",
+      "number": 18,
+      "text": "Porque la palabra de la cruz es necedad para los que se pierden, pero para nosotros los salvos es poder de Dios."
+    },
+    {
+      "id": "1-corintios1-nbla-19",
+      "number": 19,
+      "text": "Porque está escrito:\n«DESTRUIRÉ LA SABIDURÍA DE LOS SABIOS,\nY EL ENTENDIMIENTO DE LOS INTELIGENTES DESECHARÉ»."
+    },
+    {
+      "id": "1-corintios1-nbla-20",
+      "number": 20,
+      "text": "¿Dónde está el sabio? ¿Dónde está el escriba? ¿Dónde está el que sabe discutir en este siglo? ¿No ha hecho Dios que la sabiduría de este mundo sea necedad?"
+    },
+    {
+      "id": "1-corintios1-nbla-21",
+      "number": 21,
+      "text": "Pues ya que en la sabiduría de Dios, el mundo no conoció a Dios por medio de su propia sabiduría, agradó a Dios mediante la necedad de la predicación salvar a los que creen."
+    },
+    {
+      "id": "1-corintios1-nbla-22",
+      "number": 22,
+      "text": "Porque en verdad los judíos piden señales y los griegos buscan sabiduría;"
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-corintios1-nbla-23a",
+          "order": 1,
+          "text": "pero nosotros predicamos a Cristo crucificado"
+        },
+        {
+          "id": "1-corintios1-nbla-23b",
+          "order": 2,
+          "text": ", piedra de tropiezo para los judíos, y necedad para los gentiles."
+        }
+      ],
+      "id": "1-corintios1-nbla-23",
+      "number": 23
+    },
+    {
+      "id": "1-corintios1-nbla-24",
+      "number": 24,
+      "text": "Sin embargo, para los llamados, tanto judíos como griegos, Cristo es poder de Dios y sabiduría de Dios."
+    },
+    {
+      "id": "1-corintios1-nbla-25",
+      "number": 25,
+      "text": "Porque la necedad de Dios es más sabia que los hombres, y la debilidad de Dios es más fuerte que los hombres."
+    },
+    {
+      "id": "1-corintios1-nbla-26",
+      "number": 26,
+      "text": "Pues consideren, hermanos, su llamamiento. No hubo muchos sabios conforme a la carne, ni muchos poderosos, ni muchos nobles."
+    },
+    {
+      "id": "1-corintios1-nbla-27",
+      "number": 27,
+      "text": "Sino que Dios ha escogido lo necio del mundo para avergonzar a los sabios; y Dios ha escogido lo débil del mundo para avergonzar a lo que es fuerte."
+    },
+    {
+      "id": "1-corintios1-nbla-28",
+      "number": 28,
+      "text": "También Dios ha escogido lo vil y despreciado del mundo: lo que no es, para anular lo que es,"
+    },
+    {
+      "id": "1-corintios1-nbla-29",
+      "number": 29,
+      "text": "para que nadie se jacte delante de Dios."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-corintios1-nbla-30a",
+          "order": 1,
+          "text": "Pero por obra Suya están ustedes en Cristo Jesús, el cual se hizo para nosotros sabiduría de Dios,"
+        },
+        {
+          "id": "1-corintios1-nbla-30b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "y justificación, santificación y redención,"
+        }
+      ],
+      "id": "1-corintios1-nbla-30",
+      "number": 30
+    },
+    {
+      "id": "1-corintios1-nbla-31",
+      "number": 31,
+      "text": "para que, tal como está escrito: «EL QUE SE GLORÍA, QUE SE GLORÍE EN EL SEÑOR»."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

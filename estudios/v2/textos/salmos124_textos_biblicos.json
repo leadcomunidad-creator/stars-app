@@ -5,47 +5,47 @@
   ],
   "jewels": [
     {
-      "explanation": "La supervivencia de Israel se explica por la intervención del SEÑOR. La NBLA fija la confesión de que Dios estuvo a favor de Su pueblo, mientras MSG la expresa como una presencia activa de su lado. El texto no autoriza a reclamar respaldo divino para cualquier interés humano; celebra una liberación concreta que manifestó la fidelidad de Dios a Su pueblo y a Su propósito.",
+      "explanation": "El conductor se bajó a mirar. La rueda de atrás estaba girando en el aire, sobre el barranco. Se sentó en la carretera y pidió un tinto.",
       "id": "salmos124-joya-01",
       "msg": {
-        "en": "“If GOD hadn’t been for us”",
-        "es": "“Si DIOS no hubiera estado de nuestro lado”"
+        "en": "\"If GOD hadn’t been for us\"",
+        "es": "\"Si DIOS no hubiera estado de nuestro lado\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos124-nbla-01a"
+            "salmos124-nbla-01b"
           ],
           "verseId": "salmos124-nbla-01"
         }
       ],
       "order": 1,
-      "range": "1"
+      "range": "1-2"
     },
     {
-      "explanation": "El peligro era real, inmediato y superior a las fuerzas de la comunidad. La NBLA conserva directamente la imagen de ser tragados vivos, y MSG mantiene su intensidad pastoral. La figura comunica destrucción total, no necesariamente una forma literal de muerte. Su función teológica es mostrar que la liberación no fue un pequeño ajuste de circunstancias, sino rescate frente a un desenlace devastador.",
+      "explanation": "El jefe gritó tan duro que se le voló una hoja del escritorio. La muchacha la recogió, la puso en su sitio, y le trajo un vaso de agua.",
       "id": "salmos124-joya-02",
       "msg": {
-        "en": "“We would have been swallowed alive”",
-        "es": "“nos habrían tragado vivos”"
+        "en": "\"Swept away by the flood of rage\"",
+        "es": "\"nos habría arrastrado la inundación de su furia\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos124-nbla-03a"
+            "salmos124-nbla-04b"
           ],
-          "verseId": "salmos124-nbla-03"
+          "verseId": "salmos124-nbla-04"
         }
       ],
       "order": 2,
-      "range": "3-5"
+      "range": "4-5"
     },
     {
-      "explanation": "Dios no abandonó a Su pueblo en el momento de mayor vulnerabilidad. La NBLA precisa que el SEÑOR no permitió que fueran entregados como presa. MSG vuelve visible la seguridad relacional de esa liberación: Dios no se marchó ni los dejó solos. El texto no promete que nunca sentiremos temor o aparente silencio, sino que la fidelidad divina no se retira cuando el peligro aumenta.",
+      "explanation": "Se despertó de la anestesia a medianoche. En la silla había un señor dormido, con la boca abierta y el sombrero puesto, agarrándole un dedo del pie.",
       "id": "salmos124-joya-03",
       "msg": {
-        "en": "“He didn’t go off and leave us.”",
-        "es": "“No se fue ni nos dejó.”"
+        "en": "\"He didn’t go off and leave us\"",
+        "es": "\"No se fue ni nos dejó\""
       },
       "nblaRefs": [
         {
@@ -59,16 +59,16 @@
       "range": "6"
     },
     {
-      "explanation": "La libertad ocurre porque aquello que retenía al pueblo perdió su poder. La NBLA identifica el lazo roto como la causa inmediata del escape. MSG comunica pastoralmente el paso de estar atrapados a volar libremente. La imagen no enseña que todo límite humano desaparecerá, sino que Dios puede quebrar aquello que parecía tener autoridad definitiva sobre la vida de Su pueblo.",
+      "explanation": "La paloma se metió a la capilla y se dio contra todos los vidrios. El sacristán abrió la puerta grande y apagó las luces de adentro.",
       "id": "salmos124-joya-04",
       "msg": {
-        "en": "“Their grip is broken; we’re free as a bird in flight.”",
-        "es": "“Su dominio se rompió; somos libres como un ave en vuelo.”"
+        "en": "\"free as a bird in flight\"",
+        "es": "\"libres como un ave en vuelo\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos124-nbla-07b"
+            "salmos124-nbla-07a"
           ],
           "verseId": "salmos124-nbla-07"
         }
@@ -77,16 +77,16 @@
       "range": "7"
     },
     {
-      "explanation": "La ayuda de Israel descansa en el carácter y la autoridad del SEÑOR. La NBLA establece que la ayuda está en Su nombre, mientras MSG enfatiza la fuerza de ese nombre. No se trata de utilizar el nombre divino como una fórmula mágica. La confianza está puesta en el Dios vivo que ha revelado quién es y que posee poder como Creador de los cielos y de la tierra.",
+      "explanation": "El arquitecto del puente más largo del país estaba en el piso de la cocina, con la lengua afuera, armando una casa de fósforos.",
       "id": "salmos124-joya-05",
       "msg": {
-        "en": "“GOD’S strong name is our help”",
-        "es": "“El poderoso nombre de DIOS es nuestra ayuda”"
+        "en": "\"the same GOD who made heaven and earth\"",
+        "es": "\"el mismo DIOS que hizo el cielo y la tierra\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos124-nbla-08a"
+            "salmos124-nbla-08b"
           ],
           "verseId": "salmos124-nbla-08"
         }
@@ -185,12 +185,13 @@
         {
           "id": "salmos124-nbla-01a",
           "order": 1,
-          "text": "«Si el SEÑOR no hubiera estado a nuestro favor"
+          "text": "«Si el SEÑOR no hubiera estado a nuestro favor»,"
         },
         {
           "id": "salmos124-nbla-01b",
           "order": 2,
-          "text": "»,\nQue lo diga ahora Israel."
+          "separatorBefore": "\n",
+          "text": "Que lo diga ahora Israel."
         }
       ],
       "id": "salmos124-nbla-01",
@@ -202,26 +203,26 @@
       "text": "«Si el SEÑOR no hubiera estado a nuestro favor\nCuando los hombres se levantaron contra nosotros,"
     },
     {
-      "clauses": [
-        {
-          "id": "salmos124-nbla-03a",
-          "order": 1,
-          "text": "Vivos nos hubieran tragado entonces"
-        },
-        {
-          "id": "salmos124-nbla-03b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Cuando su ira se encendió contra nosotros."
-        }
-      ],
       "id": "salmos124-nbla-03",
-      "number": 3
+      "number": 3,
+      "text": "Vivos nos hubieran tragado entonces\nCuando su ira se encendió contra nosotros."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos124-nbla-04a",
+          "order": 1,
+          "text": "Entonces las aguas nos hubieran cubierto,"
+        },
+        {
+          "id": "salmos124-nbla-04b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Un torrente hubiera pasado sobre nuestra alma,"
+        }
+      ],
       "id": "salmos124-nbla-04",
-      "number": 4,
-      "text": "Entonces las aguas nos hubieran cubierto,\nUn torrente hubiera pasado sobre nuestra alma,"
+      "number": 4
     },
     {
       "id": "salmos124-nbla-05",
@@ -239,7 +240,13 @@
           "id": "salmos124-nbla-06b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Que no nos ha entregado como presa de los dientes de ellos."
+          "text": "Que no nos ha entregado como presa"
+        },
+        {
+          "id": "salmos124-nbla-06c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "de los dientes de ellos."
         }
       ],
       "id": "salmos124-nbla-06",
@@ -250,13 +257,13 @@
         {
           "id": "salmos124-nbla-07a",
           "order": 1,
-          "text": "Nuestra alma ha escapado cual ave del lazo de los cazadores;"
+          "text": "Nuestra alma ha escapado cual ave"
         },
         {
           "id": "salmos124-nbla-07b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "El lazo se rompió y nosotros escapamos."
+          "separatorBefore": " ",
+          "text": "del lazo de los cazadores;\nEl lazo se rompió y nosotros escapamos."
         }
       ],
       "id": "salmos124-nbla-07",
@@ -267,12 +274,13 @@
         {
           "id": "salmos124-nbla-08a",
           "order": 1,
-          "text": "Nuestra ayuda está en el nombre del SEÑOR"
+          "text": "Nuestra ayuda está en el nombre del SEÑOR,"
         },
         {
           "id": "salmos124-nbla-08b",
           "order": 2,
-          "text": ",\nQue hizo los cielos y la tierra."
+          "separatorBefore": "\n",
+          "text": "Que hizo los cielos y la tierra."
         }
       ],
       "id": "salmos124-nbla-08",

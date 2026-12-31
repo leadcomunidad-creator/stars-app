@@ -1,4 +1,4 @@
-<div class="{{ frameCls }}" data-theme="{{ theme }}" data-tema="{{ tema }}">
+<div class="{{ frameCls }}" data-theme="{{ theme }}" data-tema="{{ tema }}" style="{{ frameTuyo }}">
 
 <sc-if value="{{ v.landingA }}" hint-placeholder-val="{{ false }}">
 <div class="content lda only-a">
@@ -92,8 +92,10 @@
 <div class="app">
  <header class="topbar only-a wide-only"><div class="brand"><span class="lgo" aria-hidden="true"><span class="o o1"></span><span class="o o2"></span><span class="o o3"></span><span class="o o4"></span><span class="o o5"></span><img src="{{ logoA }}" alt=""></span><span>STARS</span></div><nav class="tnav"><button class="{{ nav.diario }}" onClick="{{ go.hoy }}">Paso Diario</button><button class="{{ nav.profundo }}" onClick="{{ go.estudio }}">Paso Profundo</button><button class="{{ nav.musica }}" onClick="{{ go.musica }}">Música</button></nav><div class="btnrow" style="align-items: center"><button class="chip" onClick="{{ go.racha }}"><b>{{ racha }}</b> días</button><button class="avatar" onClick="{{ go.config }}" aria-label="Configuración">{{ inicial }}</button></div></header>
  <div class="app-row">
-  <nav class="rail only-b wide-only"><span class="lgo rl" role="img" aria-label="STARS"><span class="o o1"></span><span class="o o2"></span><span class="o o3"></span><span class="o o4"></span><span class="o o5"></span><img src="{{ railStar }}" alt=""></span><span class="railn">STARS</span><button class="{{ nav.diario }}" onClick="{{ go.hoy }}">Paso Diario</button><button class="{{ nav.profundo }}" onClick="{{ go.estudio }}">Paso Profundo</button><button class="{{ nav.musica }}" onClick="{{ go.musica }}">Música</button><button class="avatar" onClick="{{ go.config }}" aria-label="Ajustes">{{ inicial }}</button></nav>
+  <nav class="rail only-b wide-only"><span class="lgo rl" role="img" aria-label="STARS"><span class="o o1"></span><span class="o o2"></span><span class="o o3"></span><span class="o o4"></span><span class="o o5"></span><img src="{{ railStar }}" alt=""></span><span class="railn">STARS</span><button class="{{ nav.diario }}" onClick="{{ go.hoy }}">Paso Diario</button><button class="{{ nav.profundo }}" onClick="{{ go.estudio }}">Paso Profundo</button><button class="{{ nav.musica }}" onClick="{{ go.musica }}">Música</button><sc-if value="{{ nav.hayDon }}"><button class="{{ nav.don }}" onClick="{{ go.donaciones }}">{{ nav.donN }}</button></sc-if><button class="avatar" onClick="{{ go.config }}" aria-label="Ajustes">{{ inicial }}</button></nav>
   <main class="content">
+<sc-if value="{{ v.don }}"><section class="cst-sitio" data-rd-html="1" ref="{{ donMonta }}"></section></sc-if>
+<sc-if value="{{ v.ws }}">
 <div class="ws {{ wsCls }}">
 <aside class="ws-left">
 <sc-if value="{{ L.diario }}" hint-placeholder-val="{{ true }}">
@@ -125,7 +127,8 @@
   </div>
   <div class="hoyb only-b">
    <div><div class="hola27"><b>{{ hola }}</b> <span>{{ fechaLarga }}</span></div><h1 class="h1" style="margin-top: 6px">{{ saludo }}</h1>
-   <sc-if value="{{ novAviso }}" hint-placeholder-val="{{ false }}"><button class="nov27" onClick="{{ go.novedades }}"><b>Novedades de esta semana</b><span aria-hidden="true">›</span></button></sc-if></div>
+   <sc-if value="{{ novAviso }}" hint-placeholder-val="{{ false }}"><button class="nov27" onClick="{{ go.novedades }}"><b>Novedades de esta semana</b><span aria-hidden="true">›</span></button></sc-if>
+   <sc-if value="{{ donAviso }}"><button class="nov27" onClick="{{ go.donRenovar }}"><b>Renueva tu estrella</b><span aria-hidden="true">›</span></button></sc-if></div>
    <section class="todaycard">
     <span class="mk"><span class="{{ markCls }}" style="width: 92px; height: 92px"><img class="base" src="{{ star }}" alt=""><img class="lit" src="{{ star }}" alt=""></span></span>
     <div class="label">Paso diario · {{ d.temporada }}</div><div class="ttl">{{ d.titulo }}</div><div class="ref">{{ d.ref }}</div>
@@ -876,10 +879,11 @@
 
 </section>
 </div>
+</sc-if>
   </main>
  </div>
  <sc-if value="{{ v.showBot }}" hint-placeholder-val="{{ true }}">
- <nav class="botnav narrow-only"><button class="{{ nav.diario }}" onClick="{{ go.hoy }}"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"></path></svg>Paso Diario</button><button class="{{ nav.profundo }}" onClick="{{ go.estudio }}"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"></path><path d="M5 17a3 3 0 0 1 3-3h10"></path></svg>Paso Profundo</button><button class="{{ nav.musica }}" onClick="{{ go.musica }}"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l11-2v12"></path><circle cx="6.5" cy="18" r="2.5"></circle><circle cx="17.5" cy="16" r="2.5"></circle></svg>Música</button></nav>
+ <nav class="botnav narrow-only {{ nav.cuatro }}"><button class="{{ nav.diario }}" onClick="{{ go.hoy }}"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"></path></svg>Paso Diario</button><button class="{{ nav.profundo }}" onClick="{{ go.estudio }}"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"></path><path d="M5 17a3 3 0 0 1 3-3h10"></path></svg>Paso Profundo</button><button class="{{ nav.musica }}" onClick="{{ go.musica }}"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l11-2v12"></path><circle cx="6.5" cy="18" r="2.5"></circle><circle cx="17.5" cy="16" r="2.5"></circle></svg>Música</button><sc-if value="{{ nav.hayDon }}"><button class="{{ nav.don }}" onClick="{{ go.donaciones }}">{{ nav.donN }}</button></sc-if></nav>
  </sc-if>
 </div>
 </sc-if>

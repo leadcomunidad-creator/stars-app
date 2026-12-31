@@ -1,31 +1,33 @@
 {
   "credits": [
-    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson  ",
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
     "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
   ],
   "jewels": [
     {
-      "explanation": "La fe compartida en Cristo está llamada a producir una participación activa en el bien. La NBLA fija la idea de una comunión de fe que se vuelve eficaz mediante el conocimiento de la obra de Cristo. MSG hace visible su dimensión práctica: aquello que creemos debe aparecer en la manera concreta en que actuamos. Esa imagen no reduce la fe a activismo, porque la NBLA mantiene su eficacia unida al conocimiento de lo bueno que hay en Cristo.",
+      "explanation": "En la cama 12 pusieron el audio otra vez. Eran los sobrinos, desafinados, con un perro ladrando encima. Lo oyó seis veces, y pidió sopa.",
       "id": "filemon1-joya-01",
       "msg": {
-        "en": "“this faith we hold in common keeps showing up in the good things we do”",
-        "es": "“esta fe que compartimos continúe haciéndose visible en las cosas buenas que hacemos”"
+        "en": "\"you have no idea how good your love makes me feel\"",
+        "es": "\"no tienes idea de lo bien que me hace sentir tu amor\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
-          "verseId": "filemon1-nbla-06"
+          "clauseIds": [
+            "filemon1-nbla-07b"
+          ],
+          "verseId": "filemon1-nbla-07"
         }
       ],
       "order": 1,
-      "range": "6"
+      "range": "4-7"
     },
     {
-      "explanation": "La autoridad cristiana no necesita recurrir siempre a la imposición. La NBLA identifica el amor como la razón del ruego, mientras MSG vuelve palpable la decisión personal de Pablo de no imponer a Filemón una obediencia meramente externa. El texto no elimina la autoridad, pero la somete al carácter de Cristo.",
+      "explanation": "Era el gerente, y llegó hasta la portería con la gorra en la mano. «Don Luis», le dijo, «¿usted me haría un favor?».",
       "id": "filemon1-joya-02",
       "msg": {
-        "en": "“I’d rather make it a personal request.”",
-        "es": "“prefiero hacértelo como una petición personal”"
+        "en": "\"I’d rather make it a personal request\"",
+        "es": "\"prefiero hacértelo como una petición personal\""
       },
       "nblaRefs": [
         {
@@ -36,57 +38,61 @@
         }
       ],
       "order": 2,
-      "range": "9"
+      "range": "8-9"
     },
     {
-      "explanation": "El Evangelio produce una transformación real que puede observarse en la vida y el servicio. Ambas versiones contrastan directamente lo inútil con lo útil. Sin embargo, el valor de Onésimo no debe reducirse a productividad: el resto de la carta muestra que su identidad principal es la de hijo y hermano.",
+      "explanation": "El tren arrancó con el muchacho adentro. La mamá siguió caminando al lado, y cuando se acabó el andén todavía tenía la mano levantada.",
       "id": "filemon1-joya-03",
       "msg": {
-        "en": "“He was useless to you before; now he’s useful to both of us.”",
-        "es": "“Antes te era inútil; ahora nos es útil a los dos.”"
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
-          "verseId": "filemon1-nbla-11"
-        }
-      ],
-      "order": 3,
-      "range": "11"
-    },
-    {
-      "explanation": "La pertenencia a Cristo altera radicalmente la manera de reconocer al otro. La NBLA conserva la tensión histórica: Onésimo regresa a una relación social existente, pero debe ser recibido como «más que un esclavo». MSG expresa pastoralmente la nueva realidad: delante de Filemón se encuentra un verdadero hermano cristiano.",
-      "id": "filemon1-joya-04",
-      "msg": {
-        "en": "“no mere slave this time, but a true Christian brother!”",
-        "es": "“ya no como un simple esclavo, sino como un verdadero hermano cristiano.”"
+        "en": "\"it feels like I’m cutting off my right arm\"",
+        "es": "\"siento como si me arrancara el brazo derecho\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "filemon1-nbla-16a"
+            "filemon1-nbla-12b"
           ],
-          "verseId": "filemon1-nbla-16"
+          "verseId": "filemon1-nbla-12"
         }
       ],
-      "order": 4,
-      "range": "16"
+      "order": 3,
+      "range": "10-14"
     },
     {
-      "explanation": "La reconciliación tiene un costo concreto. Pablo no niega la posibilidad de una deuda, sino que se compromete personalmente con ella. La NBLA precisa que pudo existir perjuicio o deuda; MSG comunica con fuerza la decisión del mediador de asumirla. Este gesto ilumina el patrón del Evangelio sin convertir a Pablo en un sustituto idéntico a Cristo.",
-      "id": "filemon1-joya-05",
+      "explanation": "El loro se había volado en marzo. En agosto apareció en la ventana, flaco, diciendo groserías nuevas. Le abrieron la jaula, y ya no la volvieron a cerrar.",
+      "id": "filemon1-joya-04",
       "msg": {
-        "en": "“If he damaged anything or owes you anything, chalk it up to my account.”",
-        "es": "“Si te causó algún daño o te debe algo, cárgalo a mi cuenta.”"
+        "en": "\"You’re getting him back now for good\"",
+        "es": "\"Ahora lo recuperas para siempre\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "filemon1-nbla-15b"
+          ],
+          "verseId": "filemon1-nbla-15"
+        }
+      ],
+      "order": 4,
+      "range": "15-16"
+    },
+    {
+      "explanation": "Al niño se le quebró el frasco en la tienda. Antes de que alguien dijera algo, el señor que iba detrás puso un billete en el mostrador. «Son dos frascos», dijo.",
+      "id": "filemon1-joya-05",
+      "msg": {
+        "en": "\"chalk it up to my account\"",
+        "es": "\"cárgalo a mi cuenta\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "filemon1-nbla-18b"
+          ],
           "verseId": "filemon1-nbla-18"
         }
       ],
       "order": 5,
-      "range": "18"
+      "range": "17-20"
     }
   ],
   "meta": {
@@ -278,9 +284,7 @@
           "verseId": "filemon1-nbla-24"
         },
         {
-          "clauseIds": [
-            "filemon1-nbla-25a"
-          ],
+          "fullVerse": true,
           "verseId": "filemon1-nbla-25"
         }
       ],
@@ -319,9 +323,26 @@
       "text": "Ruego que la comunión de tu fe llegue a ser eficaz por el conocimiento de todo lo bueno que hay en ustedes mediante Cristo."
     },
     {
+      "clauses": [
+        {
+          "id": "filemon1-nbla-07a",
+          "order": 1,
+          "text": "Pues"
+        },
+        {
+          "id": "filemon1-nbla-07b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "he llegado a tener mucho gozo y consuelo en tu amor"
+        },
+        {
+          "id": "filemon1-nbla-07c",
+          "order": 3,
+          "text": ", porque los corazones de los santos han sido confortados por ti, hermano."
+        }
+      ],
       "id": "filemon1-nbla-07",
-      "number": 7,
-      "text": "Pues he llegado a tener mucho gozo y consuelo en tu amor, porque los corazones de los santos han sido confortados por ti, hermano."
+      "number": 7
     },
     {
       "id": "filemon1-nbla-08",
@@ -333,18 +354,18 @@
         {
           "id": "filemon1-nbla-09a",
           "order": 1,
-          "text": "no obstante,"
+          "text": "no obstante, por causa del amor que te tengo,"
         },
         {
           "id": "filemon1-nbla-09b",
           "order": 2,
           "separatorBefore": " ",
-          "text": "por causa del amor que te tengo, te hago un ruego"
+          "text": "te hago un ruego, siendo como soy, Pablo, anciano"
         },
         {
           "id": "filemon1-nbla-09c",
           "order": 3,
-          "text": ", siendo como soy, Pablo, anciano, y ahora también prisionero de Cristo Jesús:"
+          "text": ", y ahora también prisionero de Cristo Jesús:"
         }
       ],
       "id": "filemon1-nbla-09",
@@ -361,9 +382,21 @@
       "text": "quien en otro tiempo te era inútil, pero ahora nos es útil a ti y a mí."
     },
     {
+      "clauses": [
+        {
+          "id": "filemon1-nbla-12a",
+          "order": 1,
+          "text": "Y te lo he vuelto a enviar en persona, es decir,"
+        },
+        {
+          "id": "filemon1-nbla-12b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "como si fuera mi propio corazón."
+        }
+      ],
       "id": "filemon1-nbla-12",
-      "number": 12,
-      "text": "Y te lo he vuelto a enviar en persona, es decir, como si fuera mi propio corazón."
+      "number": 12
     },
     {
       "id": "filemon1-nbla-13",
@@ -376,25 +409,26 @@
       "text": "Pero no quise hacer nada sin tu consentimiento, para que tu bondad no fuera como por obligación, sino por tu propia voluntad."
     },
     {
-      "id": "filemon1-nbla-15",
-      "number": 15,
-      "text": "Porque quizá por esto se apartó de ti por algún tiempo, para que lo volvieras a recibir para siempre,"
-    },
-    {
       "clauses": [
         {
-          "id": "filemon1-nbla-16a",
+          "id": "filemon1-nbla-15a",
           "order": 1,
-          "text": "ya no como esclavo, sino como más que un esclavo, como un hermano amado"
+          "text": "Porque quizá por esto se apartó de ti por algún tiempo,"
         },
         {
-          "id": "filemon1-nbla-16b",
+          "id": "filemon1-nbla-15b",
           "order": 2,
-          "text": ", especialmente para mí, pero cuánto más para ti, tanto en la carne como en el Señor."
+          "separatorBefore": " ",
+          "text": "para que lo volvieras a recibir para siempre,"
         }
       ],
+      "id": "filemon1-nbla-15",
+      "number": 15
+    },
+    {
       "id": "filemon1-nbla-16",
-      "number": 16
+      "number": 16,
+      "text": "ya no como esclavo, sino como más que un esclavo, como un hermano amado, especialmente para mí, pero cuánto más para ti, tanto en la carne como en el Señor."
     },
     {
       "id": "filemon1-nbla-17",
@@ -402,9 +436,21 @@
       "text": "Si me tienes, pues, por compañero, acéptalo como me aceptarías a mí."
     },
     {
+      "clauses": [
+        {
+          "id": "filemon1-nbla-18a",
+          "order": 1,
+          "text": "Y si te ha perjudicado en alguna forma, o te debe algo,"
+        },
+        {
+          "id": "filemon1-nbla-18b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "cárgalo a mi cuenta."
+        }
+      ],
       "id": "filemon1-nbla-18",
-      "number": 18,
-      "text": "Y si te ha perjudicado en alguna forma, o te debe algo, cárgalo a mi cuenta."
+      "number": 18
     },
     {
       "id": "filemon1-nbla-19",
@@ -437,21 +483,9 @@
       "text": "también Marcos, Aristarco, Demas y Lucas, mis colaboradores."
     },
     {
-      "clauses": [
-        {
-          "id": "filemon1-nbla-25a",
-          "order": 1,
-          "text": "La gracia del Señor Jesucristo sea con el espíritu de ustedes."
-        },
-        {
-          "id": "filemon1-nbla-25b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "================================================================================\n# HEBREOS"
-        }
-      ],
       "id": "filemon1-nbla-25",
-      "number": 25
+      "number": 25,
+      "text": "La gracia del Señor Jesucristo sea con el espíritu de ustedes."
     }
   ],
   "schemaVersion": "1.0.0",

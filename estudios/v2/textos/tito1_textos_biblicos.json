@@ -1,0 +1,381 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "El tío dijo que venía el domingo a las diez. A las nueve y cincuenta la niña abrió la puerta, sin que nadie hubiera timbrado, y ahí venía.",
+      "id": "tito1-joya-01",
+      "msg": {
+        "en": "\"he doesn’t break promises\"",
+        "es": "\"Él no rompe promesas\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "tito1-nbla-02b"
+          ],
+          "verseId": "tito1-nbla-02"
+        }
+      ],
+      "order": 1,
+      "range": "1-4"
+    },
+    {
+      "explanation": "Guardó el secreto nueve semanas. El día del cumpleaños sacó el perro de debajo del abrigo, y al perro se le salió la lengua.",
+      "id": "tito1-joya-02",
+      "msg": {
+        "en": "\"when the time was ripe, he went public with his truth\"",
+        "es": "\"cuando el tiempo estuvo maduro, hizo pública Su verdad\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "tito1-nbla-03b"
+          ],
+          "verseId": "tito1-nbla-03"
+        }
+      ],
+      "order": 2,
+      "range": "1-4"
+    },
+    {
+      "explanation": "El abuelo dejó la canoa sin terminar. El nieto encontró la gubia clavada en la madera, y siguió desde ahí.",
+      "id": "tito1-joya-03",
+      "msg": {
+        "en": "\"complete what I left half-done\"",
+        "es": "\"completaras lo que dejé a medio hacer\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "tito1-nbla-05b"
+          ],
+          "verseId": "tito1-nbla-05"
+        }
+      ],
+      "order": 3,
+      "range": "5-9"
+    },
+    {
+      "explanation": "Vendía repuestos de licuadora. Tenía una silla al lado del mostrador, y en la silla siempre había alguien contándole algo.",
+      "id": "tito1-joya-04",
+      "msg": {
+        "en": "\"He must welcome people\"",
+        "es": "\"Debe recibir bien a la gente\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "tito1-nbla-08b"
+          ],
+          "verseId": "tito1-nbla-08"
+        }
+      ],
+      "order": 4,
+      "range": "5-9"
+    },
+    {
+      "explanation": "El niño encontró a la pareja dormida en la banca del parque, debajo de unos periódicos. Le dijo a la mamá, muy bajito, que estaban acampando.",
+      "id": "tito1-joya-05",
+      "msg": {
+        "en": "\"Everything is clean to the clean-minded\"",
+        "es": "\"Todo es limpio para los de mente limpia\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "tito1-nbla-15a"
+          ],
+          "verseId": "tito1-nbla-15"
+        }
+      ],
+      "order": 5,
+      "range": "10-16"
+    }
+  ],
+  "meta": {
+    "book": "Tito",
+    "bookId": "tito",
+    "chapter": 1,
+    "studyId": "tito-1"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-4",
+      "id": "tito1-msg-01",
+      "msg": {
+        "en": "I, Paul, am God’s slave and Christ’s agent for promoting the faith among God’s chosen people, getting out the accurate word on God and how to respond rightly to it. My aim is to raise hopes by pointing the way to life without end. This is the life God promised long ago—and he doesn’t break promises! And then when the time was ripe, he went public with his truth. I’ve been entrusted to proclaim this Message by order of our Savior, God himself. Dear Titus, legitimate son in the faith: Receive everything God our Father and Jesus our Savior give you!",
+        "es": "Yo, Pablo, soy esclavo de Dios y agente de Cristo para promover la fe entre el pueblo escogido de Dios, dando a conocer la palabra exacta acerca de Dios y cómo responder a ella como es debido. Lo que busco es levantar la esperanza señalando el camino a la vida sin fin. Esta es la vida que Dios prometió hace mucho tiempo, ¡y Él no rompe promesas! Y luego, cuando el tiempo estuvo maduro, hizo pública Su verdad. A mí me confiaron proclamar este Mensaje por orden de nuestro Salvador, Dios mismo. Querido Tito, hijo legítimo en la fe: ¡recibe todo lo que Dios nuestro Padre y Jesús nuestro Salvador te dan!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-02"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-03"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-04"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "5-9",
+      "id": "tito1-msg-02",
+      "msg": {
+        "en": "I left you in charge in Crete so you could complete what I left half-done. Appoint leaders in every town according to my instructions. As you select them, ask, “Is this man well-thought-of? Is he committed to his wife? Are his children believers? Do they respect him and stay out of trouble?” It’s important that a church leader, responsible for the affairs in God’s house, be looked up to—not pushy, not short-tempered, not a drunk, not a bully, not money-hungry. He must welcome people, be helpful, wise, fair, reverent, have a good grip on himself, and have a good grip on the Message, knowing how to use the truth to either spur people on in knowledge or stop them in their tracks if they oppose it.",
+        "es": "Te dejé encargado en Creta para que completaras lo que dejé a medio hacer. Nombra líderes en cada pueblo según mis instrucciones. Al escogerlos, pregunta: «¿Tiene buen nombre este hombre? ¿Está comprometido con su esposa? ¿Son creyentes sus hijos? ¿Lo respetan y no se meten en problemas?». Es importante que a un líder de la iglesia, responsable de los asuntos en la casa de Dios, la gente lo admire: que no sea atropellador, ni de mal genio, ni borracho, ni matón, ni hambriento de plata. Debe recibir bien a la gente, ser servicial, sabio, justo, reverente, tener buen dominio de sí mismo y tener bien agarrado el Mensaje, sabiendo usar la verdad ya sea para animar a la gente a crecer en el conocimiento o para pararla en seco si se opone."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-09"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "10-16",
+      "id": "tito1-msg-03",
+      "msg": {
+        "en": "For there are a lot of rebels out there, full of loose, confusing, and deceiving talk. Those who were brought up religious and ought to know better are the worst. They’ve got to be shut up. They’re disrupting entire families with their teaching, and all for the sake of a fast buck. One of their own prophets said it best:\nThe Cretans are liars from the womb,\nbarking dogs, lazy bellies.\nHe certainly spoke the truth. Get on them right away. Stop that diseased talk of Jewish make-believe and made-up rules so they can recover a robust faith. Everything is clean to the clean-minded; nothing is clean to dirty-minded unbelievers. They leave their dirty fingerprints on every thought and act. They say they know God, but their actions speak louder than their words. They’re real creeps, disobedient good-for-nothings.",
+        "es": "Porque hay muchos rebeldes por ahí, llenos de palabrería suelta, confusa y engañosa. Los peores son los que se criaron en la religión y deberían saber más. Hay que callarlos. Están trastornando familias enteras con su enseñanza, y todo por ganarse una plata rápida. Uno de sus propios profetas lo dijo mejor que nadie:\nLos cretenses son mentirosos desde el vientre,\nperros que ladran, barrigas perezosas.\nDesde luego dijo la verdad. Ocúpate de ellos enseguida. Detén esa habladuría enferma de fantasías judías y reglas inventadas, para que recuperen una fe robusta. Todo es limpio para los de mente limpia; nada es limpio para los incrédulos de mente sucia. Dejan sus huellas sucias en cada pensamiento y en cada acto. Dicen que conocen a Dios, pero sus acciones hablan más fuerte que sus palabras. Son de verdad detestables, unos desobedientes que no sirven para nada."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-11"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-12"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-14"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "tito1-nbla-16"
+        }
+      ],
+      "order": 3
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "tito1-nbla-01",
+      "number": 1,
+      "text": "Pablo, siervo de Dios y apóstol de Jesucristo, conforme a la fe de los escogidos de Dios y al pleno conocimiento de la verdad que es según la piedad,"
+    },
+    {
+      "clauses": [
+        {
+          "id": "tito1-nbla-02a",
+          "order": 1,
+          "text": "con la esperanza de vida eterna, la cual"
+        },
+        {
+          "id": "tito1-nbla-02b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Dios, que no miente"
+        },
+        {
+          "id": "tito1-nbla-02c",
+          "order": 3,
+          "text": ", prometió desde los tiempos eternos,"
+        }
+      ],
+      "id": "tito1-nbla-02",
+      "number": 2
+    },
+    {
+      "clauses": [
+        {
+          "id": "tito1-nbla-03a",
+          "order": 1,
+          "text": "y"
+        },
+        {
+          "id": "tito1-nbla-03b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "a su debido tiempo, manifestó Su palabra"
+        },
+        {
+          "id": "tito1-nbla-03c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "por la predicación que me fue confiada, conforme al mandamiento de Dios nuestro Salvador,"
+        }
+      ],
+      "id": "tito1-nbla-03",
+      "number": 3
+    },
+    {
+      "id": "tito1-nbla-04",
+      "number": 4,
+      "text": "a Tito, verdadero hijo en la común fe: Gracia y paz de parte de Dios el Padre y de Cristo Jesús nuestro Salvador."
+    },
+    {
+      "clauses": [
+        {
+          "id": "tito1-nbla-05a",
+          "order": 1,
+          "text": "Por esta causa te dejé en Creta, para que"
+        },
+        {
+          "id": "tito1-nbla-05b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "pusieras en orden lo que queda"
+        },
+        {
+          "id": "tito1-nbla-05c",
+          "order": 3,
+          "text": ", y designaras ancianos en cada ciudad como te mandé."
+        }
+      ],
+      "id": "tito1-nbla-05",
+      "number": 5
+    },
+    {
+      "id": "tito1-nbla-06",
+      "number": 6,
+      "text": "Lo designarás, si el anciano es irreprensible, marido de una sola mujer, que tenga hijos creyentes, no acusados de disolución ni de rebeldía."
+    },
+    {
+      "id": "tito1-nbla-07",
+      "number": 7,
+      "text": "Porque el obispo debe ser irreprensible como administrador de Dios, no obstinado, no iracundo, no dado a la bebida, no pendenciero, no amante de ganancias deshonestas."
+    },
+    {
+      "clauses": [
+        {
+          "id": "tito1-nbla-08a",
+          "order": 1,
+          "text": "Antes bien,"
+        },
+        {
+          "id": "tito1-nbla-08b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "debe ser hospitalario"
+        },
+        {
+          "id": "tito1-nbla-08c",
+          "order": 3,
+          "text": ", amante de lo bueno, prudente, justo, santo, dueño de sí mismo."
+        }
+      ],
+      "id": "tito1-nbla-08",
+      "number": 8
+    },
+    {
+      "id": "tito1-nbla-09",
+      "number": 9,
+      "text": "Debe retener la palabra fiel que es conforme a la enseñanza, para que sea capaz también de exhortar con sana doctrina y refutar a los que contradicen."
+    },
+    {
+      "id": "tito1-nbla-10",
+      "number": 10,
+      "text": "Porque hay muchos rebeldes, habladores vanos y engañadores, especialmente los de la circuncisión,"
+    },
+    {
+      "id": "tito1-nbla-11",
+      "number": 11,
+      "text": "a quienes es preciso tapar la boca, porque están trastornando familias enteras, enseñando por ganancias deshonestas, cosas que no deben."
+    },
+    {
+      "id": "tito1-nbla-12",
+      "number": 12,
+      "text": "Uno de ellos, su propio profeta, dijo: «Los cretenses son siempre mentirosos, malas bestias, glotones ociosos»."
+    },
+    {
+      "id": "tito1-nbla-13",
+      "number": 13,
+      "text": "Este testimonio es verdadero. Por eso, repréndelos severamente para que sean sanos en la fe,"
+    },
+    {
+      "id": "tito1-nbla-14",
+      "number": 14,
+      "text": "y no presten atención a mitos judaicos y a mandamientos de hombres que se apartan de la verdad."
+    },
+    {
+      "clauses": [
+        {
+          "id": "tito1-nbla-15a",
+          "order": 1,
+          "text": "Todas las cosas son puras para los puros"
+        },
+        {
+          "id": "tito1-nbla-15b",
+          "order": 2,
+          "text": ", pero para los corrompidos e incrédulos nada es puro, sino que tanto su mente como su conciencia están corrompidas."
+        }
+      ],
+      "id": "tito1-nbla-15",
+      "number": 15
+    },
+    {
+      "id": "tito1-nbla-16",
+      "number": 16,
+      "text": "Profesan conocer a Dios, pero con sus hechos lo niegan, siendo abominables y desobedientes e inútiles para cualquier obra buena."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

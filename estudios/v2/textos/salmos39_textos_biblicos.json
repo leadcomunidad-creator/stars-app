@@ -5,16 +5,16 @@
   ],
   "jewels": [
     {
-      "explanation": "El dolor contenido necesita encontrar una expresión verdadera delante de Dios. La NBLA muestra el fuego interior que finalmente conduce a David a hablar. MSG vuelve visible esa presión mediante pensamientos que llegan al hervor y un corazón que se vacía. El texto no justifica hablar impulsivamente contra otros; muestra que la oración puede recibir aquello que ya no debe permanecer encerrado.",
+      "explanation": "Le habían dicho que no contara la sorpresa. Aguantó el desayuno, el camino y tres semáforos. En el cuarto se tapó la boca con las dos manos, y por entre los dedos se oyó: «es un perro».",
       "id": "salmos39-joya-01",
       "msg": {
-        "en": "\"My thoughts boiled over; I spilled my guts.\"",
-        "es": "\"Mis pensamientos llegaron al hervor y solté todo lo que llevaba dentro.\""
+        "en": "\"my insides got hotter and hotter\"",
+        "es": "\"por dentro ardía cada vez más\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos39-nbla-03b"
+            "salmos39-nbla-03a"
           ],
           "verseId": "salmos39-nbla-03"
         }
@@ -23,16 +23,16 @@
       "range": "1-3"
     },
     {
-      "explanation": "La vida humana es radicalmente breve delante de Dios. La NBLA establece esa pequeñez mediante días cortos y una existencia que parece nada frente a la eternidad divina. MSG utiliza el hilo demasiado corto para ser guardado como una imagen de fragilidad. La metáfora no enseña que la vida carezca de valor, sino que no posee en sí misma la permanencia que solemos atribuirle.",
+      "explanation": "El campeón de pesas pasó la noche en vela con el recién nacido encima. Pesaba tres kilos. Al amanecer no podía mover el brazo.",
       "id": "salmos39-joya-02",
       "msg": {
-        "en": "\"my life is string too short to be saved.\"",
-        "es": "\"mi vida es un hilo demasiado corto para guardarlo.\""
+        "en": "\"we’re all puffs of air\"",
+        "es": "\"Todos somos apenas bocanadas de aire\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos39-nbla-05a"
+            "salmos39-nbla-05b"
           ],
           "verseId": "salmos39-nbla-05"
         }
@@ -41,11 +41,11 @@
       "range": "4-6"
     },
     {
-      "explanation": "La riqueza no puede asegurar el control sobre el futuro. La NBLA fija la ironía de acumular sin saber quién recibirá lo reunido. MSG concentra esa verdad en la imagen de formar un montón que finalmente debe abandonarse. El texto no condena toda posesión ni planificación; confronta la ilusión de que aquello que acumulamos puede acompañarnos o definir nuestro destino.",
+      "explanation": "El tío guardó cuarenta años de frascos vacíos, por si acaso. Cuando murió, los sobrinos se miraron. En el entierro no había floreros. Alcanzaron justo.",
       "id": "salmos39-joya-03",
       "msg": {
-        "en": "\"We make our pile, and then we leave it.\"",
-        "es": "\"Juntamos un montón y después lo dejamos atrás.\""
+        "en": "\"We make our pile, and then we leave it\"",
+        "es": "\"Juntamos un montón y después lo dejamos atrás\""
       },
       "nblaRefs": [
         {
@@ -56,41 +56,43 @@
         }
       ],
       "order": 3,
-      "range": "4-6"
+      "range": "6"
     },
     {
-      "explanation": "Dios mismo es la esperanza de quien reconoce su fragilidad. La NBLA responde con precisión a la pregunta de David: su esperanza está en el Señor. MSG vuelve esa convicción una acción presente y repetida: esperar es lo que está haciendo mientras tanto. La esperanza bíblica no es optimismo sin fundamento; es dependencia perseverante del Dios que escucha y salva.",
+      "explanation": "El bus se varó en plena carretera. Un señor sacó un tejido. A la media hora había cuatro personas ovillando lana, y cuando arreglaron el bus nadie se había dado cuenta.",
       "id": "salmos39-joya-04",
       "msg": {
-        "en": "\"Hoping, that’s what I’m doing—hoping\"",
-        "es": "\"Esperar, eso es lo que hago: esperar.\""
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
-          "verseId": "salmos39-nbla-07"
-        }
-      ],
-      "order": 4,
-      "range": "7-11"
-    },
-    {
-      "explanation": "La disciplina divina revela la fragilidad de aquello que ocupa un lugar excesivo en el corazón. La NBLA afirma que lo más precioso puede consumirse bajo la reprensión de Dios. MSG interpreta pastoralmente esa pérdida como ídolos que se hacen humo. La NBLA limita la conclusión: el texto no permite declarar que toda pérdida demuestra idolatría, pero sí obliga a examinar si algo temporal se había convertido en nuestra seguridad definitiva.",
-      "id": "salmos39-joya-05",
-      "msg": {
-        "en": "\"our dearest idols go up in smoke.\"",
-        "es": "\"nuestros ídolos más queridos se hacen humo.\""
+        "en": "\"What am I doing in the meantime, Lord?\"",
+        "es": "\"¿Qué hago mientras tanto, Señor?\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos39-nbla-11b"
+            "salmos39-nbla-07a"
           ],
-          "verseId": "salmos39-nbla-11"
+          "verseId": "salmos39-nbla-07"
+        }
+      ],
+      "order": 4,
+      "range": "7"
+    },
+    {
+      "explanation": "En la ventanilla le preguntaron de dónde era. «De donde mi abuela», dijo. La funcionaria llevaba seis horas sellando. Levantó la cara. «Yo también», dijo.",
+      "id": "salmos39-joya-05",
+      "msg": {
+        "en": "\"a migrant like my whole family\"",
+        "es": "\"un migrante, como toda mi familia\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos39-nbla-12b"
+          ],
+          "verseId": "salmos39-nbla-12"
         }
       ],
       "order": 5,
-      "range": "7-11"
+      "range": "12-13"
     }
   ],
   "meta": {
@@ -213,13 +215,12 @@
         {
           "id": "salmos39-nbla-03a",
           "order": 1,
-          "text": "Ardía mi corazón dentro de mí;"
+          "text": "Ardía mi corazón dentro de mí"
         },
         {
           "id": "salmos39-nbla-03b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Mientras meditaba, se encendió el fuego;\nEntonces dije con mi lengua:"
+          "text": ";\nMientras meditaba, se encendió el fuego;\nEntonces dije con mi lengua:"
         }
       ],
       "id": "salmos39-nbla-03",
@@ -235,13 +236,18 @@
         {
           "id": "salmos39-nbla-05a",
           "order": 1,
-          "text": "Tú has hecho mis días muy breves,\nY mi existencia es como nada delante de Ti;"
+          "text": "Tú has hecho mis días muy breves,\nY mi existencia es como nada delante de Ti;\nCiertamente"
         },
         {
           "id": "salmos39-nbla-05b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Ciertamente todo hombre, aun en la plenitud de su vigor, es solo un soplo. (Selah)"
+          "separatorBefore": " ",
+          "text": "todo hombre, aun en la plenitud de su vigor, es solo un soplo"
+        },
+        {
+          "id": "salmos39-nbla-05c",
+          "order": 3,
+          "text": ". (Selah)"
         }
       ],
       "id": "salmos39-nbla-05",
@@ -265,9 +271,21 @@
       "number": 6
     },
     {
+      "clauses": [
+        {
+          "id": "salmos39-nbla-07a",
+          "order": 1,
+          "text": "»Y ahora, Señor, ¿qué espero?"
+        },
+        {
+          "id": "salmos39-nbla-07b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "En Ti está mi esperanza."
+        }
+      ],
       "id": "salmos39-nbla-07",
-      "number": 7,
-      "text": "»Y ahora, Señor, ¿qué espero?\nEn Ti está mi esperanza."
+      "number": 7
     },
     {
       "id": "salmos39-nbla-08",
@@ -285,32 +303,26 @@
       "text": "Quita de mí Tu plaga;\nPor la dureza de Tu mano estoy pereciendo."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos39-nbla-11a",
-          "order": 1,
-          "text": "Con castigos reprendes al hombre por su iniquidad;"
-        },
-        {
-          "id": "salmos39-nbla-11b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Como la polilla, consumes lo que es más precioso para él."
-        },
-        {
-          "id": "salmos39-nbla-11c",
-          "order": 3,
-          "separatorBefore": "\n",
-          "text": "Ciertamente, todo hombre es solo un soplo. (Selah)"
-        }
-      ],
       "id": "salmos39-nbla-11",
-      "number": 11
+      "number": 11,
+      "text": "Con castigos reprendes al hombre por su iniquidad;\nComo la polilla, consumes lo que es más precioso para él.\nCiertamente, todo hombre es solo un soplo. (Selah)"
     },
     {
+      "clauses": [
+        {
+          "id": "salmos39-nbla-12a",
+          "order": 1,
+          "text": "»Escucha mi oración, oh SEÑOR, y presta oído a mi clamor;\nNo guardes silencio ante mis lágrimas;\nPorque extranjero soy junto a Ti,"
+        },
+        {
+          "id": "salmos39-nbla-12b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Peregrino, como todos mis padres."
+        }
+      ],
       "id": "salmos39-nbla-12",
-      "number": 12,
-      "text": "»Escucha mi oración, oh SEÑOR, y presta oído a mi clamor;\nNo guardes silencio ante mis lágrimas;\nPorque extranjero soy junto a Ti,\nPeregrino, como todos mis padres."
+      "number": 12
     },
     {
       "id": "salmos39-nbla-13",

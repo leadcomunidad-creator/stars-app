@@ -5,11 +5,29 @@
   ],
   "jewels": [
     {
-      "explanation": "La oración implica presentar la vida delante de Dios y esperar activamente en Él. La NBLA fija el acto de ordenar la oración y aguardar con expectación; MSG vuelve visible esa entrega mediante la imagen de colocar las piezas de la vida sobre un altar. La imagen no enseña que toda oración deba recibir una señal espectacular, sino que el orante entrega lo disperso y permanece atento a la respuesta de Dios.",
+      "explanation": "El hebreo habla de un susurro, de algo dicho entre dientes. Peterson lo convierte en una pregunta que muchos hemos hecho: ¿Se entiende algo de lo que estoy diciendo? David cree que sí. Una mamá entiende a su hijo de un año cuando nadie más capta una palabra. El Padre también distingue lo que hay debajo de nuestros enredos.",
       "id": "salmos5-joya-01",
       "msg": {
-        "en": "\"Every morning I lay out the pieces of my life on your altar and watch for fire to descend.\"",
-        "es": "\"Cada mañana pongo las piezas de mi vida sobre Tu altar y espero que el fuego descienda.\""
+        "en": "\"Can you make sense of these ramblings,\"",
+        "es": "\"¿Puedes entender estos balbuceos,\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos5-nbla-01b"
+          ],
+          "verseId": "salmos5-nbla-01"
+        }
+      ],
+      "order": 1,
+      "range": "1-3"
+    },
+    {
+      "explanation": "El verbo hebreo se usaba para ordenar la leña y las partes del sacrificio encima del altar. Falta el objeto; el texto dice solamente que David acomoda algo. La NBLA completa con «mi oración», y Peterson completa con la vida entera. Las dos lecturas se dan la mano, porque cuando uno ora de verdad termina poniendo sobre la mesa todo lo que tiene.",
+      "id": "salmos5-joya-02",
+      "msg": {
+        "en": "\"I lay out the pieces of my life\"",
+        "es": "\"pongo las piezas de mi vida\""
       },
       "nblaRefs": [
         {
@@ -19,31 +37,15 @@
           "verseId": "salmos5-nbla-03"
         }
       ],
-      "order": 1,
+      "order": 2,
       "range": "1-3"
     },
     {
-      "explanation": "La santidad de Dios excluye toda complicidad con el mal. La NBLA establece que Dios no se complace en la maldad y que el mal no puede morar en Él; MSG convierte esa incompatibilidad en la imagen cotidiana de no recibirlo como huésped. La expresión no reduce el juicio a una preferencia social, sino que comunica pastoralmente la oposición moral absoluta entre Dios y el mal.",
-      "id": "salmos5-joya-02",
-      "msg": {
-        "en": "\"You don’t socialize with Wicked, or invite Evil over as your houseguest.\"",
-        "es": "\"Tú no convives con el Malvado ni invitas al Mal a quedarse en Tu casa.\""
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
-          "verseId": "salmos5-nbla-04"
-        }
-      ],
-      "order": 2,
-      "range": "4-6"
-    },
-    {
-      "explanation": "El acceso a la presencia de Dios nace de Su misericordia. La NBLA fija explícitamente la abundancia del amor fiel de Dios como fundamento de la entrada; MSG muestra el asombro de quien descubre que ha sido recibido como invitado. El texto no autoriza una confianza arrogante: la misma persona que entra por misericordia se postra con reverencia y pide dirección.",
+      "explanation": "Un invitado no compra la entrada. Llega porque alguien escribió su nombre en una lista. Eso es la misericordia de la que habla la NBLA, vista desde el andén: la puerta abierta y el dueño de casa saludando. David mira alrededor, sorprendido de estar adentro.",
       "id": "salmos5-joya-03",
       "msg": {
-        "en": "\"And here I am, your invited guest— it’s incredible!\"",
-        "es": "\"Y aquí estoy, como invitado Tuyo— ¡es increíble!\""
+        "en": "\"And here I am, your invited guest—\"",
+        "es": "\"Y aquí estoy, como invitado Tuyo—\""
       },
       "nblaRefs": [
         {
@@ -57,7 +59,7 @@
       "range": "7-8"
     },
     {
-      "explanation": "La falsedad puede convertir el lenguaje en un instrumento de destrucción. La NBLA establece la ausencia de sinceridad y describe una garganta asociada con muerte y una lengua aduladora; MSG hace visible el peligro oculto mediante la imagen de una mina terrestre. La metáfora no permite tratar toda palabra incómoda como ataque, sino discernir el habla deliberadamente engañosa que busca atrapar y dañar.",
+      "explanation": "Una mina no se ve. Uno camina tranquilo por un sendero conocido y de pronto estalla. Así funciona la palabra falsa: suena normal, y el daño aparece después. En un país como el nuestro la imagen pesa mucho. La NBLA nombra la raíz, que es la falta de sinceridad, y The Message nos hace sentir la explosión.",
       "id": "salmos5-joya-04",
       "msg": {
         "en": "\"Every word they speak is a land mine;\"",
@@ -75,11 +77,11 @@
       "range": "9-10"
     },
     {
-      "explanation": "Dios recibe y protege a quienes buscan refugio en Él. La NBLA fija el refugio como fundamento de la alegría; MSG lo expresa mediante la imagen de correr hacia unos brazos abiertos. El pasaje no promete que huir hacia Dios evitará toda dificultad, sino que quienes se entregan a Su cuidado encuentran una bienvenida capaz de sostener el júbilo en medio del peligro.",
+      "explanation": "Peterson pone movimiento: son personas que vienen corriendo, con el aliento cortado. Y lo que encuentran al llegar es una fiesta. La NBLA conserva la alegría como invitación, «alégrense». Nadie imagina que en un refugio haya música. En el de Dios la hay, porque los que están adentro ya saben quién cuida la puerta.",
       "id": "salmos5-joya-05",
       "msg": {
-        "en": "\"But you’ll welcome us with open arms when we run for cover to you.\"",
-        "es": "\"Pero Tú nos recibirás con los brazos abiertos cuando corramos a refugiarnos en Ti.\""
+        "en": "\"when we run for cover to you.\"",
+        "es": "\"cuando corramos a refugiarnos en Ti.\""
       },
       "nblaRefs": [
         {
@@ -90,24 +92,6 @@
         }
       ],
       "order": 5,
-      "range": "11-12"
-    },
-    {
-      "explanation": "El favor de Dios rodea al justo y transforma su experiencia del peligro. La NBLA protege el sentido mediante la imagen del escudo: la bendición divina ofrece cobertura y seguridad. MSG expresa el efecto pastoral de esa realidad como ser vestido completamente de alegría. La alegría no reemplaza la protección ni garantiza comodidad permanente; nace de vivir rodeado por el favor de Dios.",
-      "id": "salmos5-joya-06",
-      "msg": {
-        "en": "\"for decking us out in delight.\"",
-        "es": "\"por vestirnos de alegría de pies a cabeza.\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos5-nbla-12b"
-          ],
-          "verseId": "salmos5-nbla-12"
-        }
-      ],
-      "order": 6,
       "range": "11-12"
     }
   ],
@@ -224,9 +208,21 @@
   ],
   "nblaVerses": [
     {
+      "clauses": [
+        {
+          "id": "salmos5-nbla-01a",
+          "order": 1,
+          "text": "Escucha mis palabras, oh SEÑOR;"
+        },
+        {
+          "id": "salmos5-nbla-01b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Considera mi lamento."
+        }
+      ],
       "id": "salmos5-nbla-01",
-      "number": 1,
-      "text": "Escucha mis palabras, oh SEÑOR;\nConsidera mi lamento."
+      "number": 1
     },
     {
       "id": "salmos5-nbla-02",
@@ -244,7 +240,13 @@
           "id": "salmos5-nbla-03b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "De mañana presentaré mi oración a Ti,\nY con ansias esperaré."
+          "text": "De mañana presentaré mi oración a Ti,"
+        },
+        {
+          "id": "salmos5-nbla-03c",
+          "order": 3,
+          "separatorBefore": "\n",
+          "text": "Y con ansias esperaré."
         }
       ],
       "id": "salmos5-nbla-03",
@@ -327,21 +329,9 @@
       "number": 11
     },
     {
-      "clauses": [
-        {
-          "id": "salmos5-nbla-12a",
-          "order": 1,
-          "text": "Porque Tú, oh SEÑOR, bendices al justo,"
-        },
-        {
-          "id": "salmos5-nbla-12b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Como con un escudo lo rodeas de Tu favor."
-        }
-      ],
       "id": "salmos5-nbla-12",
-      "number": 12
+      "number": 12,
+      "text": "Porque Tú, oh SEÑOR, bendices al justo,\nComo con un escudo lo rodeas de Tu favor."
     }
   ],
   "schemaVersion": "1.0.0",

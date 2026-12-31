@@ -5,11 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "El servicio fiel crea una deuda de gratitud que la iglesia debe reconocer y corresponder. La NBLA identifica a Febe como alguien que ayudó a muchos, incluido Pablo; MSG vuelve esa trayectoria personal y visible al mostrar que su cuidado alcanzó vidas concretas. La imagen pastoral no convierte el apoyo en favoritismo, sino que llama a recibirla dignamente y facilitar la obra de una hermana cuya fidelidad ya ha sido probada.",
+      "explanation": "El gran apóstol reconoce que una mujer lo sacó de un apuro. No cuenta cuál. Uno se los imagina, él apenado y ella diciéndole que dejara así. Ahora le tocaba a Pablo pedir algo por ella.",
       "id": "romanos16-joya-01",
       "msg": {
-        "en": "“She’s helped many a person, including me.”",
-        "es": "“Ha ayudado a muchas personas, incluyéndome a mí.”"
+        "en": "\"She’s helped many a person, including me.\"",
+        "es": "\"Ha ayudado a muchas personas, incluyéndome a mí.\""
       },
       "nblaRefs": [
         {
@@ -23,29 +23,11 @@
       "range": "1-2"
     },
     {
-      "explanation": "La colaboración en Cristo puede exigir un compromiso costoso y sacrificial. La NBLA afirma que Priscila y Aquila expusieron su propia vida; MSG hace sentir el riesgo concreto que asumieron por Pablo y por la misión. El texto no glorifica la imprudencia, pero sí muestra que el evangelio produce una lealtad capaz de poner la seguridad personal al servicio del bien de otros.",
+      "explanation": "Hay amistades que nacen en una celda, o en la sala de espera de cuidados intensivos. No hubo que explicar mucho. Años después uno oye el nombre y vuelve a sentir el frío de esa pared, y el hombro del otro al lado.",
       "id": "romanos16-joya-02",
       "msg": {
-        "en": "“They once put their lives on the line for me.”",
-        "es": "“Una vez pusieron su vida en peligro por mí.”"
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "romanos16-nbla-04a"
-          ],
-          "verseId": "romanos16-nbla-04"
-        }
-      ],
-      "order": 2,
-      "range": "3-5"
-    },
-    {
-      "explanation": "La iglesia debe honrar la trayectoria, el sufrimiento y la influencia espiritual de quienes han servido fielmente antes que nosotros. La NBLA conserva el lenguaje apostólico y la anterioridad de Andrónico y Junias en Cristo; MSG expresa pastoralmente su reconocimiento como líderes sobresalientes. La formulación no debe usarse para resolver por sí sola todas las preguntas sobre títulos u oficios, pero sí impide minimizar su relevancia dentro de la misión.",
-      "id": "romanos16-joya-03",
-      "msg": {
-        "en": "“They were believers in Christ before I was. Both of them are outstanding leaders.”",
-        "es": "“Creyeron en Cristo antes que yo. Son dos líderes sobresalientes.”"
+        "en": "\"We once shared a jail cell.\"",
+        "es": "\"Una vez compartimos una celda.\""
       },
       "nblaRefs": [
         {
@@ -55,80 +37,58 @@
           "verseId": "romanos16-nbla-07"
         }
       ],
-      "order": 3,
+      "order": 2,
       "range": "7"
     },
     {
-      "explanation": "El evangelio crea vínculos familiares que no dependen únicamente de la sangre. La NBLA permite escuchar a Pablo reconocer a la madre de Rufo como madre suya; MSG vuelve cercana la ternura de esa relación. El texto no borra la familia natural ni convierte todo afecto en parentesco formal, pero muestra que el cuidado sostenido puede hacer de la iglesia un hogar verdadero.",
-      "id": "romanos16-joya-04",
+      "explanation": "No sabemos cómo se llamaba. Sabemos que un hombre que discutía con gobernadores se acordaba de ella a mil kilómetros. Quizá le guardaba comida. Quizá fue la única que se atrevió a decirle que descansara.",
+      "id": "romanos16-joya-03",
       "msg": {
-        "en": "“She has also been a dear mother to me.”",
-        "es": "“Ella también ha sido una madre querida para mí.”"
+        "en": "\"She has also been a dear mother to me.\"",
+        "es": "\"Ella también ha sido una madre querida para mí.\""
       },
       "nblaRefs": [
         {
-          "clauseIds": [
-            "romanos16-nbla-13b"
-          ],
+          "fullVerse": true,
           "verseId": "romanos16-nbla-13"
         }
       ],
-      "order": 4,
+      "order": 3,
       "range": "13"
     },
     {
-      "explanation": "La verdad recibida debe protegerse de quienes la fragmentan para producir división y tropiezo. La NBLA fija el criterio: la conducta de estas personas contradice la enseñanza aprendida; MSG hace visible la estrategia de seleccionar fragmentos y convertirlos en herramientas de conflicto. La advertencia no autoriza a condenar toda diferencia secundaria, sino a discernir cuándo la enseñanza es manipulada para beneficio personal y daño comunitario.",
-      "id": "romanos16-joya-05",
+      "explanation": "Los fuertes y los débiles, los del sábado y los de la carne, acababan de oír la carta juntos. Ahora se tenían que mirar. Me imagino un silencio, y a alguien que se para primero y cruza la sala.",
+      "id": "romanos16-joya-04",
       "msg": {
-        "en": "“Keep a sharp eye out for those who take bits and pieces of the teaching that you learned and then use them to make trouble.”",
-        "es": "“Estén muy atentos a quienes toman fragmentos de la enseñanza que aprendieron y luego los usan para causar problemas.”"
+        "en": "\"Holy embraces all around!\"",
+        "es": "\"¡Abrazos santos para todos!\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "romanos16-nbla-17b"
+            "romanos16-nbla-16a"
           ],
-          "verseId": "romanos16-nbla-17"
+          "verseId": "romanos16-nbla-16"
+        }
+      ],
+      "order": 4,
+      "range": "16"
+    },
+    {
+      "explanation": "Llevaba horas escribiendo lo que otro decía, con la mano entumecida. De pronto dice «yo». Pablo lo dejó. A un hombre que tenía por nombre un número le dieron un renglón propio, y ahí sigue.",
+      "id": "romanos16-joya-05",
+      "msg": {
+        "en": "\"I, Tertius, who wrote this letter at Paul’s dictation, send you my personal greetings.\"",
+        "es": "\"Yo, Tercio, que escribí esta carta al dictado de Pablo, les envío mis saludos personales.\""
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "romanos16-nbla-22"
         }
       ],
       "order": 5,
-      "range": "17-18"
-    },
-    {
-      "explanation": "La derrota final del mal pertenece al Dios de paz. La NBLA afirma que Él aplastará a Satanás bajo los pies de Su pueblo; MSG convierte esa promesa en una imagen contundente de victoria. La imagen no debe transformarse en una técnica humana para dominar enemigos visibles ni en triunfalismo, porque el sujeto de la victoria sigue siendo Dios y el contexto llama a sabiduría, inocencia y perseverancia.",
-      "id": "romanos16-joya-06",
-      "msg": {
-        "en": "“the God of peace will come down on Satan with both feet, stomping him into the dirt.”",
-        "es": "“el Dios de paz caerá sobre Satanás con ambos pies y lo aplastará contra el polvo.”"
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "romanos16-nbla-20a"
-          ],
-          "verseId": "romanos16-nbla-20"
-        }
-      ],
-      "order": 6,
-      "range": "19-20"
-    },
-    {
-      "explanation": "El misterio revelado en Jesucristo tiene una dirección universal y busca producir una fe obediente. La NBLA ancla la misión en el mandato del Dios eterno y en las Escrituras proféticas; MSG hace visible que la verdad ha sido abierta para todas las naciones. La expansión pastoral no reduce el evangelio a información disponible, porque el propósito sigue siendo una respuesta de confianza que aprende a obedecer.",
-      "id": "romanos16-joya-07",
-      "msg": {
-        "en": "“All the nations of the world can now know the truth and be brought into obedient belief”",
-        "es": "“Todas las naciones del mundo pueden conocer ahora la verdad y ser llevadas a una fe obediente”"
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "romanos16-nbla-26b"
-          ],
-          "verseId": "romanos16-nbla-26"
-        }
-      ],
-      "order": 7,
-      "range": "25-26"
+      "range": "22"
     }
   ],
   "meta": {
@@ -460,9 +420,7 @@
       },
       "nblaRefs": [
         {
-          "clauseIds": [
-            "romanos16-nbla-27a"
-          ],
+          "fullVerse": true,
           "verseId": "romanos16-nbla-27"
         }
       ],
@@ -498,20 +456,9 @@
       "text": "Saluden a Priscila y a Aquila, mis colaboradores en Cristo Jesús,"
     },
     {
-      "clauses": [
-        {
-          "id": "romanos16-nbla-04a",
-          "order": 1,
-          "text": "los cuales expusieron su vida por mí"
-        },
-        {
-          "id": "romanos16-nbla-04b",
-          "order": 2,
-          "text": ", a quienes no solo yo doy gracias, sino también todas las iglesias de los gentiles."
-        }
-      ],
       "id": "romanos16-nbla-04",
-      "number": 4
+      "number": 4,
+      "text": "los cuales expusieron su vida por mí, a quienes no solo yo doy gracias, sino también todas las iglesias de los gentiles."
     },
     {
       "id": "romanos16-nbla-05",
@@ -528,13 +475,18 @@
         {
           "id": "romanos16-nbla-07a",
           "order": 1,
-          "text": "Saluden a Andrónico y a Junias, mis parientes y compañeros de prisión,"
+          "text": "Saluden a Andrónico y a Junias,"
         },
         {
           "id": "romanos16-nbla-07b",
           "order": 2,
           "separatorBefore": " ",
-          "text": "que se destacan entre los apóstoles y quienes también vinieron a Cristo antes que yo."
+          "text": "mis parientes y compañeros de prisión"
+        },
+        {
+          "id": "romanos16-nbla-07c",
+          "order": 3,
+          "text": ", que se destacan entre los apóstoles y quienes también vinieron a Cristo antes que yo."
         }
       ],
       "id": "romanos16-nbla-07",
@@ -566,21 +518,9 @@
       "text": "Saluden a Trifena y a Trifosa, obreras del Señor. Saluden a la querida hermana Pérsida, que ha trabajado mucho en el Señor."
     },
     {
-      "clauses": [
-        {
-          "id": "romanos16-nbla-13a",
-          "order": 1,
-          "text": "Saluden a Rufo, escogido en el Señor,"
-        },
-        {
-          "id": "romanos16-nbla-13b",
-          "order": 2,
-          "separatorBefore": " ",
-          "text": "también a su madre y mía."
-        }
-      ],
       "id": "romanos16-nbla-13",
-      "number": 13
+      "number": 13,
+      "text": "Saluden a Rufo, escogido en el Señor, también a su madre y mía."
     },
     {
       "id": "romanos16-nbla-14",
@@ -593,31 +533,26 @@
       "text": "Saluden a Filólogo y a Julia, a Nereo y a su hermana, y a Olimpas, y a todos los santos que están con ellos."
     },
     {
-      "id": "romanos16-nbla-16",
-      "number": 16,
-      "text": "Salúdense los unos a los otros con un beso santo. Todas las iglesias de Cristo los saludan."
-    },
-    {
       "clauses": [
         {
-          "id": "romanos16-nbla-17a",
+          "id": "romanos16-nbla-16a",
           "order": 1,
-          "text": "Les ruego, hermanos, que"
+          "text": "Salúdense los unos a los otros con un beso santo."
         },
         {
-          "id": "romanos16-nbla-17b",
+          "id": "romanos16-nbla-16b",
           "order": 2,
           "separatorBefore": " ",
-          "text": "vigilen a los que causan disensiones y tropiezos contra las enseñanzas que ustedes aprendieron"
-        },
-        {
-          "id": "romanos16-nbla-17c",
-          "order": 3,
-          "text": ", y que se aparten de ellos."
+          "text": "Todas las iglesias de Cristo los saludan."
         }
       ],
+      "id": "romanos16-nbla-16",
+      "number": 16
+    },
+    {
       "id": "romanos16-nbla-17",
-      "number": 17
+      "number": 17,
+      "text": "Les ruego, hermanos, que vigilen a los que causan disensiones y tropiezos contra las enseñanzas que ustedes aprendieron, y que se aparten de ellos."
     },
     {
       "id": "romanos16-nbla-18",
@@ -630,21 +565,9 @@
       "text": "Porque la noticia de la obediencia de ustedes se ha extendido a todos. Por tanto, me regocijo por ustedes, pero quiero que sean sabios para lo bueno e inocentes para lo malo."
     },
     {
-      "clauses": [
-        {
-          "id": "romanos16-nbla-20a",
-          "order": 1,
-          "text": "Y el Dios de paz aplastará pronto a Satanás debajo de los pies de ustedes."
-        },
-        {
-          "id": "romanos16-nbla-20b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "La gracia de nuestro Señor Jesucristo sea con ustedes."
-        }
-      ],
       "id": "romanos16-nbla-20",
-      "number": 20
+      "number": 20,
+      "text": "Y el Dios de paz aplastará pronto a Satanás debajo de los pies de ustedes.\nLa gracia de nuestro Señor Jesucristo sea con ustedes."
     },
     {
       "id": "romanos16-nbla-21",
@@ -672,43 +595,14 @@
       "text": "Y a Aquel que es poderoso para afirmarlos conforme a mi evangelio y a la predicación de Jesucristo, según la revelación del misterio que ha sido mantenido en secreto durante siglos sin fin,"
     },
     {
-      "clauses": [
-        {
-          "id": "romanos16-nbla-26a",
-          "order": 1,
-          "text": "pero que ahora ha sido manifestado, y por las Escrituras de los profetas, conforme al mandamiento del Dios eterno,"
-        },
-        {
-          "id": "romanos16-nbla-26b",
-          "order": 2,
-          "separatorBefore": " ",
-          "text": "se ha dado a conocer a todas las naciones para guiarlas a la obediencia de la fe"
-        },
-        {
-          "id": "romanos16-nbla-26c",
-          "order": 3,
-          "text": ","
-        }
-      ],
       "id": "romanos16-nbla-26",
-      "number": 26
+      "number": 26,
+      "text": "pero que ahora ha sido manifestado, y por las Escrituras de los profetas, conforme al mandamiento del Dios eterno, se ha dado a conocer a todas las naciones para guiarlas a la obediencia de la fe,"
     },
     {
-      "clauses": [
-        {
-          "id": "romanos16-nbla-27a",
-          "order": 1,
-          "text": "al único y sabio Dios, por medio de Jesucristo, sea la gloria para siempre. Amén.\n================================================================================"
-        },
-        {
-          "id": "romanos16-nbla-27b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "# 1 CORINTIOS"
-        }
-      ],
       "id": "romanos16-nbla-27",
-      "number": 27
+      "number": 27,
+      "text": "al único y sabio Dios, por medio de Jesucristo, sea la gloria para siempre. Amén."
     }
   ],
   "schemaVersion": "1.0.0",
