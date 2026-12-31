@@ -5,11 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "Dios puede producir una restauración que supere las expectativas humanas. La NBLA conserva la imagen de quienes sienten estar soñando, mientras MSG expresa directamente el asombro del pueblo. El texto no promete que Dios cumplirá cualquier deseo, sino que Su poder puede revertir situaciones que parecían definitivas cuando actúa conforme a Su propósito.",
+      "explanation": "Peterson agrega lo que uno diría al recibir una noticia así: demasiado bueno para ser verdad. La gente golpeada desconfía de las buenas noticias. Espera la letra pequeña. El salmo cuenta que esa vez no la hubo. Era bueno, y era verdad.",
       "id": "salmos126-joya-01",
       "msg": {
-        "en": "“It seemed like a dream”",
-        "es": "“Parecía un sueño”"
+        "en": "\"It seemed like a dream, too good to be true,\"",
+        "es": "\"Parecía un sueño, demasiado bueno para ser verdad,\""
       },
       "nblaRefs": [
         {
@@ -23,27 +23,29 @@
       "range": "1-3"
     },
     {
-      "explanation": "La alegría del pueblo nace de reconocer la obra concreta del SEÑOR. La NBLA establece que Dios hizo grandes cosas y que la comunidad responde con alegría. MSG comunica pastoralmente la experiencia de un pueblo profundamente beneficiado por Su bondad. La alegría no se presenta como una emoción fabricada, sino como respuesta agradecida a una restauración real.",
+      "explanation": "La expresión inglesa se usa para el chisme del pueblo, lo que todo el mundo comenta en la tienda. Israel ya había sido tema de conversación, y con burla. Ahora hablan de él por lo que hizo su Dios. Los primeros en reconocer el milagro en voz alta fueron los de afuera.",
       "id": "salmos126-joya-02",
       "msg": {
-        "en": "“GOD was wonderful to us; we are one happy people.”",
-        "es": "“DIOS ha sido maravilloso con nosotros; somos un pueblo lleno de alegría.”"
+        "en": "\"We were the talk of the nations—\"",
+        "es": "\"Éramos tema de conversación entre las naciones:\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
-          "verseId": "salmos126-nbla-03"
+          "clauseIds": [
+            "salmos126-nbla-02b"
+          ],
+          "verseId": "salmos126-nbla-02"
         }
       ],
       "order": 2,
       "range": "1-3"
     },
     {
-      "explanation": "La memoria de la fidelidad pasada se convierte en una petición por una nueva intervención. La NBLA especifica que el pueblo todavía necesita restauración, mientras MSG concentra la oración en una frase directa y confiada. El texto no intenta controlar a Dios ni exigir que repita exactamente un acontecimiento anterior; pide que el mismo carácter restaurador vuelva a manifestarse en la necesidad presente.",
+      "explanation": "Así piden los niños cuando algo les encantó: otra vez. Tiene confianza y tiene ganas. La NBLA conserva la conexión con el primer versículo, porque repite el mismo verbo. Peterson conserva el gesto. Los dos nos enseñan a orar con un recuerdo en la mano.",
       "id": "salmos126-joya-03",
       "msg": {
-        "en": "“And now, GOD, do it again—”",
-        "es": "“Y ahora, DIOS, hazlo otra vez:”"
+        "en": "\"And now, GOD, do it again—\"",
+        "es": "\"Y ahora, DIOS, hazlo otra vez:\""
       },
       "nblaRefs": [
         {
@@ -57,11 +59,29 @@
       "range": "4-6"
     },
     {
-      "explanation": "Dios puede transformar una siembra dolorosa en una cosecha celebrada. La NBLA mantiene la imagen agrícola de regresar con gavillas, mientras MSG vuelve visible la abundancia mediante brazos cargados de bendición. El texto no establece una fórmula de prosperidad inmediata; afirma que la obediencia y la esperanza sostenidas en Dios pueden producir fruto que hoy todavía no vemos.",
+      "explanation": "Quien vivía en Judá entendía de inmediato lo de las corrientes del sur. A nosotros hay que contárnoslo, y Peterson lo traduce a lo que significaba: nuestra vida está seca, manda la lluvia. El campo del que habla el salmo quedaba más adentro de lo que parecía.",
       "id": "salmos126-joya-04",
       "msg": {
-        "en": "“will come home laughing, with armloads of blessing.”",
-        "es": "“regresen a casa riendo, con los brazos cargados de bendición.”"
+        "en": "\"bring rains to our drought-stricken lives\"",
+        "es": "\"trae lluvias a nuestras vidas azotadas por la sequía,\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos126-nbla-04b"
+          ],
+          "verseId": "salmos126-nbla-04"
+        }
+      ],
+      "order": 4,
+      "range": "4-6"
+    },
+    {
+      "explanation": "Peterson termina el salmo con la risa, igual que empezó, y cierra el círculo. También dice adónde se llega: a casa. Las gavillas de la NBLA eran los atados de trigo que se cargaban contra el pecho. El que salió con los ojos llenos vuelve con los brazos llenos.",
+      "id": "salmos126-joya-05",
+      "msg": {
+        "en": "\"will come home laughing, with armloads of blessing.\"",
+        "es": "\"regresen a casa riendo, con los brazos cargados de bendición.\""
       },
       "nblaRefs": [
         {
@@ -71,7 +91,7 @@
           "verseId": "salmos126-nbla-06"
         }
       ],
-      "order": 4,
+      "order": 5,
       "range": "4-6"
     }
   ],
@@ -148,9 +168,27 @@
       "number": 1
     },
     {
+      "clauses": [
+        {
+          "id": "salmos126-nbla-02a",
+          "order": 1,
+          "text": "Entonces nuestra boca se llenó de risa,\nY nuestra lengua de gritos de alegría;"
+        },
+        {
+          "id": "salmos126-nbla-02b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Entonces dijeron entre las naciones:"
+        },
+        {
+          "id": "salmos126-nbla-02c",
+          "order": 3,
+          "separatorBefore": "\n",
+          "text": "«Grandes cosas ha hecho el SEÑOR con ellos»."
+        }
+      ],
       "id": "salmos126-nbla-02",
-      "number": 2,
-      "text": "Entonces nuestra boca se llenó de risa,\nY nuestra lengua de gritos de alegría;\nEntonces dijeron entre las naciones:\n«Grandes cosas ha hecho el SEÑOR con ellos»."
+      "number": 2
     },
     {
       "id": "salmos126-nbla-03",
@@ -162,12 +200,13 @@
         {
           "id": "salmos126-nbla-04a",
           "order": 1,
-          "text": "Haz volver, SEÑOR, a nuestros cautivos"
+          "text": "Haz volver, SEÑOR, a nuestros cautivos,"
         },
         {
           "id": "salmos126-nbla-04b",
           "order": 2,
-          "text": ",\nComo las corrientes en el sur."
+          "separatorBefore": "\n",
+          "text": "Como las corrientes en el sur."
         }
       ],
       "id": "salmos126-nbla-04",

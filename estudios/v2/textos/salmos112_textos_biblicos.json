@@ -5,29 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "La vida bienaventurada comienza con una relación reverente con Dios. La NBLA fija el temor del SEÑOR como la raíz de la bendición; MSG hace visible que esta invitación alcanza tanto al hombre como a la mujer. La bienaventuranza no debe reducirse a comodidad material: describe una vida correctamente orientada por la autoridad y el carácter de Dios.",
+      "explanation": "Trabajaba de noche en la panadería. A las cinco y media abría la puerta de atrás para sacar la basura, y se quedaba ahí con la bolsa en la mano. El jefe nunca le dijo nada.",
       "id": "salmos112-joya-01",
       "msg": {
-        "en": "“Blessed man, blessed woman, who fear GOD,”",
-        "es": "“Dichoso el hombre, dichosa la mujer, que temen a DIOS,”"
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos112-nbla-01b"
-          ],
-          "verseId": "salmos112-nbla-01"
-        }
-      ],
-      "order": 1,
-      "range": "1"
-    },
-    {
-      "explanation": "Dios no promete que la persona recta nunca conocerá la oscuridad, sino que la oscuridad no tendrá la última palabra. La NBLA afirma que la luz resplandece dentro de las tinieblas; MSG vuelve esa esperanza visible mediante la imagen de un amanecer que irrumpe. La imagen no autoriza a prometer una solución inmediata para toda dificultad, pero sí sostiene que la vida del justo no queda definida de manera definitiva por la oscuridad.",
-      "id": "salmos112-joya-02",
-      "msg": {
-        "en": "“Sunrise breaks through the darkness for good people—”",
-        "es": "“El amanecer irrumpe en la oscuridad para la gente buena—”"
+        "en": "\"Sunrise breaks through the darkness for good people\"",
+        "es": "\"El amanecer irrumpe en la oscuridad para la gente buena\""
       },
       "nblaRefs": [
         {
@@ -37,20 +19,38 @@
           "verseId": "salmos112-nbla-04"
         }
       ],
-      "order": 2,
+      "order": 1,
       "range": "4"
     },
     {
-      "explanation": "La firmeza interior nace de la confianza en Dios. La NBLA establece que el corazón del justo está firme y confiado; MSG expresa esa misma realidad como un corazón dispuesto, preparado para enfrentar lo que llegue. La fe no consiste en controlar las noticias ni en negar su gravedad, sino en recibirlas desde una confianza más profunda que el temor.",
-      "id": "salmos112-joya-03",
+      "explanation": "El vecino le pidió la escalera en marzo. En octubre él la necesitó, y tocó en la casa del vecino y le dijo: «¿Me presta su escalera?».",
+      "id": "salmos112-joya-02",
       "msg": {
-        "en": "“Heart ready, trusting in GOD,”",
-        "es": "“tiene el corazón dispuesto, confiando en DIOS,”"
+        "en": "\"The good person is generous and lends lavishly\"",
+        "es": "\"La persona buena es generosa y presta sin mezquindad\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos112-nbla-07b"
+            "salmos112-nbla-05a"
+          ],
+          "verseId": "salmos112-nbla-05"
+        }
+      ],
+      "order": 2,
+      "range": "5"
+    },
+    {
+      "explanation": "Sonó el teléfono a las dos de la mañana. Ella se sentó, se puso las gafas, se arregló el pelo, y contestó.",
+      "id": "salmos112-joya-03",
+      "msg": {
+        "en": "\"Unfazed by rumor and gossip\"",
+        "es": "\"No se altera por rumores ni chismes\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos112-nbla-07a"
           ],
           "verseId": "salmos112-nbla-07"
         }
@@ -59,11 +59,11 @@
       "range": "7"
     },
     {
-      "explanation": "La justicia que permanece se manifiesta mediante generosidad concreta. La NBLA muestra que el justo da liberalmente a los pobres; MSG vuelve visible la amplitud de esa entrega. El texto no enseña una generosidad irresponsable ni destinada a ganar prestigio, sino una disposición libre y perseverante que reconoce los recursos como una oportunidad para reflejar el carácter compasivo de Dios.",
+      "explanation": "En el almacén le preguntaron si eran para regalo. Eran seis pares de botas, de seis tallas. «No», dijo. «Son para la lluvia».",
       "id": "salmos112-joya-04",
       "msg": {
-        "en": "“They lavish gifts on the poor—”",
-        "es": "“Reparte con abundancia entre los pobres—”"
+        "en": "\"They lavish gifts on the poor\"",
+        "es": "\"Reparte con abundancia entre los pobres\""
       },
       "nblaRefs": [
         {
@@ -77,11 +77,11 @@
       "range": "9"
     },
     {
-      "explanation": "Los deseos construidos contra la voluntad de Dios carecen de permanencia. La NBLA declara que el deseo de los impíos perecerá; MSG comunica con fuerza pastoral la absoluta esterilidad de esos sueños. El texto no condena todo deseo o proyecto humano, sino aquellos que nacen de una vida separada de Dios y enfrentada a Su justicia.",
+      "explanation": "Quince años pagó el abogado para quitarle el lote a la hermana. Lo ganó. Fue un domingo a verlo. Había un palo de mango y no había nadie con quién comérselo.",
       "id": "salmos112-joya-05",
       "msg": {
-        "en": "“There’s nothing to the dreams of the wicked. Nothing.”",
-        "es": "“Los sueños del malvado no llegan a nada. A nada.”"
+        "en": "\"There’s nothing to the dreams of the wicked\"",
+        "es": "\"Los sueños del malvado no llegan a nada\""
       },
       "nblaRefs": [
         {
@@ -156,27 +156,9 @@
   ],
   "nblaVerses": [
     {
-      "clauses": [
-        {
-          "id": "salmos112-nbla-01a",
-          "order": 1,
-          "text": "¡Aleluya!"
-        },
-        {
-          "id": "salmos112-nbla-01b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Cuán bienaventurado es el hombre que teme al SEÑOR,"
-        },
-        {
-          "id": "salmos112-nbla-01c",
-          "order": 3,
-          "separatorBefore": "\n",
-          "text": "Que mucho se deleita en Sus mandamientos."
-        }
-      ],
       "id": "salmos112-nbla-01",
-      "number": 1
+      "number": 1,
+      "text": "¡Aleluya!\nCuán bienaventurado es el hombre que teme al SEÑOR,\nQue mucho se deleita en Sus mandamientos."
     },
     {
       "id": "salmos112-nbla-02",
@@ -193,22 +175,32 @@
         {
           "id": "salmos112-nbla-04a",
           "order": 1,
-          "text": "Luz resplandece en las tinieblas para el que es recto;"
+          "text": "Luz resplandece en las tinieblas para el que es recto"
         },
         {
           "id": "salmos112-nbla-04b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Él es clemente, compasivo y justo."
+          "text": ";\nÉl es clemente, compasivo y justo."
         }
       ],
       "id": "salmos112-nbla-04",
       "number": 4
     },
     {
+      "clauses": [
+        {
+          "id": "salmos112-nbla-05a",
+          "order": 1,
+          "text": "Bien le va al hombre que se apiada y presta"
+        },
+        {
+          "id": "salmos112-nbla-05b",
+          "order": 2,
+          "text": ";\nArreglará sus asuntos con juicio."
+        }
+      ],
       "id": "salmos112-nbla-05",
-      "number": 5,
-      "text": "Bien le va al hombre que se apiada y presta;\nArreglará sus asuntos con juicio."
+      "number": 5
     },
     {
       "id": "salmos112-nbla-06",
@@ -220,13 +212,12 @@
         {
           "id": "salmos112-nbla-07a",
           "order": 1,
-          "text": "No temerá recibir malas noticias;"
+          "text": "No temerá recibir malas noticias"
         },
         {
           "id": "salmos112-nbla-07b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Su corazón está firme, confiado en el SEÑOR."
+          "text": ";\nSu corazón está firme, confiado en el SEÑOR."
         }
       ],
       "id": "salmos112-nbla-07",
@@ -242,13 +233,12 @@
         {
           "id": "salmos112-nbla-09a",
           "order": 1,
-          "text": "Con liberalidad ha dado a los pobres;"
+          "text": "Con liberalidad ha dado a los pobres"
         },
         {
           "id": "salmos112-nbla-09b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Su justicia permanece para siempre;\nSu poder será exaltado con honor."
+          "text": ";\nSu justicia permanece para siempre;\nSu poder será exaltado con honor."
         }
       ],
       "id": "salmos112-nbla-09",

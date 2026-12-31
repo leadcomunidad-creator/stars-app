@@ -5,7 +5,7 @@
   ],
   "jewels": [
     {
-      "explanation": "Dios mismo es el objeto del deseo de David. La NBLA expresa ese anhelo como sed del alma y del cuerpo. MSG lo vuelve visible como una satisfacción que nunca convierte a Dios en algo trivial o agotado. La expresión no describe una insatisfacción con Dios, sino un deseo creciente de conocerlo y disfrutarlo más.",
+      "explanation": "El novio se despidió a las ocho. Se despidió otra vez a las ocho y media, por el citófono. A las nueve estaba en la esquina, llamando, a ver si ella había visto la luna. Era la misma.",
       "id": "salmos63-joya-01",
       "msg": {
         "en": "\"I can’t get enough of you!\"",
@@ -23,74 +23,76 @@
       "range": "1"
     },
     {
-      "explanation": "La vida alcanza su sentido más profundo dentro del amor fiel de Dios. La NBLA establece que Su misericordia es superior incluso a la vida. MSG comunica pastoralmente que solo dentro de ese amor David descubre lo que significa estar verdaderamente vivo. Esto no niega el valor de la existencia, sino que identifica a Dios como su fuente y propósito.",
+      "explanation": "Al abuelo le trajeron el primer nieto y no le salían palabras. Decía «vea». Se lo mostraba al de la droguería, a un policía, a la vaca. «Vea», decía.",
       "id": "salmos63-joya-02",
       "msg": {
-        "en": "\"In your generous love I am really living at last!\"",
-        "es": "\"¡En Tu amor generoso por fin estoy verdaderamente vivo!\""
+        "en": "\"My lips brim praises like fountains\"",
+        "es": "\"Mis labios rebosan alabanzas como fuentes\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos63-nbla-03a"
+            "salmos63-nbla-03b"
           ],
           "verseId": "salmos63-nbla-03"
         }
       ],
       "order": 2,
-      "range": "2-4"
+      "range": "2-3"
     },
     {
-      "explanation": "La meditación bíblica dirige la mente hacia Dios durante las horas vulnerables. La NBLA fija la acción: David medita en Dios durante las vigilias. MSG destaca el tono agradecido de esa reflexión. La gratitud no elimina automáticamente el insomnio, pero impide que la ansiedad sea la única voz que ocupe la noche.",
+      "explanation": "Se comió la última empanada mirando a todos a los ojos. Había un silencio de juzgado. Se limpió con la servilleta y dijo que si la felicidad hiciera ruido haría ese.",
       "id": "salmos63-joya-03",
       "msg": {
-        "en": "\"I spend the hours in grateful reflection.\"",
-        "es": "\"paso las horas recordándote con gratitud.\""
+        "en": "\"I smack my lips\"",
+        "es": "\"me relamo los labios\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos63-nbla-06b"
+            "salmos63-nbla-05b"
+          ],
+          "verseId": "salmos63-nbla-05"
+        }
+      ],
+      "order": 3,
+      "range": "5"
+    },
+    {
+      "explanation": "Contó ovejas hasta la doscientos ocho. La doscientos nueve no quiso saltar. Se quedó mirándolo. Acabó contándole toda la vida a esa oveja.",
+      "id": "salmos63-joya-04",
+      "msg": {
+        "en": "\"If I’m sleepless at midnight\"",
+        "es": "\"Si a medianoche no puedo dormir\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos63-nbla-06a"
           ],
           "verseId": "salmos63-nbla-06"
         }
       ],
-      "order": 3,
-      "range": "5-8"
-    },
-    {
-      "explanation": "La perseverancia humana y la preservación divina aparecen unidas. La NBLA muestra que David se aferra, pero es la diestra de Dios la que lo sostiene. MSG convierte esa relación en una imagen de dependencia desesperada y estabilidad firme. La seguridad final no descansa en la intensidad emocional del salmista, sino en la mano de Dios.",
-      "id": "salmos63-joya-04",
-      "msg": {
-        "en": "\"I hold on to you for dear life, and you hold me steady as a post.\"",
-        "es": "\"Me aferro a Ti como si me fuera la vida en ello, y Tú me mantienes firme como un poste.\""
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
-          "verseId": "salmos63-nbla-08"
-        }
-      ],
       "order": 4,
-      "range": "5-8"
+      "range": "6"
     },
     {
-      "explanation": "La alegría del rey no depende de la desaparición inmediata de toda oposición, sino de su relación con Dios. La NBLA confirma que su regocijo está en Dios mismo. MSG presenta esa alegría como la respuesta que reemplaza el miedo y la mentira. El texto no convierte la derrota del enemigo en la fuente principal del gozo; el gozo permanece centrado en Dios.",
+      "explanation": "En la moto, bajando la loma, iba tan agarrada del hermano que él no podía respirar. «Suélteme un poquito», le gritó. «¡No!», gritó ella. En el semáforo tampoco.",
       "id": "salmos63-joya-05",
       "msg": {
-        "en": "\"But the king is glad in God\"",
-        "es": "\"Pero el rey se alegra en Dios\""
+        "en": "\"I hold on to you for dear life\"",
+        "es": "\"Me aferro a Ti como si me fuera la vida en ello\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos63-nbla-11a"
+            "salmos63-nbla-08a"
           ],
-          "verseId": "salmos63-nbla-11"
+          "verseId": "salmos63-nbla-08"
         }
       ],
       "order": 5,
-      "range": "9-11"
+      "range": "8"
     }
   ],
   "meta": {
@@ -195,19 +197,18 @@
         {
           "id": "salmos63-nbla-01a",
           "order": 1,
-          "text": "Oh Dios, Tú eres mi Dios; te buscaré con afán."
+          "text": "Oh Dios, Tú eres mi Dios;"
         },
         {
           "id": "salmos63-nbla-01b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Mi alma tiene sed de Ti, mi carne te anhela"
+          "separatorBefore": " ",
+          "text": "te buscaré con afán"
         },
         {
           "id": "salmos63-nbla-01c",
           "order": 3,
-          "separatorBefore": "\n",
-          "text": "Cual tierra seca y árida donde no hay agua."
+          "text": ".\nMi alma tiene sed de Ti, mi carne te anhela\nCual tierra seca y árida donde no hay agua."
         }
       ],
       "id": "salmos63-nbla-01",
@@ -223,12 +224,13 @@
         {
           "id": "salmos63-nbla-03a",
           "order": 1,
-          "text": "Porque Tu misericordia es mejor que la vida"
+          "text": "Porque Tu misericordia es mejor que la vida,"
         },
         {
           "id": "salmos63-nbla-03b",
           "order": 2,
-          "text": ",\nMis labios te alabarán."
+          "separatorBefore": "\n",
+          "text": "Mis labios te alabarán."
         }
       ],
       "id": "salmos63-nbla-03",
@@ -240,22 +242,38 @@
       "text": "Así te bendeciré mientras viva,\nEn Tu nombre alzaré mis manos."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos63-nbla-05a",
+          "order": 1,
+          "text": "Como con médula y grasa"
+        },
+        {
+          "id": "salmos63-nbla-05b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "está saciada mi alma"
+        },
+        {
+          "id": "salmos63-nbla-05c",
+          "order": 3,
+          "text": ";\nY con labios jubilosos te alaba mi boca."
+        }
+      ],
       "id": "salmos63-nbla-05",
-      "number": 5,
-      "text": "Como con médula y grasa está saciada mi alma;\nY con labios jubilosos te alaba mi boca."
+      "number": 5
     },
     {
       "clauses": [
         {
           "id": "salmos63-nbla-06a",
           "order": 1,
-          "text": "Cuando en mi lecho me acuerdo de Ti,"
+          "text": "Cuando en mi lecho me acuerdo de Ti"
         },
         {
           "id": "salmos63-nbla-06b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "En Ti medito durante las vigilias de la noche."
+          "text": ",\nEn Ti medito durante las vigilias de la noche."
         }
       ],
       "id": "salmos63-nbla-06",
@@ -267,9 +285,20 @@
       "text": "Porque Tú has sido mi ayuda,\nY a la sombra de Tus alas canto gozoso."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos63-nbla-08a",
+          "order": 1,
+          "text": "A Ti se aferra mi alma"
+        },
+        {
+          "id": "salmos63-nbla-08b",
+          "order": 2,
+          "text": ";\nTu diestra me sostiene."
+        }
+      ],
       "id": "salmos63-nbla-08",
-      "number": 8,
-      "text": "A Ti se aferra mi alma;\nTu diestra me sostiene."
+      "number": 8
     },
     {
       "id": "salmos63-nbla-09",
@@ -282,20 +311,9 @@
       "text": "Serán entregados al poder de la espada;\nPresa serán de las zorras."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos63-nbla-11a",
-          "order": 1,
-          "text": "Pero el rey se regocijará en Dios"
-        },
-        {
-          "id": "salmos63-nbla-11b",
-          "order": 2,
-          "text": ";\nY todo el que por Él jura se gloriará,\nPorque la boca de los que dicen mentiras será cerrada."
-        }
-      ],
       "id": "salmos63-nbla-11",
-      "number": 11
+      "number": 11,
+      "text": "Pero el rey se regocijará en Dios;\nY todo el que por Él jura se gloriará,\nPorque la boca de los que dicen mentiras será cerrada."
     }
   ],
   "schemaVersion": "1.0.0",

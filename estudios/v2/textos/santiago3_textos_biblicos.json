@@ -1,0 +1,445 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "Iban seis hermanos gritando por la herencia. La menor dijo «a mamá le gustaba este mantel», y todos se quedaron mirando el mantel.",
+      "id": "santiago3-joya-01",
+      "msg": {
+        "en": "\"A small rudder on a huge ship\"",
+        "es": "\"Un timón pequeño en un barco enorme\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "santiago3-nbla-04b"
+          ],
+          "verseId": "santiago3-nbla-04"
+        }
+      ],
+      "order": 1,
+      "range": "3-5"
+    },
+    {
+      "explanation": "Dijo «yo no sé, pero a mí me contaron» y se bajó en la siguiente parada. El bus siguió con el cuento hasta la última estación.",
+      "id": "santiago3-joya-02",
+      "msg": {
+        "en": "\"It only takes a spark\"",
+        "es": "\"Basta una chispa\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "santiago3-nbla-05b"
+          ],
+          "verseId": "santiago3-nbla-05"
+        }
+      ],
+      "order": 2,
+      "range": "5-6"
+    },
+    {
+      "explanation": "Venía cantando la del culto a todo pulmón. Se le atravesó una moto. El niño, desde atrás, preguntó si eso también era de la canción.",
+      "id": "santiago3-joya-03",
+      "msg": {
+        "en": "\"Curses and blessings out of the same mouth!\"",
+        "es": "\"¡Maldiciones y bendiciones de la misma boca!\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "santiago3-nbla-10a"
+          ],
+          "verseId": "santiago3-nbla-10"
+        }
+      ],
+      "order": 3,
+      "range": "7-10"
+    },
+    {
+      "explanation": "En la clínica le dieron tres discursos sobre la paciencia. El celador no dijo nada. Le trajo una silla y le puso su saco en los hombros.",
+      "id": "santiago3-joya-04",
+      "msg": {
+        "en": "\"It’s the way you live, not the way you talk, that counts\"",
+        "es": "\"Lo que cuenta es cómo vives, no cómo hablas\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "santiago3-nbla-13b"
+          ],
+          "verseId": "santiago3-nbla-13"
+        }
+      ],
+      "order": 4,
+      "range": "13-16"
+    },
+    {
+      "explanation": "Los perros de la cuadra sabían quién era bravo. Al señor de la panadería lo esperaban todas las mañanas, sentados, y ninguno ladraba.",
+      "id": "santiago3-joya-05",
+      "msg": {
+        "en": "\"not hot one day and cold the next\"",
+        "es": "\"no es caliente un día y fría al otro\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "santiago3-nbla-17b"
+          ],
+          "verseId": "santiago3-nbla-17"
+        }
+      ],
+      "order": 5,
+      "range": "17-18"
+    }
+  ],
+  "meta": {
+    "book": "Santiago",
+    "bookId": "santiago",
+    "chapter": 3,
+    "studyId": "santiago-3"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "santiago3-msg-01",
+      "msg": {
+        "en": "Don’t be in any rush to become a teacher, my friends. Teaching is highly responsible work. Teachers are held to the strictest standards. And none of us is perfectly qualified. We get it wrong nearly every time we open our mouths. If you could find someone whose speech was perfectly true, you’d have a perfect person, in perfect control of life.",
+        "es": "No tengan ningún afán de volverse maestros, amigos míos. Enseñar es un trabajo de mucha responsabilidad. A los maestros se les mide con la vara más estricta. Y ninguno de nosotros da la talla del todo. Nos equivocamos casi cada vez que abrimos la boca. Si pudieran encontrar a alguien que hablara con perfecta verdad, tendrían a una persona perfecta, con perfecto control de la vida."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "3-5",
+      "id": "santiago3-msg-02",
+      "msg": {
+        "en": "A bit in the mouth of a horse controls the whole horse. A small rudder on a huge ship in the hands of a skilled captain sets a course in the face of the strongest winds. A word out of your mouth may seem of no account, but it can accomplish nearly anything—or destroy it!",
+        "es": "Un freno en la boca de un caballo controla al caballo entero. Un timón pequeño en un barco enorme, en manos de un capitán experto, fija el rumbo aun frente a los vientos más fuertes. Una palabra que sale de tu boca puede parecer poca cosa, ¡pero puede lograr casi todo, o destruirlo!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-03"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-04"
+        },
+        {
+          "clauseIds": [
+            "santiago3-nbla-05a"
+          ],
+          "verseId": "santiago3-nbla-05"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "5-6",
+      "id": "santiago3-msg-03",
+      "msg": {
+        "en": "It only takes a spark, remember, to set off a forest fire. A careless or wrongly placed word out of your mouth can do that. By our speech we can ruin the world, turn harmony to chaos, throw mud on a reputation, send the whole world up in smoke and go up in smoke with it, smoke right from the pit of hell.",
+        "es": "Basta una chispa, recuérdenlo, para prender un incendio en el bosque. Una palabra descuidada o fuera de lugar que salga de tu boca puede hacer eso. Con lo que hablamos podemos arruinar el mundo, convertir la armonía en caos, echarle barro a una reputación, volver humo el mundo entero y volvernos humo con él, humo que sale del mismo foso del infierno."
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "santiago3-nbla-05b"
+          ],
+          "verseId": "santiago3-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-06"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "7-10",
+      "id": "santiago3-msg-04",
+      "msg": {
+        "en": "This is scary: You can tame a tiger, but you can’t tame a tongue—it’s never been done. The tongue runs wild, a wanton killer. With our tongues we bless God our Father; with the same tongues we curse the very men and women he made in his image. Curses and blessings out of the same mouth!",
+        "es": "Esto asusta: se puede domar a un tigre, pero no se puede domar una lengua; nunca se ha logrado. La lengua anda suelta, salvaje, asesina sin motivo. Con la lengua bendecimos a Dios nuestro Padre; con la misma lengua maldecimos a los hombres y a las mujeres que Él hizo a Su imagen. ¡Maldiciones y bendiciones de la misma boca!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-09"
+        },
+        {
+          "clauseIds": [
+            "santiago3-nbla-10a"
+          ],
+          "verseId": "santiago3-nbla-10"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "10-12",
+      "id": "santiago3-msg-05",
+      "msg": {
+        "en": "My friends, this can’t go on. A spring doesn’t gush fresh water one day and brackish the next, does it? Apple trees don’t bear strawberries, do they? Raspberry bushes don’t bear apples, do they? You’re not going to dip into a polluted mud hole and get a cup of clear, cool water, are you?",
+        "es": "Amigos míos, esto no puede seguir así. Un manantial no echa agua dulce un día y salobre al otro, ¿verdad? Los manzanos no dan fresas, ¿verdad? Las matas de frambuesa no dan manzanas, ¿verdad? No van a meter la taza en un charco de barro contaminado y sacar agua clara y fresca, ¿verdad?"
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "santiago3-nbla-10b"
+          ],
+          "verseId": "santiago3-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-11"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-12"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "13-16",
+      "id": "santiago3-msg-06",
+      "msg": {
+        "en": "Do you want to be counted wise, to build a reputation for wisdom? Here’s what you do: Live well, live wisely, live humbly. It’s the way you live, not the way you talk, that counts. Mean-spirited ambition isn’t wisdom. Boasting that you are wise isn’t wisdom. Twisting the truth to make yourselves sound wise isn’t wisdom. It’s the furthest thing from wisdom—it’s animal cunning, devilish conniving. Whenever you’re trying to look better than others or get the better of others, things fall apart and everyone ends up at the others’ throats.",
+        "es": "¿Quieres que te tengan por sabio, hacerte fama de sabiduría? Haz esto: vive bien, vive con sabiduría, vive con humildad. Lo que cuenta es cómo vives, no cómo hablas. La ambición mezquina no es sabiduría. Presumir de sabio no es sabiduría. Torcer la verdad para sonar sabio no es sabiduría. Es lo más lejano a la sabiduría: es astucia de animal, maquinación diabólica. Cada vez que tratan de verse mejor que los demás o de sacarles ventaja, todo se desbarata y todos terminan agarrados del cuello."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-14"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-16"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "17-18",
+      "id": "santiago3-msg-07",
+      "msg": {
+        "en": "Real wisdom, God’s wisdom, begins with a holy life and is characterized by getting along with others. It is gentle and reasonable, overflowing with mercy and blessings, not hot one day and cold the next, not two-faced. You can develop a healthy, robust community that lives right with God and enjoy its results only if you do the hard work of getting along with each other, treating each other with dignity and honor.",
+        "es": "La sabiduría de verdad, la sabiduría de Dios, empieza con una vida santa y se distingue por llevarse bien con los demás. Es amable y razonable, rebosa de misericordia y de bendiciones, no es caliente un día y fría al otro, no tiene dos caras. Pueden formar una comunidad sana y fuerte que viva bien con Dios, y disfrutar de sus frutos, solo si hacen el trabajo duro de llevarse bien unos con otros, tratándose con dignidad y honor."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-17"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "santiago3-nbla-18"
+        }
+      ],
+      "order": 7
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "santiago3-nbla-01",
+      "number": 1,
+      "text": "Hermanos míos, que no se hagan maestros muchos de ustedes, sabiendo que recibiremos un juicio más severo."
+    },
+    {
+      "id": "santiago3-nbla-02",
+      "number": 2,
+      "text": "Porque todos fallamos de muchas maneras. Si alguien no falla en lo que dice, es un hombre perfecto, capaz también de refrenar todo el cuerpo."
+    },
+    {
+      "id": "santiago3-nbla-03",
+      "number": 3,
+      "text": "Ahora bien, si ponemos el freno en la boca de los caballos para que nos obedezcan, dirigimos también todo su cuerpo."
+    },
+    {
+      "clauses": [
+        {
+          "id": "santiago3-nbla-04a",
+          "order": 1,
+          "text": "Miren también las naves; aunque son tan grandes e impulsadas por fuertes vientos, son, sin embargo,"
+        },
+        {
+          "id": "santiago3-nbla-04b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "dirigidas mediante un timón muy pequeño"
+        },
+        {
+          "id": "santiago3-nbla-04c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "por donde la voluntad del piloto quiere."
+        }
+      ],
+      "id": "santiago3-nbla-04",
+      "number": 4
+    },
+    {
+      "clauses": [
+        {
+          "id": "santiago3-nbla-05a",
+          "order": 1,
+          "text": "Así también la lengua es un miembro pequeño, y sin embargo, se jacta de grandes cosas."
+        },
+        {
+          "id": "santiago3-nbla-05b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "¡Pues qué gran bosque se incendia con tan pequeño fuego!"
+        }
+      ],
+      "id": "santiago3-nbla-05",
+      "number": 5
+    },
+    {
+      "id": "santiago3-nbla-06",
+      "number": 6,
+      "text": "También la lengua es un fuego, un mundo de iniquidad. La lengua está puesta entre nuestros miembros, la cual contamina todo el cuerpo, es encendida por el infierno e inflama el curso de nuestra vida."
+    },
+    {
+      "id": "santiago3-nbla-07",
+      "number": 7,
+      "text": "Porque toda clase de fieras y de aves, de reptiles y de animales marinos, se puede domar y ha sido domado por el ser humano,"
+    },
+    {
+      "id": "santiago3-nbla-08",
+      "number": 8,
+      "text": "pero ningún hombre puede domar la lengua. Es un mal turbulento y lleno de veneno mortal."
+    },
+    {
+      "id": "santiago3-nbla-09",
+      "number": 9,
+      "text": "Con ella bendecimos a nuestro Señor y Padre, y con ella maldecimos a los hombres, que han sido hechos a la imagen de Dios."
+    },
+    {
+      "clauses": [
+        {
+          "id": "santiago3-nbla-10a",
+          "order": 1,
+          "text": "De la misma boca proceden bendición y maldición."
+        },
+        {
+          "id": "santiago3-nbla-10b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Hermanos míos, esto no debe ser así."
+        }
+      ],
+      "id": "santiago3-nbla-10",
+      "number": 10
+    },
+    {
+      "id": "santiago3-nbla-11",
+      "number": 11,
+      "text": "¿Acaso una fuente echa agua dulce y amarga por la misma abertura?"
+    },
+    {
+      "id": "santiago3-nbla-12",
+      "number": 12,
+      "text": "¿Acaso, hermanos míos, puede una higuera producir aceitunas, o una vid higos? Tampoco la fuente de agua salada puede producir agua dulce."
+    },
+    {
+      "clauses": [
+        {
+          "id": "santiago3-nbla-13a",
+          "order": 1,
+          "text": "¿Quién es sabio y entendido entre ustedes?"
+        },
+        {
+          "id": "santiago3-nbla-13b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Que muestre por su buena conducta sus obras en sabia mansedumbre."
+        }
+      ],
+      "id": "santiago3-nbla-13",
+      "number": 13
+    },
+    {
+      "id": "santiago3-nbla-14",
+      "number": 14,
+      "text": "Pero si tienen celos amargos y ambición personal en su corazón, no sean arrogantes y mientan así contra la verdad."
+    },
+    {
+      "id": "santiago3-nbla-15",
+      "number": 15,
+      "text": "Esta sabiduría no es la que viene de lo alto, sino que es terrenal, natural, diabólica."
+    },
+    {
+      "id": "santiago3-nbla-16",
+      "number": 16,
+      "text": "Porque donde hay celos y ambición personal, allí hay confusión y toda cosa mala."
+    },
+    {
+      "clauses": [
+        {
+          "id": "santiago3-nbla-17a",
+          "order": 1,
+          "text": "Pero la sabiduría de lo alto es primeramente pura, después pacífica, amable, condescendiente, llena de misericordia y de buenos frutos,"
+        },
+        {
+          "id": "santiago3-nbla-17b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "sin vacilación, sin hipocresía."
+        }
+      ],
+      "id": "santiago3-nbla-17",
+      "number": 17
+    },
+    {
+      "id": "santiago3-nbla-18",
+      "number": 18,
+      "text": "Y la semilla cuyo fruto es la justicia se siembra en paz por aquellos que hacen la paz."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

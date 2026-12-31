@@ -5,32 +5,34 @@
   ],
   "jewels": [
     {
-      "explanation": "El amor del salmista responde a la experiencia de haber sido escuchado por Dios. La NBLA fija el sentido al declarar que el SEÑOR oye su voz y sus súplicas; MSG hace más personal la memoria de esa escucha. El texto no reduce el amor a Dios a recibir respuestas favorables, pero sí muestra que Su atención misericordiosa profundiza la relación y despierta confianza para seguir invocándolo.",
+      "explanation": "El niño tartamudeaba, y todos le terminaban las frases. El peluquero apagó la máquina, se sentó en la silla de al lado y esperó.",
       "id": "salmos116-joya-01",
       "msg": {
-        "en": "\"I love GOD because he listened to me,\"",
-        "es": "\"Amo a DIOS porque me escuchó,\""
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
-          "verseId": "salmos116-nbla-01"
-        }
-      ],
-      "order": 1,
-      "range": "1"
-    },
-    {
-      "explanation": "Dios presta atención a quienes carecen de recursos para sostenerse por sí mismos. La NBLA afirma que el SEÑOR guarda a los sencillos; MSG expresa esa protección como ponerse del lado del indefenso. La expansión pastoral no convierte a Dios en aliado automático de cualquier pretensión humana, sino que resalta Su compasión hacia quien reconoce su necesidad y depende de Él.",
-      "id": "salmos116-joya-02",
-      "msg": {
-        "en": "\"GOD takes the side of the helpless;\"",
-        "es": "\"DIOS se pone del lado de los indefensos;\""
+        "en": "\"He listened so intently\"",
+        "es": "\"Me escuchó con tanta atención\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos116-nbla-06a"
+            "salmos116-nbla-02a"
+          ],
+          "verseId": "salmos116-nbla-02"
+        }
+      ],
+      "order": 1,
+      "range": "2"
+    },
+    {
+      "explanation": "Se le acabó el camino a la mula. Se acostó con la carga encima. El arriero le quitó los bultos, se los echó él, y se sentó a su lado a que amaneciera.",
+      "id": "salmos116-joya-02",
+      "msg": {
+        "en": "\"when I was at the end of my rope, he saved me\"",
+        "es": "\"cuando ya no podía más, me salvó\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos116-nbla-06b"
           ],
           "verseId": "salmos116-nbla-06"
         }
@@ -39,15 +41,17 @@
       "range": "6"
     },
     {
-      "explanation": "El rescate de Dios permite que el alma regrese al reposo. La NBLA conserva la exhortación interior y la razón para descansar; MSG la expresa en un lenguaje inmediato y cotidiano. No es una orden para ignorar ansiedad, trauma o dolor, sino la confesión de alguien que puede volver a descansar porque ha reconocido la fidelidad de Dios.",
+      "explanation": "Hacía seis meses que la guerra había terminado y el sargento seguía durmiendo con las botas puestas. Una noche la hija se las desamarró. Se despertó tardísimo.",
       "id": "salmos116-joya-03",
       "msg": {
-        "en": "\"Relax and rest. GOD has showered you with blessings.\"",
-        "es": "\"Descansa y quédate tranquilo. DIOS te ha colmado de bendiciones.\""
+        "en": "\"Relax and rest\"",
+        "es": "\"Descansa y quédate tranquilo\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "salmos116-nbla-07a"
+          ],
           "verseId": "salmos116-nbla-07"
         }
       ],
@@ -55,56 +59,26 @@
       "range": "7"
     },
     {
-      "explanation": "La salvación conduce a una vida vivida conscientemente delante de Dios. La NBLA habla de andar ante el SEÑOR; MSG intensifica la imagen con un paso firme. El punto no es autosuficiencia ni seguridad arrogante, sino una vida que vuelve a avanzar porque sabe quién la rescató y en cuya presencia desea permanecer.",
+      "explanation": "Le llevó al donante una torta, un reloj y una carta. No sabía qué más. «¿Y cómo va el riñón?», preguntó el otro. Se comieron la torta los dos.",
       "id": "salmos116-joya-04",
       "msg": {
-        "en": "\"I’m striding in the presence of GOD,\"",
-        "es": "\"Camino con paso firme en la presencia de DIOS,\""
+        "en": "\"What can I give back to GOD\"",
+        "es": "\"¿Qué puedo devolverle a DIOS\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
-          "verseId": "salmos116-nbla-09"
-        }
-      ],
-      "order": 4,
-      "range": "9"
-    },
-    {
-      "explanation": "La gracia despierta una respuesta de gratitud. La NBLA formula directamente la pregunta del salmista; MSG hace visible la abundancia de los beneficios recibidos. La pregunta no propone pagar a Dios ni convertir la salvación en intercambio. Reconoce precisamente que Sus beneficios exceden cualquier devolución posible y llama a responder con una vida agradecida.",
-      "id": "salmos116-joya-05",
-      "msg": {
-        "en": "\"What can I give back to GOD for the blessings he’s poured out on me?\"",
-        "es": "\"¿Qué puedo devolverle a DIOS por todas las bendiciones que ha derramado sobre mí?\""
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
+          "clauseIds": [
+            "salmos116-nbla-12a"
+          ],
           "verseId": "salmos116-nbla-12"
         }
       ],
-      "order": 5,
+      "order": 4,
       "range": "12"
     },
     {
-      "explanation": "La muerte de quienes pertenecen a Dios nunca es indiferente para Él. La NBLA fija el sentido textual: la muerte de Sus santos es estimada a Sus ojos. MSG interpreta pastoralmente esa estima como la acogida de quienes lo aman. Esa formulación no debe utilizarse por sí sola para construir detalles acerca del estado después de la muerte; el punto seguro del versículo es que Dios valora profundamente la vida y la muerte de quienes le pertenecen.",
-      "id": "salmos116-joya-06",
-      "msg": {
-        "en": "\"GOD welcomes those who love him.\"",
-        "es": "\"DIOS recibe a quienes lo aman.\""
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
-          "verseId": "salmos116-nbla-15"
-        }
-      ],
-      "order": 6,
-      "range": "15"
-    },
-    {
-      "explanation": "La libertad que Dios concede tiene una dirección: servicio. La NBLA recuerda que las ataduras fueron deshechas por el SEÑOR; MSG vuelve explícita la respuesta del siervo que quiere usar esa libertad para Dios. La salvación no traslada a la persona de una esclavitud a una autonomía absoluta, sino a una pertenencia agradecida donde servir al Señor se convierte en expresión de libertad.",
-      "id": "salmos116-joya-07",
+      "explanation": "Le abrió la jaula al loro y dejó la ventana de par en par. El loro dio la vuelta a la manzana. Volvió para el desayuno.",
+      "id": "salmos116-joya-05",
       "msg": {
         "en": "\"set me free for your service!\"",
         "es": "\"¡libérame para servirte!\""
@@ -117,7 +91,7 @@
           "verseId": "salmos116-nbla-16"
         }
       ],
-      "order": 7,
+      "order": 5,
       "range": "16"
     }
   ],
@@ -256,9 +230,20 @@
       "text": "Amo al SEÑOR, porque oye\nMi voz y mis súplicas."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos116-nbla-02a",
+          "order": 1,
+          "text": "Porque a mí ha inclinado Su oído"
+        },
+        {
+          "id": "salmos116-nbla-02b",
+          "order": 2,
+          "text": ";\nPor tanto le invocaré mientras yo viva."
+        }
+      ],
       "id": "salmos116-nbla-02",
-      "number": 2,
-      "text": "Porque a mí ha inclinado Su oído;\nPor tanto le invocaré mientras yo viva."
+      "number": 2
     },
     {
       "id": "salmos116-nbla-03",
@@ -293,9 +278,20 @@
       "number": 6
     },
     {
+      "clauses": [
+        {
+          "id": "salmos116-nbla-07a",
+          "order": 1,
+          "text": "Vuelve, alma mía, a tu reposo"
+        },
+        {
+          "id": "salmos116-nbla-07b",
+          "order": 2,
+          "text": ",\nPorque el SEÑOR te ha colmado de bienes."
+        }
+      ],
       "id": "salmos116-nbla-07",
-      "number": 7,
-      "text": "Vuelve, alma mía, a tu reposo,\nPorque el SEÑOR te ha colmado de bienes."
+      "number": 7
     },
     {
       "id": "salmos116-nbla-08",
@@ -318,9 +314,21 @@
       "text": "Dije alarmado:\n«Todo hombre es mentiroso»."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos116-nbla-12a",
+          "order": 1,
+          "text": "¿Qué daré al SEÑOR"
+        },
+        {
+          "id": "salmos116-nbla-12b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Por todos Sus beneficios para conmigo?"
+        }
+      ],
       "id": "salmos116-nbla-12",
-      "number": 12,
-      "text": "¿Qué daré al SEÑOR\nPor todos Sus beneficios para conmigo?"
+      "number": 12
     },
     {
       "id": "salmos116-nbla-13",

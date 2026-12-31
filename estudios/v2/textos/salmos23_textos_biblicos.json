@@ -5,27 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "La suficiencia surge de pertenecer al Pastor. La NBLA fija la confesión y su resultado: porque el SEÑOR pastorea, nada esencial quedará fuera de Su cuidado. MSG vuelve esa confianza directa y conversacional. La frase no garantiza riqueza ni ausencia de pérdida; declara que Dios mismo será suficiente para sostener y guiar.",
+      "explanation": "La profesora de natación no decía «siga». Cuando el niño se agarraba del borde, morado, ella se agarraba también, al lado, y se ponía a mirar los azulejos. «Hay uno roto», decía.",
       "id": "salmos23-joya-01",
       "msg": {
-        "en": "\"GOD, my shepherd! I don’t need a thing.\"",
-        "es": "\"¡DIOS, mi pastor! No necesito nada.\""
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
-          "verseId": "salmos23-nbla-01"
-        }
-      ],
-      "order": 1,
-      "range": "1-3"
-    },
-    {
-      "explanation": "Dios restaura para volver a poner la vida en camino. La NBLA une restauración y justicia; MSG lo hace visible como recobrar el aliento y ser enviado en la dirección correcta. El descanso no es un fin autosuficiente ni una invitación a evitar responsabilidad: recupera al caminante para una obediencia renovada.",
-      "id": "salmos23-joya-02",
-      "msg": {
-        "en": "\"you let me catch my breath and send me in the right direction.\"",
-        "es": "\"me dejas recobrar el aliento y me encaminas en la dirección correcta.\""
+        "en": "\"you let me catch my breath\"",
+        "es": "\"me dejas recobrar el aliento\""
       },
       "nblaRefs": [
         {
@@ -35,15 +19,33 @@
           "verseId": "salmos23-nbla-03"
         }
       ],
+      "order": 1,
+      "range": "1-3"
+    },
+    {
+      "explanation": "El hijo de veinte años llegó de trasnochar y se quedó dormido en el sofá, con un zapato puesto. A las cinco la mamá pasó, le quitó el zapato y le puso encima la ruana de ella.",
+      "id": "salmos23-joya-02",
+      "msg": {
+        "en": "\"You have bedded me down in lush meadows\"",
+        "es": "\"Me haces recostar en prados exuberantes\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos23-nbla-02a"
+          ],
+          "verseId": "salmos23-nbla-02"
+        }
+      ],
       "order": 2,
       "range": "1-3"
     },
     {
-      "explanation": "La presencia de Dios es el centro del consuelo en el valle. La NBLA afirma directamente «Tú estás conmigo»; MSG convierte esa verdad en la imagen del Pastor que camina al lado. El texto no promete evitar toda oscuridad, sino una compañía real que cambia la manera de atravesarla.",
+      "explanation": "Le daba miedo el corredor hasta el baño. El hermano, que tenía seis años y también tenía miedo, le dio la mano y fue haciendo ruidos de monstruo, para que los monstruos creyeran que eran dos.",
       "id": "salmos23-joya-03",
       "msg": {
-        "en": "\"when you walk at my side.\"",
-        "es": "\"cuando caminas a mi lado.\""
+        "en": "\"when you walk at my side\"",
+        "es": "\"cuando caminas a mi lado\""
       },
       "nblaRefs": [
         {
@@ -57,16 +59,16 @@
       "range": "4"
     },
     {
-      "explanation": "Dios sostiene y honra al salmista aun en presencia de oposición. La NBLA fija la mesa preparada; MSG intensifica la abundancia mediante una cena de seis platos. Esa imagen no debe convertirse en promesa literal de lujo ni en deseo de humillar enemigos. Comunica que la comunión y el cuidado de Dios no pueden ser cancelados por quienes se oponen.",
+      "explanation": "En la cafetería del colegio nadie se sentaba con ella. La señora que servía se quitó el gorro, dio la vuelta al mostrador y puso su propia bandeja enfrente. Traía dos flanes.",
       "id": "salmos23-joya-04",
       "msg": {
-        "en": "\"You serve me a six-course dinner right in front of my enemies.\"",
-        "es": "\"Me sirves una cena de seis platos justo frente a mis enemigos.\""
+        "en": "\"right in front of my enemies\"",
+        "es": "\"justo frente a mis enemigos\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos23-nbla-05a"
+            "salmos23-nbla-05b"
           ],
           "verseId": "salmos23-nbla-05"
         }
@@ -75,11 +77,11 @@
       "range": "5"
     },
     {
-      "explanation": "El bien y la misericordia de Dios acompañan activamente toda la vida. La NBLA fija los atributos que siguen al salmista; MSG vuelve esa acción más intensa mediante la imagen de una persecución de belleza y amor. No significa que cada día será agradable, sino que ningún día quedará fuera del alcance de la fidelidad divina.",
+      "explanation": "Corrió cuatro cuadras creyendo que lo iban a robar. El tipo que venía detrás, sin aire, por fin lo alcanzó. Le estiró la billetera, que se le había caído en el bus.",
       "id": "salmos23-joya-05",
       "msg": {
-        "en": "\"Your beauty and love chase after me every day of my life.\"",
-        "es": "\"Tu belleza y Tu amor me persiguen cada día de mi vida.\""
+        "en": "\"Your beauty and love chase after me\"",
+        "es": "\"Tu belleza y Tu amor me persiguen\""
       },
       "nblaRefs": [
         {
@@ -176,22 +178,32 @@
       "text": "El SEÑOR es mi pastor,\nNada me faltará."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos23-nbla-02a",
+          "order": 1,
+          "text": "En lugares de verdes pastos me hace descansar"
+        },
+        {
+          "id": "salmos23-nbla-02b",
+          "order": 2,
+          "text": ";\nJunto a aguas de reposo me conduce."
+        }
+      ],
       "id": "salmos23-nbla-02",
-      "number": 2,
-      "text": "En lugares de verdes pastos me hace descansar;\nJunto a aguas de reposo me conduce."
+      "number": 2
     },
     {
       "clauses": [
         {
           "id": "salmos23-nbla-03a",
           "order": 1,
-          "text": "Él restaura mi alma;\nMe guía por senderos de justicia"
+          "text": "Él restaura mi alma"
         },
         {
           "id": "salmos23-nbla-03b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Por amor de Su nombre."
+          "text": ";\nMe guía por senderos de justicia\nPor amor de Su nombre."
         }
       ],
       "id": "salmos23-nbla-03",
@@ -208,13 +220,12 @@
           "id": "salmos23-nbla-04b",
           "order": 2,
           "separatorBefore": " ",
-          "text": "porque Tú estás conmigo;"
+          "text": "porque Tú estás conmigo"
         },
         {
           "id": "salmos23-nbla-04c",
           "order": 3,
-          "separatorBefore": "\n",
-          "text": "Tu vara y Tu cayado me infunden aliento."
+          "text": ";\nTu vara y Tu cayado me infunden aliento."
         }
       ],
       "id": "salmos23-nbla-04",
@@ -225,13 +236,18 @@
         {
           "id": "salmos23-nbla-05a",
           "order": 1,
-          "text": "Tú preparas mesa delante de mí en presencia de mis enemigos;"
+          "text": "Tú preparas mesa delante de mí"
         },
         {
           "id": "salmos23-nbla-05b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Has ungido mi cabeza con aceite;\nMi copa está rebosando."
+          "separatorBefore": " ",
+          "text": "en presencia de mis enemigos"
+        },
+        {
+          "id": "salmos23-nbla-05c",
+          "order": 3,
+          "text": ";\nHas ungido mi cabeza con aceite;\nMi copa está rebosando."
         }
       ],
       "id": "salmos23-nbla-05",
@@ -242,13 +258,13 @@
         {
           "id": "salmos23-nbla-06a",
           "order": 1,
-          "text": "Ciertamente el bien y la misericordia me seguirán todos los días de mi vida,"
+          "text": "Ciertamente el bien y la misericordia me seguirán"
         },
         {
           "id": "salmos23-nbla-06b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Y en la casa del SEÑOR moraré por largos días."
+          "separatorBefore": " ",
+          "text": "todos los días de mi vida,\nY en la casa del SEÑOR moraré por largos días."
         }
       ],
       "id": "salmos23-nbla-06",

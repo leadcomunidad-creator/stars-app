@@ -5,11 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "Dios es quien remueve la culpa y concede perdón a Su pueblo. La NBLA afirma directamente que Él perdonó la iniquidad y cubrió el pecado. MSG representa la culpa como una nube retirada de sobre la comunidad. La imagen hace visible el peso del pecado, pero el fundamento teológico permanece en el acto soberano de Dios que perdona.",
+      "explanation": "Confesó lo del jarrón a los treinta y ocho años, en un almuerzo. La mamá siguió sirviendo el jugo. «Eso lo sé desde que cayó», dijo. «Lo pegué yo. ¿Quieres hielo?».",
       "id": "salmos85-joya-01",
       "msg": {
-        "en": "“You lifted the cloud of guilt from your people,”",
-        "es": "“Levantaste de sobre Tu pueblo la nube de culpa;”"
+        "en": "\"You lifted the cloud of guilt from your people\"",
+        "es": "\"Levantaste de sobre Tu pueblo la nube de culpa\""
       },
       "nblaRefs": [
         {
@@ -20,14 +20,14 @@
         }
       ],
       "order": 1,
-      "range": "1-3"
+      "range": "2"
     },
     {
-      "explanation": "La restauración que el pueblo necesita solo puede proceder de Dios. La NBLA pide que Él vuelva a darles vida para que puedan regocijarse. MSG expresa esa renovación como un nuevo comienzo y una «vida de resurrección». El salmo no está enseñando explícitamente todavía la resurrección de Cristo; la expresión pastoral comunica una restauración profunda desde una condición semejante a la muerte.",
+      "explanation": "Encendieron el computador viejo por si acaso. Hizo un ruido de licuadora, se quedó en negro un minuto entero, y salió la foto de la playa, con todos, y el perro que ya no estaba, corriendo.",
       "id": "salmos85-joya-02",
       "msg": {
-        "en": "“Why not help us make a fresh start—a resurrection life?”",
-        "es": "“¿Por qué no nos ayudas a comenzar de nuevo, a vivir una vida de resurrección?”"
+        "en": "\"a resurrection life\"",
+        "es": "\"a vivir una vida de resurrección\""
       },
       "nblaRefs": [
         {
@@ -38,32 +38,32 @@
         }
       ],
       "order": 2,
-      "range": "4-7"
+      "range": "6"
     },
     {
-      "explanation": "Dios desea pronunciar paz sobre el pueblo que le pertenece. La NBLA fija esa promesa mediante la palabra de paz dirigida a Sus santos, junto con la advertencia de no volver a la insensatez. MSG expresa el shalom como una declaración de bienestar integral. La paz divina no es aprobación de cualquier conducta; llama al pueblo restaurado a abandonar el camino necio.",
+      "explanation": "El abuelo prendía el radio cinco minutos antes de las noticias. Oía el zumbido con la misma cara con que después oía al locutor. «Ya casi habla», decía.",
       "id": "salmos85-joya-03",
       "msg": {
-        "en": "“GOD’s about to pronounce his people well,”",
-        "es": "“DIOS está a punto de declarar bienestar sobre Su pueblo,”"
+        "en": "\"I can’t wait to hear what he’ll say\"",
+        "es": "\"Espero con ansias escuchar lo que dirá\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos85-nbla-08b"
+            "salmos85-nbla-08a"
           ],
           "verseId": "salmos85-nbla-08"
         }
       ],
       "order": 3,
-      "range": "8-9"
+      "range": "8"
     },
     {
-      "explanation": "La restauración de Dios reúne misericordia y verdad sin oponerlas. La NBLA conserva el encuentro entre estas dos dimensiones del carácter divino. MSG traslada la escena a la calle, mostrando que no son ideas abstractas sino realidades destinadas a encontrarse en la vida pública. La imagen no convierte conceptos en personas reales; comunica una comunidad nuevamente ordenada por Dios.",
+      "explanation": "Una traía la factura y la otra traía un ponqué. Se toparon en la esquina, sin poder devolverse. La de la factura miró el ponqué. «¿De qué es?», dijo.",
       "id": "salmos85-joya-04",
       "msg": {
-        "en": "“Love and Truth meet in the street,”",
-        "es": "“El Amor y la Verdad se encuentran en la calle;”"
+        "en": "\"Love and Truth meet in the street\"",
+        "es": "\"El Amor y la Verdad se encuentran en la calle\""
       },
       "nblaRefs": [
         {
@@ -74,23 +74,25 @@
         }
       ],
       "order": 4,
-      "range": "10-13"
+      "range": "10"
     },
     {
-      "explanation": "La justicia acompaña y anuncia la presencia gobernante de Dios. La NBLA muestra la justicia avanzando delante de Él y estableciendo el camino de Sus pasos. MSG representa esa acción como despejar una ruta para Su paso. No significa que los seres humanos hagan posible la llegada de Dios por sus méritos; muestra que Su presencia produce y establece un camino justo.",
+      "explanation": "Taparon el lote con cemento para que no preguntaran más por lo que había ahí. En abril salió una mata por la grieta. En mayo tenía flores, y todo el que pasaba se paraba a mirar justo ese pedazo.",
       "id": "salmos85-joya-05",
       "msg": {
-        "en": "“Right Living strides out before him, and clears a path for his passage.”",
-        "es": "“La vida justa avanza delante de Él y despeja el camino para Su paso.”"
+        "en": "\"Truth sprouts green from the ground\"",
+        "es": "\"La Verdad reverdece y brota de la tierra\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
-          "verseId": "salmos85-nbla-13"
+          "clauseIds": [
+            "salmos85-nbla-11a"
+          ],
+          "verseId": "salmos85-nbla-11"
         }
       ],
       "order": 5,
-      "range": "10-13"
+      "range": "11"
     }
   ],
   "meta": {
@@ -208,13 +210,12 @@
         {
           "id": "salmos85-nbla-02a",
           "order": 1,
-          "text": "Perdonaste la iniquidad de Tu pueblo,"
+          "text": "Perdonaste la iniquidad de Tu pueblo"
         },
         {
           "id": "salmos85-nbla-02b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Cubriste todo su pecado. (Selah)"
+          "text": ",\nCubriste todo su pecado. (Selah)"
         }
       ],
       "id": "salmos85-nbla-02",
@@ -262,19 +263,12 @@
         {
           "id": "salmos85-nbla-08a",
           "order": 1,
-          "text": "Escucharé lo que dirá Dios el SEÑOR,"
+          "text": "Escucharé lo que dirá Dios el SEÑOR"
         },
         {
           "id": "salmos85-nbla-08b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Porque hablará paz a Su pueblo, a Sus santos;"
-        },
-        {
-          "id": "salmos85-nbla-08c",
-          "order": 3,
-          "separatorBefore": "\n",
-          "text": "Pero que no vuelvan ellos a la insensatez."
+          "text": ",\nPorque hablará paz a Su pueblo, a Sus santos;\nPero que no vuelvan ellos a la insensatez."
         }
       ],
       "id": "salmos85-nbla-08",
@@ -290,22 +284,32 @@
         {
           "id": "salmos85-nbla-10a",
           "order": 1,
-          "text": "La misericordia y la verdad se han encontrado,"
+          "text": "La misericordia y la verdad se han encontrado"
         },
         {
           "id": "salmos85-nbla-10b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "La justicia y la paz se han besado."
+          "text": ",\nLa justicia y la paz se han besado."
         }
       ],
       "id": "salmos85-nbla-10",
       "number": 10
     },
     {
+      "clauses": [
+        {
+          "id": "salmos85-nbla-11a",
+          "order": 1,
+          "text": "La verdad brota de la tierra"
+        },
+        {
+          "id": "salmos85-nbla-11b",
+          "order": 2,
+          "text": ",\nY la justicia mira desde los cielos."
+        }
+      ],
       "id": "salmos85-nbla-11",
-      "number": 11,
-      "text": "La verdad brota de la tierra,\nY la justicia mira desde los cielos."
+      "number": 11
     },
     {
       "id": "salmos85-nbla-12",

@@ -5,11 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "La obra de Dios merece una respuesta renovada y viva. La NBLA fija la invitación a cantar un cántico nuevo al Señor. MSG hace visible la frescura de esa adoración mediante la expresión «completamente nueva». El texto no exige novedad musical permanente ni desprecia los cantos antiguos; llama a responder nuevamente a la salvación y al reinado de Dios.",
+      "explanation": "El niño inventó una canción para el perro. Tenía una sola palabra, que era el nombre del perro. Duró todo el viaje, cuatro horas, y a la tercera hora ya la cantaban los de adelante.",
       "id": "salmos96-joya-01",
       "msg": {
-        "en": "“Sing GOD a brand-new song!”",
-        "es": "“¡Cántenle a DIOS una canción completamente nueva!”"
+        "en": "\"Sing GOD a brand-new song\"",
+        "es": "\"¡Cántenle a DIOS una canción completamente nueva!\""
       },
       "nblaRefs": [
         {
@@ -20,14 +20,14 @@
         }
       ],
       "order": 1,
-      "range": "1-2"
+      "range": "1"
     },
     {
-      "explanation": "La gloria de Dios debe ser anunciada más allá de la comunidad que ya lo conoce. La NBLA establece el alcance universal de la proclamación al mencionar las naciones y todos los pueblos. MSG vuelve pastoral esa misión al dirigir la noticia hacia quienes están perdidos. El contexto gobierna la aplicación: no se trata de superioridad religiosa, sino de compartir las buenas nuevas de la salvación del Señor.",
+      "explanation": "La cocinera no hablaba el idioma de los del barco. Les sirvió, les señaló el plato, señaló para arriba y se puso la mano en el corazón. Un marinero se quitó la gorra.",
       "id": "salmos96-joya-02",
       "msg": {
-        "en": "“Take the news of his glory to the lost,”",
-        "es": "“lleven la noticia de Su gloria a los perdidos,”"
+        "en": "\"Take the news of his glory to the lost\"",
+        "es": "\"lleven la noticia de Su gloria a los perdidos\""
       },
       "nblaRefs": [
         {
@@ -38,61 +38,61 @@
         }
       ],
       "order": 2,
-      "range": "2-3"
+      "range": "3"
     },
     {
-      "explanation": "Dios merece una alabanza abundante porque Su grandeza es incomparable. La NBLA fija la afirmación teológica: el Señor es grande y muy digno de alabanza. MSG convierte esa abundancia en la imagen de «mil aleluyas». El número no debe transformarse en una medida literal; comunica que ninguna expresión humana logra agotar la dignidad de Dios.",
+      "explanation": "Ahorró seis años para ese carro. La primera noche se levantó tres veces a mirar si seguía ahí. La cuarta se quedó sentado en el andén, y miró, por fin, para arriba.",
       "id": "salmos96-joya-03",
       "msg": {
-        "en": "“For GOD is great, and worth a thousand Hallelujahs.”",
-        "es": "“Porque DIOS es grande y merece mil aleluyas.”"
+        "en": "\"Pagan gods are mere tatters and rags\"",
+        "es": "\"los dioses paganos no son más que jirones y trapos\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos96-nbla-04a"
+            "salmos96-nbla-05a"
           ],
-          "verseId": "salmos96-nbla-04"
+          "verseId": "salmos96-nbla-05"
         }
       ],
       "order": 3,
-      "range": "4-5"
+      "range": "5"
     },
     {
-      "explanation": "El centro del anuncio es que Dios reina sobre todas las naciones. La NBLA conserva la proclamación real del salmo: el Señor reina. MSG subraya que esta verdad debe difundirse públicamente. El texto no autoriza imponer la fe mediante poder político o coerción; convoca a anunciar el gobierno justo de Dios y a vivir bajo su autoridad.",
+      "explanation": "La invitación decía que no llevaran nada. Ella llevó tres huevos envueltos en una servilleta. La dueña de la casa los puso en el centro de la mesa, en el florero.",
       "id": "salmos96-joya-04",
       "msg": {
-        "en": "“Get out the message—GOD Rules!”",
-        "es": "“Difundan el mensaje: ¡DIOS gobierna!”"
+        "en": "\"Bring gifts and celebrate\"",
+        "es": "\"Traigan regalos y celebren\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos96-nbla-10a"
+            "salmos96-nbla-08b"
           ],
-          "verseId": "salmos96-nbla-10"
+          "verseId": "salmos96-nbla-08"
         }
       ],
       "order": 4,
-      "range": "10"
+      "range": "8"
     },
     {
-      "explanation": "Dios viene a restaurar el orden moral de Su creación mediante un juicio justo. La NBLA afirma que juzgará al mundo con justicia y a los pueblos con fidelidad. MSG vuelve visible el resultado de ese juicio: poner todo en orden. La imagen no promete que todas las expectativas humanas serán satisfechas, sino que Dios establecerá aquello que corresponde a Su carácter justo.",
+      "explanation": "Al profesor de coro le mandaron un muchacho que no afinaba. Lo puso al fondo, junto a la ventana, y le dijo que hiciera el viento. Fue lo que la gente se acordó.",
       "id": "salmos96-joya-05",
       "msg": {
-        "en": "“As he comes to set everything right on earth,”",
-        "es": "“mientras viene a poner todo en orden en la tierra,”"
+        "en": "\"Put every tree of the forest in the choir\"",
+        "es": "\"que cada árbol del bosque entre al coro\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos96-nbla-13b"
+            "salmos96-nbla-12b"
           ],
-          "verseId": "salmos96-nbla-13"
+          "verseId": "salmos96-nbla-12"
         }
       ],
       "order": 5,
-      "range": "12-13"
+      "range": "12"
     }
   ],
   "meta": {
@@ -287,13 +287,12 @@
         {
           "id": "salmos96-nbla-01a",
           "order": 1,
-          "text": "Canten al SEÑOR un cántico nuevo;"
+          "text": "Canten al SEÑOR un cántico nuevo"
         },
         {
           "id": "salmos96-nbla-01b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Canten al SEÑOR, toda la tierra."
+          "text": ";\nCanten al SEÑOR, toda la tierra."
         }
       ],
       "id": "salmos96-nbla-01",
@@ -321,34 +320,21 @@
         {
           "id": "salmos96-nbla-03a",
           "order": 1,
-          "text": "Cuenten Su gloria entre las naciones,"
+          "text": "Cuenten Su gloria entre las naciones"
         },
         {
           "id": "salmos96-nbla-03b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Sus maravillas entre todos los pueblos."
+          "text": ",\nSus maravillas entre todos los pueblos."
         }
       ],
       "id": "salmos96-nbla-03",
       "number": 3
     },
     {
-      "clauses": [
-        {
-          "id": "salmos96-nbla-04a",
-          "order": 1,
-          "text": "Porque grande es el SEÑOR, y muy digno de ser alabado;"
-        },
-        {
-          "id": "salmos96-nbla-04b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Temible es Él sobre todos los dioses."
-        }
-      ],
       "id": "salmos96-nbla-04",
-      "number": 4
+      "number": 4,
+      "text": "Porque grande es el SEÑOR, y muy digno de ser alabado;\nTemible es Él sobre todos los dioses."
     },
     {
       "clauses": [
@@ -378,9 +364,21 @@
       "text": "Den al SEÑOR, oh familias de los pueblos,\nDen al SEÑOR gloria y poder."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos96-nbla-08a",
+          "order": 1,
+          "text": "Den al SEÑOR la gloria debida a Su nombre;"
+        },
+        {
+          "id": "salmos96-nbla-08b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Traigan ofrenda y entren en Sus atrios."
+        }
+      ],
       "id": "salmos96-nbla-08",
-      "number": 8,
-      "text": "Den al SEÑOR la gloria debida a Su nombre;\nTraigan ofrenda y entren en Sus atrios."
+      "number": 8
     },
     {
       "id": "salmos96-nbla-09",
@@ -388,21 +386,9 @@
       "text": "Adoren al SEÑOR en vestiduras santas;\nTiemblen ante Su presencia, toda la tierra."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos96-nbla-10a",
-          "order": 1,
-          "text": "Digan entre las naciones: «El SEÑOR reina;"
-        },
-        {
-          "id": "salmos96-nbla-10b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Ciertamente el mundo está bien afirmado, será inconmovible;\nÉl juzgará a los pueblos con equidad»."
-        }
-      ],
       "id": "salmos96-nbla-10",
-      "number": 10
+      "number": 10,
+      "text": "Digan entre las naciones: «El SEÑOR reina;\nCiertamente el mundo está bien afirmado, será inconmovible;\nÉl juzgará a los pueblos con equidad»."
     },
     {
       "id": "salmos96-nbla-11",
@@ -410,32 +396,26 @@
       "text": "Alégrense los cielos y regocíjese la tierra;\nRuja el mar y cuanto contiene;"
     },
     {
-      "id": "salmos96-nbla-12",
-      "number": 12,
-      "text": "Gócese el campo y todo lo que en él hay.\nEntonces todos los árboles del bosque cantarán con gozo"
-    },
-    {
       "clauses": [
         {
-          "id": "salmos96-nbla-13a",
+          "id": "salmos96-nbla-12a",
           "order": 1,
-          "text": "Delante del SEÑOR, porque Él viene;"
+          "text": "Gócese el campo y todo lo que en él hay."
         },
         {
-          "id": "salmos96-nbla-13b",
+          "id": "salmos96-nbla-12b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Porque Él viene a juzgar la tierra:\nJuzgará al mundo con justicia"
-        },
-        {
-          "id": "salmos96-nbla-13c",
-          "order": 3,
-          "separatorBefore": "\n",
-          "text": "Y a los pueblos con Su fidelidad."
+          "text": "Entonces todos los árboles del bosque cantarán con gozo"
         }
       ],
+      "id": "salmos96-nbla-12",
+      "number": 12
+    },
+    {
       "id": "salmos96-nbla-13",
-      "number": 13
+      "number": 13,
+      "text": "Delante del SEÑOR, porque Él viene;\nPorque Él viene a juzgar la tierra:\nJuzgará al mundo con justicia\nY a los pueblos con Su fidelidad."
     }
   ],
   "schemaVersion": "1.0.0",

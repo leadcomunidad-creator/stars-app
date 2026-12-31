@@ -5,47 +5,29 @@
   ],
   "jewels": [
     {
-      "explanation": "Dios mismo es el objeto de la sed del salmista. La NBLA fija esa verdad al declarar que el alma tiene sed del Dios viviente. MSG la vuelve corporal y cercana mediante la imagen de beber grandes tragos de Dios. La metáfora no significa absorber ni controlar a Dios; comunica una dependencia vital y un deseo de comunión que ninguna experiencia superficial puede satisfacer.",
+      "explanation": "Llegó de jugar fútbol y pegó la boca a la llave del lavadero. La mamá le dijo que cogiera un vaso. Él dijo algo, pero sonó a burbujas.",
       "id": "salmos42-joya-01",
       "msg": {
-        "en": "\"I want to drink God, deep draughts of God.\"",
-        "es": "\"yo quiero beber de Dios, beber grandes tragos de Dios.\""
+        "en": "\"I want to drink God\"",
+        "es": "\"yo quiero beber de Dios\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos42-nbla-02a"
+            "salmos42-nbla-01b"
           ],
-          "verseId": "salmos42-nbla-02"
+          "verseId": "salmos42-nbla-01"
         }
       ],
       "order": 1,
-      "range": "1-3"
+      "range": "1"
     },
     {
-      "explanation": "El dolor puede ocupar todos los ritmos de la vida. La NBLA presenta las lágrimas como alimento continuo, de día y de noche. MSG vuelve esa experiencia cotidiana mediante una dieta que sirve lágrimas en cada comida. La imagen no glorifica el sufrimiento ni define una condición clínica; permite reconocer que la fe bíblica sabe hablar cuando la tristeza invade incluso las actividades más básicas.",
+      "explanation": "La viuda sacó la chaqueta para regalarla y le revisó los bolsillos. Había dos boletas de cine. Eran para el sábado siguiente. Colgó otra vez la chaqueta.",
       "id": "salmos42-joya-02",
       "msg": {
-        "en": "\"I’m on a diet of tears— tears for breakfast, tears for supper.\"",
-        "es": "\"Vivo a dieta de lágrimas: lágrimas en el desayuno, lágrimas en la cena.\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos42-nbla-03a"
-          ],
-          "verseId": "salmos42-nbla-03"
-        }
-      ],
-      "order": 2,
-      "range": "1-3"
-    },
-    {
-      "explanation": "La memoria expone el contenido profundo de la vida delante de Dios. La NBLA describe al salmista derramando su alma mientras recuerda. MSG representa ese acto como vaciar los bolsillos de la existencia y poner a la vista todo lo que se lleva dentro. La imagen no convierte cada recuerdo en autoridad absoluta; muestra una oración honesta que examina la historia personal en presencia de Dios.",
-      "id": "salmos42-joya-03",
-      "msg": {
-        "en": "\"emptying out the pockets of my life.\"",
-        "es": "\"mientras vacío los bolsillos de mi vida.\""
+        "en": "\"emptying out the pockets of my life\"",
+        "es": "\"mientras vacío los bolsillos de mi vida\""
       },
       "nblaRefs": [
         {
@@ -55,44 +37,62 @@
           "verseId": "salmos42-nbla-04"
         }
       ],
-      "order": 3,
-      "range": "4"
+      "order": 2,
+      "range": "3-4"
     },
     {
-      "explanation": "La esperanza orienta nuevamente la atención hacia Dios. La NBLA establece el llamado a esperar y la certeza de una alabanza futura. MSG presenta esa esperanza como un cambio deliberado de mirada. El texto no promete que la emoción cambiará de inmediato; enseña que el alma abatida puede ser dirigida hacia una verdad más estable que su estado presente.",
-      "id": "salmos42-joya-04",
+      "explanation": "El profesor de yoga se cayó por la escalera delante de todo el curso. Se quedó acostado, mirando el techo. «Bueno, Alfredo», se dijo en voz alta, «¿y ahora?».",
+      "id": "salmos42-joya-03",
       "msg": {
-        "en": "\"Fix my eyes on God— soon I’ll be praising again.\"",
-        "es": "\"Vuelve la mirada a Dios: pronto volveré a alabar.\""
+        "en": "\"Why are you down in the dumps, dear soul?\"",
+        "es": "\"¿Por qué estás por los suelos, alma querida?\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos42-nbla-05b"
+            "salmos42-nbla-05a"
           ],
           "verseId": "salmos42-nbla-05"
         }
       ],
-      "order": 4,
+      "order": 3,
       "range": "5"
     },
     {
-      "explanation": "Recordar a Dios es una práctica espiritual en medio del abatimiento. La NBLA vincula directamente la depresión del alma con la decisión de acordarse del Señor. MSG vuelve esa disciplina semejante a ensayar repetidamente todo lo que se conoce de Dios. La memoria no manipula las emociones ni sustituye la ayuda necesaria; protege el corazón de interpretar a Dios únicamente desde el momento más oscuro.",
-      "id": "salmos42-joya-05",
+      "explanation": "Se despertó un mellizo y despertó al otro. El otro despertó al perro. El perro, al edificio. En el quinto, un señor que no dormía desde el divorcio oyó todo ese escándalo y se sintió acompañado.",
+      "id": "salmos42-joya-04",
       "msg": {
-        "en": "\"When my soul is in the dumps, I rehearse everything I know of you,\"",
-        "es": "\"Cuando mi alma está por los suelos, repaso todo lo que sé de ti,\""
+        "en": "\"Chaos calls to chaos\"",
+        "es": "\"El caos llama al caos\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos42-nbla-06a"
+            "salmos42-nbla-07a"
           ],
-          "verseId": "salmos42-nbla-06"
+          "verseId": "salmos42-nbla-07"
+        }
+      ],
+      "order": 4,
+      "range": "7"
+    },
+    {
+      "explanation": "En la sala de prematuros el celador del turno de noche pasaba tarareando un bolero. Las enfermeras le notaron que en cada incubadora le cambiaba el nombre a la muchacha.",
+      "id": "salmos42-joya-05",
+      "msg": {
+        "en": "\"sing songs all through the night\"",
+        "es": "\"canta canciones durante toda la noche\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos42-nbla-08b"
+          ],
+          "verseId": "salmos42-nbla-08"
         }
       ],
       "order": 5,
-      "range": "6-8"
+      "range": "8"
     }
   ],
   "meta": {
@@ -215,56 +215,44 @@
   ],
   "nblaVerses": [
     {
+      "clauses": [
+        {
+          "id": "salmos42-nbla-01a",
+          "order": 1,
+          "text": "Como el ciervo anhela las corrientes de agua,"
+        },
+        {
+          "id": "salmos42-nbla-01b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Así suspira por Ti, oh Dios, el alma mía."
+        }
+      ],
       "id": "salmos42-nbla-01",
-      "number": 1,
-      "text": "Como el ciervo anhela las corrientes de agua,\nAsí suspira por Ti, oh Dios, el alma mía."
+      "number": 1
     },
     {
-      "clauses": [
-        {
-          "id": "salmos42-nbla-02a",
-          "order": 1,
-          "text": "Mi alma tiene sed de Dios, del Dios viviente;"
-        },
-        {
-          "id": "salmos42-nbla-02b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "¿Cuándo vendré y me presentaré delante de Dios?"
-        }
-      ],
       "id": "salmos42-nbla-02",
-      "number": 2
+      "number": 2,
+      "text": "Mi alma tiene sed de Dios, del Dios viviente;\n¿Cuándo vendré y me presentaré delante de Dios?"
     },
     {
-      "clauses": [
-        {
-          "id": "salmos42-nbla-03a",
-          "order": 1,
-          "text": "Mis lágrimas han sido mi alimento de día y de noche,"
-        },
-        {
-          "id": "salmos42-nbla-03b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Mientras me dicen todo el día: «¿Dónde está tu Dios?»."
-        }
-      ],
       "id": "salmos42-nbla-03",
-      "number": 3
+      "number": 3,
+      "text": "Mis lágrimas han sido mi alimento de día y de noche,\nMientras me dicen todo el día: «¿Dónde está tu Dios?»."
     },
     {
       "clauses": [
         {
           "id": "salmos42-nbla-04a",
           "order": 1,
-          "text": "Me acuerdo de estas cosas y derramo mi alma dentro de mí;"
+          "text": "Me acuerdo de estas cosas"
         },
         {
           "id": "salmos42-nbla-04b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "De cómo iba yo con la multitud y la guiaba hasta la casa de Dios,\nCon voz de alegría y de acción de gracias, con la muchedumbre en fiesta."
+          "separatorBefore": " ",
+          "text": "y derramo mi alma dentro de mí;\nDe cómo iba yo con la multitud y la guiaba hasta la casa de Dios,\nCon voz de alegría y de acción de gracias, con la muchedumbre en fiesta."
         }
       ],
       "id": "salmos42-nbla-04",
@@ -275,50 +263,60 @@
         {
           "id": "salmos42-nbla-05a",
           "order": 1,
-          "text": "¿Por qué te desesperas, alma mía,\nY por qué te turbas dentro de mí?"
+          "text": "¿Por qué te desesperas, alma mía"
         },
         {
           "id": "salmos42-nbla-05b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Espera en Dios, pues he de alabarlo otra vez"
-        },
-        {
-          "id": "salmos42-nbla-05c",
-          "order": 3,
-          "separatorBefore": "\n",
-          "text": "Por la salvación de Su presencia."
+          "text": ",\nY por qué te turbas dentro de mí?\nEspera en Dios, pues he de alabarlo otra vez\nPor la salvación de Su presencia."
         }
       ],
       "id": "salmos42-nbla-05",
       "number": 5
     },
     {
+      "id": "salmos42-nbla-06",
+      "number": 6,
+      "text": "Dios mío, mi alma está en mí deprimida;\nPor eso me acuerdo de Ti desde la tierra del Jordán,\nY desde las cumbres del Hermón, desde el monte Mizar."
+    },
+    {
       "clauses": [
         {
-          "id": "salmos42-nbla-06a",
+          "id": "salmos42-nbla-07a",
           "order": 1,
-          "text": "Dios mío, mi alma está en mí deprimida;\nPor eso me acuerdo de Ti"
+          "text": "Un abismo llama a otro abismo"
         },
         {
-          "id": "salmos42-nbla-06b",
+          "id": "salmos42-nbla-07b",
           "order": 2,
           "separatorBefore": " ",
-          "text": "desde la tierra del Jordán,\nY desde las cumbres del Hermón, desde el monte Mizar."
+          "text": "a la voz de Tus cascadas;\nTodas Tus ondas y Tus olas han pasado sobre mí."
         }
       ],
-      "id": "salmos42-nbla-06",
-      "number": 6
-    },
-    {
       "id": "salmos42-nbla-07",
-      "number": 7,
-      "text": "Un abismo llama a otro abismo a la voz de Tus cascadas;\nTodas Tus ondas y Tus olas han pasado sobre mí."
+      "number": 7
     },
     {
+      "clauses": [
+        {
+          "id": "salmos42-nbla-08a",
+          "order": 1,
+          "text": "De día mandará el SEÑOR Su misericordia,"
+        },
+        {
+          "id": "salmos42-nbla-08b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Y de noche Su cántico estará conmigo"
+        },
+        {
+          "id": "salmos42-nbla-08c",
+          "order": 3,
+          "text": ";\nElevaré una oración al Dios de mi vida."
+        }
+      ],
       "id": "salmos42-nbla-08",
-      "number": 8,
-      "text": "De día mandará el SEÑOR Su misericordia,\nY de noche Su cántico estará conmigo;\nElevaré una oración al Dios de mi vida."
+      "number": 8
     },
     {
       "id": "salmos42-nbla-09",

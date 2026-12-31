@@ -5,7 +5,7 @@
   ],
   "jewels": [
     {
-      "explanation": "Dios permite que la oración exprese una necesidad urgente sin esconderla detrás de fórmulas religiosas. La NBLA fija la petición de liberación inmediata. MSG conserva ese sentido y hace audible la desesperación personal mediante el «¡Por favor!». La frase no obliga a Dios a responder dentro de nuestro plazo, pero confirma que podemos decirle honestamente cuánto necesitamos Su intervención.",
+      "explanation": "Del baño salió un grito: «¡Mamáaa!». Ella llegó con el extintor. Era que no había papel.",
       "id": "salmos70-joya-01",
       "msg": {
         "en": "\"God! Please hurry to my rescue!\"",
@@ -20,50 +20,50 @@
         }
       ],
       "order": 1,
-      "range": "1-3"
+      "range": "1"
     },
     {
-      "explanation": "La injusticia no debe avanzar indefinidamente hacia su objetivo. La NBLA pide que quienes se complacen en el mal sean obligados a retroceder y queden expuestos. MSG vuelve visible esa interrupción mediante un callejón sin salida. La imagen no autoriza a fabricar trampas contra otros; expresa la confianza de que Dios puede cerrar el camino de quienes buscan destruir.",
+      "explanation": "Los tres que lo venían persiguiendo para quitarle la lonchera quisieron pasar al mismo tiempo por la puerta del salón. Ahí los encontró la profesora. Hubo que sacarlos con jabón.",
       "id": "salmos70-joya-02",
       "msg": {
-        "en": "\"send them down a blind alley.\"",
-        "es": "\"mándalos por un callejón sin salida.\""
+        "en": "\"let them fall all over themselves\"",
+        "es": "\"haz que tropiecen unos con otros\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos70-nbla-02b"
+            "salmos70-nbla-02a"
           ],
           "verseId": "salmos70-nbla-02"
         }
       ],
       "order": 2,
-      "range": "1-3"
+      "range": "2"
     },
     {
-      "explanation": "Buscar a Dios conduce hacia una alegría centrada en Él, incluso cuando la crisis todavía no ha terminado. La NBLA establece que el regocijo ocurre «en Ti». MSG presenta esa búsqueda como ir decididamente tras Dios hasta convertirla en canto y celebración. La alegría bíblica no niega el dolor del salmista; declara que la presencia y la salvación de Dios son mayores que la amenaza.",
+      "explanation": "Se resbaló en la plaza con una caja de huevos. Desde el balcón oyó «yo sabía». Se limpió la yema de la frente, miró para arriba y preguntó si también sabía dónde vendían más.",
       "id": "salmos70-joya-03",
       "msg": {
-        "en": "\"Let those on the hunt for you sing and celebrate.\"",
-        "es": "\"Que quienes van tras de Ti canten y celebren.\""
+        "en": "\"those gossips off clucking their tongues\"",
+        "es": "\"esos chismosos que andan por ahí cacareando con la lengua\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos70-nbla-04a"
+            "salmos70-nbla-03b"
           ],
-          "verseId": "salmos70-nbla-04"
+          "verseId": "salmos70-nbla-03"
         }
       ],
       "order": 3,
-      "range": "4"
+      "range": "3"
     },
     {
-      "explanation": "La salvación de Dios produce una confesión repetida de Su grandeza. La NBLA une el amor por la salvación con la proclamación continua de que Dios sea engrandecido. MSG convierte esa repetición en una declaración sencilla: «¡Dios es poderoso!». La frase no reduce la salvación a una demostración de fuerza; celebra el poder de Dios actuando como Libertador.",
+      "explanation": "La abuela decía «bendito sea Dios» cuando hervía el agua, cuando se iba la luz y cuando volvía. El loro aprendió. Lo decía a las cinco de la mañana, y ella le contestaba.",
       "id": "salmos70-joya-04",
       "msg": {
-        "en": "\"Let all who love your saving way say over and over, “God is mighty!”\"",
-        "es": "\"Que todos los que aman Tu manera de salvar repitan una y otra vez: «¡Dios es poderoso!»\""
+        "en": "\"say over and over, “God is mighty!”\"",
+        "es": "\"repitan una y otra vez: «¡Dios es poderoso!»\""
       },
       "nblaRefs": [
         {
@@ -77,16 +77,16 @@
       "range": "4"
     },
     {
-      "explanation": "La debilidad puede ser reconocida delante de Dios sin vergüenza ni actuación espiritual. La NBLA define la condición del salmista como aflicción y necesidad. MSG comunica cómo se experimenta internamente ese estado: ya no quedan reservas. Esta confesión no celebra el colapso ni rechaza la ayuda humana; muestra que la oración puede comenzar precisamente donde termina la autosuficiencia.",
+      "explanation": "Le escribió «¿ya viene?». Le escribió «¿por dónde va?». Iba a escribirle otra vez cuando le tocaron el hombro. Llevaba rato detrás, leyendo los mensajes.",
       "id": "salmos70-joya-05",
       "msg": {
-        "en": "\"But I’ve lost it. I’m wasted.\"",
-        "es": "\"Pero yo ya no doy más. Estoy agotado.\""
+        "en": "\"GOD, don’t lose a minute\"",
+        "es": "\"DIOS, no pierdas ni un minuto\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos70-nbla-05a"
+            "salmos70-nbla-05b"
           ],
           "verseId": "salmos70-nbla-05"
         }
@@ -178,40 +178,52 @@
         {
           "id": "salmos70-nbla-02a",
           "order": 1,
-          "text": "Sean avergonzados y humillados\nLos que buscan mi vida;"
+          "text": "Sean avergonzados y humillados"
         },
         {
           "id": "salmos70-nbla-02b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Sean vueltos atrás y cubiertos de ignominia"
-        },
-        {
-          "id": "salmos70-nbla-02c",
-          "order": 3,
-          "separatorBefore": "\n",
-          "text": "Los que se complacen en mi mal."
+          "text": "Los que buscan mi vida;\nSean vueltos atrás y cubiertos de ignominia\nLos que se complacen en mi mal."
         }
       ],
       "id": "salmos70-nbla-02",
       "number": 2
     },
     {
+      "clauses": [
+        {
+          "id": "salmos70-nbla-03a",
+          "order": 1,
+          "text": "Sean vueltos atrás por causa de su vergüenza"
+        },
+        {
+          "id": "salmos70-nbla-03b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Los que dicen: «¡Ajá, ajá!»."
+        }
+      ],
       "id": "salmos70-nbla-03",
-      "number": 3,
-      "text": "Sean vueltos atrás por causa de su vergüenza\nLos que dicen: «¡Ajá, ajá!»."
+      "number": 3
     },
     {
       "clauses": [
         {
           "id": "salmos70-nbla-04a",
           "order": 1,
-          "text": "Regocíjense y alégrense en Ti todos los que te buscan"
+          "text": "Regocíjense y alégrense en Ti todos los que te buscan;"
         },
         {
           "id": "salmos70-nbla-04b",
           "order": 2,
-          "text": ";\nQue digan continuamente: «¡Engrandecido sea Dios!»,\nLos que aman Tu salvación."
+          "separatorBefore": "\n",
+          "text": "Que digan continuamente: «¡Engrandecido sea Dios!"
+        },
+        {
+          "id": "salmos70-nbla-04c",
+          "order": 3,
+          "text": "»,\nLos que aman Tu salvación."
         }
       ],
       "id": "salmos70-nbla-04",
@@ -222,12 +234,13 @@
         {
           "id": "salmos70-nbla-05a",
           "order": 1,
-          "text": "Pero yo estoy afligido y necesitado"
+          "text": "Pero yo estoy afligido y necesitado;\nOh Dios, ven pronto a mí.\nTú eres mi ayuda y mi libertador;"
         },
         {
           "id": "salmos70-nbla-05b",
           "order": 2,
-          "text": ";\nOh Dios, ven pronto a mí.\nTú eres mi ayuda y mi libertador;\nSEÑOR, no te tardes."
+          "separatorBefore": "\n",
+          "text": "SEÑOR, no te tardes."
         }
       ],
       "id": "salmos70-nbla-05",

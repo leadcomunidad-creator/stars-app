@@ -5,16 +5,16 @@
   ],
   "jewels": [
     {
-      "explanation": "La estabilidad espiritual nace de confiar en el SEÑOR. La NBLA establece directamente la comparación entre quienes confían y el monte Sión. MSG conserva esa imagen y permite sentir su solidez. El texto no promete una vida emocionalmente inmóvil ni circunstancias sin cambios; enseña que Dios proporciona un fundamento capaz de sostener al creyente en medio de ellos.",
+      "explanation": "El papá se hizo el dormido en el tapete. Los tres niños empujaron, jalaron, trajeron una escoba de palanca. Se le movió un bigote.",
       "id": "salmos125-joya-01",
       "msg": {
-        "en": "“Those who trust in GOD are like Zion Mountain”",
-        "es": "“Quienes confían en DIOS son como el monte Sión”"
+        "en": "\"Nothing can move it, a rock-solid mountain\"",
+        "es": "\"nada puede moverlo, una montaña firme como roca\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos125-nbla-01a"
+            "salmos125-nbla-01b"
           ],
           "verseId": "salmos125-nbla-01"
         }
@@ -23,11 +23,11 @@
       "range": "1"
     },
     {
-      "explanation": "La presencia protectora de Dios rodea permanentemente a Su pueblo. La NBLA fija el alcance temporal de esta promesa: desde ahora y para siempre. MSG la expresa como una continuidad que atraviesa el pasado y el futuro. La imagen no garantiza ausencia de sufrimiento, sino que ninguna experiencia ocurre fuera del cuidado y de la presencia del SEÑOR.",
+      "explanation": "A la elefantita le daba miedo el trueno. Las grandes se pusieron en círculo, con la cola hacia adentro. Ella se quedó mirando colas.",
       "id": "salmos125-joya-02",
       "msg": {
-        "en": "“GOD encircles his people—always has and always will.”",
-        "es": "“DIOS rodea a Su pueblo: siempre lo ha hecho y siempre lo hará.”"
+        "en": "\"GOD encircles his people\"",
+        "es": "\"DIOS rodea a Su pueblo\""
       },
       "nblaRefs": [
         {
@@ -41,11 +41,11 @@
       "range": "2"
     },
     {
-      "explanation": "Dios limita el dominio de la injusticia sobre Su pueblo. La NBLA presenta el cetro de la impiedad como autoridad que no permanecerá definitivamente sobre la heredad de los justos. MSG vuelve visible esa presión mediante la imagen del puño que intenta profanar lo que corresponde a los justos. El texto no niega temporadas reales de opresión, pero declara que el mal no posee autoridad eterna.",
+      "explanation": "El cobrador golpeó el mostrador. Le quedó la mano hinchada una semana, y la señora le mandó hielo.",
       "id": "salmos125-joya-03",
       "msg": {
-        "en": "“The fist of the wicked will never violate What is due the righteous”",
-        "es": "“El puño de los malvados nunca profanará lo que corresponde a los justos”"
+        "en": "\"The fist of the wicked\"",
+        "es": "\"El puño de los malvados\""
       },
       "nblaRefs": [
         {
@@ -59,29 +59,29 @@
       "range": "3"
     },
     {
-      "explanation": "La opresión prolongada puede tentar a los justos a reproducir el mal que padecen. La NBLA expresa con claridad el peligro de extender las manos hacia la iniquidad. MSG destaca pastoralmente la provocación que puede empujar a una reacción injusta. La presión sufrida no convierte automáticamente toda respuesta en correcta; Dios desea preservar tanto la vida como la integridad de Su pueblo.",
+      "explanation": "La enfermera llevaba dos turnos seguidos. En el parabrisas encontró un papel. Pensó que era una multa. Decía: «Mi mamá durmió. Gracias».",
       "id": "salmos125-joya-04",
       "msg": {
-        "en": "“provoking wrongful violence.”",
-        "es": "“empujándolos a responder con violencia injusta.”"
+        "en": "\"Be good to your good people, GOD\"",
+        "es": "\"Haz bien, DIOS, a Tu pueblo bueno\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos125-nbla-03b"
+            "salmos125-nbla-04a"
           ],
-          "verseId": "salmos125-nbla-03"
+          "verseId": "salmos125-nbla-04"
         }
       ],
       "order": 4,
-      "range": "3"
+      "range": "4"
     },
     {
-      "explanation": "La paz es el destino deseado para el pueblo que permanece bajo el gobierno de Dios. Ambas versiones coinciden directamente en la petición. Dentro del contexto, esta paz no significa solamente ausencia de conflicto, sino protección frente al mal, rectitud de corazón y permanencia en los caminos del SEÑOR. No puede separarse de la justicia y de la fidelidad.",
+      "explanation": "Apagaron la luz. «¿Ya miraste debajo de la cama?», preguntó el chiquito. «Ya», dijo el hermano. Se oyó cómo se acomodaba.",
       "id": "salmos125-joya-05",
       "msg": {
-        "en": "“Peace over Israel!”",
-        "es": "“¡Paz sobre Israel!”"
+        "en": "\"Peace over Israel!\"",
+        "es": "\"¡Paz sobre Israel!\""
       },
       "nblaRefs": [
         {
@@ -140,12 +140,18 @@
         {
           "id": "salmos125-nbla-01a",
           "order": 1,
-          "text": "Los que confían en el SEÑOR\nSon como el monte Sión"
+          "text": "Los que confían en el SEÑOR\nSon como el monte Sión,"
         },
         {
           "id": "salmos125-nbla-01b",
           "order": 2,
-          "text": ", que es inconmovible, que permanece para siempre."
+          "separatorBefore": " ",
+          "text": "que es inconmovible"
+        },
+        {
+          "id": "salmos125-nbla-01c",
+          "order": 3,
+          "text": ", que permanece para siempre."
         }
       ],
       "id": "salmos125-nbla-01",
@@ -162,7 +168,13 @@
           "id": "salmos125-nbla-02b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Así el SEÑOR rodea a Su pueblo\nDesde ahora y para siempre."
+          "text": "Así el SEÑOR rodea a Su pueblo"
+        },
+        {
+          "id": "salmos125-nbla-02c",
+          "order": 3,
+          "separatorBefore": "\n",
+          "text": "Desde ahora y para siempre."
         }
       ],
       "id": "salmos125-nbla-02",
@@ -173,21 +185,34 @@
         {
           "id": "salmos125-nbla-03a",
           "order": 1,
-          "text": "Pues el cetro de la impiedad no descansará sobre la tierra de los justos"
+          "text": "Pues el cetro de la impiedad no descansará"
         },
         {
           "id": "salmos125-nbla-03b",
           "order": 2,
-          "text": ",\nPara que los justos no extiendan sus manos para hacer el mal."
+          "separatorBefore": " ",
+          "text": "sobre la tierra de los justos,\nPara que los justos no extiendan sus manos para hacer el mal."
         }
       ],
       "id": "salmos125-nbla-03",
       "number": 3
     },
     {
+      "clauses": [
+        {
+          "id": "salmos125-nbla-04a",
+          "order": 1,
+          "text": "Haz bien, SEÑOR, a los buenos"
+        },
+        {
+          "id": "salmos125-nbla-04b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Y a los rectos de corazón."
+        }
+      ],
       "id": "salmos125-nbla-04",
-      "number": 4,
-      "text": "Haz bien, SEÑOR, a los buenos\nY a los rectos de corazón."
+      "number": 4
     },
     {
       "clauses": [

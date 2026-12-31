@@ -5,11 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "La creación pertenece al SEÑOR por derecho de origen y gobierno. La NBLA fija la afirmación de propiedad; MSG la vuelve activa mediante el verbo «reclama». Esa expresión no presenta a Dios disputando una posesión incierta, sino afirmando lo que siempre ha sido Suyo. Por eso la vida, los recursos y el mundo deben recibirse como mayordomía.",
+      "explanation": "La niña le puso cinta con su nombre al triciclo, a la gata, al papá y a la escalera. El papá fue así a la oficina, con la cinta en la frente.",
       "id": "salmos24-joya-01",
       "msg": {
-        "en": "\"GOD claims Earth and everything in it,\"",
-        "es": "\"DIOS reclama como Suya la Tierra y todo lo que hay en ella;\""
+        "en": "\"GOD claims Earth and everything in it\"",
+        "es": "\"DIOS reclama como Suya la Tierra y todo lo que hay en ella\""
       },
       "nblaRefs": [
         {
@@ -23,11 +23,11 @@
       "range": "1-2"
     },
     {
-      "explanation": "Dios busca una integridad que alcance acciones y motivaciones. La NBLA establece los dos elementos centrales; MSG conserva la misma estructura y la vuelve una respuesta directa a la pregunta por el ascenso. El texto no enseña perfección autosuficiente, pero sí rechaza una adoración que oculta deliberadamente una vida dividida.",
+      "explanation": "El cirujano salió a decirle a la familia que todo estaba bien. Alzó las manos, se las miró, y no supo dónde ponerlas. La mamá del paciente se las agarró y se las besó.",
       "id": "salmos24-joya-02",
       "msg": {
-        "en": "\"Only the clean-handed, only the pure-hearted;\"",
-        "es": "\"Solo quien tiene manos limpias, solo quien tiene corazón puro:\""
+        "en": "\"Only the clean-handed\"",
+        "es": "\"Solo quien tiene manos limpias\""
       },
       "nblaRefs": [
         {
@@ -41,15 +41,17 @@
       "range": "3-4"
     },
     {
-      "explanation": "La presencia de Dios no se alcanza únicamente mediante capacidad moral humana. La NBLA muestra que la bendición y la justicia son recibidas del Dios que salva; MSG lo expresa como llegar con la ayuda de Dios. Esa ayuda no elimina el llamado a la integridad, sino que impide convertirlo en orgullo o mérito independiente.",
+      "explanation": "Al mirador se sube por seiscientas gradas. Arriba había una señora de ochenta con un abanico, muy fresca. Detrás, tirados en el piso, estaban los cuatro nietos.",
       "id": "salmos24-joya-03",
       "msg": {
-        "en": "\"with GOD’S help they make it.\"",
-        "es": "\"con la ayuda de DIOS llegan hasta allí.\""
+        "en": "\"with GOD’S help they make it\"",
+        "es": "\"con la ayuda de DIOS llegan hasta allí\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "salmos24-nbla-05a"
+          ],
           "verseId": "salmos24-nbla-05"
         }
       ],
@@ -57,11 +59,11 @@
       "range": "5-6"
     },
     {
-      "explanation": "El Rey llega con pleno derecho a ocupar el lugar que le corresponde. La NBLA conserva la petición litúrgica para que entre; MSG subraya la inminencia de Su llegada. La comunidad no fabrica Su realeza ni controla Su presencia: reconoce, recibe y responde a quien ya posee la tierra.",
+      "explanation": "El circo llegó a las cinco de la mañana. No pusieron parlantes. Soltaron al elefante por la calle principal, y a cada ventana se le fue prendiendo la luz.",
       "id": "salmos24-joya-04",
       "msg": {
-        "en": "\"King-Glory is ready to enter.\"",
-        "es": "\"El Rey de Gloria está listo para entrar.\""
+        "en": "\"Wake up, you sleepyhead city!\"",
+        "es": "\"¡Despierta, ciudad adormecida!\""
       },
       "nblaRefs": [
         {
@@ -75,22 +77,22 @@
       "range": "7"
     },
     {
-      "explanation": "La identidad del Rey se revela como el SEÑOR de los ejércitos. La NBLA conserva el título divino y MSG hace explícita la imagen de ejércitos angelicales. Esa ampliación no define todos los alcances del título ni autoriza militarizar la fe; comunica que ningún poder creado puede rivalizar con el gobierno del Rey de la gloria.",
+      "explanation": "En la reunión de padres se quejaron del niño durante media hora. La abuela, que medía uno cuarenta y cinco, se quitó los aretes y los fue poniendo encima del pupitre.",
       "id": "salmos24-joya-05",
       "msg": {
-        "en": "\"GOD -of-the-Angel-Armies: he is King-Glory.\"",
-        "es": "\"DIOS-de-los-Ejércitos-Angelicales: Él es el Rey de Gloria.\""
+        "en": "\"armed and battle-ready\"",
+        "es": "\"armado y listo para la batalla\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos24-nbla-10b"
+            "salmos24-nbla-08b"
           ],
-          "verseId": "salmos24-nbla-10"
+          "verseId": "salmos24-nbla-08"
         }
       ],
       "order": 5,
-      "range": "10"
+      "range": "8"
     }
   ],
   "meta": {
@@ -224,13 +226,12 @@
         {
           "id": "salmos24-nbla-01a",
           "order": 1,
-          "text": "Del SEÑOR es la tierra y todo lo que hay en ella,"
+          "text": "Del SEÑOR es la tierra y todo lo que hay en ella"
         },
         {
           "id": "salmos24-nbla-01b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "El mundo y los que en él habitan."
+          "text": ",\nEl mundo y los que en él habitan."
         }
       ],
       "id": "salmos24-nbla-01",
@@ -251,22 +252,32 @@
         {
           "id": "salmos24-nbla-04a",
           "order": 1,
-          "text": "El de manos limpias y corazón puro,"
+          "text": "El de manos limpias y corazón puro"
         },
         {
           "id": "salmos24-nbla-04b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "El que no ha alzado su alma a la falsedad\nNi jurado con engaño."
+          "text": ",\nEl que no ha alzado su alma a la falsedad\nNi jurado con engaño."
         }
       ],
       "id": "salmos24-nbla-04",
       "number": 4
     },
     {
+      "clauses": [
+        {
+          "id": "salmos24-nbla-05a",
+          "order": 1,
+          "text": "Ese recibirá bendición del SEÑOR"
+        },
+        {
+          "id": "salmos24-nbla-05b",
+          "order": 2,
+          "text": ",\nY justicia del Dios de su salvación."
+        }
+      ],
       "id": "salmos24-nbla-05",
-      "number": 5,
-      "text": "Ese recibirá bendición del SEÑOR,\nY justicia del Dios de su salvación."
+      "number": 5
     },
     {
       "id": "salmos24-nbla-06",
@@ -278,22 +289,39 @@
         {
           "id": "salmos24-nbla-07a",
           "order": 1,
-          "text": "Alcen, oh puertas, sus cabezas,\nálcense, puertas eternas,"
+          "text": "Alcen, oh puertas, sus cabezas,"
         },
         {
           "id": "salmos24-nbla-07b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Para que entre el Rey de la gloria."
+          "text": "álcense, puertas eternas"
+        },
+        {
+          "id": "salmos24-nbla-07c",
+          "order": 3,
+          "text": ",\nPara que entre el Rey de la gloria."
         }
       ],
       "id": "salmos24-nbla-07",
       "number": 7
     },
     {
+      "clauses": [
+        {
+          "id": "salmos24-nbla-08a",
+          "order": 1,
+          "text": "¿Quién es este Rey de la gloria?\nEl SEÑOR, fuerte y poderoso;"
+        },
+        {
+          "id": "salmos24-nbla-08b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "El SEÑOR, poderoso en batalla."
+        }
+      ],
       "id": "salmos24-nbla-08",
-      "number": 8,
-      "text": "¿Quién es este Rey de la gloria?\nEl SEÑOR, fuerte y poderoso;\nEl SEÑOR, poderoso en batalla."
+      "number": 8
     },
     {
       "id": "salmos24-nbla-09",
@@ -301,27 +329,9 @@
       "text": "Álcen, oh puertas, sus cabezas,\nÁlcenlas, puertas eternas,\nPara que entre el Rey de la gloria."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos24-nbla-10a",
-          "order": 1,
-          "text": "¿Quién es este Rey de la gloria?"
-        },
-        {
-          "id": "salmos24-nbla-10b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "El SEÑOR de los ejércitos,\nÉl es el Rey de la gloria."
-        },
-        {
-          "id": "salmos24-nbla-10c",
-          "order": 3,
-          "separatorBefore": " ",
-          "text": "(Selah)"
-        }
-      ],
       "id": "salmos24-nbla-10",
-      "number": 10
+      "number": 10,
+      "text": "¿Quién es este Rey de la gloria?\nEl SEÑOR de los ejércitos,\nÉl es el Rey de la gloria. (Selah)"
     }
   ],
   "schemaVersion": "1.0.0",

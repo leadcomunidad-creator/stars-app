@@ -1,0 +1,392 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "Se le cayó el audífono a la alcantarilla. Miró por la rejilla. Llegó el de la moto, y el de los tintos, y un policía. Todos miraron por la rejilla.",
+      "id": "apocalipsis5-joya-01",
+      "msg": {
+        "en": "\"There was no one\"",
+        "es": "\"No había nadie\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "apocalipsis5-nbla-03b"
+          ],
+          "verseId": "apocalipsis5-nbla-03"
+        }
+      ],
+      "order": 1,
+      "range": "3"
+    },
+    {
+      "explanation": "El perro llevaba nueve días perdido. La niña estaba en el andén, con la cara entre las rodillas. El señor de la basura le tocó el hombro, y se hizo a un lado.",
+      "id": "apocalipsis5-joya-02",
+      "msg": {
+        "en": "\"Don’t weep. Look\"",
+        "es": "\"No llores. Mira\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "apocalipsis5-nbla-05b"
+          ],
+          "verseId": "apocalipsis5-nbla-05"
+        }
+      ],
+      "order": 2,
+      "range": "4-5"
+    },
+    {
+      "explanation": "El rayo había abierto la ceiba por la mitad, y la gente llegó con motosierras. El más viejo levantó la mano. Por el lado quemado tenía tres hojas.",
+      "id": "apocalipsis5-joya-03",
+      "msg": {
+        "en": "\"a Lamb, slaughtered but standing tall\"",
+        "es": "\"un Cordero, degollado pero bien de pie\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "apocalipsis5-nbla-06b"
+          ],
+          "verseId": "apocalipsis5-nbla-06"
+        }
+      ],
+      "order": 3,
+      "range": "6-10"
+    },
+    {
+      "explanation": "En la compraventa estaba la guitarra del papá. Pagó tres veces lo que valía. El señor le preguntó si sabía tocar. «Ese raspón de ahí lo hice yo», dijo.",
+      "id": "apocalipsis5-joya-04",
+      "msg": {
+        "en": "\"Bought them back for God\"",
+        "es": "\"los compraste de vuelta para Dios\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "apocalipsis5-nbla-09b"
+          ],
+          "verseId": "apocalipsis5-nbla-09"
+        }
+      ],
+      "order": 4,
+      "range": "6-10"
+    },
+    {
+      "explanation": "Empezó una señora en el tercer piso, con un tarro. Le contestó un pito en la esquina. A los cinco minutos estaba sonando el barrio, hasta el que odiaba el ruido.",
+      "id": "apocalipsis5-joya-05",
+      "msg": {
+        "en": "\"all voices in all places\"",
+        "es": "\"todas las voces en todos los lugares\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "apocalipsis5-nbla-13b"
+          ],
+          "verseId": "apocalipsis5-nbla-13"
+        }
+      ],
+      "order": 5,
+      "range": "11-14"
+    }
+  ],
+  "meta": {
+    "book": "Apocalipsis",
+    "bookId": "apocalipsis",
+    "chapter": 5,
+    "studyId": "apocalipsis-5"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "apocalipsis5-msg-01",
+      "msg": {
+        "en": "I saw a scroll in the right hand of the One Seated on the Throne. It was written on both sides, fastened with seven seals. I also saw a powerful Angel, calling out in a voice like thunder, “Is there anyone who can open the scroll, who can break its seals?”",
+        "es": "Vi un rollo en la mano derecha del que está Sentado en el Trono. Estaba escrito por los dos lados y cerrado con siete sellos. Vi también a un Ángel poderoso que gritaba con voz de trueno: «¿Hay alguien que pueda abrir el rollo, que pueda romper sus sellos?»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "3",
+      "id": "apocalipsis5-msg-02",
+      "msg": {
+        "en": "There was no one—no one in Heaven, no one on earth, no one from the underworld—able to break open the scroll and read it.",
+        "es": "No había nadie, nadie en el Cielo, nadie en la tierra, nadie del mundo de abajo, capaz de abrir el rollo y leerlo."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-03"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "4-5",
+      "id": "apocalipsis5-msg-03",
+      "msg": {
+        "en": "I wept and wept and wept that no one was found able to open the scroll, able to read it. One of the Elders said, “Don’t weep. Look—the Lion from Tribe Judah, the Root of David’s Tree, has conquered. He can open the scroll, can rip through the seven seals.”",
+        "es": "Lloré y lloré y lloré porque no se encontró a nadie que pudiera abrir el rollo, que pudiera leerlo. Uno de los Ancianos me dijo: «No llores. Mira: el León de la Tribu de Judá, la Raíz del Árbol de David, ha vencido. Él puede abrir el rollo, puede romper los siete sellos»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-04"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-05"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "6-10",
+      "id": "apocalipsis5-msg-04",
+      "msg": {
+        "en": "So I looked, and there, surrounded by Throne, Animals, and Elders, was a Lamb, slaughtered but standing tall. Seven horns he had, and seven eyes, the Seven Spirits of God sent into all the earth. He came to the One Seated on the Throne and took the scroll from his right hand. The moment he took the scroll, the Four Animals and Twenty-four Elders fell down and worshiped the Lamb. Each had a harp and each had a bowl, a gold bowl filled with incense, the prayers of God’s holy people. And they sang a new song:\nWorthy! Take the scroll, open its seals.\nSlain! Paying in blood, you bought men and women,\nBought them back from all over the earth,\nBought them back for God.\nThen you made them a Kingdom, Priests for our God,\nPriest-kings to rule over the earth.",
+        "es": "Entonces miré, y ahí, rodeado por el Trono, los Animales y los Ancianos, había un Cordero, degollado pero bien de pie. Tenía siete cuernos y siete ojos, los Siete Espíritus de Dios enviados a toda la tierra. Se acercó al que está Sentado en el Trono y tomó el rollo de Su mano derecha. En el momento en que tomó el rollo, los Cuatro Animales y los Veinticuatro Ancianos cayeron al suelo y adoraron al Cordero. Cada uno tenía un arpa y cada uno tenía una copa, una copa de oro llena de incienso, las oraciones del pueblo santo de Dios. Y cantaban una canción nueva:\n¡Digno! Toma el rollo, abre sus sellos.\n¡Degollado! Pagando con sangre, compraste hombres y mujeres,\nlos compraste de vuelta de toda la tierra,\nlos compraste de vuelta para Dios.\nDespués los hiciste un Reino, Sacerdotes para nuestro Dios,\nReyes y sacerdotes para gobernar la tierra."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-10"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "11-14",
+      "id": "apocalipsis5-msg-05",
+      "msg": {
+        "en": "I looked again. I heard a company of Angels around the Throne, the Animals, and the Elders—ten thousand times ten thousand their number, thousand after thousand after thousand in full song:\nThe slain Lamb is worthy!\nTake the power, the wealth, the wisdom, the strength!\nTake the honor, the glory, the blessing!\nThen I heard every creature in Heaven and earth, in underworld and sea, join in, all voices in all places, singing:\nTo the one on the Throne! To the Lamb!\nThe blessing, the honor, the glory, the strength,\nFor age after age after age.\nThe Four Animals called out, “Oh, Yes!” The Elders fell to their knees and worshiped.",
+        "es": "Miré otra vez. Oí una multitud de Ángeles alrededor del Trono, de los Animales y de los Ancianos, diez mil veces diez mil en número, miles y miles y miles a plena voz:\n¡El Cordero degollado es digno!\n¡Toma el poder, la riqueza, la sabiduría, la fuerza!\n¡Toma el honor, la gloria, la bendición!\nDespués oí que toda criatura en el Cielo y en la tierra, en el mundo de abajo y en el mar, se unía, todas las voces en todos los lugares, cantando:\n¡Al que está en el Trono! ¡Al Cordero!\n¡La bendición, el honor, la gloria, la fuerza,\npor los siglos de los siglos de los siglos!\nLos Cuatro Animales exclamaron: «¡Oh, Sí!». Los Ancianos cayeron de rodillas y adoraron."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-11"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-12"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis5-nbla-14"
+        }
+      ],
+      "order": 5
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "apocalipsis5-nbla-01",
+      "number": 1,
+      "text": "En la mano derecha de Aquel que estaba sentado en el trono vi un libro escrito por dentro y por fuera, sellado con siete sellos."
+    },
+    {
+      "id": "apocalipsis5-nbla-02",
+      "number": 2,
+      "text": "Vi también a un ángel poderoso que anunciaba a gran voz: «¿Quién es digno de abrir el libro y de desatar sus sellos?»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "apocalipsis5-nbla-03a",
+          "order": 1,
+          "text": "Y"
+        },
+        {
+          "id": "apocalipsis5-nbla-03b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "nadie, ni en el cielo ni en la tierra"
+        },
+        {
+          "id": "apocalipsis5-nbla-03c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "ni debajo de la tierra, podía abrir el libro ni mirar su contenido."
+        }
+      ],
+      "id": "apocalipsis5-nbla-03",
+      "number": 3
+    },
+    {
+      "id": "apocalipsis5-nbla-04",
+      "number": 4,
+      "text": "Yo lloraba mucho, porque nadie había sido hallado digno de abrir el libro ni de mirar su contenido."
+    },
+    {
+      "clauses": [
+        {
+          "id": "apocalipsis5-nbla-05a",
+          "order": 1,
+          "text": "Entonces uno de los ancianos me dijo*: «"
+        },
+        {
+          "id": "apocalipsis5-nbla-05b",
+          "order": 2,
+          "text": "No llores; mira"
+        },
+        {
+          "id": "apocalipsis5-nbla-05c",
+          "order": 3,
+          "text": ", el León de la tribu de Judá, la Raíz de David, ha vencido para abrir el libro y sus siete sellos»."
+        }
+      ],
+      "id": "apocalipsis5-nbla-05",
+      "number": 5
+    },
+    {
+      "clauses": [
+        {
+          "id": "apocalipsis5-nbla-06a",
+          "order": 1,
+          "text": "Miré, y vi entre el trono (con los cuatro seres vivientes) y los ancianos, a"
+        },
+        {
+          "id": "apocalipsis5-nbla-06b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "un Cordero, de pie, como inmolado"
+        },
+        {
+          "id": "apocalipsis5-nbla-06c",
+          "order": 3,
+          "text": ", que tenía siete cuernos y siete ojos, que son los siete Espíritus de Dios enviados por toda la tierra."
+        }
+      ],
+      "id": "apocalipsis5-nbla-06",
+      "number": 6
+    },
+    {
+      "id": "apocalipsis5-nbla-07",
+      "number": 7,
+      "text": "El vino y tomó el libro de la mano derecha de Aquel que estaba sentado en el trono."
+    },
+    {
+      "id": "apocalipsis5-nbla-08",
+      "number": 8,
+      "text": "Cuando tomó el libro, los cuatro seres vivientes y los veinticuatro ancianos se postraron delante del Cordero. Cada uno tenía un arpa y copas de oro llenas de incienso, que son las oraciones de los santos."
+    },
+    {
+      "clauses": [
+        {
+          "id": "apocalipsis5-nbla-09a",
+          "order": 1,
+          "text": "Y cantaban* un cántico nuevo, diciendo:\n«Digno eres de tomar el libro y de abrir sus sellos, porque Tú fuiste inmolado, y con Tu sangre"
+        },
+        {
+          "id": "apocalipsis5-nbla-09b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "compraste para Dios"
+        },
+        {
+          "id": "apocalipsis5-nbla-09c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "a gente de toda tribu, lengua, pueblo y nación."
+        }
+      ],
+      "id": "apocalipsis5-nbla-09",
+      "number": 9
+    },
+    {
+      "id": "apocalipsis5-nbla-10",
+      "number": 10,
+      "text": "Y los has hecho un reino y sacerdotes para nuestro Dios; y reinarán sobre la tierra»."
+    },
+    {
+      "id": "apocalipsis5-nbla-11",
+      "number": 11,
+      "text": "Y miré, y oí la voz de muchos ángeles alrededor del trono y de los seres vivientes y de los ancianos. El número de ellos era miríadas de miríadas, y millares de millares,"
+    },
+    {
+      "id": "apocalipsis5-nbla-12",
+      "number": 12,
+      "text": "que decían a gran voz:\n«El Cordero que fue inmolado es digno de recibir el poder, las riquezas, la sabiduría, la fortaleza, el honor, la gloria y la alabanza»."
+    },
+    {
+      "clauses": [
+        {
+          "id": "apocalipsis5-nbla-13a",
+          "order": 1,
+          "text": "Y oí decir"
+        },
+        {
+          "id": "apocalipsis5-nbla-13b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "a toda cosa creada"
+        },
+        {
+          "id": "apocalipsis5-nbla-13c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "que está en el cielo, sobre la tierra, debajo de la tierra y en el mar, y a todas las cosas que en ellos hay:\n«Al que está sentado en el trono, y al Cordero, sea la alabanza, la honra, la gloria y el dominio por los siglos de los siglos»."
+        }
+      ],
+      "id": "apocalipsis5-nbla-13",
+      "number": 13
+    },
+    {
+      "id": "apocalipsis5-nbla-14",
+      "number": 14,
+      "text": "Los cuatro seres vivientes decían: «Amén», y los ancianos se postraron y adoraron."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

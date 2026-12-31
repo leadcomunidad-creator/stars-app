@@ -1,0 +1,551 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "El recluta se tocó el bolsillo buscando con qué pagar el almuerzo. El cocinero le llenó el plato hasta el borde y le hizo señas de que siguiera, que había fila.",
+      "id": "1-corintios9-joya-01",
+      "msg": {
+        "en": "\"Are soldiers self-employed?\"",
+        "es": "\"¿Acaso los soldados trabajan por su cuenta?\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-corintios9-nbla-07a"
+          ],
+          "verseId": "1-corintios9-nbla-07"
+        }
+      ],
+      "order": 1,
+      "range": "3-7"
+    },
+    {
+      "explanation": "Le puso agua al perro. Al agacharse vio que al lado del plato del perro alguien le había dejado a él las gafas, que llevaba dos días buscando.",
+      "id": "1-corintios9-joya-02",
+      "msg": {
+        "en": "\"Don’t you think his concern extends to us?\"",
+        "es": "\"¿No creen que su interés llega hasta nosotros?\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-corintios9-nbla-10b"
+          ],
+          "verseId": "1-corintios9-nbla-10"
+        }
+      ],
+      "order": 2,
+      "range": "8-10"
+    },
+    {
+      "explanation": "La señora de las empanadas le regaló una al niño que solo estaba mirando. Se quedó viéndolo comer con la bandeja en el aire, y se le quemaron las otras.",
+      "id": "1-corintios9-joya-03",
+      "msg": {
+        "en": "\"the pleasure of proclaiming the Message at no cost to you\"",
+        "es": "\"el placer de proclamar el Mensaje sin que a ustedes les cueste nada\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-corintios9-nbla-18b"
+          ],
+          "verseId": "1-corintios9-nbla-18"
+        }
+      ],
+      "order": 3,
+      "range": "15-18"
+    },
+    {
+      "explanation": "El papá se metió debajo de la mesa, donde estaba la carpa. No cabía. Desde ahí la sala era enorme y los pies de la abuela daban un poco de miedo.",
+      "id": "1-corintios9-joya-04",
+      "msg": {
+        "en": "\"I entered their world and tried to experience things from their point of view\"",
+        "es": "\"entré en el mundo de ellos y traté de vivir las cosas desde su punto de vista\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-corintios9-nbla-22b"
+          ],
+          "verseId": "1-corintios9-nbla-22"
+        }
+      ],
+      "order": 4,
+      "range": "19-23"
+    },
+    {
+      "explanation": "En un cajón hay una medalla de un campeonato de 1987. Se despintó y se ve la lata. Al fondo del mismo cajón está la foto del equipo abrazado, y esa la siguen mirando.",
+      "id": "1-corintios9-joya-05",
+      "msg": {
+        "en": "\"You’re after one that’s gold eternally\"",
+        "es": "\"Ustedes van detrás de una que es de oro para siempre\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-corintios9-nbla-25b"
+          ],
+          "verseId": "1-corintios9-nbla-25"
+        }
+      ],
+      "order": 5,
+      "range": "24-25"
+    }
+  ],
+  "meta": {
+    "book": "1 Corintios",
+    "bookId": "1-corintios",
+    "chapter": 9,
+    "studyId": "1-corintios-9"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "1-corintios9-msg-01",
+      "msg": {
+        "en": "And don’t tell me that I have no authority to write like this. I’m perfectly free to do this—isn’t that obvious? Haven’t I been given a job to do? Wasn’t I commissioned to this work in a face-to-face meeting with Jesus, our Master? Aren’t you yourselves proof of the good work that I’ve done for the Master? Even if no one else admits the authority of my commission, you can’t deny it. Why, my work with you is living proof of my authority!",
+        "es": "Y no me digan que no tengo autoridad para escribir así. Soy perfectamente libre de hacerlo; ¿no es evidente? ¿No me dieron un trabajo que hacer? ¿No fui comisionado para esta obra en un encuentro cara a cara con Jesús, nuestro Maestro? ¿No son ustedes mismos la prueba del buen trabajo que he hecho para el Maestro? Aunque nadie más reconozca la autoridad de mi comisión, ustedes no pueden negarla. ¡Si mi trabajo con ustedes es la prueba viva de mi autoridad!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "3-7",
+      "id": "1-corintios9-msg-02",
+      "msg": {
+        "en": "I’m not shy in standing up to my critics. We who are on missionary assignments for God have a right to decent accommodations, and we have a right to support for us and our families. You don’t seem to have raised questions with the other apostles and our Master’s brothers and Peter in these matters. So, why me? Is it just Barnabas and I who have to go it alone and pay our own way? Are soldiers self-employed? Are gardeners forbidden to eat vegetables from their own gardens? Don’t milkmaids get to drink their fill from the pail?",
+        "es": "No me da timidez hacerles frente a mis críticos. Los que estamos en tareas misioneras para Dios tenemos derecho a un alojamiento decente, y tenemos derecho a que nos sostengan, a nosotros y a nuestras familias. No parece que ustedes les hayan puesto reparos en esto a los otros apóstoles, ni a los hermanos de nuestro Maestro, ni a Pedro. Entonces, ¿por qué a mí? ¿Solo Bernabé y yo tenemos que arreglárnoslas solos y pagar lo nuestro? ¿Acaso los soldados trabajan por su cuenta? ¿Acaso a los que cultivan la huerta se les prohíbe comer verduras de su propia huerta? ¿Acaso las que ordeñan no pueden tomar del balde hasta quedar llenas?"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-03"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-04"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-07"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "8-12",
+      "id": "1-corintios9-msg-03",
+      "msg": {
+        "en": "I’m not just sounding off because I’m irritated. This is all written in the scriptural law. Moses wrote, “Don’t muzzle an ox to keep it from eating the grain when it’s threshing.” Do you think Moses’ primary concern was the care of farm animals? Don’t you think his concern extends to us? Of course. Farmers plow and thresh expecting something when the crop comes in. So if we have planted spiritual seed among you, is it out of line to expect a meal or two from you? Others demand plenty from you in these ways. Don’t we who have never demanded deserve even more?",
+        "es": "No estoy hablando duro solo porque esté molesto. Todo esto está escrito en la ley de la Escritura. Moisés escribió: «No le pongan bozal al buey para que no coma del grano cuando está trillando». ¿Creen que la preocupación principal de Moisés era el cuidado de los animales de la finca? ¿No creen que su interés llega hasta nosotros? Claro que sí. Los agricultores aran y trillan esperando algo cuando llegue la cosecha. Entonces, si nosotros hemos sembrado semilla espiritual entre ustedes, ¿está fuera de lugar esperar de ustedes una o dos comidas? Otros les exigen mucho en este sentido. ¿No merecemos todavía más nosotros, que nunca hemos exigido?"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-11"
+        },
+        {
+          "clauseIds": [
+            "1-corintios9-nbla-12a"
+          ],
+          "verseId": "1-corintios9-nbla-12"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "12-14",
+      "id": "1-corintios9-msg-04",
+      "msg": {
+        "en": "But we’re not going to start demanding now what we’ve always had a perfect right to. Our decision all along has been to put up with anything rather than to get in the way or detract from the Message of Christ. All I’m concerned with right now is that you not use our decision to take advantage of others, depriving them of what is rightly theirs. You know, don’t you, that it’s always been taken for granted that those who work in the Temple live off the proceeds of the Temple, and that those who offer sacrifices at the altar eat their meals from what has been sacrificed? Along the same lines, the Master directed that those who spread the Message be supported by those who believe the Message.",
+        "es": "Pero no vamos a empezar ahora a exigir aquello a lo que siempre hemos tenido todo el derecho. Nuestra decisión desde el principio ha sido aguantar cualquier cosa antes que estorbar el Mensaje de Cristo o quitarle fuerza. Lo único que me preocupa ahora es que no usen nuestra decisión para aprovecharse de otros, privándolos de lo que en justicia les toca. Ustedes saben, ¿verdad?, que siempre se ha dado por sentado que los que trabajan en el templo viven de lo que entra al templo, y que los que ofrecen sacrificios en el altar comen de lo que se ha sacrificado. En esa misma línea, el Maestro mandó que a los que difunden el Mensaje los sostengan los que creen el Mensaje."
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-corintios9-nbla-12b"
+          ],
+          "verseId": "1-corintios9-nbla-12"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-14"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "15-18",
+      "id": "1-corintios9-msg-05",
+      "msg": {
+        "en": "Still, I want it made clear that I’ve never gotten anything out of this for myself, and that I’m not writing now to get something. I’d rather die than give anyone ammunition to discredit me or impugn my motives. If I proclaim the Message, it’s not to get something out of it for myself. I’m compelled to do it, and doomed if I don’t! If this was my own idea of just another way to make a living, I’d expect some pay. But since it’s not my idea but something solemnly entrusted to me, why would I expect to get paid? So am I getting anything out of it? Yes, as a matter of fact: the pleasure of proclaiming the Message at no cost to you. You don’t even have to pay my expenses!",
+        "es": "Aun así, quiero que quede claro que nunca he sacado nada de esto para mí, y que no escribo ahora para conseguir algo. Preferiría morir antes que darle a alguien munición para desacreditarme o poner en duda mis motivos. Si proclamo el Mensaje, no es para sacar algo de ahí para mí. Me siento obligado a hacerlo, ¡y ay de mí si no lo hago! Si esto fuera idea mía, una manera más de ganarme la vida, esperaría algún pago. Pero como no es idea mía, sino algo que se me confió solemnemente, ¿por qué habría de esperar que me paguen? Entonces, ¿saco algo de esto? Pues sí, la verdad: el placer de proclamar el Mensaje sin que a ustedes les cueste nada. ¡Ni siquiera tienen que pagarme los gastos!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-16"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-17"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-18"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "19-23",
+      "id": "1-corintios9-msg-06",
+      "msg": {
+        "en": "Even though I am free of the demands and expectations of everyone, I have voluntarily become a servant to any and all in order to reach a wide range of people: religious, nonreligious, meticulous moralists, loose-living immoralists, the defeated, the demoralized—whoever. I didn’t take on their way of life. I kept my bearings in Christ—but I entered their world and tried to experience things from their point of view. I’ve become just about every sort of servant there is in my attempts to lead those I meet into a God-saved life. I did all this because of the Message. I didn’t just want to talk about it; I wanted to be in on it!",
+        "es": "Aunque estoy libre de las exigencias y expectativas de todos, por voluntad propia me he hecho servidor de todos y de cada uno, para alcanzar a toda clase de gente: religiosos, no religiosos, moralistas meticulosos, inmorales de vida suelta, los derrotados, los desmoralizados, quien sea. No adopté su manera de vivir. Mantuve mi rumbo en Cristo, pero entré en el mundo de ellos y traté de vivir las cosas desde su punto de vista. Me he vuelto casi toda clase de servidor que existe, en mi intento de llevar a los que encuentro a una vida salvada por Dios. Todo esto lo hice por el Mensaje. ¡No quería solamente hablar de él; quería estar metido en él!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-19"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-21"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-22"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-23"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "24-25",
+      "id": "1-corintios9-msg-07",
+      "msg": {
+        "en": "You’ve all been to the stadium and seen the athletes race. Everyone runs; one wins. Run to win. All good athletes train hard. They do it for a gold medal that tarnishes and fades. You’re after one that’s gold eternally.",
+        "es": "Todos ustedes han estado en el estadio y han visto correr a los atletas. Todos corren; uno gana. Corran para ganar. Todos los buenos atletas entrenan duro. Lo hacen por una medalla de oro que se opaca y pierde el brillo. Ustedes van detrás de una que es de oro para siempre."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-24"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-25"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "26-27",
+      "id": "1-corintios9-msg-08",
+      "msg": {
+        "en": "I don’t know about you, but I’m running hard for the finish line. I’m giving it everything I’ve got. No sloppy living for me! I’m staying alert and in top condition. I’m not going to get caught napping, telling everyone else all about it and then missing out myself.",
+        "es": "No sé ustedes, pero yo voy corriendo con todo hacia la meta. Estoy dando todo lo que tengo. ¡Nada de vivir con descuido! Me mantengo alerta y en plena forma. No me van a encontrar dormido, contándoles a todos los demás de qué se trata y luego perdiéndomelo yo."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-26"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-corintios9-nbla-27"
+        }
+      ],
+      "order": 8
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "1-corintios9-nbla-01",
+      "number": 1,
+      "text": "¿No soy libre? ¿No soy apóstol? ¿No he visto a Jesús nuestro Señor? ¿No son ustedes mi obra en el Señor?"
+    },
+    {
+      "id": "1-corintios9-nbla-02",
+      "number": 2,
+      "text": "Si para otros no soy apóstol, por lo menos para ustedes sí lo soy; pues ustedes son el sello de mi apostolado en el Señor."
+    },
+    {
+      "id": "1-corintios9-nbla-03",
+      "number": 3,
+      "text": "Mi defensa contra los que me examinan es esta:"
+    },
+    {
+      "id": "1-corintios9-nbla-04",
+      "number": 4,
+      "text": "¿Acaso no tenemos derecho a comer y beber?"
+    },
+    {
+      "id": "1-corintios9-nbla-05",
+      "number": 5,
+      "text": "¿No tenemos derecho a llevar con nosotros una esposa creyente, así como los demás apóstoles y los hermanos del Señor y Cefas?"
+    },
+    {
+      "id": "1-corintios9-nbla-06",
+      "number": 6,
+      "text": "¿O acaso solo Bernabé y yo no tenemos el derecho a no trabajar?"
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-corintios9-nbla-07a",
+          "order": 1,
+          "text": "¿Quién ha servido alguna vez como soldado a sus propias expensas?"
+        },
+        {
+          "id": "1-corintios9-nbla-07b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "¿Quién planta una viña y no come de su fruto? ¿O quién cuida un rebaño y no bebe de la leche del rebaño?"
+        }
+      ],
+      "id": "1-corintios9-nbla-07",
+      "number": 7
+    },
+    {
+      "id": "1-corintios9-nbla-08",
+      "number": 8,
+      "text": "¿Acaso digo esto según el juicio humano? ¿No dice también la ley esto mismo?"
+    },
+    {
+      "id": "1-corintios9-nbla-09",
+      "number": 9,
+      "text": "Pues en la ley de Moisés está escrito: «NO PONDRÁS BOZAL AL BUEY CUANDO TRILLA». ¿Acaso le preocupan a Dios los bueyes?"
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-corintios9-nbla-10a",
+          "order": 1,
+          "text": "¿O lo dice especialmente por nosotros?"
+        },
+        {
+          "id": "1-corintios9-nbla-10b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Sí, se escribió por nosotros"
+        },
+        {
+          "id": "1-corintios9-nbla-10c",
+          "order": 3,
+          "text": ", porque el que ara debe arar con esperanza, y el que trilla debe trillar con la esperanza de recibir de la cosecha."
+        }
+      ],
+      "id": "1-corintios9-nbla-10",
+      "number": 10
+    },
+    {
+      "id": "1-corintios9-nbla-11",
+      "number": 11,
+      "text": "Si en ustedes sembramos lo espiritual, ¿será demasiado que de ustedes cosechemos lo material?"
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-corintios9-nbla-12a",
+          "order": 1,
+          "text": "Si otros tienen este derecho sobre ustedes, ¿no lo tenemos aún más nosotros?"
+        },
+        {
+          "id": "1-corintios9-nbla-12b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Sin embargo, no hemos usado este derecho, sino que sufrimos todo para no causar estorbo al evangelio de Cristo."
+        }
+      ],
+      "id": "1-corintios9-nbla-12",
+      "number": 12
+    },
+    {
+      "id": "1-corintios9-nbla-13",
+      "number": 13,
+      "text": "¿No saben que los que desempeñan los servicios sagrados comen la comida del templo, y los que regularmente sirven al altar, del altar reciben su parte?"
+    },
+    {
+      "id": "1-corintios9-nbla-14",
+      "number": 14,
+      "text": "Así también ordenó el Señor que los que proclaman el evangelio, vivan del evangelio."
+    },
+    {
+      "id": "1-corintios9-nbla-15",
+      "number": 15,
+      "text": "Pero yo de nada de esto me he aprovechado. Y no escribo esto para que así se haga conmigo. Porque mejor me fuera morir, que permitir que alguien me prive de esta gloria."
+    },
+    {
+      "id": "1-corintios9-nbla-16",
+      "number": 16,
+      "text": "Porque si predico el evangelio, no tengo nada de qué gloriarme, pues estoy bajo el deber de hacerlo. Pues ¡ay de mí si no predico el evangelio!"
+    },
+    {
+      "id": "1-corintios9-nbla-17",
+      "number": 17,
+      "text": "Porque si hago esto voluntariamente, tengo recompensa; pero si lo hago en contra de mi voluntad, un encargo se me ha confiado."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-corintios9-nbla-18a",
+          "order": 1,
+          "text": "¿Cuál es, entonces, mi recompensa?"
+        },
+        {
+          "id": "1-corintios9-nbla-18b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Que al predicar el evangelio, pueda ofrecerlo gratuitamente"
+        },
+        {
+          "id": "1-corintios9-nbla-18c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "sin hacer pleno uso de mi derecho como predicador del evangelio."
+        }
+      ],
+      "id": "1-corintios9-nbla-18",
+      "number": 18
+    },
+    {
+      "id": "1-corintios9-nbla-19",
+      "number": 19,
+      "text": "Porque aunque soy libre de todos, de todos me he hecho esclavo para ganar al mayor número posible."
+    },
+    {
+      "id": "1-corintios9-nbla-20",
+      "number": 20,
+      "text": "A los judíos me hice como judío, para poder ganar a los judíos. A los que están bajo la ley, como bajo la ley, aunque yo no estoy bajo la ley, para poder ganar a los que están bajo la ley."
+    },
+    {
+      "id": "1-corintios9-nbla-21",
+      "number": 21,
+      "text": "A los que están sin ley, como sin ley, aunque no estoy sin la ley de Dios, sino bajo la ley de Cristo, para poder ganar a los que están sin ley."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-corintios9-nbla-22a",
+          "order": 1,
+          "text": "A los débiles me hice débil, para ganar a los débiles."
+        },
+        {
+          "id": "1-corintios9-nbla-22b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "A todos me he hecho todo"
+        },
+        {
+          "id": "1-corintios9-nbla-22c",
+          "order": 3,
+          "text": ", para que por todos los medios salve a algunos."
+        }
+      ],
+      "id": "1-corintios9-nbla-22",
+      "number": 22
+    },
+    {
+      "id": "1-corintios9-nbla-23",
+      "number": 23,
+      "text": "Y todo lo hago por amor del evangelio, para ser partícipe de él."
+    },
+    {
+      "id": "1-corintios9-nbla-24",
+      "number": 24,
+      "text": "¿No saben que los que corren en el estadio, todos en verdad corren, pero solo uno obtiene el premio? Corran de tal modo que ganen."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-corintios9-nbla-25a",
+          "order": 1,
+          "text": "Y todo el que compite en los juegos se abstiene de todo. Ellos lo hacen para recibir una corona corruptible,"
+        },
+        {
+          "id": "1-corintios9-nbla-25b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "pero nosotros, una incorruptible."
+        }
+      ],
+      "id": "1-corintios9-nbla-25",
+      "number": 25
+    },
+    {
+      "id": "1-corintios9-nbla-26",
+      "number": 26,
+      "text": "Por tanto, yo de esta manera corro, no como sin tener meta; de esta manera peleo, no como dando golpes al aire,"
+    },
+    {
+      "id": "1-corintios9-nbla-27",
+      "number": 27,
+      "text": "sino que golpeo mi cuerpo y lo hago mi esclavo, no sea que habiendo predicado a otros, yo mismo sea descalificado."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

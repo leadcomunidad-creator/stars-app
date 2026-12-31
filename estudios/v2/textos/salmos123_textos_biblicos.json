@@ -5,7 +5,7 @@
   ],
   "jewels": [
     {
-      "explanation": "Dios reina por encima de quienes parecen controlar las circunstancias. La NBLA hace explícita Su autoridad celestial, mientras MSG conserva la acción personal de dirigir la mirada hacia Él. La imagen no enseña que Dios esté distante, sino que Su gobierno trasciende todo poder humano y permite al afligido interpretar su situación desde una autoridad superior.",
+      "explanation": "El bebé lloraba en brazos de todas las tías. Lo pasaban de una a otra. De pronto se calló, y todas voltearon a ver quién había entrado.",
       "id": "salmos123-joya-01",
       "msg": {
         "en": "\"I look to you, heaven-dwelling God\"",
@@ -13,7 +13,9 @@
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "salmos123-nbla-01a"
+          ],
           "verseId": "salmos123-nbla-01"
         }
       ],
@@ -21,11 +23,11 @@
       "range": "1"
     },
     {
-      "explanation": "La fe perseverante mantiene su atención en Dios mientras espera Su intervención. La NBLA fija el objeto de esa mirada: el SEÑOR nuestro Dios. MSG vuelve perceptible la intensidad de la espera mediante la imagen de contener el aliento. El texto no ordena una ansiedad inmóvil, sino una dependencia atenta que continúa esperando la misericordia divina.",
+      "explanation": "La orquesta entera tenía el arco en el aire. Tosió alguien. El director seguía con los ojos cerrados, y noventa personas le miraban un dedo.",
       "id": "salmos123-joya-02",
       "msg": {
-        "en": "\"We’re watching and waiting, holding our breath\"",
-        "es": "\"nosotros miramos y esperamos, conteniendo el aliento\""
+        "en": "\"alert to their master’s commands\"",
+        "es": "\"atentos a las órdenes de su amo\""
       },
       "nblaRefs": [
         {
@@ -39,19 +41,31 @@
       "range": "2"
     },
     {
-      "explanation": "La esperanza del pueblo descansa en la compasión de Dios y no en sus propios méritos. La NBLA conserva la petición repetida de piedad y muestra que la comunidad espera hasta recibirla. MSG presenta la misericordia como la palabra decisiva que el pueblo necesita escuchar. No se trata de una fórmula para obligar a Dios, sino de una apelación confiada a Su carácter compasivo.",
+      "explanation": "Le quitaron la venda despacio. La mamá estaba al frente, con el vestido amarillo, sin moverse.",
       "id": "salmos123-joya-03",
       "msg": {
-        "en": "\"awaiting your word of mercy. Mercy, GOD, mercy!\"",
-        "es": "\"aguardando tu palabra de misericordia. ¡Misericordia, DIOS, misericordia!\""
+        "en": "\"holding our breath\"",
+        "es": "\"conteniendo el aliento\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos123-nbla-02c"
+            "salmos123-nbla-02d"
           ],
           "verseId": "salmos123-nbla-02"
-        },
+        }
+      ],
+      "order": 3,
+      "range": "2"
+    },
+    {
+      "explanation": "En el juego de la calle había una palabra. El que la gritaba quedaba a salvo, aunque lo tuvieran agarrado de la camisa.",
+      "id": "salmos123-joya-04",
+      "msg": {
+        "en": "\"Mercy, GOD, mercy!\"",
+        "es": "\"¡Misericordia, DIOS, misericordia!\""
+      },
+      "nblaRefs": [
         {
           "clauseIds": [
             "salmos123-nbla-03a"
@@ -59,26 +73,26 @@
           "verseId": "salmos123-nbla-03"
         }
       ],
-      "order": 3,
-      "range": "2-3"
+      "order": 4,
+      "range": "3"
     },
     {
-      "explanation": "Dios permite que el afligido reconozca honestamente que ha llegado al límite de sus fuerzas. La NBLA expresa el agotamiento causado por el desprecio, mientras MSG lo vuelve corporal mediante la imagen de haber sido pisoteado. La imagen pastoral no debe convertirse en la afirmación de una agresión física específica; comunica la profundidad de una humillación repetida que ha cansado el alma.",
-      "id": "salmos123-joya-04",
+      "explanation": "El señor devolvió la sopa tres veces. A la cuarta se la llevó el dueño, se sentó en la mesa de él y se la tomó.",
+      "id": "salmos123-joya-05",
       "msg": {
-        "en": "\"We’ve been kicked around long enough\"",
-        "es": "\"Ya nos han pisoteado bastante\""
+        "en": "\"complacent rich men\"",
+        "es": "\"los ricos acomodados\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos123-nbla-03b"
+            "salmos123-nbla-04b"
           ],
-          "verseId": "salmos123-nbla-03"
+          "verseId": "salmos123-nbla-04"
         }
       ],
-      "order": 4,
-      "range": "3-4"
+      "order": 5,
+      "range": "4"
     }
   ],
   "meta": {
@@ -118,26 +132,48 @@
   ],
   "nblaVerses": [
     {
+      "clauses": [
+        {
+          "id": "salmos123-nbla-01a",
+          "order": 1,
+          "text": "A Ti levanto mis ojos"
+        },
+        {
+          "id": "salmos123-nbla-01b",
+          "order": 2,
+          "text": ",\n¡Oh Tú que reinas en los cielos!"
+        }
+      ],
       "id": "salmos123-nbla-01",
-      "number": 1,
-      "text": "A Ti levanto mis ojos,\n¡Oh Tú que reinas en los cielos!"
+      "number": 1
     },
     {
       "clauses": [
         {
           "id": "salmos123-nbla-02a",
           "order": 1,
-          "text": "Como los ojos de los siervos miran a la mano de su señor,\nComo los ojos de la sierva a la mano de su señora,"
+          "text": "Como los ojos de los siervos"
         },
         {
           "id": "salmos123-nbla-02b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Así nuestros ojos miran al SEÑOR nuestro Dios"
+          "separatorBefore": " ",
+          "text": "miran a la mano de su señor"
         },
         {
           "id": "salmos123-nbla-02c",
           "order": 3,
+          "text": ",\nComo los ojos de la sierva a la mano de su señora,"
+        },
+        {
+          "id": "salmos123-nbla-02d",
+          "order": 4,
+          "separatorBefore": "\n",
+          "text": "Así nuestros ojos miran al SEÑOR nuestro Dios"
+        },
+        {
+          "id": "salmos123-nbla-02e",
+          "order": 5,
           "separatorBefore": "\n",
           "text": "Hasta que se apiade de nosotros."
         }
@@ -150,21 +186,39 @@
         {
           "id": "salmos123-nbla-03a",
           "order": 1,
-          "text": "Ten piedad de nosotros, oh SEÑOR, ten piedad de nosotros"
+          "text": "Ten piedad de nosotros, oh SEÑOR"
         },
         {
           "id": "salmos123-nbla-03b",
           "order": 2,
-          "text": ",\nPorque ya no soportamos el desprecio."
+          "text": ", ten piedad de nosotros,\nPorque ya no soportamos el desprecio."
         }
       ],
       "id": "salmos123-nbla-03",
       "number": 3
     },
     {
+      "clauses": [
+        {
+          "id": "salmos123-nbla-04a",
+          "order": 1,
+          "text": "Nuestra alma está cansada\nDel escarnio de"
+        },
+        {
+          "id": "salmos123-nbla-04b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "los que están en holgura"
+        },
+        {
+          "id": "salmos123-nbla-04c",
+          "order": 3,
+          "separatorBefore": "\n",
+          "text": "Y del desprecio de los soberbios."
+        }
+      ],
       "id": "salmos123-nbla-04",
-      "number": 4,
-      "text": "Nuestra alma está cansada\nDel escarnio de los que están en holgura\nY del desprecio de los soberbios."
+      "number": 4
     }
   ],
   "schemaVersion": "1.0.0",

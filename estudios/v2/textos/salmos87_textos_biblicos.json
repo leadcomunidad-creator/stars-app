@@ -5,11 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "Sión posee una dignidad especial porque Dios decidió amarla y establecer allí Su presencia. La NBLA fija la afirmación en las puertas de Sión; MSG hace visible ese vínculo mediante la imagen de un hogar amado por Dios. La imagen no significa que Dios esté limitado geográficamente a una vivienda, sino que Sión ocupa un lugar particular dentro de Su propósito de pacto.",
+      "explanation": "El papá volvía de viaje y, antes de saludar a nadie, le daba una palmada al marco de la puerta. Los hijos se burlaban. Cuando él faltó, el mayor llegó del entierro y le salió la mano sola.",
       "id": "salmos87-joya-01",
       "msg": {
-        "en": "“and oh, how GOD loves his home!”",
-        "es": "“¡y cuánto ama DIOS Su hogar!”"
+        "en": "\"how GOD loves his home!\"",
+        "es": "\"¡y cuánto ama DIOS Su hogar!\""
       },
       "nblaRefs": [
         {
@@ -20,14 +20,14 @@
         }
       ],
       "order": 1,
-      "range": "1-3"
+      "range": "2"
     },
     {
-      "explanation": "El conocimiento de Dios comienza a aparecer entre pueblos que estaban fuera de Israel. La NBLA expresa con precisión que existen personas entre Egipto y Babilonia que conocen al SEÑOR. MSG presenta a Dios nombrando los pueblos entre quienes Su nombre ya es reconocido. El énfasis no es que toda nación automáticamente pertenezca a Dios, sino que Su conocimiento atraviesa fronteras que parecían cerradas.",
+      "explanation": "La abuela decía los nombres de los nietos en la mesa, de corrido. Un domingo dijo también el del novio nuevo, entre el quinto y el sexto, y siguió. A él se le quedó el tenedor en el aire.",
       "id": "salmos87-joya-02",
       "msg": {
-        "en": "“I name them off, those among whom I’m famous:”",
-        "es": "“Voy nombrando a aquellos entre quienes soy conocido:”"
+        "en": "\"I name them off\"",
+        "es": "\"Voy nombrando a aquellos entre quienes soy conocido\""
       },
       "nblaRefs": [
         {
@@ -41,29 +41,29 @@
       "range": "4"
     },
     {
-      "explanation": "Dios concede pertenencia a Sión a personas diversas. La NBLA establece el sentido mediante la declaración de que «este y aquel» nacieron en ella. MSG vuelve expansiva la escena con hombres y mujeres apareciendo por todas partes como nuevos ciudadanos. «Nacen de nuevo» es aquí la manera expresiva de MSG de describir esa nueva pertenencia; no debe usarse aisladamente para afirmar que el salmo está enseñando explícitamente la regeneración de Juan 3.",
+      "explanation": "En el barrio decían que era del otro barrio, y en el otro decían que era de este. La señora de la tienda oyó la discusión. «Ese es de aquí», dijo. «Yo le fié el primer pan».",
       "id": "salmos87-joya-03",
       "msg": {
-        "en": "“Men and women, right and left, get born again in her!”",
-        "es": "“Hombres y mujeres, por todas partes, ¡nacen de nuevo en ella!”"
+        "en": "\"This one was born again here!\"",
+        "es": "\"¡Este nació de nuevo aquí!\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos87-nbla-05a"
+            "salmos87-nbla-04c"
           ],
-          "verseId": "salmos87-nbla-05"
+          "verseId": "salmos87-nbla-04"
         }
       ],
       "order": 3,
-      "range": "5"
+      "range": "4"
     },
     {
-      "explanation": "La pertenencia a la ciudad de Dios depende finalmente del reconocimiento de Dios. La NBLA muestra al SEÑOR contando e inscribiendo a los pueblos; MSG representa ese acto mediante un registro donde aparecen sus nombres. La autoridad para definir quién pertenece no está en manos de una élite humana: el propio Dios realiza el censo de Su pueblo.",
+      "explanation": "La profesora nueva no entendía el apellido. Le pidió al niño que lo escribiera él. Lo escribió con la lengua afuera, ocupó tres renglones, y ella no usó nunca más otro cuaderno.",
       "id": "salmos87-joya-04",
       "msg": {
-        "en": "“GOD registers their names in his book:”",
-        "es": "“DIOS registra sus nombres en Su libro:”"
+        "en": "\"GOD registers their names in his book\"",
+        "es": "\"DIOS registra sus nombres en Su libro\""
       },
       "nblaRefs": [
         {
@@ -77,11 +77,11 @@
       "range": "6"
     },
     {
-      "explanation": "Sión es celebrada como fuente porque representa la presencia y bendición del Dios que la estableció. La NBLA explicita que allí se encuentran las fuentes de gozo; MSG mantiene la imagen abierta y poderosa de todas las fuentes procediendo de allí. La ciudad no posee vida autónoma: su valor deriva enteramente de Dios y de Su presencia en medio de ella.",
+      "explanation": "Cavaron tres pozos secos. Se sentaron en la piedra del patio, la de toda la vida, a decidir si se iban. Al rato uno preguntó por qué tenían todos el pantalón mojado.",
       "id": "salmos87-joya-05",
       "msg": {
-        "en": "“All my springs are in you!”",
-        "es": "“¡Todas mis fuentes están en ti!”"
+        "en": "\"All my springs are in you!\"",
+        "es": "\"¡Todas mis fuentes están en ti!\""
       },
       "nblaRefs": [
         {
@@ -219,47 +219,38 @@
         {
           "id": "salmos87-nbla-04a",
           "order": 1,
-          "text": "«Mencionaré a Egipto y a Babilonia entre los que me conocen;"
+          "text": "«Mencionaré a Egipto y a Babilonia entre los que me conocen"
         },
         {
           "id": "salmos87-nbla-04b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "A Filistea y Tiro con Etiopía. De sus moradores se dirá:\n“Este nació allí”»."
+          "text": ";\nA Filistea y Tiro con Etiopía. De sus moradores se dirá:\n“"
+        },
+        {
+          "id": "salmos87-nbla-04c",
+          "order": 3,
+          "text": "Este nació allí”»."
         }
       ],
       "id": "salmos87-nbla-04",
       "number": 4
     },
     {
-      "clauses": [
-        {
-          "id": "salmos87-nbla-05a",
-          "order": 1,
-          "text": "Pero de Sión se dirá: «Este y aquel nacieron en ella»;"
-        },
-        {
-          "id": "salmos87-nbla-05b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Y el Altísimo mismo la establecerá."
-        }
-      ],
       "id": "salmos87-nbla-05",
-      "number": 5
+      "number": 5,
+      "text": "Pero de Sión se dirá: «Este y aquel nacieron en ella»;\nY el Altísimo mismo la establecerá."
     },
     {
       "clauses": [
         {
           "id": "salmos87-nbla-06a",
           "order": 1,
-          "text": "El SEÑOR contará al inscribir los pueblos:"
+          "text": "El SEÑOR contará al inscribir los pueblos"
         },
         {
           "id": "salmos87-nbla-06b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "«Este nació allí». (Selah)"
+          "text": ":\n«Este nació allí». (Selah)"
         }
       ],
       "id": "salmos87-nbla-06",

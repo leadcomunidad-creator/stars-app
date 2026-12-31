@@ -2495,3 +2495,9 @@ p.vr2-vt{margin:0;font:var(--w-d) 22px/29px var(--f-d);letter-spacing:var(--ls-d
 .cierre-oir{width:100%}
 @container (max-width: 480px){.sil-listas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.sil-listas > button{padding:0 !important;text-align:center;justify-content:center}}
 .frame.b[data-theme="b-noche"] .cierre-oir .speak.oir,[data-theme="b-noche"] .frame.b .cierre-oir .speak.oir{background:var(--accent) !important;color:var(--tinta)}
+
+/* Novedades: los dos botones de abajo van a la misma distancia que hay entre tarjetas (10 px). */
+.mx-nov ~ .nv2-wa,.mx-nov ~ .nv2-ok{margin-top:-12px !important}
+/* Novedades (29 dic 2026): las tarjetas de una misma fila quedan parejas, y sin portada el encabezado no deja un hueco. */
+.mx-nov .nv.tall{grid-row:auto}
+.nv2-hero:not(:has(.nv2-bg)){min-height:0;padding-bottom:30px}

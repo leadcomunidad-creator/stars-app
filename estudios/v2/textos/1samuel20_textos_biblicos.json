@@ -5,33 +5,35 @@
   ],
   "jewels": [
     {
-      "explanation": "David comunica la proximidad del peligro sin suavizarlo para tranquilizar a su amigo. La frase pide que su experiencia sea tomada en serio. Nombrar el riesgo con precisión no es falta de fe; puede ser el comienzo de una protección sabia.",
+      "explanation": "Llegó a la casa del amigo a las dos de la mañana, en pantuflas, con el gato en una maleta. Le abrieron sin prender la luz. «El gato come de todo», dijo.",
       "id": "1samuel20-joya-01",
       "msg": {
-        "en": "\"he’s determined to kill me.\"",
-        "es": "\"él está decidido a matarme\""
+        "en": "\"What do I do now?\"",
+        "es": "\"¿Qué hago ahora?\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "1samuel20-nbla-03b"
+            "1samuel20-nbla-01b"
           ],
-          "verseId": "1samuel20-nbla-03"
+          "verseId": "1samuel20-nbla-01"
         }
       ],
       "order": 1,
-      "range": "3"
+      "range": "1-3"
     },
     {
-      "explanation": "Jonatán pasa de negar la posibilidad a escuchar y colaborar. La amistad no queda atrapada en tener razón sobre el padre. Se vuelve disponible para comprender qué necesita David y qué puede hacer de manera concreta.",
+      "explanation": "Le pidió prestado el carro. Él ya estaba bajando las llaves del clavo cuando ella dijo: «Es que no sé manejar».",
       "id": "1samuel20-joya-02",
       "msg": {
-        "en": "\"Tell me what you have in mind. I’ll do anything for you.\"",
-        "es": "\"Dime qué tienes en mente. Haré por ti todo lo que pueda\""
+        "en": "\"I’ll do anything for you\"",
+        "es": "\"Haré por ti todo lo que pueda\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "1samuel20-nbla-04b"
+          ],
           "verseId": "1samuel20-nbla-04"
         }
       ],
@@ -39,90 +41,58 @@
       "range": "4"
     },
     {
-      "explanation": "David apela a una relación que tiene a Dios como testigo y centro. El pacto no permite que Jonatán entregue al amigo cuando hacerlo protegería su herencia. La lealtad recibida crea un espacio donde la verdad puede decirse y la vida puede ser defendida.",
+      "explanation": "El abuelo se murió en mayo. En diciembre la nieta de tres años puso la mesa, contó en voz alta, y trajo un plato de más. Nadie la corrigió.",
       "id": "1samuel20-joya-03",
       "msg": {
-        "en": "\"You’ve entered into a covenant of GOD with me, remember!\"",
-        "es": "\"me hiciste entrar contigo en un pacto de DIOS\""
+        "en": "\"David’s seat was empty\"",
+        "es": "\"El asiento de David estaba vacío\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "1samuel20-nbla-08a"
+            "1samuel20-nbla-25b"
           ],
-          "verseId": "1samuel20-nbla-08"
+          "verseId": "1samuel20-nbla-25"
         }
       ],
       "order": 3,
-      "range": "5-8"
+      "range": "24-26"
     },
     {
-      "explanation": "El plan de flechas es detallado y humano, pero Jonatán no lo trata como autosuficiente. Dios participa en la amistad, el discernimiento y la despedida. Su presencia no elimina la estrategia; le da un horizonte mayor que la capacidad de los amigos para protegerse mutuamente.",
+      "explanation": "La mamá gritó desde el balcón que no se le olvidara el paraguas. No llovía hacía un mes. El hijo entendió, y no dobló por esa esquina.",
       "id": "1samuel20-joya-04",
       "msg": {
-        "en": "\"Regarding all the things we’ve discussed, remember that GOD’s in on this with us to the very end!”\"",
-        "es": "\"DIOS está involucrado con nosotros hasta el final\""
+        "en": "\"Isn’t the arrow farther out?\"",
+        "es": "\"¿No está la flecha más lejos?\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
-          "verseId": "1samuel20-nbla-23"
+          "clauseIds": [
+            "1samuel20-nbla-37b"
+          ],
+          "verseId": "1samuel20-nbla-37"
         }
       ],
       "order": 4,
-      "range": "18-23"
+      "range": "35-39"
     },
     {
-      "explanation": "Jonatán se niega a aceptar que la conveniencia dinástica sustituya la justicia. Antes de hablar de reino o lealtad familiar, pregunta por culpa real. Esta pregunta sencilla puede detener sistemas que han decidido el castigo antes de establecer la verdad.",
+      "explanation": "En el terminal, el papá se reía y daba palmadas en la espalda. Cuando el bus dobló, se quitó las gafas para limpiarlas. Las estuvo limpiando hasta las siete.",
       "id": "1samuel20-joya-05",
       "msg": {
-        "en": "\"Why dead? What’s he done?\"",
-        "es": "\"¿Por qué debe morir? ¿Qué ha hecho?\""
+        "en": "\"David weeping especially hard\"",
+        "es": "\"David lloró con especial intensidad\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "1samuel20-nbla-32b"
+            "1samuel20-nbla-41b"
           ],
-          "verseId": "1samuel20-nbla-32"
+          "verseId": "1samuel20-nbla-41"
         }
       ],
       "order": 5,
-      "range": "32"
-    },
-    {
-      "explanation": "Después de ser insultado y atacado, Jonatán sigue dolido por su amigo. No borra su propia herida, pero tampoco permite que ella absorba toda su compasión. El pacto lo hace sensible al daño que David recibe aun cuando él mismo acaba de sufrir.",
-      "id": "1samuel20-joya-06",
-      "msg": {
-        "en": "\"Jonathan stormed from the table, furiously angry, and ate nothing the rest of the day, upset for David and smarting under the humiliation from his father.\"",
-        "es": "\"Estaba angustiado por David\""
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
-          "verseId": "1samuel20-nbla-34"
-        }
-      ],
-      "order": 6,
-      "range": "34"
-    },
-    {
-      "explanation": "La separación física no se convierte en abandono. Dios mismo permanece como vínculo y testigo de la promesa. La amistad no descansa únicamente en oportunidades futuras de verse, sino en una fidelidad que deberá recordarse incluso después de la muerte.",
-      "id": "1samuel20-joya-07",
-      "msg": {
-        "en": "\"The two of us have vowed friendship in GOD’s name, saying, ‘GOD will be the bond between me and you, and between my children and your children forever!\"",
-        "es": "\"DIOS será el vínculo entre tú y yo\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "1samuel20-nbla-42a"
-          ],
-          "verseId": "1samuel20-nbla-42"
-        }
-      ],
-      "order": 7,
-      "range": "42"
+      "range": "40-41"
     }
   ],
   "meta": {
@@ -512,9 +482,26 @@
   ],
   "nblaVerses": [
     {
+      "clauses": [
+        {
+          "id": "1samuel20-nbla-01a",
+          "order": 1,
+          "text": "Entonces David huyó de Naiot en Ramá, vino ante Jonatán, y le dijo: «"
+        },
+        {
+          "id": "1samuel20-nbla-01b",
+          "order": 2,
+          "text": "¿Qué he hecho yo?"
+        },
+        {
+          "id": "1samuel20-nbla-01c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "¿Cuál es mi maldad y cuál es mi pecado contra tu padre para que busque mi vida?»."
+        }
+      ],
       "id": "1samuel20-nbla-01",
-      "number": 1,
-      "text": "Entonces David huyó de Naiot en Ramá, vino ante Jonatán, y le dijo: «¿Qué he hecho yo? ¿Cuál es mi maldad y cuál es mi pecado contra tu padre para que busque mi vida?»."
+      "number": 1
     },
     {
       "id": "1samuel20-nbla-02",
@@ -522,26 +509,31 @@
       "text": "Y él le respondió: «De ninguna manera; no morirás. Mi padre no hace ninguna cosa, grande o pequeña, sin revelármela. ¿Por qué, pues, me ha de ocultar esto mi padre? No será así»."
     },
     {
-      "clauses": [
-        {
-          "id": "1samuel20-nbla-03a",
-          "order": 1,
-          "text": "Pero David volvió a jurar y dijo: «Tu padre sabe bien que he hallado gracia ante tus ojos, y ha dicho: “Que no lo sepa Jonatán para que no se entristezca”."
-        },
-        {
-          "id": "1samuel20-nbla-03b",
-          "order": 2,
-          "separatorBefore": " ",
-          "text": "Pero ciertamente, vive el SEÑOR y vive tu alma, que apenas hay un paso entre mí y la muerte»."
-        }
-      ],
       "id": "1samuel20-nbla-03",
-      "number": 3
+      "number": 3,
+      "text": "Pero David volvió a jurar y dijo: «Tu padre sabe bien que he hallado gracia ante tus ojos, y ha dicho: “Que no lo sepa Jonatán para que no se entristezca”. Pero ciertamente, vive el SEÑOR y vive tu alma, que apenas hay un paso entre mí y la muerte»."
     },
     {
+      "clauses": [
+        {
+          "id": "1samuel20-nbla-04a",
+          "order": 1,
+          "text": "«Lo que tú digas,"
+        },
+        {
+          "id": "1samuel20-nbla-04b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "haré por ti"
+        },
+        {
+          "id": "1samuel20-nbla-04c",
+          "order": 3,
+          "text": "», dijo Jonatán a David."
+        }
+      ],
       "id": "1samuel20-nbla-04",
-      "number": 4,
-      "text": "«Lo que tú digas, haré por ti», dijo Jonatán a David."
+      "number": 4
     },
     {
       "id": "1samuel20-nbla-05",
@@ -559,21 +551,9 @@
       "text": "Si él dice: “Está bien”, tu siervo estará seguro; pero si se enoja, sabrás que ha decidido hacer el mal."
     },
     {
-      "clauses": [
-        {
-          "id": "1samuel20-nbla-08a",
-          "order": 1,
-          "text": "Trata entonces con misericordia a tu siervo, ya que has hecho entrar a tu siervo en un pacto del SEÑOR contigo."
-        },
-        {
-          "id": "1samuel20-nbla-08b",
-          "order": 2,
-          "separatorBefore": " ",
-          "text": "Pero si hay maldad en mí, mátame tú; pues, ¿por qué llevarme a tu padre?»."
-        }
-      ],
       "id": "1samuel20-nbla-08",
-      "number": 8
+      "number": 8,
+      "text": "Trata entonces con misericordia a tu siervo, ya que has hecho entrar a tu siervo en un pacto del SEÑOR contigo. Pero si hay maldad en mí, mátame tú; pues, ¿por qué llevarme a tu padre?»."
     },
     {
       "id": "1samuel20-nbla-09",
@@ -656,9 +636,21 @@
       "text": "Se escondió, pues, David en el campo. Cuando llegó la luna nueva, el rey se sentó a comer."
     },
     {
+      "clauses": [
+        {
+          "id": "1samuel20-nbla-25a",
+          "order": 1,
+          "text": "El rey se sentó en su asiento como de costumbre, en el asiento junto a la pared. Jonatán se levantó, y Abner se sentó al lado de Saúl, pero"
+        },
+        {
+          "id": "1samuel20-nbla-25b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "el lugar de David estaba vacío."
+        }
+      ],
       "id": "1samuel20-nbla-25",
-      "number": 25,
-      "text": "El rey se sentó en su asiento como de costumbre, en el asiento junto a la pared. Jonatán se levantó, y Abner se sentó al lado de Saúl, pero el lugar de David estaba vacío."
+      "number": 25
     },
     {
       "id": "1samuel20-nbla-26",
@@ -691,20 +683,9 @@
       "text": "Pues mientras viva sobre la tierra el hijo de Isaí, ni tú ni tu reino serán establecidos. Ahora pues, manda a traérmelo, porque ciertamente ha de morir»."
     },
     {
-      "clauses": [
-        {
-          "id": "1samuel20-nbla-32a",
-          "order": 1,
-          "text": "Pero Jonatán respondió a su padre Saúl, y le dijo: «"
-        },
-        {
-          "id": "1samuel20-nbla-32b",
-          "order": 2,
-          "text": "¿Por qué ha de morir? ¿Qué ha hecho?»."
-        }
-      ],
       "id": "1samuel20-nbla-32",
-      "number": 32
+      "number": 32,
+      "text": "Pero Jonatán respondió a su padre Saúl, y le dijo: «¿Por qué ha de morir? ¿Qué ha hecho?»."
     },
     {
       "id": "1samuel20-nbla-33",
@@ -727,9 +708,20 @@
       "text": "Y dijo al muchacho: «Corre, busca ahora las flechas que voy a tirar». Y mientras el muchacho corría, tiró una flecha más allá de él."
     },
     {
+      "clauses": [
+        {
+          "id": "1samuel20-nbla-37a",
+          "order": 1,
+          "text": "Cuando el muchacho llegó a la flecha que Jonatán había tirado, Jonatán le gritó al muchacho: «"
+        },
+        {
+          "id": "1samuel20-nbla-37b",
+          "order": 2,
+          "text": "¿No está la flecha más allá de ti?»."
+        }
+      ],
       "id": "1samuel20-nbla-37",
-      "number": 37,
-      "text": "Cuando el muchacho llegó a la flecha que Jonatán había tirado, Jonatán le gritó al muchacho: «¿No está la flecha más allá de ti?»."
+      "number": 37
     },
     {
       "id": "1samuel20-nbla-38",
@@ -747,26 +739,26 @@
       "text": "Entonces Jonatán dio sus armas al muchacho y le dijo: «Vete, llévalas a la ciudad»."
     },
     {
-      "id": "1samuel20-nbla-41",
-      "number": 41,
-      "text": "Cuando el muchacho se fue, David se levantó del lado del sur, y cayendo rostro en tierra, se postró tres veces. Y se besaron el uno al otro y lloraron juntos, pero David lloró más."
-    },
-    {
       "clauses": [
         {
-          "id": "1samuel20-nbla-42a",
+          "id": "1samuel20-nbla-41a",
           "order": 1,
-          "text": "Y Jonatán dijo a David: «Vete en paz, ya que nos hemos jurado el uno al otro en el nombre del SEÑOR, diciendo: “El SEÑOR esté entre tú y yo, y entre mi descendencia y tu descendencia para siempre”»."
+          "text": "Cuando el muchacho se fue, David se levantó del lado del sur, y cayendo rostro en tierra, se postró tres veces. Y se besaron el uno al otro y lloraron juntos, pero"
         },
         {
-          "id": "1samuel20-nbla-42b",
+          "id": "1samuel20-nbla-41b",
           "order": 2,
           "separatorBefore": " ",
-          "text": "David se levantó y se fue, y Jonatán entró en la ciudad."
+          "text": "David lloró más."
         }
       ],
+      "id": "1samuel20-nbla-41",
+      "number": 41
+    },
+    {
       "id": "1samuel20-nbla-42",
-      "number": 42
+      "number": 42,
+      "text": "Y Jonatán dijo a David: «Vete en paz, ya que nos hemos jurado el uno al otro en el nombre del SEÑOR, diciendo: “El SEÑOR esté entre tú y yo, y entre mi descendencia y tu descendencia para siempre”». David se levantó y se fue, y Jonatán entró en la ciudad."
     }
   ],
   "schemaVersion": "1.0.0",

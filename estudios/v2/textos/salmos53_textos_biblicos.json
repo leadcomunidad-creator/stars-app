@@ -5,29 +5,47 @@
   ],
   "jewels": [
     {
-      "explanation": "La verdadera comprensión bíblica se demuestra buscando a Dios y ordenando la vida delante de Él. La NBLA establece que Dios busca entendimiento y una disposición dirigida hacia Él. MSG expresa esa misma verdad mediante una confrontación directa con la necedad. El texto no desprecia la capacidad intelectual; denuncia una vida que, a pesar de conocer, se niega a responder correctamente a Dios.",
+      "explanation": "Apagaron la luz del cuarto y el niño dijo muy seguro que ya no había nadie. Esperó. «¿Cierto?», dijo.",
       "id": "salmos53-joya-01",
       "msg": {
-        "en": "“He’s looking for someone not stupid—”",
-        "es": "“Busca a alguien que no sea necio:”"
+        "en": "\"God is gone\"",
+        "es": "\"Dios se fue\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos53-nbla-02b"
+            "salmos53-nbla-01b"
+          ],
+          "verseId": "salmos53-nbla-01"
+        }
+      ],
+      "order": 1,
+      "range": "1"
+    },
+    {
+      "explanation": "La señora del quinto se asomaba a las cuatro a ver llegar el bus del colegio. No tenía hijos. Contaba diecinueve, y hasta que no salían diecinueve no cerraba.",
+      "id": "salmos53-joya-02",
+      "msg": {
+        "en": "\"God sticks his head out of heaven\"",
+        "es": "\"Dios asoma la cabeza desde el cielo\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos53-nbla-02a"
           ],
           "verseId": "salmos53-nbla-02"
         }
       ],
-      "order": 1,
-      "range": "1-2"
+      "order": 2,
+      "range": "2"
     },
     {
-      "explanation": "El desvío humano puede volverse colectivo y presentarse como liderazgo legítimo. La NBLA afirma que todos se desviaron juntos. MSG convierte esa realidad en la imagen de ovejas desorientadas que se turnan para fingir autoridad. La metáfora no enseña que todo liderazgo humano sea falso, sino que ninguna comunidad puede encontrar dirección verdadera si sus líderes y seguidores permanecen alejados de Dios.",
-      "id": "salmos53-joya-02",
+      "explanation": "El grupo caminó dos horas por el monte detrás del de gorra roja. Era un señor que también se había perdido. «Yo los estaba siguiendo a ustedes», dijo.",
+      "id": "salmos53-joya-03",
       "msg": {
-        "en": "“Useless, unshepherded Sheep, taking turns pretending to be Shepherd.”",
-        "es": "“Ovejas inútiles, sin pastor, que se turnan para fingir que son el Pastor.”"
+        "en": "\"taking turns pretending to be Shepherd\"",
+        "es": "\"se turnan para fingir que son el Pastor\""
       },
       "nblaRefs": [
         {
@@ -37,15 +55,15 @@
           "verseId": "salmos53-nbla-03"
         }
       ],
-      "order": 2,
+      "order": 3,
       "range": "3"
     },
     {
-      "explanation": "La maldad convierte a las personas en objetos de consumo. La NBLA fija la acusación: los opresores devoran al pueblo de Dios como algo cotidiano. MSG traslada la imagen a una escena moderna de consumo rápido, impersonal y conveniente. La expresión no debe reducirse a malos modales; denuncia sistemas y decisiones que gastan vidas humanas para satisfacer intereses propios.",
-      "id": "salmos53-joya-03",
+      "explanation": "El jefe despidió a doce antes del mediodía, sin levantar los ojos, y pidió domicilio. Se lo trajo el noveno.",
+      "id": "salmos53-joya-04",
       "msg": {
-        "en": "“Treating people like a fast-food meal”",
-        "es": "“tratando a la gente como comida rápida,”"
+        "en": "\"like a fast-food meal\"",
+        "es": "\"como comida rápida\""
       },
       "nblaRefs": [
         {
@@ -55,33 +73,15 @@
           "verseId": "salmos53-nbla-04"
         }
       ],
-      "order": 3,
+      "order": 4,
       "range": "4"
     },
     {
-      "explanation": "La seguridad del opresor puede desaparecer repentinamente cuando Dios interviene. La NBLA establece que el terror llega donde antes no existía. MSG vuelve visible ese cambio mediante la llegada de la noche y una pesadilla inevitable. La imagen no permite predecir cómo ni cuándo ocurrirá cada juicio particular, pero afirma que el mal no posee impunidad permanente.",
-      "id": "salmos53-joya-04",
-      "msg": {
-        "en": "“Night is coming for them, and nightmare—”",
-        "es": "“La noche se les viene encima, y con ella una pesadilla:”"
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos53-nbla-05a"
-          ],
-          "verseId": "salmos53-nbla-05"
-        }
-      ],
-      "order": 4,
-      "range": "5"
-    },
-    {
-      "explanation": "La restauración pertenece a la iniciativa de Dios. La NBLA anuncia que Él restaurará a su pueblo cautivo. MSG comunica esa verdad como un cambio completo en el rumbo de la vida. La frase no promete que toda circunstancia individual cambiará inmediatamente, sino que Dios posee la autoridad para revertir el cautiverio y conducir a su pueblo hacia el gozo.",
+      "explanation": "En el ancianato apareció una cuerda. A las tres, don Jacobo, con la cadera nueva, dijo que uno solo. Lo contaron entre todos.",
       "id": "salmos53-joya-05",
       "msg": {
-        "en": "“God turns life around.”",
-        "es": "“Dios cambia el rumbo de la vida.”"
+        "en": "\"Turned-around Jacob skips rope\"",
+        "es": "\"Jacob restaurado salta la cuerda\""
       },
       "nblaRefs": [
         {
@@ -184,28 +184,38 @@
   ],
   "nblaVerses": [
     {
+      "clauses": [
+        {
+          "id": "salmos53-nbla-01a",
+          "order": 1,
+          "text": "El necio ha dicho en su corazón: «"
+        },
+        {
+          "id": "salmos53-nbla-01b",
+          "order": 2,
+          "text": "No hay Dios"
+        },
+        {
+          "id": "salmos53-nbla-01c",
+          "order": 3,
+          "text": "».\nSe han corrompido, han cometido injusticias abominables;\nNo hay quien haga el bien."
+        }
+      ],
       "id": "salmos53-nbla-01",
-      "number": 1,
-      "text": "El necio ha dicho en su corazón: «No hay Dios».\nSe han corrompido, han cometido injusticias abominables;\nNo hay quien haga el bien."
+      "number": 1
     },
     {
       "clauses": [
         {
           "id": "salmos53-nbla-02a",
           "order": 1,
-          "text": "Dios ha mirado desde los cielos sobre los hijos de los hombres"
+          "text": "Dios ha mirado desde los cielos"
         },
         {
           "id": "salmos53-nbla-02b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Para ver si hay alguien que entienda,"
-        },
-        {
-          "id": "salmos53-nbla-02c",
-          "order": 3,
-          "separatorBefore": "\n",
-          "text": "Alguien que busque a Dios."
+          "separatorBefore": " ",
+          "text": "sobre los hijos de los hombres\nPara ver si hay alguien que entienda,\nAlguien que busque a Dios."
         }
       ],
       "id": "salmos53-nbla-02",
@@ -216,13 +226,12 @@
         {
           "id": "salmos53-nbla-03a",
           "order": 1,
-          "text": "Todos se han desviado, a una se han corrompido;"
+          "text": "Todos se han desviado"
         },
         {
           "id": "salmos53-nbla-03b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "No hay quien haga el bien, no hay ni siquiera uno."
+          "text": ", a una se han corrompido;\nNo hay quien haga el bien, no hay ni siquiera uno."
         }
       ],
       "id": "salmos53-nbla-03",
@@ -233,59 +242,46 @@
         {
           "id": "salmos53-nbla-04a",
           "order": 1,
-          "text": "¿Acaso no tienen conocimiento los que hacen iniquidad,"
+          "text": "¿Acaso no tienen conocimiento los que hacen iniquidad,\nQue devoran a Mi pueblo"
         },
         {
           "id": "salmos53-nbla-04b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Que devoran a Mi pueblo como si comieran pan,"
+          "separatorBefore": " ",
+          "text": "como si comieran pan"
         },
         {
           "id": "salmos53-nbla-04c",
           "order": 3,
-          "separatorBefore": "\n",
-          "text": "Y no invocan a Dios?"
+          "text": ",\nY no invocan a Dios?"
         }
       ],
       "id": "salmos53-nbla-04",
       "number": 4
     },
     {
-      "clauses": [
-        {
-          "id": "salmos53-nbla-05a",
-          "order": 1,
-          "text": "Donde antes no había terror, allí tiemblan de espanto,"
-        },
-        {
-          "id": "salmos53-nbla-05b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Porque Dios esparció los huesos del que acampaba contra ti;\nTú los avergonzaste, porque Dios los había rechazado."
-        }
-      ],
       "id": "salmos53-nbla-05",
-      "number": 5
+      "number": 5,
+      "text": "Donde antes no había terror, allí tiemblan de espanto,\nPorque Dios esparció los huesos del que acampaba contra ti;\nTú los avergonzaste, porque Dios los había rechazado."
     },
     {
       "clauses": [
         {
           "id": "salmos53-nbla-06a",
           "order": 1,
-          "text": "¡Oh, si de Sión saliera la salvación de Israel!"
+          "text": "¡Oh, si de Sión saliera la salvación de Israel!\nCuando Dios restaure a Su pueblo cautivo,"
         },
         {
           "id": "salmos53-nbla-06b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Cuando Dios restaure a Su pueblo cautivo,"
+          "text": "Se regocijará Jacob"
         },
         {
           "id": "salmos53-nbla-06c",
           "order": 3,
-          "separatorBefore": "\n",
-          "text": "Se regocijará Jacob y se alegrará Israel."
+          "separatorBefore": " ",
+          "text": "y se alegrará Israel."
         }
       ],
       "id": "salmos53-nbla-06",

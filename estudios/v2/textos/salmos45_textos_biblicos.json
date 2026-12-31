@@ -5,11 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "La adoración auténtica surge de un corazón que ha contemplado una realidad digna de ser proclamada. La NBLA establece que el poeta posee un tema bueno que rebosa en su interior. MSG vuelve esa abundancia visible mediante un río que rompe sus orillas y derrama belleza y bondad. La imagen no enseña que toda emoción intensa sea revelación; describe una respuesta poética al carácter y al gobierno del rey celebrado.",
+      "explanation": "Lo eligieron para decir unas palabras en el grado de la hija. Llevaba tres hojas. Dijo «mi niña», y las tres hojas se mojaron.",
       "id": "salmos45-joya-01",
       "msg": {
-        "en": "\"My heart bursts its banks, spilling beauty and goodness.\"",
-        "es": "\"Mi corazón se desborda, derramando belleza y bondad.\""
+        "en": "\"My heart bursts its banks\"",
+        "es": "\"Mi corazón se desborda\""
       },
       "nblaRefs": [
         {
@@ -23,11 +23,11 @@
       "range": "1"
     },
     {
-      "explanation": "Las palabras del rey deben comunicar la gracia que caracteriza el gobierno bendecido por Dios. La NBLA fija la imagen de una gracia derramada sobre los labios. MSG la vuelve inmediata al declarar que cada palabra está llena de gracia. El texto no convierte al gobernante histórico en alguien incapaz de equivocarse; establece un ideal mediante el cual debe evaluarse toda voz que ejerce autoridad.",
+      "explanation": "El profesor de matemáticas devolvió el examen con un uno. Debajo escribió: «El cuatro que te comiste en la segunda línea estaba bien. Ven y lo buscamos».",
       "id": "salmos45-joya-02",
       "msg": {
-        "en": "\"every word from your lips is sheer grace,\"",
-        "es": "\"cada palabra que sale de tus labios es pura gracia,\""
+        "en": "\"every word from your lips is sheer grace\"",
+        "es": "\"cada palabra que sale de tus labios es pura gracia\""
       },
       "nblaRefs": [
         {
@@ -38,97 +38,61 @@
         }
       ],
       "order": 2,
-      "range": "2-4"
+      "range": "2"
     },
     {
-      "explanation": "El poder del rey recibe legitimidad por la causa a la que sirve. La NBLA reúne verdad, humildad y justicia como la orientación de su marcha. MSG presenta al rey tomando partido activamente por esas realidades y por quienes viven humildemente. La imagen no autoriza a etiquetar cualquier campaña política o militar como causa divina; el carácter de la misión debe ser evaluado por los criterios que el propio texto establece.",
+      "explanation": "La abuela le echó de su colonia al nieto antes del primer trabajo. Le echó de más. En el ascensor, siete desconocidos se acordaron de su abuela.",
       "id": "salmos45-joya-03",
       "msg": {
-        "en": "\"Ride on the side of truth! Ride for the righteous meek!\"",
-        "es": "\"¡Cabalga del lado de la verdad! ¡Cabalga en favor de los humildes que hacen lo justo!\""
+        "en": "\"poured fragrant oil on your head\"",
+        "es": "\"derramó aceite perfumado sobre tu cabeza\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos45-nbla-04b"
-          ],
-          "verseId": "salmos45-nbla-04"
-        }
-      ],
-      "order": 3,
-      "range": "2-4"
-    },
-    {
-      "explanation": "El reino digno de permanecer está gobernado por la equidad. La NBLA identifica el cetro como cetro de justicia, y MSG lo presenta estableciendo la medida de una vida recta. La autoridad real no define arbitrariamente lo bueno según su conveniencia; debe ejercer el poder conforme al orden moral de Dios.",
-      "id": "salmos45-joya-04",
-      "msg": {
-        "en": "\"The scepter of your royal rule measures right living.\"",
-        "es": "\"el cetro de tu gobierno real marca la medida de una vida recta.\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos45-nbla-06b"
-          ],
-          "verseId": "salmos45-nbla-06"
-        }
-      ],
-      "order": 4,
-      "range": "6-7"
-    },
-    {
-      "explanation": "La justicia del rey no se limita a cumplir externamente una obligación. La NBLA habla de amar la justicia y aborrecer la iniquidad. MSG conserva esa orientación profunda del corazón con un lenguaje directo. El texto no autoriza odio personal contra el pecador; describe un carácter que se deleita en lo bueno y rechaza aquello que destruye.",
-      "id": "salmos45-joya-05",
-      "msg": {
-        "en": "\"You love the right and hate the wrong.\"",
-        "es": "\"Amas lo correcto y odias lo malo.\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos45-nbla-07a"
+            "salmos45-nbla-07b"
           ],
           "verseId": "salmos45-nbla-07"
         }
       ],
+      "order": 3,
+      "range": "7"
+    },
+    {
+      "explanation": "El tendero le daba siempre de vueltas un dulce que no era del precio. Al año, ella le dijo que no le gustaban los de menta. «A mí tampoco», dijo él. «No se me ocurría otra cosa».",
+      "id": "salmos45-joya-04",
+      "msg": {
+        "en": "\"the king is wild for you\"",
+        "es": "\"el rey está loco por ti\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos45-nbla-11b"
+          ],
+          "verseId": "salmos45-nbla-11"
+        }
+      ],
+      "order": 4,
+      "range": "11"
+    },
+    {
+      "explanation": "El carro de la boda se varó a seis cuadras. Los invitados empujaron, con tacones. El novio, que los esperaba en la puerta con cara de tragedia, los oyó llegar antes de verlos.",
+      "id": "salmos45-joya-05",
+      "msg": {
+        "en": "\"A procession of joy and laughter!\"",
+        "es": "\"¡Una procesión llena de alegría y risas!\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos45-nbla-15a"
+          ],
+          "verseId": "salmos45-nbla-15"
+        }
+      ],
       "order": 5,
-      "range": "6-7"
-    },
-    {
-      "explanation": "El pacto matrimonial introduce a la novia en una nueva pertenencia y un nuevo futuro. La NBLA conserva el llamado a dejar el pueblo y la casa paterna, mientras MSG lo presenta como poner detrás el antiguo hogar. La expresión pertenece a una boda real antigua y no debe utilizarse para aislar a una persona, borrar su historia o justificar control; señala la prioridad real de una nueva alianza.",
-      "id": "salmos45-joya-06",
-      "msg": {
-        "en": "\"forget your country, put your home behind you.\"",
-        "es": "\"olvida tu país y deja atrás tu antiguo hogar.\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos45-nbla-10b"
-          ],
-          "verseId": "salmos45-nbla-10"
-        }
-      ],
-      "order": 6,
-      "range": "10-12"
-    },
-    {
-      "explanation": "El reinado celebrado por el salmo proyecta una memoria que supera la ceremonia presente. La NBLA anuncia un nombre recordado por todas las generaciones, y MSG vuelve esa permanencia comprensible mediante una fama que atraviesa el tiempo. En el contexto histórico se trata de la continuidad de la casa real; dentro del canon, la promesa alcanza su plenitud en el Rey cuyo nombre es proclamado entre todos los pueblos.",
-      "id": "salmos45-joya-07",
-      "msg": {
-        "en": "\"I’ll make you famous for generations;\"",
-        "es": "\"Haré que tu nombre sea famoso por generaciones;\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos45-nbla-17a"
-          ],
-          "verseId": "salmos45-nbla-17"
-        }
-      ],
-      "order": 7,
-      "range": "16-17"
+      "range": "15"
     }
   ],
   "meta": {
@@ -171,8 +135,7 @@
         },
         {
           "clauseIds": [
-            "salmos45-nbla-04a",
-            "salmos45-nbla-04b"
+            "salmos45-nbla-04a"
           ],
           "verseId": "salmos45-nbla-04"
         }
@@ -189,7 +152,7 @@
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos45-nbla-04c"
+            "salmos45-nbla-04b"
           ],
           "verseId": "salmos45-nbla-04"
         },
@@ -310,13 +273,12 @@
         {
           "id": "salmos45-nbla-01a",
           "order": 1,
-          "text": "Rebosa en mi corazón un tema bueno;"
+          "text": "Rebosa en mi corazón un tema bueno"
         },
         {
           "id": "salmos45-nbla-01b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Al Rey dirijo mis versos;\nMi lengua es como pluma de escribiente muy ligero."
+          "text": ";\nAl Rey dirijo mis versos;\nMi lengua es como pluma de escribiente muy ligero."
         }
       ],
       "id": "salmos45-nbla-01",
@@ -333,13 +295,12 @@
           "id": "salmos45-nbla-02b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "La gracia se derrama en Tus labios;"
+          "text": "La gracia se derrama en Tus labios"
         },
         {
           "id": "salmos45-nbla-02c",
           "order": 3,
-          "separatorBefore": "\n",
-          "text": "Por tanto, Dios te ha bendecido para siempre."
+          "text": ";\nPor tanto, Dios te ha bendecido para siempre."
         }
       ],
       "id": "salmos45-nbla-02",
@@ -355,17 +316,11 @@
         {
           "id": "salmos45-nbla-04a",
           "order": 1,
-          "text": "En Tu majestad cabalga en triunfo,"
+          "text": "En Tu majestad cabalga en triunfo,\nPor la causa de la verdad, de la humildad y de la justicia;"
         },
         {
           "id": "salmos45-nbla-04b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Por la causa de la verdad, de la humildad y de la justicia;"
-        },
-        {
-          "id": "salmos45-nbla-04c",
-          "order": 3,
           "separatorBefore": "\n",
           "text": "Que Tu diestra te enseñe cosas tremendas."
         }
@@ -379,34 +334,28 @@
       "text": "Tus flechas son agudas;\nLos pueblos caen debajo de Ti;\nEn el corazón de los enemigos del rey están Tus flechas."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos45-nbla-06a",
-          "order": 1,
-          "text": "Tu trono, oh Dios, es eterno y para siempre;"
-        },
-        {
-          "id": "salmos45-nbla-06b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Cetro de equidad es el cetro de Tu reino."
-        }
-      ],
       "id": "salmos45-nbla-06",
-      "number": 6
+      "number": 6,
+      "text": "Tu trono, oh Dios, es eterno y para siempre;\nCetro de equidad es el cetro de Tu reino."
     },
     {
       "clauses": [
         {
           "id": "salmos45-nbla-07a",
           "order": 1,
-          "text": "Has amado la justicia y aborrecido la iniquidad;"
+          "text": "Has amado la justicia y aborrecido la iniquidad;\nPor tanto Dios, Tu Dios,"
         },
         {
           "id": "salmos45-nbla-07b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Por tanto Dios, Tu Dios, te ha ungido\nCon óleo de alegría más que a Tus compañeros."
+          "separatorBefore": " ",
+          "text": "te ha ungido\nCon óleo de alegría"
+        },
+        {
+          "id": "salmos45-nbla-07c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "más que a Tus compañeros."
         }
       ],
       "id": "salmos45-nbla-07",
@@ -423,26 +372,31 @@
       "text": "Hijas de reyes hay entre Tus damas nobles;\nA Tu diestra, en oro de Ofir, está la reina."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos45-nbla-10a",
-          "order": 1,
-          "text": "Escucha, hija, presta atención e inclina tu oído;"
-        },
-        {
-          "id": "salmos45-nbla-10b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Olvídate de tu pueblo y de la casa de tu padre."
-        }
-      ],
       "id": "salmos45-nbla-10",
-      "number": 10
+      "number": 10,
+      "text": "Escucha, hija, presta atención e inclina tu oído;\nOlvídate de tu pueblo y de la casa de tu padre."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos45-nbla-11a",
+          "order": 1,
+          "text": "Entonces"
+        },
+        {
+          "id": "salmos45-nbla-11b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "el Rey deseará tu hermosura"
+        },
+        {
+          "id": "salmos45-nbla-11c",
+          "order": 3,
+          "text": ";\nInclínate ante Él, porque Él es tu señor."
+        }
+      ],
       "id": "salmos45-nbla-11",
-      "number": 11,
-      "text": "Entonces el Rey deseará tu hermosura;\nInclínate ante Él, porque Él es tu señor."
+      "number": 11
     },
     {
       "id": "salmos45-nbla-12",
@@ -460,9 +414,20 @@
       "text": "En vestido bordado será conducida al Rey;\nLas vírgenes, sus compañeras que la siguen,\nSerán llevadas a Ti."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos45-nbla-15a",
+          "order": 1,
+          "text": "Serán conducidas con alegría y regocijo"
+        },
+        {
+          "id": "salmos45-nbla-15b",
+          "order": 2,
+          "text": ";\nEntrarán al palacio del Rey."
+        }
+      ],
       "id": "salmos45-nbla-15",
-      "number": 15,
-      "text": "Serán conducidas con alegría y regocijo;\nEntrarán al palacio del Rey."
+      "number": 15
     },
     {
       "id": "salmos45-nbla-16",
@@ -470,21 +435,9 @@
       "text": "En lugar de tus padres estarán tus hijos;\nLos harás príncipes en toda la tierra."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos45-nbla-17a",
-          "order": 1,
-          "text": "Haré que Tu nombre sea recordado por todas las generaciones;"
-        },
-        {
-          "id": "salmos45-nbla-17b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Por tanto, los pueblos te darán gracias eternamente y para siempre."
-        }
-      ],
       "id": "salmos45-nbla-17",
-      "number": 17
+      "number": 17,
+      "text": "Haré que Tu nombre sea recordado por todas las generaciones;\nPor tanto, los pueblos te darán gracias eternamente y para siempre."
     }
   ],
   "schemaVersion": "1.0.0",

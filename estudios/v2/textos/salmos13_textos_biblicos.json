@@ -5,11 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "Dios permite que la espera prolongada sea expresada sin disfraces. La NBLA fija la oración mediante la pregunta «¿Hasta cuándo?»; MSG vuelve audible el agotamiento al decir «Ya fue suficiente». La fuerza de la expresión no autoriza a acusar a Dios de infidelidad, sino que muestra que la relación con Él puede soportar una protesta honesta.",
+      "explanation": "Peterson quita los signos de pregunta. Lo que en la NBLA suena a dolor, aquí suena a cansancio, a alguien que ya se puso de pie. Los dos tonos existen en la oración. Hay días en que uno pregunta llorando y hay días en que golpea la mesa. Dios ha recibido las dos visitas.",
       "id": "salmos13-joya-01",
       "msg": {
-        "en": "\"Long enough, GOD—\"",
-        "es": "\"Ya fue suficiente, DIOS:\""
+        "en": "\"you’ve ignored me long enough.\"",
+        "es": "\"me has ignorado demasiado tiempo.\""
       },
       "nblaRefs": [
         {
@@ -23,11 +23,11 @@
       "range": "1-2"
     },
     {
-      "explanation": "El sufrimiento prolongado puede sentirse como un peso físico y continuo. La NBLA fija la realidad interior mediante el pesar que permanece todo el día; MSG la vuelve corporal como una tonelada cargada por el orante. La imagen comunica intensidad, pero no convierte todo cansancio en prueba de abandono divino.",
+      "explanation": "El hebreo ubica la pena en el corazón, y Peterson la baja al estómago. Quien ha esperado una mala noticia sabe por qué. La tristeza larga quita el hambre, aprieta el pecho, despierta temprano. Dios nos hizo de una sola pieza, y por eso el alma y el cuerpo se enferman y se alivian juntos.",
       "id": "salmos13-joya-02",
       "msg": {
-        "en": "\"I’ve carried this ton of trouble,\"",
-        "es": "\"he cargado esta tonelada de problemas\""
+        "en": "\"lived with a stomach full of pain.\"",
+        "es": "\"y vivido con el estómago lleno de dolor.\""
       },
       "nblaRefs": [
         {
@@ -41,7 +41,7 @@
       "range": "1-2"
     },
     {
-      "explanation": "La oración busca la atención personal y activa de Dios. La NBLA une consideración y respuesta; MSG vuelve esa petición cercana mediante el ruego «Mírame bien». El punto teológico no es que Dios carezca de información, sino que el salmista pide experimentar Su intervención y Su cuidado.",
+      "explanation": "Acababa de decir que Dios le daba la espalda, y le pide que lo mire. Si creyera de verdad que se fue, no le pediría nada. La oración sabe algo que el ánimo todavía no sabe. Y ese «mío» del final es una cuerda delgada que nunca se rompió.",
       "id": "salmos13-joya-03",
       "msg": {
         "en": "\"Take a good look at me, GOD, my God;\"",
@@ -59,8 +59,26 @@
       "range": "3-4"
     },
     {
-      "explanation": "Confiar significa entregarse al carácter misericordioso de Dios cuando la respuesta todavía no es visible. La NBLA fija la confianza en Su misericordia; MSG la representa como un movimiento total hacia Sus brazos. La metáfora comunica dependencia, pero no promete que toda amenaza desaparecerá de inmediato.",
+      "explanation": "Los ojos sin luz son los de una persona agotada. La NBLA nos hace sentir el peligro. Peterson nos muestra el deseo que hay detrás: volver a levantar la mirada, poder enfrentar un martes cualquiera. Es una petición muy modesta. Cuando uno está en el fondo, con eso sueña.",
       "id": "salmos13-joya-04",
+      "msg": {
+        "en": "\"I want to look life in the eye,\"",
+        "es": "\"quiero mirar la vida de frente,\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos13-nbla-03b"
+          ],
+          "verseId": "salmos13-nbla-03"
+        }
+      ],
+      "order": 4,
+      "range": "3-4"
+    },
+    {
+      "explanation": "Confiar suena a algo tranquilo, de quien se sienta en una silla. Peterson lo imagina como un salto, y de cabeza, sin calcular. A lo mejor David ya no tenía fuerzas para calcular nada. Se dejó caer hacia el lado donde recordaba que había brazos.",
+      "id": "salmos13-joya-05",
       "msg": {
         "en": "\"I’ve thrown myself headlong into your arms—\"",
         "es": "\"Me he lanzado de cabeza a Tus brazos;\""
@@ -71,24 +89,6 @@
             "salmos13-nbla-05a"
           ],
           "verseId": "salmos13-nbla-05"
-        }
-      ],
-      "order": 4,
-      "range": "5-6"
-    },
-    {
-      "explanation": "La esperanza puede anticipar la alabanza antes de que el relato muestre un desenlace. La NBLA conserva la orientación futura del canto; MSG vuelve palpable su intensidad. El texto no impone entusiasmo artificial a quien todavía está quebrantado, sino que muestra hacia dónde puede conducir la confianza en la salvación de Dios.",
-      "id": "salmos13-joya-05",
-      "msg": {
-        "en": "\"I’m singing at the top of my lungs,\"",
-        "es": "\"Canto a todo pulmón:\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos13-nbla-06a"
-          ],
-          "verseId": "salmos13-nbla-06"
         }
       ],
       "order": 5,
@@ -166,13 +166,13 @@
         {
           "id": "salmos13-nbla-01a",
           "order": 1,
-          "text": "¿Hasta cuándo, oh SEÑOR?"
+          "text": "¿Hasta cuándo, oh SEÑOR? ¿Me olvidarás para siempre?"
         },
         {
           "id": "salmos13-nbla-01b",
           "order": 2,
-          "separatorBefore": " ",
-          "text": "¿Me olvidarás para siempre?\n¿Hasta cuándo esconderás de mí Tu rostro?"
+          "separatorBefore": "\n",
+          "text": "¿Hasta cuándo esconderás de mí Tu rostro?"
         }
       ],
       "id": "salmos13-nbla-01",
@@ -241,21 +241,9 @@
       "number": 5
     },
     {
-      "clauses": [
-        {
-          "id": "salmos13-nbla-06a",
-          "order": 1,
-          "text": "Cantaré al SEÑOR,"
-        },
-        {
-          "id": "salmos13-nbla-06b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Porque me ha llenado de bienes."
-        }
-      ],
       "id": "salmos13-nbla-06",
-      "number": 6
+      "number": 6,
+      "text": "Cantaré al SEÑOR,\nPorque me ha llenado de bienes."
     }
   ],
   "schemaVersion": "1.0.0",

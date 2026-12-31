@@ -1,0 +1,342 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "Una canasta con papel celofán y tarjeta. Uno se alegra tanto de que se acordaron que no lee la letra chiquita. Dios también se acordó, y ese no quería firmar nada.",
+      "id": "isaias39-joya-01",
+      "msg": {
+        "en": "\"messengers with greetings and a gift\"",
+        "es": "\"mensajeros con saludos y un regalo\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias39-nbla-01b"
+          ],
+          "verseId": "isaias39-nbla-01"
+        }
+      ],
+      "order": 1,
+      "range": "1"
+    },
+    {
+      "explanation": "Hay un niño adentro de este rey, con una caja de zapatos llena de carritos, diciendo «y mire este». Da un poco de ternura. Dios lo habría mirado con él la tarde entera, y sin querer llevarse ninguno.",
+      "id": "isaias39-joya-02",
+      "msg": {
+        "en": "\"proudly showing them all his treasures\"",
+        "es": "\"les mostró con orgullo todos sus tesoros\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias39-nbla-02b"
+          ],
+          "verseId": "isaias39-nbla-02"
+        }
+      ],
+      "order": 2,
+      "range": "2"
+    },
+    {
+      "explanation": "Isaías ya sabía. Lo pregunta como la mamá que ve las botas con barro en la entrada. Deja un espacio en blanco para que uno mismo lo diga. Es una forma de cariño.",
+      "id": "isaias39-joya-03",
+      "msg": {
+        "en": "\"And where did they come from?\"",
+        "es": "\"¿Y de dónde vinieron?\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias39-nbla-03b"
+          ],
+          "verseId": "isaias39-nbla-03"
+        }
+      ],
+      "order": 3,
+      "range": "3"
+    },
+    {
+      "explanation": "Todas menos una. Hay una pieza que uno no le muestra ni al mejor amigo, y pasa rápido por el frente diciendo que ahí se guardan las escobas. Jesús está ahí adentro hace rato, sentado en un balde.",
+      "id": "isaias39-joya-04",
+      "msg": {
+        "en": "\"opened all the doors\"",
+        "es": "\"abrí todas las puertas\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias39-nbla-04b"
+          ],
+          "verseId": "isaias39-nbla-04"
+        }
+      ],
+      "order": 4,
+      "range": "4"
+    },
+    {
+      "explanation": "Suena una puerta que se cierra en una casa vacía. Queda el eco, y las marcas de los cuadros en la pared. Ahí, en esa casa pelada, comienza el capítulo que sigue. Con la palabra «consuelen».",
+      "id": "isaias39-joya-05",
+      "msg": {
+        "en": "\"there will be nothing left\"",
+        "es": "\"no quedará nada\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "isaias39-nbla-06b"
+          ],
+          "verseId": "isaias39-nbla-06"
+        }
+      ],
+      "order": 5,
+      "range": "5-7"
+    }
+  ],
+  "meta": {
+    "book": "Isaías",
+    "bookId": "isaias",
+    "chapter": 39,
+    "studyId": "isaias-39"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1",
+      "id": "isaias39-msg-01",
+      "msg": {
+        "en": "Sometime later, King Merodach-baladan son of Baladan of Babylon sent messengers with greetings and a gift to Hezekiah. He had heard that Hezekiah had been sick and was now well.",
+        "es": "Un tiempo después, el rey Merodac Baladán, hijo de Baladán, de Babilonia, le envió a Ezequías mensajeros con saludos y un regalo. Había oído que Ezequías había estado enfermo y que ya estaba bien."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias39-nbla-01"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "2",
+      "id": "isaias39-msg-02",
+      "msg": {
+        "en": "Hezekiah received the messengers warmly. He took them on a tour of his royal precincts, proudly showing them all his treasures: silver, gold, spices, expensive oils, all his weapons—everything out on display. There was nothing in his house or kingdom that Hezekiah didn’t show them.",
+        "es": "Ezequías recibió a los mensajeros con mucha calidez. Los llevó a recorrer sus recintos reales y les mostró con orgullo todos sus tesoros: plata, oro, especias, aceites costosos, todas sus armas, todo puesto en exhibición. No hubo nada en su casa ni en su reino que Ezequías no les mostrara."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias39-nbla-02"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "3",
+      "id": "isaias39-msg-03",
+      "msg": {
+        "en": "Later the prophet Isaiah showed up. He asked Hezekiah, “What were these men up to? What did they say? And where did they come from?” Hezekiah said, “They came from a long way off, from Babylon.”",
+        "es": "Más tarde apareció el profeta Isaías. Le preguntó a Ezequías: «¿En qué andaban esos hombres? ¿Qué dijeron? ¿Y de dónde vinieron?». Ezequías dijo: «Vinieron de muy lejos, de Babilonia»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias39-nbla-03"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "4",
+      "id": "isaias39-msg-04",
+      "msg": {
+        "en": "“And what did they see in your palace?”\n“Everything,” said Hezekiah. “I showed them the works, opened all the doors and impressed them with it all.”",
+        "es": "«¿Y qué vieron en tu palacio?».\n«Todo», dijo Ezequías. «Les mostré hasta lo último, abrí todas las puertas y los dejé impresionados con todo»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias39-nbla-04"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "5-7",
+      "id": "isaias39-msg-05",
+      "msg": {
+        "en": "Then Isaiah said to Hezekiah, “Now listen to this Message from GOD-of-the-Angel-Armies: I have to warn you, the time is coming when everything in this palace, along with everything your ancestors accumulated before you, will be hauled off to Babylon. GOD says that there will be nothing left. Nothing. And not only your things but your sons. Some of your sons will be taken into exile, ending up as eunuchs in the palace of the king of Babylon.”",
+        "es": "Entonces Isaías le dijo a Ezequías: «Ahora escucha este mensaje del DIOS de los ejércitos de ángeles: Tengo que advertirte que viene el tiempo en que todo lo que hay en este palacio, junto con todo lo que tus antepasados acumularon antes de ti, se lo llevarán a Babilonia. DIOS dice que no quedará nada. Nada. Y no solo tus cosas, sino tus hijos. A algunos de tus hijos se los llevarán al destierro, y terminarán como eunucos en el palacio del rey de Babilonia»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias39-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias39-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "isaias39-nbla-07"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "8",
+      "id": "isaias39-msg-06",
+      "msg": {
+        "en": "Hezekiah replied to Isaiah, “Good. If GOD says so, it’s good.” Within himself he was thinking, “But surely nothing bad will happen in my lifetime. I’ll enjoy peace and stability as long as I live.”",
+        "es": "Ezequías le respondió a Isaías: «Bien. Si DIOS lo dice, está bien». Por dentro estaba pensando: «Pero seguro que nada malo pasará mientras yo viva. Disfrutaré de paz y estabilidad mientras viva»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "isaias39-nbla-08"
+        }
+      ],
+      "order": 6
+    }
+  ],
+  "nblaVerses": [
+    {
+      "clauses": [
+        {
+          "id": "isaias39-nbla-01a",
+          "order": 1,
+          "text": "En aquel tiempo Merodac Baladán, hijo de Baladán, rey de Babilonia,"
+        },
+        {
+          "id": "isaias39-nbla-01b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "envió cartas y un regalo a Ezequías"
+        },
+        {
+          "id": "isaias39-nbla-01c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "porque oyó que había estado enfermo y se había recuperado."
+        }
+      ],
+      "id": "isaias39-nbla-01",
+      "number": 1
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias39-nbla-02a",
+          "order": 1,
+          "text": "Se alegró por ello Ezequías y"
+        },
+        {
+          "id": "isaias39-nbla-02b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "les mostró la casa de su tesoro"
+        },
+        {
+          "id": "isaias39-nbla-02c",
+          "order": 3,
+          "text": ": la plata y el oro, las especias y el aceite precioso, todo su arsenal y todo lo que se hallaba en sus tesoros. No hubo nada en su casa ni en todo su dominio que Ezequías no les mostrara."
+        }
+      ],
+      "id": "isaias39-nbla-02",
+      "number": 2
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias39-nbla-03a",
+          "order": 1,
+          "text": "Entonces el profeta Isaías vino al rey Ezequías, y le preguntó: «¿Qué han dicho esos hombres y"
+        },
+        {
+          "id": "isaias39-nbla-03b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "de dónde han venido a ti"
+        },
+        {
+          "id": "isaias39-nbla-03c",
+          "order": 3,
+          "text": "?». Y Ezequías respondió: «Han venido a mí de un país lejano, de Babilonia»."
+        }
+      ],
+      "id": "isaias39-nbla-03",
+      "number": 3
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias39-nbla-04a",
+          "order": 1,
+          "text": "«¿Qué han visto en tu casa?», preguntó el profeta. «Han visto todo lo que hay en mi casa», respondió Ezequías; «"
+        },
+        {
+          "id": "isaias39-nbla-04b",
+          "order": 2,
+          "text": "no hay nada entre mis tesoros que yo no les haya mostrado»."
+        }
+      ],
+      "id": "isaias39-nbla-04",
+      "number": 4
+    },
+    {
+      "id": "isaias39-nbla-05",
+      "number": 5,
+      "text": "Entonces Isaías dijo a Ezequías: «Oye la palabra del SEÑOR de los ejércitos:"
+    },
+    {
+      "clauses": [
+        {
+          "id": "isaias39-nbla-06a",
+          "order": 1,
+          "text": "“Ciertamente vienen días cuando todo lo que hay en tu casa y todo lo que tus padres han atesorado hasta el día de hoy, será llevado a Babilonia;"
+        },
+        {
+          "id": "isaias39-nbla-06b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "nada quedará"
+        },
+        {
+          "id": "isaias39-nbla-06c",
+          "order": 3,
+          "text": "”, dice el SEÑOR."
+        }
+      ],
+      "id": "isaias39-nbla-06",
+      "number": 6
+    },
+    {
+      "id": "isaias39-nbla-07",
+      "number": 7,
+      "text": "“Y algunos de tus hijos que saldrán de ti, los que engendrarás, serán llevados y serán oficiales para servir en el palacio del rey de Babilonia”»."
+    },
+    {
+      "id": "isaias39-nbla-08",
+      "number": 8,
+      "text": "Entonces Ezequías dijo a Isaías: «La palabra del SEÑOR que has hablado es buena». Pues pensaba: «Habrá paz y seguridad en mis días»."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

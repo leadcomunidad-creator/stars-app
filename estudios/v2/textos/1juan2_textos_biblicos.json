@@ -1,0 +1,671 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "Lo mandaron a la oficina del rector y él ya sabía qué venía. Abrió la puerta. Al lado del rector, con un tinto en la mano, estaba su abuela.",
+      "id": "1-juan2-joya-01",
+      "msg": {
+        "en": "\"we have a Priest-Friend\"",
+        "es": "\"tenemos un Sacerdote y Amigo\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-juan2-nbla-01b"
+          ],
+          "verseId": "1-juan2-nbla-01"
+        }
+      ],
+      "order": 1,
+      "range": "1-2"
+    },
+    {
+      "explanation": "Eran las cinco y el valle seguía negro. Pero allá arriba, en la punta del nevado, ya había sol. «Va bajando», dijo el arriero, y se quitó la ruana.",
+      "id": "1-juan2-joya-02",
+      "msg": {
+        "en": "\"the True Light already blazing\"",
+        "es": "\"la Luz verdadera ya está ardiendo\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-juan2-nbla-08b"
+          ],
+          "verseId": "1-juan2-nbla-08"
+        }
+      ],
+      "order": 2,
+      "range": "7-8"
+    },
+    {
+      "explanation": "En el teatro le tocó detrás de un señor altísimo. El señor volteó, la vio, y vio la película entera acostado en la silla.",
+      "id": "1-juan2-joya-03",
+      "msg": {
+        "en": "\"doesn’t block the light from others\"",
+        "es": "\"no les tapa la luz a los demás\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-juan2-nbla-10b"
+          ],
+          "verseId": "1-juan2-nbla-10"
+        }
+      ],
+      "order": 3,
+      "range": "9-11"
+    },
+    {
+      "explanation": "Abrió los once regalos en cuatro minutos y preguntó si había más. A las nueve estaba dormida en el piso, abrazada a una caja vacía.",
+      "id": "1-juan2-joya-04",
+      "msg": {
+        "en": "\"all its wanting, wanting, wanting\"",
+        "es": "\"con todo su querer, querer y querer\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-juan2-nbla-17a"
+          ],
+          "verseId": "1-juan2-nbla-17"
+        }
+      ],
+      "order": 4,
+      "range": "15-17"
+    },
+    {
+      "explanation": "La perra sabía el ruido de esa moto entre todas las motos. Media cuadra antes ya estaba en la puerta, y de pura dicha se tropezaba con la cola.",
+      "id": "1-juan2-joya-05",
+      "msg": {
+        "en": "\"ready to receive him with open arms\"",
+        "es": "\"listos para recibirlo con los brazos abiertos\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-juan2-nbla-28b"
+          ],
+          "verseId": "1-juan2-nbla-28"
+        }
+      ],
+      "order": 5,
+      "range": "28"
+    }
+  ],
+  "meta": {
+    "book": "1 Juan",
+    "bookId": "1-juan",
+    "chapter": 2,
+    "studyId": "1-juan-2"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "1-juan2-msg-01",
+      "msg": {
+        "en": "I write this, dear children, to guide you out of sin. But if anyone does sin, we have a Priest-Friend in the presence of the Father: Jesus Christ, righteous Jesus. When he served as a sacrifice for our sins, he solved the sin problem for good—not only ours, but the whole world’s.",
+        "es": "Les escribo esto, queridos hijos, para guiarlos fuera del pecado. Pero si alguien peca, tenemos un Sacerdote y Amigo en la presencia del Padre: Jesucristo, Jesús el justo. Cuando se entregó como sacrificio por nuestros pecados, resolvió para siempre el problema del pecado, no solo el nuestro, sino el del mundo entero."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-01"
+        },
+        {
+          "clauseIds": [
+            "1-juan2-nbla-02a"
+          ],
+          "verseId": "1-juan2-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "2-3",
+      "id": "1-juan2-msg-02",
+      "msg": {
+        "en": "Here’s how we can be sure that we know God in the right way: Keep his commandments.",
+        "es": "Así es como podemos estar seguros de que conocemos a Dios de la manera correcta: guarden Sus mandamientos."
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-juan2-nbla-02b"
+          ],
+          "verseId": "1-juan2-nbla-02"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-03"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "4-6",
+      "id": "1-juan2-msg-03",
+      "msg": {
+        "en": "If someone claims, “I know him well!” but doesn’t keep his commandments, he’s obviously a liar. His life doesn’t match his words. But the one who keeps God’s word is the person in whom we see God’s mature love. This is the only way to be sure we’re in God. Anyone who claims to be intimate with God ought to live the same kind of life Jesus lived.",
+        "es": "Si alguien dice: «¡Yo lo conozco bien!», pero no guarda Sus mandamientos, es obvio que miente. Su vida no corresponde a sus palabras. Pero el que guarda la palabra de Dios es la persona en quien vemos el amor maduro de Dios. Esta es la única manera de estar seguros de que estamos en Dios. Todo el que dice tener intimidad con Dios debería vivir la misma clase de vida que vivió Jesús."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-04"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-06"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "7-8",
+      "id": "1-juan2-msg-04",
+      "msg": {
+        "en": "My dear friends, I’m not writing anything new here. This is the oldest commandment in the book, and you’ve known it from day one. It’s always been implicit in the Message you’ve heard. On the other hand, perhaps it is new, freshly minted as it is in both Christ and you—the darkness on its way out and the True Light already blazing!",
+        "es": "Queridos amigos, aquí no les escribo nada nuevo. Este es el mandamiento más viejo del libro, y ustedes lo conocen desde el primer día. Siempre ha estado implícito en el Mensaje que oyeron. Por otro lado, tal vez sí sea nuevo, recién acuñado como está en Cristo y en ustedes: ¡la oscuridad va de salida y la Luz verdadera ya está ardiendo!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-07"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-08"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "9-11",
+      "id": "1-juan2-msg-05",
+      "msg": {
+        "en": "Anyone who claims to live in God’s light and hates a brother or sister is still in the dark. It’s the person who loves brother and sister who dwells in God’s light and doesn’t block the light from others. But whoever hates is still in the dark, stumbles around in the dark, doesn’t know which end is up, blinded by the darkness.",
+        "es": "El que dice que vive en la luz de Dios y odia a un hermano o a una hermana todavía está en la oscuridad. El que ama al hermano y a la hermana es quien vive en la luz de Dios y no les tapa la luz a los demás. Pero el que odia todavía está en la oscuridad, da tumbos en la oscuridad, no sabe dónde es arriba ni dónde es abajo, porque la oscuridad lo dejó ciego."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-09"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-11"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "12-13",
+      "id": "1-juan2-msg-06",
+      "msg": {
+        "en": "I remind you, my dear children: Your sins are forgiven in Jesus’ name. You veterans were in on the ground floor, and know the One who started all this; you newcomers have won a big victory over the Evil One.",
+        "es": "Les recuerdo, mis queridos hijos: sus pecados están perdonados en el nombre de Jesús. Ustedes, los veteranos, estuvieron desde los cimientos y conocen a Aquel que empezó todo esto; ustedes, los recién llegados, han obtenido una gran victoria sobre el Maligno."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-12"
+        },
+        {
+          "clauseIds": [
+            "1-juan2-nbla-13a"
+          ],
+          "verseId": "1-juan2-nbla-13"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "13-14",
+      "id": "1-juan2-msg-07",
+      "msg": {
+        "en": "And a second reminder, dear children: You know the Father from personal experience. You veterans know the One who started it all; and you newcomers—such vitality and strength! God’s word is so steady in you. Your fellowship with God enables you to gain a victory over the Evil One.",
+        "es": "Y un segundo recordatorio, queridos hijos: ustedes conocen al Padre por experiencia propia. Ustedes, los veteranos, conocen a Aquel que lo empezó todo; y ustedes, los recién llegados, ¡qué vitalidad y qué fuerza! La palabra de Dios está muy firme en ustedes. Su comunión con Dios les permite vencer al Maligno."
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1-juan2-nbla-13b"
+          ],
+          "verseId": "1-juan2-nbla-13"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-14"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "15-17",
+      "id": "1-juan2-msg-08",
+      "msg": {
+        "en": "Don’t love the world’s ways. Don’t love the world’s goods. Love of the world squeezes out love for the Father. Practically everything that goes on in the world—wanting your own way, wanting everything for yourself, wanting to appear important—has nothing to do with the Father. It just isolates you from him. The world and all its wanting, wanting, wanting is on the way out—but whoever does what God wants is set for eternity.",
+        "es": "No amen las maneras del mundo. No amen los bienes del mundo. El amor al mundo va sacando el amor al Padre. Casi todo lo que pasa en el mundo, querer salirse con la suya, quererlo todo para uno, querer parecer importante, no tiene nada que ver con el Padre. Solo los aísla de Él. El mundo, con todo su querer, querer y querer, va de salida; pero el que hace lo que Dios quiere queda firme para la eternidad."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-15"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-16"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-17"
+        }
+      ],
+      "order": 8
+    },
+    {
+      "editorialRange": "18",
+      "id": "1-juan2-msg-09",
+      "msg": {
+        "en": "Children, time is just about up. You heard that Antichrist is coming. Well, they’re all over the place, antichrists everywhere you look. That’s how we know that we’re close to the end.",
+        "es": "Hijos, el tiempo ya casi se acaba. Ustedes oyeron que viene el Anticristo. Pues están por todas partes, anticristos adondequiera que uno mire. Por eso sabemos que estamos cerca del final."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-18"
+        }
+      ],
+      "order": 9
+    },
+    {
+      "editorialRange": "19",
+      "id": "1-juan2-msg-10",
+      "msg": {
+        "en": "They left us, but they were never really with us. If they had been, they would have stuck it out with us, loyal to the end. In leaving, they showed their true colors, showed they never did belong.",
+        "es": "Nos dejaron, pero en realidad nunca estuvieron con nosotros. Si lo hubieran estado, se habrían quedado con nosotros hasta el final, leales. Al irse mostraron lo que eran, mostraron que nunca fueron de aquí."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-19"
+        }
+      ],
+      "order": 10
+    },
+    {
+      "editorialRange": "20-21",
+      "id": "1-juan2-msg-11",
+      "msg": {
+        "en": "But you belong. The Holy One anointed you, and you all know it. I haven’t been writing this to tell you something you don’t know, but to confirm the truth you do know, and to remind you that the truth doesn’t breed lies.",
+        "es": "Pero ustedes sí son de aquí. El Santo los ungió, y todos ustedes lo saben. No les he escrito para decirles algo que no saben, sino para confirmarles la verdad que sí saben, y para recordarles que la verdad no cría mentiras."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-20"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-21"
+        }
+      ],
+      "order": 11
+    },
+    {
+      "editorialRange": "22-23",
+      "id": "1-juan2-msg-12",
+      "msg": {
+        "en": "So who is lying here? It’s the person who denies that Jesus is the Divine Christ, that’s who. This is what makes an antichrist: denying the Father, denying the Son. No one who denies the Son has any part with the Father, but affirming the Son is an embrace of the Father as well.",
+        "es": "Entonces, ¿quién es el que miente aquí? El que niega que Jesús es el Cristo divino, ese es. Eso es lo que hace a un anticristo: negar al Padre, negar al Hijo. Nadie que niegue al Hijo tiene parte alguna con el Padre, pero afirmar al Hijo es abrazar también al Padre."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-22"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-23"
+        }
+      ],
+      "order": 12
+    },
+    {
+      "editorialRange": "24-25",
+      "id": "1-juan2-msg-13",
+      "msg": {
+        "en": "Stay with what you heard from the beginning, the original message. Let it sink into your life. If what you heard from the beginning lives deeply in you, you will live deeply in both Son and Father. This is exactly what Christ promised: eternal life, real life!",
+        "es": "Quédense con lo que oyeron desde el principio, el mensaje original. Dejen que se les meta hondo en la vida. Si lo que oyeron desde el principio vive hondo en ustedes, ustedes vivirán hondo en el Hijo y en el Padre. Esto es exactamente lo que Cristo prometió: vida eterna, ¡vida de verdad!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-24"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-25"
+        }
+      ],
+      "order": 13
+    },
+    {
+      "editorialRange": "26-27",
+      "id": "1-juan2-msg-14",
+      "msg": {
+        "en": "I’ve written to warn you about those who are trying to deceive you. But they’re no match for what is embedded deeply within you—Christ’s anointing, no less! You don’t need any of their so-called teaching. Christ’s anointing teaches you the truth on everything you need to know about yourself and him, uncontaminated by a single lie. Live deeply in what you were taught.",
+        "es": "Les he escrito para advertirles sobre los que tratan de engañarlos. Pero ellos no pueden con lo que está sembrado hondo dentro de ustedes: ¡nada menos que la unción de Cristo! Ustedes no necesitan nada de eso que ellos llaman enseñanza. La unción de Cristo les enseña la verdad sobre todo lo que necesitan saber de ustedes mismos y de Él, sin la contaminación de una sola mentira. Vivan hondo en lo que les enseñaron."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-26"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-27"
+        }
+      ],
+      "order": 14
+    },
+    {
+      "editorialRange": "28",
+      "id": "1-juan2-msg-15",
+      "msg": {
+        "en": "And now, children, stay with Christ. Live deeply in Christ. Then we’ll be ready for him when he appears, ready to receive him with open arms, with no cause for red-faced guilt or lame excuses when he arrives.",
+        "es": "Y ahora, hijos, quédense con Cristo. Vivan hondo en Cristo. Así estaremos listos para Él cuando aparezca, listos para recibirlo con los brazos abiertos, sin motivo para ponernos rojos de culpa ni para dar malas excusas cuando llegue."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-28"
+        }
+      ],
+      "order": 15
+    },
+    {
+      "editorialRange": "29",
+      "id": "1-juan2-msg-16",
+      "msg": {
+        "en": "Once you’re convinced that he is right and righteous, you’ll recognize that all who practice righteousness are God’s true children.",
+        "es": "Una vez convencidos de que Él es recto y justo, reconocerán que todos los que practican la justicia son verdaderos hijos de Dios."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "1-juan2-nbla-29"
+        }
+      ],
+      "order": 16
+    }
+  ],
+  "nblaVerses": [
+    {
+      "clauses": [
+        {
+          "id": "1-juan2-nbla-01a",
+          "order": 1,
+          "text": "Hijitos míos, les escribo estas cosas para que no pequen. Y si alguien peca,"
+        },
+        {
+          "id": "1-juan2-nbla-01b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "tenemos Abogado para con el Padre"
+        },
+        {
+          "id": "1-juan2-nbla-01c",
+          "order": 3,
+          "text": ", a Jesucristo el Justo."
+        }
+      ],
+      "id": "1-juan2-nbla-01",
+      "number": 1
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-juan2-nbla-02a",
+          "order": 1,
+          "text": "Él mismo es la propiciación por nuestros pecados,"
+        },
+        {
+          "id": "1-juan2-nbla-02b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "y no solo por los nuestros, sino también por los del mundo entero."
+        }
+      ],
+      "id": "1-juan2-nbla-02",
+      "number": 2
+    },
+    {
+      "id": "1-juan2-nbla-03",
+      "number": 3,
+      "text": "Y en esto sabemos que lo hemos llegado a conocer: si guardamos Sus mandamientos."
+    },
+    {
+      "id": "1-juan2-nbla-04",
+      "number": 4,
+      "text": "Él que dice: «Yo lo he llegado a conocer», y no guarda Sus mandamientos, es un mentiroso y la verdad no está en él."
+    },
+    {
+      "id": "1-juan2-nbla-05",
+      "number": 5,
+      "text": "Pero el que guarda Su palabra, en él verdaderamente se ha perfeccionado el amor de Dios. En esto sabemos que estamos en Él."
+    },
+    {
+      "id": "1-juan2-nbla-06",
+      "number": 6,
+      "text": "El que dice que permanece en Él, debe andar como Él anduvo."
+    },
+    {
+      "id": "1-juan2-nbla-07",
+      "number": 7,
+      "text": "Amados, no les escribo un mandamiento nuevo, sino un mandamiento antiguo, que han tenido desde el principio. El mandamiento antiguo es la palabra que han oído."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-juan2-nbla-08a",
+          "order": 1,
+          "text": "Por otra parte, les escribo un mandamiento nuevo, el cual es verdadero en Él y en ustedes, porque las tinieblas van pasando, y"
+        },
+        {
+          "id": "1-juan2-nbla-08b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "la Luz verdadera ya está alumbrando."
+        }
+      ],
+      "id": "1-juan2-nbla-08",
+      "number": 8
+    },
+    {
+      "id": "1-juan2-nbla-09",
+      "number": 9,
+      "text": "El que dice que está en la Luz y aborrece a su hermano, está aún en tinieblas."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-juan2-nbla-10a",
+          "order": 1,
+          "text": "El que ama a su hermano, permanece en la Luz y"
+        },
+        {
+          "id": "1-juan2-nbla-10b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "no hay causa de tropiezo en él."
+        }
+      ],
+      "id": "1-juan2-nbla-10",
+      "number": 10
+    },
+    {
+      "id": "1-juan2-nbla-11",
+      "number": 11,
+      "text": "Pero el que aborrece a su hermano, está en tinieblas y anda en tinieblas, y no sabe adónde va, porque las tinieblas han cegado sus ojos."
+    },
+    {
+      "id": "1-juan2-nbla-12",
+      "number": 12,
+      "text": "Les escribo a ustedes, hijos, porque sus pecados les han sido perdonados por el nombre de Cristo."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-juan2-nbla-13a",
+          "order": 1,
+          "text": "Les escribo a ustedes, padres, porque conocen a Aquel que ha sido desde el principio. Les escribo a ustedes, jóvenes, porque han vencido al maligno."
+        },
+        {
+          "id": "1-juan2-nbla-13b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Les he escrito a ustedes, niños, porque conocen al Padre."
+        }
+      ],
+      "id": "1-juan2-nbla-13",
+      "number": 13
+    },
+    {
+      "id": "1-juan2-nbla-14",
+      "number": 14,
+      "text": "Les he escrito a ustedes, padres, porque conocen a Aquel que ha sido desde el principio. Les he escrito a ustedes, jóvenes, porque son fuertes y la palabra de Dios permanece en ustedes y han vencido al maligno."
+    },
+    {
+      "id": "1-juan2-nbla-15",
+      "number": 15,
+      "text": "No amen al mundo ni las cosas que están en el mundo. Si alguien ama al mundo, el amor del Padre no está en él."
+    },
+    {
+      "id": "1-juan2-nbla-16",
+      "number": 16,
+      "text": "Porque todo lo que hay en el mundo, la pasión de la carne, la pasión de los ojos, y la arrogancia de la vida, no proviene del Padre, sino del mundo."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-juan2-nbla-17a",
+          "order": 1,
+          "text": "El mundo pasa, y también sus pasiones"
+        },
+        {
+          "id": "1-juan2-nbla-17b",
+          "order": 2,
+          "text": ", pero el que hace la voluntad de Dios permanece para siempre."
+        }
+      ],
+      "id": "1-juan2-nbla-17",
+      "number": 17
+    },
+    {
+      "id": "1-juan2-nbla-18",
+      "number": 18,
+      "text": "Hijitos, es la última hora, y así como oyeron que el anticristo viene, también ahora han surgido muchos anticristos. Por eso sabemos que es la última hora."
+    },
+    {
+      "id": "1-juan2-nbla-19",
+      "number": 19,
+      "text": "Ellos salieron de nosotros, pero en realidad no eran de nosotros, porque si hubieran sido de nosotros, habrían permanecido con nosotros. Pero salieron, a fin de que se manifestara que no todos son de nosotros."
+    },
+    {
+      "id": "1-juan2-nbla-20",
+      "number": 20,
+      "text": "Pero ustedes tienen la unción del Santo, y todos ustedes lo saben."
+    },
+    {
+      "id": "1-juan2-nbla-21",
+      "number": 21,
+      "text": "No les he escrito porque ignoren la verdad, sino porque la conocen y porque ninguna mentira procede de la verdad."
+    },
+    {
+      "id": "1-juan2-nbla-22",
+      "number": 22,
+      "text": "¿Quién es el mentiroso, sino el que niega que Jesús es el Cristo? Este es el anticristo, el que niega al Padre y al Hijo."
+    },
+    {
+      "id": "1-juan2-nbla-23",
+      "number": 23,
+      "text": "Todo aquel que niega al Hijo tampoco tiene al Padre; el que confiesa al Hijo tiene también al Padre."
+    },
+    {
+      "id": "1-juan2-nbla-24",
+      "number": 24,
+      "text": "En cuanto a ustedes, que permanezca en ustedes lo que oyeron desde el principio. Si en ustedes permanece lo que oyeron desde el principio, ustedes también permanecerán en el Hijo y en el Padre."
+    },
+    {
+      "id": "1-juan2-nbla-25",
+      "number": 25,
+      "text": "Y esta es la promesa que Él mismo nos hizo: la vida eterna."
+    },
+    {
+      "id": "1-juan2-nbla-26",
+      "number": 26,
+      "text": "Les he escrito estas cosas respecto a los que están tratando de engañarlos."
+    },
+    {
+      "id": "1-juan2-nbla-27",
+      "number": 27,
+      "text": "En cuanto a ustedes, la unción que recibieron de Él permanece en ustedes, y no tienen necesidad de que nadie les enseñe. Pero así como Su unción les enseña acerca de todas las cosas, y es verdadera y no mentira, y así como les ha enseñado, ustedes permanecen en Él."
+    },
+    {
+      "clauses": [
+        {
+          "id": "1-juan2-nbla-28a",
+          "order": 1,
+          "text": "Y ahora, hijos, permanezcan en Él,"
+        },
+        {
+          "id": "1-juan2-nbla-28b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "para que cuando se manifieste, tengamos confianza"
+        },
+        {
+          "id": "1-juan2-nbla-28c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "y no nos apartemos de Él avergonzados en Su venida."
+        }
+      ],
+      "id": "1-juan2-nbla-28",
+      "number": 28
+    },
+    {
+      "id": "1-juan2-nbla-29",
+      "number": 29,
+      "text": "Si saben que Él es justo, saben también que todo el que hace justicia es nacido de Él."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

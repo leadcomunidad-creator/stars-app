@@ -5,15 +5,17 @@
   ],
   "jewels": [
     {
-      "explanation": "Dios recibe el clamor de una persona que ya no puede resolver su angustia por sí misma. La NBLA afirma con claridad que el SEÑOR respondió, estableciendo la fidelidad divina como fundamento de la oración. MSG vuelve visible la intensidad humana del momento: no es una oración distante, sino el grito desesperado de alguien que necesita una respuesta. La promesa del texto es que Dios escucha; no que toda circunstancia será resuelta inmediatamente de la forma esperada.",
+      "explanation": "Marcó a las tres de la mañana y colgó, de la pena. Al segundo le sonó el teléfono. «¿Dónde estás?», dijo el papá, y ya se oían las llaves.",
       "id": "salmos120-joya-01",
       "msg": {
-        "en": "“I’m in trouble. I cry to GOD, desperate for an answer”",
-        "es": "“Estoy metido en problemas. Clamo a DIOS, desesperado por una respuesta”"
+        "en": "\"desperate for an answer\"",
+        "es": "\"desesperado por una respuesta\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "salmos120-nbla-01b"
+          ],
           "verseId": "salmos120-nbla-01"
         }
       ],
@@ -21,15 +23,17 @@
       "range": "1"
     },
     {
-      "explanation": "La mentira resulta especialmente destructiva cuando se oculta detrás de una apariencia amable. La NBLA fija el problema teológico en los labios mentirosos y la lengua engañosa, mientras MSG muestra pastoralmente cómo el engaño puede presentarse acompañado de una sonrisa. El texto no enseña que toda amabilidad sea sospechosa, sino que Dios puede discernir la falsedad que se esconde bajo una apariencia convincente.",
+      "explanation": "La torta decía «Te vamos a extrañar». Ella reconoció la letra. Era la misma del papel anónimo que la había hecho echar.",
       "id": "salmos120-joya-02",
       "msg": {
-        "en": "“They smile so sweetly but lie through their teeth.”",
-        "es": "“Sonríen con dulzura, pero mienten con todo descaro”"
+        "en": "\"They smile so sweetly but lie through their teeth\"",
+        "es": "\"Sonríen con dulzura, pero mienten con todo descaro\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "salmos120-nbla-02b"
+          ],
           "verseId": "salmos120-nbla-02"
         }
       ],
@@ -37,36 +41,58 @@
       "range": "2"
     },
     {
-      "explanation": "La lengua que hiere queda expuesta al juicio justo de Dios. La NBLA conserva las imágenes concretas de las flechas y las brasas, mientras MSG hace explícita la idea de que estas constituyen la consecuencia del engaño. No debe construirse una doctrina detallada sobre la forma material del castigo; las imágenes comunican que la mentira no quedará impune y que Dios responderá al daño que produce.",
+      "explanation": "Apagaron la fogata con dos baldes y se fueron a dormir. A la mañana el perro caminó por encima de la ceniza y pegó un aullido.",
       "id": "salmos120-joya-03",
       "msg": {
-        "en": "“Pointed arrows and burning coals will be your reward.”",
-        "es": "“Flechas afiladas y brasas ardientes serán su recompensa.”"
+        "en": "\"Pointed arrows and burning coals\"",
+        "es": "\"Flechas afiladas y brasas ardientes\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
+          "clauseIds": [
+            "salmos120-nbla-04b"
+          ],
           "verseId": "salmos120-nbla-04"
         }
       ],
       "order": 3,
-      "range": "3-4"
+      "range": "4"
     },
     {
-      "explanation": "El pueblo de Dios está llamado a permanecer del lado de la paz aunque otros escojan la hostilidad. La NBLA expresa directamente el contraste entre amar la paz y enfrentar personas dispuestas a la guerra. MSG intensifica pastoralmente la frustración del pacificador cuya declaración es recibida como provocación. El texto no promete que buscar la paz siempre producirá reconciliación, pero sí llama a conservar una identidad pacífica sin adoptar el espíritu agresivo del entorno.",
+      "explanation": "En la pensión le guardaron el mismo gancho para la toalla durante once años. Nunca le aprendieron el nombre.",
       "id": "salmos120-joya-04",
       "msg": {
-        "en": "“I’m all for peace, but the minute I tell them so, they go to war!”",
-        "es": "“Yo estoy por la paz, pero en cuanto se los digo, ¡ellos se lanzan a la guerra!”"
+        "en": "\"cursed with a home in Kedar\"",
+        "es": "\"tengo mi hogar entre las tiendas de Cedar\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
-          "verseId": "salmos120-nbla-07"
+          "clauseIds": [
+            "salmos120-nbla-05b"
+          ],
+          "verseId": "salmos120-nbla-05"
         }
       ],
       "order": 4,
-      "range": "5-7"
+      "range": "5"
+    },
+    {
+      "explanation": "El niño salió al patio con una sábana amarrada a un palo. De los dos lados de la cerca le tiraron barro. Entró a lavarla.",
+      "id": "salmos120-joya-05",
+      "msg": {
+        "en": "\"I’m all for peace\"",
+        "es": "\"Yo estoy por la paz\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos120-nbla-07a"
+          ],
+          "verseId": "salmos120-nbla-07"
+        }
+      ],
+      "order": 5,
+      "range": "7"
     }
   ],
   "meta": {
@@ -140,14 +166,38 @@
   ],
   "nblaVerses": [
     {
+      "clauses": [
+        {
+          "id": "salmos120-nbla-01a",
+          "order": 1,
+          "text": "En mi angustia clamé al SEÑOR,"
+        },
+        {
+          "id": "salmos120-nbla-01b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Y Él me respondió."
+        }
+      ],
       "id": "salmos120-nbla-01",
-      "number": 1,
-      "text": "En mi angustia clamé al SEÑOR,\nY Él me respondió."
+      "number": 1
     },
     {
+      "clauses": [
+        {
+          "id": "salmos120-nbla-02a",
+          "order": 1,
+          "text": "Libra mi alma, SEÑOR, de labios mentirosos,\nY"
+        },
+        {
+          "id": "salmos120-nbla-02b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "de lengua engañosa."
+        }
+      ],
       "id": "salmos120-nbla-02",
-      "number": 2,
-      "text": "Libra mi alma, SEÑOR, de labios mentirosos,\nY de lengua engañosa."
+      "number": 2
     },
     {
       "id": "salmos120-nbla-03",
@@ -155,14 +205,38 @@
       "text": "¿Qué te dará, y qué te añadirá,\nOh lengua engañosa?"
     },
     {
+      "clauses": [
+        {
+          "id": "salmos120-nbla-04a",
+          "order": 1,
+          "text": "Agudas flechas de guerrero,"
+        },
+        {
+          "id": "salmos120-nbla-04b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Con brasas de enebro."
+        }
+      ],
       "id": "salmos120-nbla-04",
-      "number": 4,
-      "text": "Agudas flechas de guerrero,\nCon brasas de enebro."
+      "number": 4
     },
     {
+      "clauses": [
+        {
+          "id": "salmos120-nbla-05a",
+          "order": 1,
+          "text": "¡Ay de mí, porque soy peregrino en Mesec,"
+        },
+        {
+          "id": "salmos120-nbla-05b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "Y habito entre las tiendas de Cedar!"
+        }
+      ],
       "id": "salmos120-nbla-05",
-      "number": 5,
-      "text": "¡Ay de mí, porque soy peregrino en Mesec,\nY habito entre las tiendas de Cedar!"
+      "number": 5
     },
     {
       "id": "salmos120-nbla-06",
@@ -170,9 +244,20 @@
       "text": "Demasiado tiempo ha morado mi alma\nCon los que odian la paz."
     },
     {
+      "clauses": [
+        {
+          "id": "salmos120-nbla-07a",
+          "order": 1,
+          "text": "Yo amo la paz"
+        },
+        {
+          "id": "salmos120-nbla-07b",
+          "order": 2,
+          "text": ", pero cuando hablo,\nEllos están por la guerra."
+        }
+      ],
       "id": "salmos120-nbla-07",
-      "number": 7,
-      "text": "Yo amo la paz, pero cuando hablo,\nEllos están por la guerra."
+      "number": 7
     }
   ],
   "schemaVersion": "1.0.0",

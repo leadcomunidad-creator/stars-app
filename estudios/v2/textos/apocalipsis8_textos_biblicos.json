@@ -1,0 +1,411 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "En la mitad del concierto el director bajó la batuta. En la primera fila una niña le estaba diciendo algo en el oído al papá, y él quería saber qué era.",
+      "id": "apocalipsis8-joya-01",
+      "msg": {
+        "en": "\"Heaven fell quiet\"",
+        "es": "\"el Cielo quedó callado\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "apocalipsis8-nbla-01b"
+          ],
+          "verseId": "apocalipsis8-nbla-01"
+        }
+      ],
+      "order": 1,
+      "range": "1"
+    },
+    {
+      "explanation": "La cartera de la abuela pesaba muchísimo. Adentro había papelitos. Cada vez que alguien le decía «acuérdese de mí», ella lo anotaba en lo que tuviera.",
+      "id": "apocalipsis8-joya-02",
+      "msg": {
+        "en": "\"the prayers of all the holy people of God\"",
+        "es": "\"las oraciones de todo el pueblo santo de Dios\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "apocalipsis8-nbla-03b"
+          ],
+          "verseId": "apocalipsis8-nbla-03"
+        }
+      ],
+      "order": 2,
+      "range": "2-4"
+    },
+    {
+      "explanation": "Durante un año escribieron pidiendo el puente. Un lunes se despertaron con un ruido. Por la carretera venían bajando, una detrás de otra, las volquetas.",
+      "id": "apocalipsis8-joya-03",
+      "msg": {
+        "en": "\"heaved it to earth\"",
+        "es": "\"lo lanzó a la tierra\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "apocalipsis8-nbla-05b"
+          ],
+          "verseId": "apocalipsis8-nbla-05"
+        }
+      ],
+      "order": 3,
+      "range": "5"
+    },
+    {
+      "explanation": "El niño escupió el agua del río. El papá la probó, y se quedó mirando para arriba, hacia la mina. No dijo nada. Le dio la mano y empezaron a subir.",
+      "id": "apocalipsis8-joya-04",
+      "msg": {
+        "en": "\"A third of the water turned bitter\"",
+        "es": "\"La tercera parte del agua se volvió amarga\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "apocalipsis8-nbla-11b"
+          ],
+          "verseId": "apocalipsis8-nbla-11"
+        }
+      ],
+      "order": 4,
+      "range": "10-11"
+    },
+    {
+      "explanation": "El perro ladró a las tres, y a las tres y media. Lo regañaron. A las cuatro se paró el señor, bravísimo, con la chancla en la mano, y olió el gas.",
+      "id": "apocalipsis8-joya-05",
+      "msg": {
+        "en": "\"a lone eagle\"",
+        "es": "\"un águila solitaria\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "apocalipsis8-nbla-13b"
+          ],
+          "verseId": "apocalipsis8-nbla-13"
+        }
+      ],
+      "order": 5,
+      "range": "13"
+    }
+  ],
+  "meta": {
+    "book": "Apocalipsis",
+    "bookId": "apocalipsis",
+    "chapter": 8,
+    "studyId": "apocalipsis-8"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1",
+      "id": "apocalipsis8-msg-01",
+      "msg": {
+        "en": "When the Lamb ripped off the seventh seal, Heaven fell quiet—complete silence for about half an hour.",
+        "es": "Cuando el Cordero arrancó el séptimo sello, el Cielo quedó callado: silencio completo como por media hora."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis8-nbla-01"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "2-4",
+      "id": "apocalipsis8-msg-02",
+      "msg": {
+        "en": "I saw the Seven Angels who are always in readiness before God handed seven trumpets. Then another Angel, carrying a gold censer, came and stood at the Altar. He was given a great quantity of incense so that he could offer up the prayers of all the holy people of God on the Golden Altar before the Throne. Smoke billowed up from the incense-laced prayers of the holy ones, rose before God from the hand of the Angel.",
+        "es": "Vi que a los Siete Ángeles que siempre están listos delante de Dios les entregaron siete trompetas. Después vino otro Ángel, con un incensario de oro, y se paró junto al Altar. Le dieron una gran cantidad de incienso para que pudiera ofrecer las oraciones de todo el pueblo santo de Dios en el Altar de Oro delante del Trono. El humo subió en nubes desde las oraciones de los santos, mezcladas con incienso, y se elevó delante de Dios desde la mano del Ángel."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis8-nbla-02"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis8-nbla-03"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis8-nbla-04"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "5",
+      "id": "apocalipsis8-msg-03",
+      "msg": {
+        "en": "Then the Angel filled the censer with fire from the Altar and heaved it to earth. It set off thunders, voices, lightnings, and an earthquake.",
+        "es": "Después el Ángel llenó el incensario con fuego del Altar y lo lanzó a la tierra. Desató truenos, voces, relámpagos y un terremoto."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis8-nbla-05"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "6-7",
+      "id": "apocalipsis8-msg-04",
+      "msg": {
+        "en": "The Seven Angels with the trumpets got ready to blow them. At the first trumpet blast, hail and fire mixed with blood were dumped on earth. A third of the earth was scorched, a third of the trees, and every blade of green grass—burned to a crisp.",
+        "es": "Los Siete Ángeles que tenían las trompetas se alistaron para tocarlas. Al primer toque de trompeta, granizo y fuego mezclados con sangre fueron descargados sobre la tierra. La tercera parte de la tierra quedó chamuscada, la tercera parte de los árboles, y toda hoja de hierba verde quedó hecha carbón."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis8-nbla-06"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis8-nbla-07"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "8-9",
+      "id": "apocalipsis8-msg-05",
+      "msg": {
+        "en": "The second Angel trumpeted. Something like a huge mountain blazing with fire was flung into the sea. A third of the sea turned to blood, a third of the living sea creatures died, and a third of the ships sank.",
+        "es": "El segundo Ángel tocó la trompeta. Algo como una montaña enorme, ardiendo en llamas, fue lanzado al mar. La tercera parte del mar se volvió sangre, murió la tercera parte de los seres vivos del mar, y se hundió la tercera parte de los barcos."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis8-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis8-nbla-09"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "10-11",
+      "id": "apocalipsis8-msg-06",
+      "msg": {
+        "en": "The third Angel trumpeted. A huge Star, blazing like a torch, fell from Heaven, wiping out a third of the rivers and a third of the springs. The Star’s name was Wormwood. A third of the water turned bitter, and many people died from the poisoned water.",
+        "es": "El tercer Ángel tocó la trompeta. Una Estrella enorme, ardiendo como una antorcha, cayó del Cielo y acabó con la tercera parte de los ríos y la tercera parte de los manantiales. La Estrella se llamaba Ajenjo. La tercera parte del agua se volvió amarga, y mucha gente murió por el agua envenenada."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis8-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis8-nbla-11"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "12",
+      "id": "apocalipsis8-msg-07",
+      "msg": {
+        "en": "The fourth Angel trumpeted. A third of the sun, a third of the moon, and a third of the stars were hit, blacked out by a third, both day and night in one-third blackout.",
+        "es": "El cuarto Ángel tocó la trompeta. Fueron golpeadas la tercera parte del sol, la tercera parte de la luna y la tercera parte de las estrellas, y se apagaron en una tercera parte: el día y la noche, los dos, con una tercera parte a oscuras."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis8-nbla-12"
+        }
+      ],
+      "order": 7
+    },
+    {
+      "editorialRange": "13",
+      "id": "apocalipsis8-msg-08",
+      "msg": {
+        "en": "I looked hard; I heard a lone eagle, flying through Middle-Heaven, crying out ominously, “Doom! Doom! Doom to everyone left on earth! There are three more Angels about to blow their trumpets. Doom is on its way!”",
+        "es": "Miré con atención; oí un águila solitaria que volaba en medio del Cielo y gritaba de una manera que daba miedo: «¡Ay! ¡Ay! ¡Ay de todos los que quedan en la tierra! Faltan tres Ángeles que están a punto de tocar sus trompetas. ¡El desastre viene en camino!»."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "apocalipsis8-nbla-13"
+        }
+      ],
+      "order": 8
+    }
+  ],
+  "nblaVerses": [
+    {
+      "clauses": [
+        {
+          "id": "apocalipsis8-nbla-01a",
+          "order": 1,
+          "text": "Cuando el Cordero abrió el séptimo sello,"
+        },
+        {
+          "id": "apocalipsis8-nbla-01b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "hubo silencio en el cielo"
+        },
+        {
+          "id": "apocalipsis8-nbla-01c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "como por media hora."
+        }
+      ],
+      "id": "apocalipsis8-nbla-01",
+      "number": 1
+    },
+    {
+      "id": "apocalipsis8-nbla-02",
+      "number": 2,
+      "text": "Vi a los siete ángeles que están de pie delante de Dios, y se les dieron siete trompetas."
+    },
+    {
+      "clauses": [
+        {
+          "id": "apocalipsis8-nbla-03a",
+          "order": 1,
+          "text": "Otro ángel vino y se paró ante el altar con un incensario de oro, y se le dio mucho incienso para que lo añadiera a"
+        },
+        {
+          "id": "apocalipsis8-nbla-03b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "las oraciones de todos los santos"
+        },
+        {
+          "id": "apocalipsis8-nbla-03c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "sobre el altar de oro que estaba delante del trono."
+        }
+      ],
+      "id": "apocalipsis8-nbla-03",
+      "number": 3
+    },
+    {
+      "id": "apocalipsis8-nbla-04",
+      "number": 4,
+      "text": "De la mano del ángel subió ante Dios el humo del incienso con las oraciones de los santos."
+    },
+    {
+      "clauses": [
+        {
+          "id": "apocalipsis8-nbla-05a",
+          "order": 1,
+          "text": "Después el ángel tomó el incensario, lo llenó con el fuego del altar y"
+        },
+        {
+          "id": "apocalipsis8-nbla-05b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "lo arrojó a la tierra"
+        },
+        {
+          "id": "apocalipsis8-nbla-05c",
+          "order": 3,
+          "text": ", y hubo truenos, ruidos, relámpagos, y un terremoto."
+        }
+      ],
+      "id": "apocalipsis8-nbla-05",
+      "number": 5
+    },
+    {
+      "id": "apocalipsis8-nbla-06",
+      "number": 6,
+      "text": "Entonces los siete ángeles que tenían las siete trompetas se prepararon para tocarlas."
+    },
+    {
+      "id": "apocalipsis8-nbla-07",
+      "number": 7,
+      "text": "El primero tocó la trompeta, y vino granizo y fuego mezclados con sangre, y fueron arrojados a la tierra. Se quemó la tercera parte de la tierra, la tercera parte de los árboles y toda hierba verde."
+    },
+    {
+      "id": "apocalipsis8-nbla-08",
+      "number": 8,
+      "text": "El segundo ángel tocó la trompeta, y algo como una gran montaña ardiendo en llamas fue arrojado al mar, y la tercera parte del mar se convirtió en sangre."
+    },
+    {
+      "id": "apocalipsis8-nbla-09",
+      "number": 9,
+      "text": "Y murió la tercera parte de los seres que estaban en el mar y que tenían vida. Y la tercera parte de los barcos fue destruida."
+    },
+    {
+      "id": "apocalipsis8-nbla-10",
+      "number": 10,
+      "text": "El tercer ángel tocó la trompeta, y cayó del cielo una gran estrella, ardiendo como una antorcha, y cayó sobre la tercera parte de los ríos y sobre los manantiales de las aguas."
+    },
+    {
+      "clauses": [
+        {
+          "id": "apocalipsis8-nbla-11a",
+          "order": 1,
+          "text": "El nombre de la estrella es Ajenjo. La tercera parte de las aguas se convirtió en ajenjo, y muchos hombres murieron por causa de las aguas, porque"
+        },
+        {
+          "id": "apocalipsis8-nbla-11b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "se habían vuelto amargas."
+        }
+      ],
+      "id": "apocalipsis8-nbla-11",
+      "number": 11
+    },
+    {
+      "id": "apocalipsis8-nbla-12",
+      "number": 12,
+      "text": "El cuarto ángel tocó la trompeta, y fue herida la tercera parte del sol, la tercera parte de la luna, y la tercera parte de las estrellas, para que la tercera parte de ellos se oscureciera y el día no resplandeciera en su tercera parte, y asimismo en la noche."
+    },
+    {
+      "clauses": [
+        {
+          "id": "apocalipsis8-nbla-13a",
+          "order": 1,
+          "text": "Entonces miré, y oí volar"
+        },
+        {
+          "id": "apocalipsis8-nbla-13b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "un águila en medio del cielo"
+        },
+        {
+          "id": "apocalipsis8-nbla-13c",
+          "order": 3,
+          "text": ", que decía a gran voz: «¡Ay, ay, ay, de los que habitan en la tierra, a causa de los toques de trompeta que faltan, que los otros tres ángeles están para tocar!»."
+        }
+      ],
+      "id": "apocalipsis8-nbla-13",
+      "number": 13
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

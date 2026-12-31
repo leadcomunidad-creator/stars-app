@@ -5,7 +5,7 @@
   ],
   "jewels": [
     {
-      "explanation": "La presencia de Dios despierta un deseo de pertenencia profunda. La NBLA expresa el anhelo intenso del alma por los atrios del SEÑOR. MSG vuelve esa aspiración más doméstica y cercana mediante el sueño de tener una habitación en Su casa. La imagen no convierte el templo en una vivienda literal para cada creyente; comunica que estar con Dios es encontrar el hogar para el cual fuimos creados.",
+      "explanation": "Los atrios eran los patios, hasta donde podía entrar la gente. Peterson se atreve a pedir más: un cuarto. Pasa de la visita a vivir ahí, con la ropa colgada y las llaves en la mesa. Eso era lo que quería el salmista, y lo que Jesús prometería siglos después al hablar de la casa de Su Padre.",
       "id": "salmos84-joya-01",
       "msg": {
         "en": "\"Always dreamed of a room in your house,\"",
@@ -23,7 +23,7 @@
       "range": "1-2"
     },
     {
-      "explanation": "Dios ofrece un lugar de descanso incluso para las criaturas pequeñas y vulnerables. La NBLA conserva la imagen del gorrión que encuentra casa y de la golondrina que prepara su nido. MSG hace visible la escena al describir los rincones donde las aves se establecen. El punto no es enseñar una doctrina sobre animales dentro del santuario, sino expresar el profundo deseo del salmista de hallar cercanía, seguridad y pertenencia delante de Dios.",
+      "explanation": "La NBLA conserva la palabra que conmueve: «aun». Hasta el gorrión. Peterson nos muestra el sitio exacto, un rincón, una grieta en el muro. Muchas personas se sienten así en la iglesia, metidas en una esquina. El salmo dice que ese rincón también es la casa de Dios.",
       "id": "salmos84-joya-02",
       "msg": {
         "en": "\"Birds find nooks and crannies in your house,\"",
@@ -41,11 +41,29 @@
       "range": "3-4"
     },
     {
-      "explanation": "La peregrinación tiene un destino: comparecer delante de Dios. La NBLA afirma con claridad que los viajeros llegan a Sión y se presentan ante Él. MSG representa pastoralmente ese momento como la última curva del camino, después de la cual Dios queda plenamente a la vista. La imagen no significa que Dios solo pueda encontrarse geográficamente en Sión; comunica la culminación del viaje de adoración descrito por el salmo.",
+      "explanation": "Peterson traduce el valle por lo que se siente en él: soledad. En su versión los viajeros encuentran el agua; en la NBLA, la dejan a su paso. Las dos cosas pasan. Uno llega seco y Dios lo sorprende con un arroyo, y después, sin saber cómo, otro bebe de lo que uno vivió.",
       "id": "salmos84-joya-03",
       "msg": {
+        "en": "\"They wind through lonesome valleys, come upon brooks,\"",
+        "es": "\"Atraviesan valles solitarios y encuentran arroyos;\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos84-nbla-06a"
+          ],
+          "verseId": "salmos84-nbla-06"
+        }
+      ],
+      "order": 3,
+      "range": "5-7"
+    },
+    {
+      "explanation": "La NBLA lo dice con sobriedad: comparece ante Dios. Peterson pone la cámara en el camino y nos hace doblar la curva. Todo el que ha subido una montaña conoce ese momento en que por fin se ve. Aquí lo que aparece no es solo una ciudad. Es Dios, a quien iban buscando.",
+      "id": "salmos84-joya-04",
+      "msg": {
         "en": "\"at the last turn—Zion! God in full view!\"",
-        "es": "\"y, al doblar la última curva: ¡Sión! ¡Dios plenamente a la vista!\""
+        "es": "\"al doblar la última curva: ¡Sión! ¡Dios plenamente a la vista!\""
       },
       "nblaRefs": [
         {
@@ -55,12 +73,12 @@
           "verseId": "salmos84-nbla-07"
         }
       ],
-      "order": 3,
+      "order": 4,
       "range": "5-7"
     },
     {
-      "explanation": "La presencia de Dios vale más que el prestigio obtenido dentro de la impiedad. La NBLA presenta la elección de permanecer en el umbral, el lugar más modesto de la casa. MSG traduce esa humildad mediante la acción cotidiana de fregar pisos. La imagen no degrada el servicio ni establece una función específica; muestra que el lugar más sencillo con Dios supera cualquier honor que exija alejarnos de Él.",
-      "id": "salmos84-joya-04",
+      "explanation": "El umbral era el puesto del portero, el oficio de esta familia. Peterson lo cambia por un trapero y un balde. La idea es la misma: el trabajo más sencillo, si es cerca de Dios, vale más que el mejor asiento lejos de Él. Coré quiso subir. Sus hijos son felices en la puerta.",
+      "id": "salmos84-joya-05",
       "msg": {
         "en": "\"I’d rather scrub floors in the house of my God\"",
         "es": "\"Prefiero fregar pisos en la casa de mi Dios\""
@@ -71,24 +89,6 @@
             "salmos84-nbla-10b"
           ],
           "verseId": "salmos84-nbla-10"
-        }
-      ],
-      "order": 4,
-      "range": "10-12"
-    },
-    {
-      "explanation": "Dios es generoso con quienes caminan en Sus caminos. La NBLA fija el sentido: Él no niega ningún bien verdadero a quienes andan en integridad. MSG describe a esas personas como compañeros de viaje y presenta la generosidad divina como ausencia de mezquindad. Esto no promete que cada deseo será concedido; afirma que Dios no retiene aquello que Su sabiduría reconoce como verdaderamente bueno.",
-      "id": "salmos84-joya-05",
-      "msg": {
-        "en": "\"He doesn’t scrimp with his traveling companions.\"",
-        "es": "\"No escatima nada a Sus compañeros de camino.\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos84-nbla-11b"
-          ],
-          "verseId": "salmos84-nbla-11"
         }
       ],
       "order": 5,
@@ -257,9 +257,21 @@
       "text": "¡Cuán bienaventurado es el hombre cuyo poder está en Ti,\nEn cuyo corazón están los caminos a Sión!"
     },
     {
+      "clauses": [
+        {
+          "id": "salmos84-nbla-06a",
+          "order": 1,
+          "text": "Pasando por el valle de Baca lo convierten en manantial,"
+        },
+        {
+          "id": "salmos84-nbla-06b",
+          "order": 2,
+          "separatorBefore": "\n",
+          "text": "También las lluvias tempranas lo cubren de bendiciones."
+        }
+      ],
       "id": "salmos84-nbla-06",
-      "number": 6,
-      "text": "Pasando por el valle de Baca lo convierten en manantial,\nTambién las lluvias tempranas lo cubren de bendiciones."
+      "number": 6
     },
     {
       "clauses": [
@@ -312,21 +324,9 @@
       "number": 10
     },
     {
-      "clauses": [
-        {
-          "id": "salmos84-nbla-11a",
-          "order": 1,
-          "text": "Porque sol y escudo es el SEÑOR Dios;\nGracia y gloria da el SEÑOR;"
-        },
-        {
-          "id": "salmos84-nbla-11b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Nada bueno niega a los que andan en integridad."
-        }
-      ],
       "id": "salmos84-nbla-11",
-      "number": 11
+      "number": 11,
+      "text": "Porque sol y escudo es el SEÑOR Dios;\nGracia y gloria da el SEÑOR;\nNada bueno niega a los que andan en integridad."
     },
     {
       "id": "salmos84-nbla-12",

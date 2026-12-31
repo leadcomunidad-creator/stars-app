@@ -5,11 +5,11 @@
   ],
   "jewels": [
     {
-      "explanation": "La santidad incluye discernir qué ambientes y voces están formando nuestra manera de pensar. La NBLA fija el sentido en el «consejo» de los impíos: el problema central es recibir de ellos orientación para vivir. MSG vuelve concreta esa influencia al imaginar un lugar frecuentado, una compañía que con el tiempo se vuelve costumbre. La imagen no autoriza despreciar a las personas ni evitar todo contacto con pecadores; advierte contra convertir la cultura del pecado en el espacio donde buscamos pertenencia, identidad y dirección.",
+      "explanation": "En la cafetería había una mesa donde se sabía todo de todos. El nuevo se sentó ahí el lunes. El miércoles se paró al baño, y desde el pasillo oyó su nombre y después las risas.",
       "id": "salmos1-joya-01",
       "msg": {
-        "en": "“you don’t hang out at Sin Saloon,”",
-        "es": "“no frecuentas la Cantina del Pecado,”"
+        "en": "\"you don’t go to Smart-Mouth College\"",
+        "es": "\"no te matriculas en la Universidad de los Bocones\""
       },
       "nblaRefs": [
         {
@@ -23,11 +23,11 @@
       "range": "1"
     },
     {
-      "explanation": "La verdad de Dios está destinada a ser asimilada, no solamente consultada. La NBLA conserva el verbo «medita» y establece la continuidad: de día y de noche, la instrucción del SEÑOR acompaña toda la vida. MSG convierte esa práctica en una acción corporal: masticar, volver sobre el texto hasta extraer su alimento. La metáfora ilumina la lentitud y repetición de la meditación, pero no reemplaza su propósito bíblico: permitir que la instrucción divina gobierne pensamiento, deseo y conducta.",
+      "explanation": "El abuelo no tenía dientes y se demoraba una hora con un pedazo de panela. Se la pasaba de un lado al otro con los ojos cerrados. A los nietos se les acababa rapidísimo y volvían a mirarlo.",
       "id": "salmos1-joya-02",
       "msg": {
-        "en": "“you chew on Scripture day and night.”",
-        "es": "“masticas la Escritura de día y de noche.”"
+        "en": "\"you chew on Scripture day and night\"",
+        "es": "\"masticas la Escritura de día y de noche\""
       },
       "nblaRefs": [
         {
@@ -41,11 +41,11 @@
       "range": "2-3"
     },
     {
-      "explanation": "La estabilidad del justo es recibida antes de ser producida. La NBLA ancla la imagen en un árbol plantado junto a corrientes de agua: su permanencia depende de una provisión externa y continua. MSG intensifica pastoralmente la escena al hablar de un árbol «trasplantado en el Edén», evocando restauración, cuidado y vida abundante. Sin embargo, «Edén» es una expansión expresiva de MSG y no debe convertirse en una afirmación de que el hebreo menciona literalmente el jardín; el punto teológico seguro es que Dios coloca y sostiene al justo cerca de la fuente que hace posible su fruto.",
+      "explanation": "Venía envuelto en un costal, en el platón de una camioneta, con las ramas amarradas con cabuya. Cuando lo soltaron en el hueco, un cucarrón que traía escondido salió, dio una vuelta y se volvió a meter.",
       "id": "salmos1-joya-03",
       "msg": {
-        "en": "“You’re a tree replanted in Eden,”",
-        "es": "“Eres un árbol trasplantado en el Edén,”"
+        "en": "\"You’re a tree replanted in Eden\"",
+        "es": "\"Eres un árbol trasplantado en el Edén\""
       },
       "nblaRefs": [
         {
@@ -59,11 +59,11 @@
       "range": "2-3"
     },
     {
-      "explanation": "Una vida desconectada de Dios puede parecer sólida hasta que llega aquello que prueba su peso. La NBLA identifica a los impíos con la paja: residuo sin raíz ni capacidad para permanecer. MSG comunica la misma verdad con la imagen de polvo arrastrado por el viento, haciendo visible su vulnerabilidad. La enseñanza no es que las personas carezcan de valor como portadoras de la imagen de Dios, sino que una vida organizada contra Su instrucción carece de la consistencia moral y espiritual necesaria para sostenerse en el juicio.",
+      "explanation": "Tenía cuatro mil contactos en el teléfono. La noche en que se lo robaron quiso pedir ayuda en una cabina, con la moneda en la mano, y no se supo de memoria ni un solo número.",
       "id": "salmos1-joya-04",
       "msg": {
-        "en": "“who are mere windblown dust—”",
-        "es": "“que son apenas polvo arrastrado por el viento—”"
+        "en": "\"who are mere windblown dust\"",
+        "es": "\"que son apenas polvo arrastrado por el viento\""
       },
       "nblaRefs": [
         {
@@ -77,16 +77,16 @@
       "range": "4-5"
     },
     {
-      "explanation": "Dios mantiene una relación atenta con el camino de quienes se orientan por Su verdad. La NBLA fija la afirmación: el SEÑOR «conoce» ese camino, lenguaje que abarca reconocimiento, cuidado y aprobación. MSG vuelve pastoralmente visible esa atención al decir que Dios «traza» la ruta. La expansión puede comunicar guía y acompañamiento, pero no debe usarse para afirmar que cada detalle de la vida será fácil o que el creyente nunca deberá discernir; la certeza del texto es que el camino justo nunca queda fuera del conocimiento y cuidado de Dios.",
+      "explanation": "El guía de la montaña iba adelante y dejaba un pañuelo amarillo en cada desvío. A la última del grupo le pareció que eran bastantes. Al final supo que él había subido la noche anterior, solo, a ponerlos.",
       "id": "salmos1-joya-05",
       "msg": {
-        "en": "“GOD charts the road you take.”",
-        "es": "“DIOS traza el camino que tomas.”"
+        "en": "\"GOD charts the road you take\"",
+        "es": "\"DIOS traza el camino que tomas\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos1-nbla-06a"
+            "salmos1-nbla-06b"
           ],
           "verseId": "salmos1-nbla-06"
         }
@@ -177,19 +177,13 @@
         {
           "id": "salmos1-nbla-01a",
           "order": 1,
-          "text": "¡Cuán bienaventurado es el hombre que"
+          "text": "¡Cuán bienaventurado es el hombre que no anda en el consejo de los impíos,\nNi se detiene en el camino de los pecadores,"
         },
         {
           "id": "salmos1-nbla-01b",
           "order": 2,
-          "separatorBefore": " ",
-          "text": "no anda en el consejo de los impíos,"
-        },
-        {
-          "id": "salmos1-nbla-01c",
-          "order": 3,
           "separatorBefore": "\n",
-          "text": "Ni se detiene en el camino de los pecadores,\nNi se sienta en la silla de los escarnecedores,"
+          "text": "Ni se sienta en la silla de los escarnecedores,"
         }
       ],
       "id": "salmos1-nbla-01",
@@ -200,13 +194,13 @@
         {
           "id": "salmos1-nbla-02a",
           "order": 1,
-          "text": "Sino que en la ley del SEÑOR está su deleite,"
+          "text": "Sino que en la ley del SEÑOR está su deleite,\nY"
         },
         {
           "id": "salmos1-nbla-02b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Y en Su ley medita de día y de noche!"
+          "separatorBefore": " ",
+          "text": "en Su ley medita de día y de noche!"
         }
       ],
       "id": "salmos1-nbla-02",
@@ -217,13 +211,12 @@
         {
           "id": "salmos1-nbla-03a",
           "order": 1,
-          "text": "Será como árbol plantado junto a corrientes de agua,"
+          "text": "Será como árbol plantado junto a corrientes de agua"
         },
         {
           "id": "salmos1-nbla-03b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Que da su fruto a su tiempo\nY su hoja no se marchita;\nEn todo lo que hace, prospera."
+          "text": ",\nQue da su fruto a su tiempo\nY su hoja no se marchita;\nEn todo lo que hace, prospera."
         }
       ],
       "id": "salmos1-nbla-03",
@@ -256,13 +249,18 @@
         {
           "id": "salmos1-nbla-06a",
           "order": 1,
-          "text": "Porque el SEÑOR conoce el camino de los justos,"
+          "text": "Porque"
         },
         {
           "id": "salmos1-nbla-06b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Pero el camino de los impíos perecerá."
+          "separatorBefore": " ",
+          "text": "el SEÑOR conoce el camino de los justos"
+        },
+        {
+          "id": "salmos1-nbla-06c",
+          "order": 3,
+          "text": ",\nPero el camino de los impíos perecerá."
         }
       ],
       "id": "salmos1-nbla-06",

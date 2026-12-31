@@ -1,0 +1,405 @@
+{
+  "credits": [
+    "Copyright © 1993, 2002, 2018 by Eugene H. Peterson",
+    "Nueva Biblia de las Américas™ NBLA™ Copyright © 2005 por The Lockman Foundation"
+  ],
+  "jewels": [
+    {
+      "explanation": "La tía llegó por el fin de semana, en marzo. En mayo ya tenía mata en la ventana. Nadie le preguntó más cuándo se iba.",
+      "id": "2-juan1-joya-01",
+      "msg": {
+        "en": "\"has taken up permanent residence in us\"",
+        "es": "\"se ha venido a vivir del todo en nosotros\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "2-juan1-nbla-02b"
+          ],
+          "verseId": "2-juan1-nbla-02"
+        }
+      ],
+      "order": 1,
+      "range": "1-2"
+    },
+    {
+      "explanation": "Volvió al barrio a los treinta años y le habían pintado todo. Timbró. «¿Ya comiste?», le gritaron desde adentro, sin saber quién era.",
+      "id": "2-juan1-joya-02",
+      "msg": {
+        "en": "\"nothing has changed\"",
+        "es": "\"nada ha cambiado\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "2-juan1-nbla-06b"
+          ],
+          "verseId": "2-juan1-nbla-06"
+        }
+      ],
+      "order": 2,
+      "range": "4-6"
+    },
+    {
+      "explanation": "El niño le tocó la barba al señor del pesebre vivo. «Mamá», dijo, «este pica».",
+      "id": "2-juan1-joya-03",
+      "msg": {
+        "en": "\"a flesh-and-blood human being\"",
+        "es": "\"un ser humano de carne y hueso\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "2-juan1-nbla-07b"
+          ],
+          "verseId": "2-juan1-nbla-07"
+        }
+      ],
+      "order": 3,
+      "range": "7"
+    },
+    {
+      "explanation": "El curso prometía enseñar a nadar por internet en tres días. El abuelo se metió al río, le puso una mano debajo de la espalda, y se estuvo ahí todo enero.",
+      "id": "2-juan1-joya-04",
+      "msg": {
+        "en": "\"whoever stays with the teaching\"",
+        "es": "\"el que se queda con la enseñanza\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "2-juan1-nbla-09b"
+          ],
+          "verseId": "2-juan1-nbla-09"
+        }
+      ],
+      "order": 4,
+      "range": "8-9"
+    },
+    {
+      "explanation": "Escribió «estoy bien» y lo mandó. A las dos horas le estaban golpeando la puerta con una bolsa de pandebonos.",
+      "id": "2-juan1-joya-05",
+      "msg": {
+        "en": "\"have a heart-to-heart talk\"",
+        "es": "\"conversar de corazón a corazón\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "2-juan1-nbla-12b"
+          ],
+          "verseId": "2-juan1-nbla-12"
+        }
+      ],
+      "order": 5,
+      "range": "12-13"
+    }
+  ],
+  "meta": {
+    "book": "2 Juan",
+    "bookId": "2-juan",
+    "chapter": 1,
+    "studyId": "2-juan-1"
+  },
+  "msgBlocks": [
+    {
+      "editorialRange": "1-2",
+      "id": "2-juan1-msg-01",
+      "msg": {
+        "en": "My dear congregation, I, your pastor, love you in very truth. And I’m not alone—everyone who knows the Truth that has taken up permanent residence in us loves you.",
+        "es": "Querida congregación: yo, su pastor, los amo de verdad. Y no soy el único: los ama todo el que conoce la Verdad que se ha venido a vivir del todo en nosotros."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "2-juan1-nbla-01"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "2-juan1-nbla-02"
+        }
+      ],
+      "order": 1
+    },
+    {
+      "editorialRange": "3",
+      "id": "2-juan1-msg-02",
+      "msg": {
+        "en": "Let grace, mercy, and peace be with us in truth and love from God the Father and from Jesus Christ, Son of the Father!",
+        "es": "¡Que la gracia, la misericordia y la paz estén con nosotros en verdad y en amor, de parte de Dios el Padre y de Jesucristo, Hijo del Padre!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "2-juan1-nbla-03"
+        }
+      ],
+      "order": 2
+    },
+    {
+      "editorialRange": "4-6",
+      "id": "2-juan1-msg-03",
+      "msg": {
+        "en": "I can’t tell you how happy I am to learn that many members of your congregation are diligent in living out the Truth, exactly as commanded by the Father. But permit me a reminder, friends, and this is not a new commandment but simply a repetition of our original and basic charter: that we love each other. Love means following his commandments, and his unifying commandment is that you conduct your lives in love. This is the first thing you heard, and nothing has changed.",
+        "es": "No les puedo decir lo feliz que me hace saber que muchos miembros de su congregación viven con esmero la Verdad, tal como lo mandó el Padre. Pero permítanme un recordatorio, amigos, y este no es un mandamiento nuevo, sino simplemente la repetición de nuestra carta original y básica: que nos amemos unos a otros. Amar significa seguir Sus mandamientos, y el mandamiento que los une a todos es que vivan su vida en amor. Esto es lo primero que ustedes oyeron, y nada ha cambiado."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "2-juan1-nbla-04"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "2-juan1-nbla-05"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "2-juan1-nbla-06"
+        }
+      ],
+      "order": 3
+    },
+    {
+      "editorialRange": "7",
+      "id": "2-juan1-msg-04",
+      "msg": {
+        "en": "There are a lot of smooth-talking charlatans loose in the world who refuse to believe that Jesus Christ was truly human, a flesh-and-blood human being. Give them their true title: Deceiver! Antichrist!",
+        "es": "Andan sueltos por el mundo muchos charlatanes de palabra fácil que se niegan a creer que Jesucristo fue verdaderamente humano, un ser humano de carne y hueso. Denles su verdadero título: ¡Engañador! ¡Anticristo!"
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "2-juan1-nbla-07"
+        }
+      ],
+      "order": 4
+    },
+    {
+      "editorialRange": "8-9",
+      "id": "2-juan1-msg-05",
+      "msg": {
+        "en": "And be very careful around them so you don’t lose out on what we’ve worked so diligently in together; I want you to get every reward you have coming to you. Anyone who gets so progressive in his thinking that he walks out on the teaching of Christ, walks out on God. But whoever stays with the teaching, stays faithful to both the Father and the Son.",
+        "es": "Y tengan mucho cuidado cuando estén cerca de ellos, para que no pierdan aquello en lo que hemos trabajado juntos con tanto esmero; quiero que reciban toda la recompensa que les espera. Cualquiera que se vuelva tan avanzado en su manera de pensar que abandone la enseñanza de Cristo, abandona a Dios. Pero el que se queda con la enseñanza se mantiene fiel tanto al Padre como al Hijo."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "2-juan1-nbla-08"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "2-juan1-nbla-09"
+        }
+      ],
+      "order": 5
+    },
+    {
+      "editorialRange": "10-11",
+      "id": "2-juan1-msg-06",
+      "msg": {
+        "en": "If anyone shows up who doesn’t hold to this teaching, don’t invite him in and give him the run of the place. That would just give him a platform to perpetuate his evil ways, making you his partner.",
+        "es": "Si aparece alguien que no se atiene a esta enseñanza, no lo inviten a entrar ni lo dejen hacer y deshacer en la casa. Eso solo le daría una plataforma para seguir con sus malos caminos, y los haría a ustedes sus socios."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "2-juan1-nbla-10"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "2-juan1-nbla-11"
+        }
+      ],
+      "order": 6
+    },
+    {
+      "editorialRange": "12-13",
+      "id": "2-juan1-msg-07",
+      "msg": {
+        "en": "I have a lot more things to tell you, but I’d rather not use paper and ink. I hope to be there soon in person and have a heart-to-heart talk. That will be far more satisfying to both you and me. Everyone here in your sister congregation sends greetings.",
+        "es": "Tengo muchas cosas más que decirles, pero prefiero no usar papel y tinta. Espero estar allá pronto en persona y conversar de corazón a corazón. Eso será mucho más satisfactorio para ustedes y para mí. Todos aquí, en su congregación hermana, les mandan saludos."
+      },
+      "nblaRefs": [
+        {
+          "fullVerse": true,
+          "verseId": "2-juan1-nbla-12"
+        },
+        {
+          "fullVerse": true,
+          "verseId": "2-juan1-nbla-13"
+        }
+      ],
+      "order": 7
+    }
+  ],
+  "nblaVerses": [
+    {
+      "id": "2-juan1-nbla-01",
+      "number": 1,
+      "text": "El anciano a la señora escogida y a sus hijos, a quienes amo en verdad, y no solo yo, sino también todos los que conocen la verdad,"
+    },
+    {
+      "clauses": [
+        {
+          "id": "2-juan1-nbla-02a",
+          "order": 1,
+          "text": "a causa de"
+        },
+        {
+          "id": "2-juan1-nbla-02b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "la verdad que permanece en nosotros"
+        },
+        {
+          "id": "2-juan1-nbla-02c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "y que estará con nosotros para siempre:"
+        }
+      ],
+      "id": "2-juan1-nbla-02",
+      "number": 2
+    },
+    {
+      "id": "2-juan1-nbla-03",
+      "number": 3,
+      "text": "La gracia, la misericordia, y la paz estarán con nosotros, de Dios el Padre y de Jesucristo, Hijo del Padre, en verdad y amor."
+    },
+    {
+      "id": "2-juan1-nbla-04",
+      "number": 4,
+      "text": "Mucho me alegré al encontrar algunos de tus hijos andando en la verdad, tal como hemos recibido mandamiento del Padre."
+    },
+    {
+      "id": "2-juan1-nbla-05",
+      "number": 5,
+      "text": "Ahora te ruego, señora, no como escribiéndote un nuevo mandamiento, sino el que hemos tenido desde el principio, que nos amemos unos a otros."
+    },
+    {
+      "clauses": [
+        {
+          "id": "2-juan1-nbla-06a",
+          "order": 1,
+          "text": "Y este es el amor: que andemos conforme a Sus mandamientos. Este es el mandamiento"
+        },
+        {
+          "id": "2-juan1-nbla-06b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "tal como lo han oído desde el principio"
+        },
+        {
+          "id": "2-juan1-nbla-06c",
+          "order": 3,
+          "text": ", para que ustedes anden en él."
+        }
+      ],
+      "id": "2-juan1-nbla-06",
+      "number": 6
+    },
+    {
+      "clauses": [
+        {
+          "id": "2-juan1-nbla-07a",
+          "order": 1,
+          "text": "Pues muchos engañadores han salido al mundo que no confiesan que"
+        },
+        {
+          "id": "2-juan1-nbla-07b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "Jesucristo ha venido en carne"
+        },
+        {
+          "id": "2-juan1-nbla-07c",
+          "order": 3,
+          "text": ". Ese es el engañador y el anticristo."
+        }
+      ],
+      "id": "2-juan1-nbla-07",
+      "number": 7
+    },
+    {
+      "id": "2-juan1-nbla-08",
+      "number": 8,
+      "text": "Tengan ustedes cuidado para que no pierdan lo que hemos logrado, sino que reciban abundante recompensa."
+    },
+    {
+      "clauses": [
+        {
+          "id": "2-juan1-nbla-09a",
+          "order": 1,
+          "text": "Todo el que se desvía y no permanece en la enseñanza de Cristo, no tiene a Dios."
+        },
+        {
+          "id": "2-juan1-nbla-09b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "El que permanece en la enseñanza"
+        },
+        {
+          "id": "2-juan1-nbla-09c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "tiene tanto al Padre como al Hijo."
+        }
+      ],
+      "id": "2-juan1-nbla-09",
+      "number": 9
+    },
+    {
+      "id": "2-juan1-nbla-10",
+      "number": 10,
+      "text": "Si alguien viene a ustedes y no trae esta enseñanza, no lo reciban en casa, ni lo saluden,"
+    },
+    {
+      "id": "2-juan1-nbla-11",
+      "number": 11,
+      "text": "pues el que lo saluda participa en sus malas obras."
+    },
+    {
+      "clauses": [
+        {
+          "id": "2-juan1-nbla-12a",
+          "order": 1,
+          "text": "Aunque tengo muchas cosas que escribirles, no quiero hacerlo con papel y tinta, sino que espero ir a verlos y"
+        },
+        {
+          "id": "2-juan1-nbla-12b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "hablar con ustedes cara a cara"
+        },
+        {
+          "id": "2-juan1-nbla-12c",
+          "order": 3,
+          "text": ", para que su gozo sea completo."
+        }
+      ],
+      "id": "2-juan1-nbla-12",
+      "number": 12
+    },
+    {
+      "id": "2-juan1-nbla-13",
+      "number": 13,
+      "text": "Te saludan los hijos de tu hermana escogida."
+    }
+  ],
+  "schemaVersion": "1.0.0",
+  "sources": {
+    "msg": {
+      "id": "msg",
+      "name": "The Message",
+      "originalLanguage": "en",
+      "role": "editorial",
+      "translatedLanguage": "es"
+    },
+    "nbla": {
+      "id": "nbla",
+      "language": "es",
+      "name": "Nueva Biblia de las Américas",
+      "role": "canonical-reference"
+    }
+  }
+}

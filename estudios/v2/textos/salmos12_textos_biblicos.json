@@ -5,16 +5,16 @@
   ],
   "jewels": [
     {
-      "explanation": "La mentira puede convertirse en la lengua dominante de una comunidad. La NBLA fija la verdad al mostrar que cada persona habla falsedad con su prójimo; MSG vuelve visible esa normalización mediante la imagen de un idioma compartido. La expresión no significa que literalmente todas las personas mientan sin excepción, sino que describe una cultura donde el engaño se ha vuelto habitual.",
+      "explanation": "El vendedor le dijo que ese vestido la estaba esperando a ella desde hacía años. En la vitrina, al salir, vio cómo otro muchacho le ponía uno igual al maniquí. Tenían una caja llena.",
       "id": "salmos12-joya-01",
       "msg": {
-        "en": "\"Everyone talks in lie language;\"",
-        "es": "\"Todo el mundo habla el idioma de la mentira;\""
+        "en": "\"Lies slide off their oily lips\"",
+        "es": "\"las mentiras se deslizan por sus labios melosos\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos12-nbla-02a"
+            "salmos12-nbla-02b"
           ],
           "verseId": "salmos12-nbla-02"
         }
@@ -23,11 +23,11 @@
       "range": "1-2"
     },
     {
-      "explanation": "La arrogancia humana puede convertir el lenguaje en una pretensión de soberanía. La NBLA fija el desafío: quienes hablan así niegan que exista un señor sobre ellos; MSG hace visible esa ilusión al presentar los labios como administradores del mundo. La imagen no enseña que las palabras posean poder absoluto, sino que denuncia a quienes creen controlar la realidad mediante el discurso.",
+      "explanation": "El locutor le había vendido neveras a medio país. Una tarde trató de convencer a su nieta de tomarse el jarabe. Usó todas las voces que tenía. Ella le tapó la boca con la cuchara.",
       "id": "salmos12-joya-02",
       "msg": {
-        "en": "\"Our lips manage the world.\"",
-        "es": "\"Nuestros labios gobiernan el mundo».\""
+        "en": "\"We can talk anyone into anything!\"",
+        "es": "\"¡Podemos convencer a cualquiera de cualquier cosa!\""
       },
       "nblaRefs": [
         {
@@ -41,11 +41,11 @@
       "range": "3-4"
     },
     {
-      "explanation": "Dios no permanece indiferente ante el sufrimiento del afligido. La NBLA fija Su decisión de levantarse; MSG la vuelve inmediata mediante la expresión «Ya tuve suficiente; voy en camino». La expansión pastoral comunica urgencia, pero la conclusión teológica debe permanecer anclada en la promesa divina de intervenir y poner al vulnerable en seguridad.",
+      "explanation": "La profesora oyó un ruido chiquito detrás de los baños, en pleno recreo, con cuatrocientos niños gritando. Dejó el café encima de un muro. Cuando dobló la esquina ya iba remangada.",
       "id": "salmos12-joya-03",
       "msg": {
         "en": "\"I’ve had enough; I’m on my way\"",
-        "es": "\"«Ya tuve suficiente; voy en camino\""
+        "es": "\"Ya tuve suficiente; voy en camino\""
       },
       "nblaRefs": [
         {
@@ -59,16 +59,16 @@
       "range": "5"
     },
     {
-      "explanation": "La palabra de Dios es íntegra y confiable porque refleja Su carácter. La NBLA y MSG coinciden directamente en esta verdad; la imagen de la plata refinada subraya que no existe contaminación, doblez ni engaño en lo que Él dice. Esta pureza no autoriza a usar la Biblia como arma manipuladora, sino que llama a recibirla y comunicarla con la misma integridad.",
+      "explanation": "El abuelo casi no hablaba. En la boda de la nieta le pidieron unas palabras. Se paró, sacó un papel, lo leyó para sí, lo volvió a guardar. «Aquí estoy», dijo, y se sentó.",
       "id": "salmos12-joya-04",
       "msg": {
-        "en": "\"God’s words are pure words,\"",
-        "es": "\"Las palabras de Dios son palabras puras,\""
+        "en": "\"Pure silver words refined seven times\"",
+        "es": "\"como plata pura refinada siete veces\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos12-nbla-06a"
+            "salmos12-nbla-06b"
           ],
           "verseId": "salmos12-nbla-06"
         }
@@ -77,11 +77,11 @@
       "range": "6-8"
     },
     {
-      "explanation": "Dios preserva a Su pueblo en medio de una cultura saturada de engaño. La NBLA fija la acción protectora del SEÑOR; MSG identifica pastoralmente una de las amenazas concretas de las que se pide protección: las mentiras que acechan. El texto no promete inmunidad frente a todo engaño, sino la fidelidad de Dios para guardar a quienes dependen de Él.",
+      "explanation": "Le dijeron por teléfono que el hijo estaba preso y que mandara plata. Estaba temblando, con la cartera abierta, cuando el hijo entró por la puerta de atrás a pedirle un pan.",
       "id": "salmos12-joya-05",
       "msg": {
-        "en": "\"GOD, keep us safe from their lies,\"",
-        "es": "\"DIOS, mantennos a salvo de sus mentiras,\""
+        "en": "\"GOD, keep us safe from their lies\"",
+        "es": "\"DIOS, mantennos a salvo de sus mentiras\""
       },
       "nblaRefs": [
         {
@@ -196,7 +196,13 @@
           "id": "salmos12-nbla-02b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Hablan con labios lisonjeros y con doblez de corazón."
+          "text": "Hablan con labios lisonjeros"
+        },
+        {
+          "id": "salmos12-nbla-02c",
+          "order": 3,
+          "separatorBefore": " ",
+          "text": "y con doblez de corazón."
         }
       ],
       "id": "salmos12-nbla-02",
@@ -212,13 +218,17 @@
         {
           "id": "salmos12-nbla-04a",
           "order": 1,
-          "text": "A los que han dicho: «Con nuestra lengua prevaleceremos,"
+          "text": "A los que han dicho: «"
         },
         {
           "id": "salmos12-nbla-04b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Nuestros labios nos defienden; ¿quién es señor sobre nosotros?»."
+          "text": "Con nuestra lengua prevaleceremos"
+        },
+        {
+          "id": "salmos12-nbla-04c",
+          "order": 3,
+          "text": ",\nNuestros labios nos defienden; ¿quién es señor sobre nosotros?»."
         }
       ],
       "id": "salmos12-nbla-04",
@@ -235,13 +245,12 @@
           "id": "salmos12-nbla-05b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Me levantaré ahora», dice el SEÑOR;"
+          "text": "Me levantaré ahora"
         },
         {
           "id": "salmos12-nbla-05c",
           "order": 3,
-          "separatorBefore": " ",
-          "text": "«lo pondré en la seguridad que anhela»."
+          "text": "», dice el SEÑOR; «lo pondré en la seguridad que anhela»."
         }
       ],
       "id": "salmos12-nbla-05",
@@ -269,13 +278,12 @@
         {
           "id": "salmos12-nbla-07a",
           "order": 1,
-          "text": "Tú, SEÑOR, los guardarás;"
+          "text": "Tú, SEÑOR, los guardarás"
         },
         {
           "id": "salmos12-nbla-07b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "De esta generación los preservarás para siempre."
+          "text": ";\nDe esta generación los preservarás para siempre."
         }
       ],
       "id": "salmos12-nbla-07",

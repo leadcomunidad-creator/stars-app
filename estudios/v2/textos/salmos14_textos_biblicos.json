@@ -5,16 +5,16 @@
   ],
   "jewels": [
     {
-      "explanation": "La necedad bíblica consiste en excluir a Dios del centro moral de la vida. La NBLA fija esta verdad como una declaración del corazón; MSG la vuelve cotidiana mediante la idea de que Dios ya no está presente ni cuenta. El texto no reduce toda incredulidad intelectual a maldad consciente, sino que denuncia la orientación práctica que vive sin reconocer la autoridad de Dios.",
+      "explanation": "Los papás salieron un momento a la tienda. Cuando volvieron, los tres niños estaban saltando en la cama grande con los zapatos puestos. El papá se quitó los suyos y se subió.",
       "id": "salmos14-joya-01",
       "msg": {
-        "en": "\"God is gone.\"",
-        "es": "\"Dios ya no está».\""
+        "en": "\"God is gone\"",
+        "es": "\"Dios ya no está\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos14-nbla-01a"
+            "salmos14-nbla-01b"
           ],
           "verseId": "salmos14-nbla-01"
         }
@@ -23,16 +23,16 @@
       "range": "1"
     },
     {
-      "explanation": "Dios conoce plenamente la condición humana y busca a quienes lo entiendan y lo busquen. La NBLA establece Su mirada desde los cielos; MSG hace visible esa atención mediante la imagen de Dios asomándose para observar. La metáfora no limita Su omnisciencia, sino que comunica Su interés activo en lo que ocurre entre los seres humanos.",
+      "explanation": "Bajaron del helicóptero con una linterna a buscar en la nieve. Llevaban nueve horas. No gritaban «¿hay sobrevivientes?». Gritaban los nombres.",
       "id": "salmos14-joya-02",
       "msg": {
-        "en": "\"GOD sticks his head out of heaven.\"",
-        "es": "\"DIOS asoma la cabeza desde el cielo.\""
+        "en": "\"He’s looking for someone not stupid\"",
+        "es": "\"Busca a alguien que no sea insensato\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "salmos14-nbla-02a"
+            "salmos14-nbla-02b"
           ],
           "verseId": "salmos14-nbla-02"
         }
@@ -41,8 +41,26 @@
       "range": "2"
     },
     {
-      "explanation": "El pecado deshumaniza al prójimo y lo convierte en objeto de consumo. La NBLA fija la denuncia mediante la imagen de devorar al pueblo como pan; MSG la actualiza como una comida rápida consumida sin detenerse. La comparación no condena un tipo de alimento, sino la prisa indiferente con que el opresor utiliza y desecha personas.",
+      "explanation": "En el aeropuerto un señor empezó a hacer fila frente a una puerta cerrada. A la media hora había sesenta personas detrás. El primero estaba esperando a que le trajeran un café.",
       "id": "salmos14-joya-03",
+      "msg": {
+        "en": "\"The ninety and nine follow their fellow\"",
+        "es": "\"Las noventa y nueve siguen a otra igual que ellas\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "salmos14-nbla-03a"
+          ],
+          "verseId": "salmos14-nbla-03"
+        }
+      ],
+      "order": 3,
+      "range": "3"
+    },
+    {
+      "explanation": "El doctor atendía a uno cada seis minutos. Una viejita le trajo un tamal, lo puso encima del teclado y le dijo que comiera, que estaba muy flaco. Él no se acordaba de haberla visto. Era la sexta vez.",
+      "id": "salmos14-joya-04",
       "msg": {
         "en": "\"Treating people like a fast-food meal\"",
         "es": "\"tratando a la gente como una comida rápida\""
@@ -55,33 +73,15 @@
           "verseId": "salmos14-nbla-04"
         }
       ],
-      "order": 3,
+      "order": 4,
       "range": "4"
     },
     {
-      "explanation": "Dios no abandona al afligido frente a quienes se burlan de su esperanza. La NBLA fija la verdad al declarar que el SEÑOR es su refugio; MSG vuelve visible Su solidaridad al decir que se pone del lado de las víctimas. La expresión no autoriza a identificar automáticamente como justa toda causa que se presente como victimizada, sino que debe leerse dentro del examen y la justicia de Dios.",
-      "id": "salmos14-joya-04",
-      "msg": {
-        "en": "\"God takes the side of victims.\"",
-        "es": "\"Dios se pone del lado de las víctimas.\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "salmos14-nbla-06b"
-          ],
-          "verseId": "salmos14-nbla-06"
-        }
-      ],
-      "order": 4,
-      "range": "5-6"
-    },
-    {
-      "explanation": "La salvación de Dios cambia el rumbo de un pueblo que no puede restaurarse por sí mismo. La NBLA fija la obra como restauración realizada por el SEÑOR; MSG la expresa como darle la vuelta a la vida. La frase no promete que toda circunstancia individual cambiará de inmediato, sino que Dios es capaz de rescatar, reordenar y devolver el gozo a Su pueblo.",
+      "explanation": "El primer día sin muletas, el abuelo les quitó el lazo a las nietas. Dio un solo salto. Las niñas contaron «¡uno!» y pidieron que lo repitiera.",
       "id": "salmos14-joya-05",
       "msg": {
-        "en": "\"GOD turns life around.\"",
-        "es": "\"DIOS le da la vuelta a la vida.\""
+        "en": "\"Turned-around Jacob skips rope\"",
+        "es": "\"Jacob, restaurado, salta la cuerda\""
       },
       "nblaRefs": [
         {
@@ -203,13 +203,17 @@
         {
           "id": "salmos14-nbla-01a",
           "order": 1,
-          "text": "El necio ha dicho en su corazón: «No hay Dios»."
+          "text": "El necio ha dicho en su corazón: «"
         },
         {
           "id": "salmos14-nbla-01b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Todos se han corrompido, han cometido hechos abominables;\nNo hay quien haga el bien."
+          "text": "No hay Dios"
+        },
+        {
+          "id": "salmos14-nbla-01c",
+          "order": 3,
+          "text": "».\nTodos se han corrompido, han cometido hechos abominables;\nNo hay quien haga el bien."
         }
       ],
       "id": "salmos14-nbla-01",
@@ -226,16 +230,32 @@
           "id": "salmos14-nbla-02b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Para ver si hay alguien que entienda,\nAlguien que busque a Dios."
+          "text": "Para ver si hay alguien que entienda"
+        },
+        {
+          "id": "salmos14-nbla-02c",
+          "order": 3,
+          "text": ",\nAlguien que busque a Dios."
         }
       ],
       "id": "salmos14-nbla-02",
       "number": 2
     },
     {
+      "clauses": [
+        {
+          "id": "salmos14-nbla-03a",
+          "order": 1,
+          "text": "Pero todos se han desviado"
+        },
+        {
+          "id": "salmos14-nbla-03b",
+          "order": 2,
+          "text": ", a una se han corrompido;\nNo hay quien haga el bien, no hay ni siquiera uno."
+        }
+      ],
       "id": "salmos14-nbla-03",
-      "number": 3,
-      "text": "Pero todos se han desviado, a una se han corrompido;\nNo hay quien haga el bien, no hay ni siquiera uno."
+      "number": 3
     },
     {
       "clauses": [
@@ -248,13 +268,12 @@
           "id": "salmos14-nbla-04b",
           "order": 2,
           "separatorBefore": "\n",
-          "text": "Que devoran a mi pueblo como si comieran pan,"
+          "text": "Que devoran a mi pueblo como si comieran pan"
         },
         {
           "id": "salmos14-nbla-04c",
           "order": 3,
-          "separatorBefore": "\n",
-          "text": "Y no invocan al SEÑOR?"
+          "text": ",\nY no invocan al SEÑOR?"
         }
       ],
       "id": "salmos14-nbla-04",
@@ -266,38 +285,20 @@
       "text": "Allí están temblando de miedo,\nPues Dios está con la generación justa."
     },
     {
-      "clauses": [
-        {
-          "id": "salmos14-nbla-06a",
-          "order": 1,
-          "text": "Del consejo del afligido ustedes se burlarían,"
-        },
-        {
-          "id": "salmos14-nbla-06b",
-          "order": 2,
-          "separatorBefore": "\n",
-          "text": "Pero el SEÑOR es su refugio."
-        }
-      ],
       "id": "salmos14-nbla-06",
-      "number": 6
+      "number": 6,
+      "text": "Del consejo del afligido ustedes se burlarían,\nPero el SEÑOR es su refugio."
     },
     {
       "clauses": [
         {
           "id": "salmos14-nbla-07a",
           "order": 1,
-          "text": "¡Oh, si de Sión saliera la salvación de Israel!"
+          "text": "¡Oh, si de Sión saliera la salvación de Israel!\nCuando el SEÑOR restaure a Su pueblo cautivo,"
         },
         {
           "id": "salmos14-nbla-07b",
           "order": 2,
-          "separatorBefore": "\n",
-          "text": "Cuando el SEÑOR restaure a Su pueblo cautivo,"
-        },
-        {
-          "id": "salmos14-nbla-07c",
-          "order": 3,
           "separatorBefore": "\n",
           "text": "Se regocijará Jacob y se alegrará Israel."
         }

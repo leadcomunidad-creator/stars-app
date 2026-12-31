@@ -5,124 +5,92 @@
   ],
   "jewels": [
     {
-      "explanation": "Jonatán no suaviza el peligro para proteger la imagen familiar. Nombra la intención de Saúl y entrega a David información que puede salvarle la vida. El amor de pacto dice la verdad a tiempo, incluso cuando esa verdad expone el pecado de alguien cercano.",
+      "explanation": "En la reunión iban a echar al celador por dormirse. Una señora se paró y leyó una lista: la fuga de gas, el gato, la noche del parto. Eran catorce cosas.",
       "id": "1samuel19-joya-01",
       "msg": {
-        "en": "\"But because Jonathan treasured David, he went and warned him: “My father is looking for a way to kill you.\"",
-        "es": "\"Mi padre busca la manera de matarte\""
+        "en": "\"just look at all the good he has done!\"",
+        "es": "\"¡Mira todo el bien que ha realizado!\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "1samuel19-nbla-02a"
+            "1samuel19-nbla-04b"
           ],
-          "verseId": "1samuel19-nbla-02"
-        }
-      ],
-      "order": 1,
-      "range": "1-3"
-    },
-    {
-      "explanation": "Los celos de Saúl han reducido a David a amenaza. Jonatán recupera el panorama completo y obliga a recordar el bien. La defensa de una persona injustamente acusada puede comenzar restituyendo hechos que el relato dominante decidió olvidar.",
-      "id": "1samuel19-joya-02",
-      "msg": {
-        "en": "\"And just look at all the good he has done!\"",
-        "es": "\"Mira todo el bien que ha realizado\""
-      },
-      "nblaRefs": [
-        {
-          "fullVerse": true,
           "verseId": "1samuel19-nbla-04"
         }
       ],
-      "order": 2,
+      "order": 1,
       "range": "4-5"
     },
     {
-      "explanation": "Jonatán lleva la conversación desde conveniencia hasta responsabilidad delante de Dios. Matar a David no sería una decisión política desafortunada, sino pecado contra sangre inocente. La claridad moral ayuda a romper el lenguaje que normaliza daño.",
-      "id": "1samuel19-joya-03",
+      "explanation": "La vecina corrió la nevera, que tapaba una puerta vieja entre las dos casas. Llevaba años con el pasador engrasado. «Pasen», dijo, «y no prendan la luz».",
+      "id": "1samuel19-joya-02",
       "msg": {
-        "en": "\"So why would you even think of sinning against an innocent person, killing David for no reason whatever?”\"",
-        "es": "\"Por qué pensarías siquiera en pecar contra una persona inocente\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "1samuel19-nbla-05b"
-          ],
-          "verseId": "1samuel19-nbla-05"
-        }
-      ],
-      "order": 3,
-      "range": "4-5"
-    },
-    {
-      "explanation": "La frase parece anunciar restauración, pero el siguiente ataque revela su fragilidad. Volver a rutinas conocidas no prueba que la raíz haya cambiado. La apariencia de normalidad puede convivir con un peligro que solo está esperando otro desencadenante.",
-      "id": "1samuel19-joya-04",
-      "msg": {
-        "en": "\"Then he brought David back to Saul and everything was as it was before.\"",
-        "es": "\"todo volvió a ser como antes\""
-      },
-      "nblaRefs": [
-        {
-          "clauseIds": [
-            "1samuel19-nbla-07b"
-          ],
-          "verseId": "1samuel19-nbla-07"
-        }
-      ],
-      "order": 4,
-      "range": "7"
-    },
-    {
-      "explanation": "Mical entiende que el tiempo importa. No responde a una amenaza mortal con abstracciones; ayuda a David a salir. La protección puede requerir decisiones inmediatas antes de que todas las preguntas relacionales y morales encuentren respuesta.",
-      "id": "1samuel19-joya-05",
-      "msg": {
-        "en": "\"Quickly now—make your escape tonight.\"",
-        "es": "\"Rápido, escapa esta noche\""
+        "en": "\"She let him out of a window, and he made his escape\"",
+        "es": "\"Lo bajó por una ventana y David huyó\""
       },
       "nblaRefs": [
         {
           "fullVerse": true,
-          "verseId": "1samuel19-nbla-11"
+          "verseId": "1samuel19-nbla-12"
         }
       ],
-      "order": 5,
-      "range": "11-14"
+      "order": 2,
+      "range": "11-12"
     },
     {
-      "explanation": "David llega ante Samuel y narra la historia completa. Contar a una persona confiable rompe el aislamiento que la persecución busca producir. El testimonio permite recibir acompañamiento, discernir el patrón y construir un refugio con otros.",
-      "id": "1samuel19-joya-06",
+      "explanation": "El inspector levantó la cobija con mucho cuidado. Había dos almohadas, una escoba y un papel que decía: «Ya vamos por Pereira».",
+      "id": "1samuel19-joya-03",
       "msg": {
-        "en": "\"David made good his escape and went to Samuel at Ramah and told him everything Saul had done to him.\"",
+        "en": "\"all they found in the bed was the dummy god with its goat-hair wig!\"",
+        "es": "\"lo único que encontraron en la cama fue el ídolo doméstico con su peluca de pelo de cabra\""
+      },
+      "nblaRefs": [
+        {
+          "clauseIds": [
+            "1samuel19-nbla-16b"
+          ],
+          "verseId": "1samuel19-nbla-16"
+        }
+      ],
+      "order": 3,
+      "range": "16"
+    },
+    {
+      "explanation": "Dijo que era una visita de cinco minutos. La abuela apagó la novela, puso a hervir más agua y bajó dos pocillos.",
+      "id": "1samuel19-joya-04",
+      "msg": {
+        "en": "\"told him everything Saul had done to him\"",
         "es": "\"le contó todo lo que Saúl le había hecho\""
       },
       "nblaRefs": [
         {
           "clauseIds": [
-            "1samuel19-nbla-18a"
+            "1samuel19-nbla-18b"
           ],
           "verseId": "1samuel19-nbla-18"
         }
       ],
-      "order": 6,
+      "order": 4,
       "range": "18"
     },
     {
-      "explanation": "Saúl llega para capturar y termina detenido por la misma presencia que capacita a los profetas. El Espíritu no está bajo control del rey ni de sus mensajeros. Dios puede atravesar la voluntad hostil de una persona y frustrar su acción sin depender de su cooperación.",
-      "id": "1samuel19-joya-07",
+      "explanation": "Venía a cobrar el arriendo atrasado y los encontró cantándole el cumpleaños a la abuela. Le pusieron un gorrito. Se acordó del recibo en la casa.",
+      "id": "1samuel19-joya-05",
       "msg": {
-        "en": "\"As he headed out for Naioth in Ramah, the Spirit of God was on him, too.\"",
-        "es": "\"el Espíritu de Dios vino también sobre él\""
+        "en": "\"Before they knew it, the Spirit of God was on them, too\"",
+        "es": "\"Antes de darse cuenta, el Espíritu de Dios vino también sobre ellos\""
       },
       "nblaRefs": [
         {
-          "fullVerse": true,
-          "verseId": "1samuel19-nbla-23"
+          "clauseIds": [
+            "1samuel19-nbla-20b"
+          ],
+          "verseId": "1samuel19-nbla-20"
         }
       ],
-      "order": 7,
-      "range": "23-24"
+      "order": 5,
+      "range": "19-21"
     }
   ],
   "meta": {
@@ -390,21 +358,9 @@
       "text": "Saúl les dijo a su hijo Jonatán y a todos sus siervos que dieran muerte a David; pero Jonatán, hijo de Saúl, apreciaba grandemente a David."
     },
     {
-      "clauses": [
-        {
-          "id": "1samuel19-nbla-02a",
-          "order": 1,
-          "text": "Así que Jonatán le avisó a David: «Saúl mi padre procura matarte."
-        },
-        {
-          "id": "1samuel19-nbla-02b",
-          "order": 2,
-          "separatorBefore": " ",
-          "text": "Ahora pues, te ruego que estés alerta por la mañana, y permanezcas en un lugar secreto y te escondas."
-        }
-      ],
       "id": "1samuel19-nbla-02",
-      "number": 2
+      "number": 2,
+      "text": "Así que Jonatán le avisó a David: «Saúl mi padre procura matarte. Ahora pues, te ruego que estés alerta por la mañana, y permanezcas en un lugar secreto y te escondas."
     },
     {
       "id": "1samuel19-nbla-03",
@@ -412,26 +368,26 @@
       "text": "Yo saldré y me pondré al lado de mi padre en el campo donde tú te encuentres, y hablaré con mi padre de ti. Si descubro algo, te avisaré»."
     },
     {
-      "id": "1samuel19-nbla-04",
-      "number": 4,
-      "text": "Entonces Jonatán habló bien de David a Saúl su padre, y le dijo: «No peque el rey contra David su siervo, puesto que él no ha pecado contra usted, y puesto que sus hechos han sido de mucho beneficio para usted."
-    },
-    {
       "clauses": [
         {
-          "id": "1samuel19-nbla-05a",
+          "id": "1samuel19-nbla-04a",
           "order": 1,
-          "text": "Porque puso su vida en peligro e hirió al filisteo, y el SEÑOR trajo una gran liberación a todo Israel; usted lo vio y se regocijó."
+          "text": "Entonces Jonatán habló bien de David a Saúl su padre, y le dijo: «No peque el rey contra David su siervo, puesto que él no ha pecado contra usted, y puesto que"
         },
         {
-          "id": "1samuel19-nbla-05b",
+          "id": "1samuel19-nbla-04b",
           "order": 2,
           "separatorBefore": " ",
-          "text": "¿Por qué, pues, pecará contra sangre inocente, dando muerte a David sin causa?»."
+          "text": "sus hechos han sido de mucho beneficio para usted."
         }
       ],
+      "id": "1samuel19-nbla-04",
+      "number": 4
+    },
+    {
       "id": "1samuel19-nbla-05",
-      "number": 5
+      "number": 5,
+      "text": "Porque puso su vida en peligro e hirió al filisteo, y el SEÑOR trajo una gran liberación a todo Israel; usted lo vio y se regocijó. ¿Por qué, pues, pecará contra sangre inocente, dando muerte a David sin causa?»."
     },
     {
       "id": "1samuel19-nbla-06",
@@ -439,21 +395,9 @@
       "text": "Y escuchó Saúl la voz de Jonatán, y juró: «Vive el SEÑOR que no morirá»."
     },
     {
-      "clauses": [
-        {
-          "id": "1samuel19-nbla-07a",
-          "order": 1,
-          "text": "Entonces Jonatán llamó a David y le comunicó todas estas palabras."
-        },
-        {
-          "id": "1samuel19-nbla-07b",
-          "order": 2,
-          "separatorBefore": " ",
-          "text": "Y Jonatán llevó a David ante Saúl, y estuvo en su presencia como antes."
-        }
-      ],
       "id": "1samuel19-nbla-07",
-      "number": 7
+      "number": 7,
+      "text": "Entonces Jonatán llamó a David y le comunicó todas estas palabras. Y Jonatán llevó a David ante Saúl, y estuvo en su presencia como antes."
     },
     {
       "id": "1samuel19-nbla-08",
@@ -496,9 +440,21 @@
       "text": "Pero Saúl envió a los mensajeros a ver a David, diciéndoles: «Tráiganmelo en la cama, para que yo lo mate»."
     },
     {
+      "clauses": [
+        {
+          "id": "1samuel19-nbla-16a",
+          "order": 1,
+          "text": "Cuando los mensajeros entraron, vieron que"
+        },
+        {
+          "id": "1samuel19-nbla-16b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "el ídolo doméstico era lo que estaba sobre la cama con la almohada de pelo de cabra en su cabecera."
+        }
+      ],
       "id": "1samuel19-nbla-16",
-      "number": 16,
-      "text": "Cuando los mensajeros entraron, vieron que el ídolo doméstico era lo que estaba sobre la cama con la almohada de pelo de cabra en su cabecera."
+      "number": 16
     },
     {
       "id": "1samuel19-nbla-17",
@@ -510,13 +466,18 @@
         {
           "id": "1samuel19-nbla-18a",
           "order": 1,
-          "text": "Huyó, pues, David y escapó, y fue a donde estaba Samuel en Ramá, y le contó todo lo que Saúl le había hecho."
+          "text": "Huyó, pues, David y escapó, y fue a donde estaba Samuel en Ramá, y"
         },
         {
           "id": "1samuel19-nbla-18b",
           "order": 2,
           "separatorBefore": " ",
-          "text": "Y David y Samuel fueron y se quedaron en Naiot."
+          "text": "le contó todo lo que Saúl le había hecho"
+        },
+        {
+          "id": "1samuel19-nbla-18c",
+          "order": 3,
+          "text": ". Y David y Samuel fueron y se quedaron en Naiot."
         }
       ],
       "id": "1samuel19-nbla-18",
@@ -528,9 +489,21 @@
       "text": "Y se le informó a Saúl: «David está en Naiot, en Ramá»."
     },
     {
+      "clauses": [
+        {
+          "id": "1samuel19-nbla-20a",
+          "order": 1,
+          "text": "Así que Saúl envió mensajeros para llevarse a David, pero cuando vieron al grupo de los profetas profetizando, y a Samuel de pie presidiéndolos,"
+        },
+        {
+          "id": "1samuel19-nbla-20b",
+          "order": 2,
+          "separatorBefore": " ",
+          "text": "el Espíritu de Dios vino sobre los mensajeros de Saúl, y ellos también profetizaron."
+        }
+      ],
       "id": "1samuel19-nbla-20",
-      "number": 20,
-      "text": "Así que Saúl envió mensajeros para llevarse a David, pero cuando vieron al grupo de los profetas profetizando, y a Samuel de pie presidiéndolos, el Espíritu de Dios vino sobre los mensajeros de Saúl, y ellos también profetizaron."
+      "number": 20
     },
     {
       "id": "1samuel19-nbla-21",

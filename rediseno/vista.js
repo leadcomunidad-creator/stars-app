@@ -18,7 +18,7 @@
   const CC = ['c-silencio', 'c-texto', 'c-analisis', 'c-reflexion', 'c-siembra'];
   const PP_IDS = ['metodo', 'capitulo', 'versiculo', 'tema', 'tracker'];
   const PROF_ALL = PP_IDS.concat(['estudio', 'trackerFull', 'lector', 'intro', 'estaciones', 'verRes', 'libro']);
-  const LIST_IDS = ['hoy', 'estudio', 'metodo', 'capitulo', 'versiculo', 'tema', 'tracker', 'musica'];
+  const LIST_IDS = ['hoy', 'estudio', 'metodo', 'capitulo', 'versiculo', 'tema', 'tracker', 'musica', 'donaciones'];
   const DIAS = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
   const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
   const PLAYLISTS = [
@@ -616,9 +616,9 @@
      con la voz grabada de STARS (Algieba; desde el 21 dic 2026 solo esta voz, decisión de Juan del 15-12). Cada audio se
      reconoce por la huella de su texto; si un párrafo no tiene audio, lo lee la voz del celular. */
   const VOZ_STARS = 'Algieba';
-  // PRUEBA (30 dic 2026, Juan): el 23 de diciembre suena con la voz gratis de Google, completo y con enlaces, SOLO en la
-  // cuenta de Juan. Los demás siguen oyendo la voz aprobada. Al decidir, quitar vozDelDia y la carpeta AlgiebaGratis.
-  const vozDelDia = () => (window.ADMIN_MODE && g(() => getTodayKey(), '') === '2026-12-23' ? 'AlgiebaGratis' : VOZ_STARS);
+  // 30 dic 2026 (Juan): desde el 1 de enero de 2027 STARS suena con la voz gratis de Google (carpeta AlgiebaGratis), con
+  // conexiones y saludo sin nombre. Los días anteriores conservan la voz de siempre. El 23-12 es la prueba, solo para Juan.
+  const vozDelDia = () => { const k = g(() => getTodayKey(), ''); return k >= '2027-01-01' || (window.ADMIN_MODE && k === '2026-12-23') ? 'AlgiebaGratis' : VOZ_STARS; };
   const VOZ_DIR = '/audio-voz/';
   let vozIdx = null, vozAudio = null;
   function cargarIndiceVoz() {
@@ -706,6 +706,9 @@
     const fn = (desde) => {
       const conIndice = typeof desde === 'number';
       if (!conIndice && st.speak === clave) { callarVoz(); pintar(); return; }
+      // Si la lectura anterior pasó sola a The Message, ▶ vuelve a empezar en la NBLA (30 dic 2026).
+      if (clave === 'texto' && !conIndice && st.verSola && st.ver === 'msg') { st.ver = 'nbla'; pintar(); }
+      if (clave === 'texto') st.verSola = false;
       const crudo = textoFn();
       const partes = Array.isArray(crudo) ? crudo : [{ t: crudo }];
       // Para preparar los audios de la semana: entrega los textos tal como se leen, sin hablar.
@@ -1440,6 +1443,11 @@
     };
     go.profundizar = () => ir('profundizar', { pfDesde: STEP_IDS.indexOf(st.screen) >= 0 ? st.screen : (st.screen === 'profundizar' ? st.pfDesde : (st.screen === 'completo' ? 'completo' : 'hoy')) });
     go.video = () => ir('video', { vidDesde: st.screen });
+    // La Constelación (31 dic 2026): «Donaciones» para todos; al confirmarse la donación, la misma pestaña es «Constelación».
+    const cst = !isA && st.sesion === 'juan' ? window.STARS_CST : null;
+    if (cst) { cst.conectar({ pintar: pintar, config: () => ir('config'), nombre: () => (nombreVer.indexOf("@") > 0 ? nombreVer.split("@")[0] : nombreVer) }); g(() => cst.cuenta(window.FB && window.FB.uid && window.FB.uid())); }
+    go.donaciones = () => { cst.inicio(); ir('donaciones'); };
+    go.donRenovar = () => { cst.avisoTocar(); ir('donaciones'); };
     go.pin = abrirDiario;
     go.diario = abrirDiario;
     go.landing = () => CUENTA27.cerrar('#6CC0C4', () => cerrarSesion());
@@ -1465,7 +1473,11 @@
     ['silencio', 'texto', 'analisis', 'reflexion', 'siembra', 'completo', 'profundizar', 'frase', 'racha', 'guardados', 'novedades', 'rifa',
       'trackerFull', 'lector', 'intro', 'estaciones', 'pin', 'diario', 'config', 'verRes', 'libro', 'metodoVacio'].forEach((k) => { m[k] = mainId === k; });
     const diaIds = ['hoy', 'completo', 'profundizar', 'frase', 'racha', 'guardados', 'novedades', 'rifa', 'pin', 'diario', 'config'].concat(STEP_IDS);
-    const nav = { diario: diaIds.indexOf(screen) >= 0 ? 'on' : '', profundo: PROF_ALL.indexOf(screen) >= 0 ? 'on' : '', musica: screen === 'musica' ? 'on' : '' };
+    const nav = { diario: diaIds.indexOf(screen) >= 0 ? 'on' : '', profundo: PROF_ALL.indexOf(screen) >= 0 ? 'on' : '', musica: screen === 'musica' ? 'on' : '',
+      don: screen === 'donaciones' ? 'on' : '', hayDon: Boolean(cst), donN: cst && cst.activa() ? 'Constelación' : 'Donaciones', cuatro: cst ? 'cuatro' : '' };
+    v.don = Boolean(cst) && screen === 'donaciones';
+    v.ws = !v.don;
+    const tuyo = cst ? cst.color() : '';
 
     /* día */
     const d = datosDia();
@@ -1523,7 +1535,7 @@
     const partesCol = (v) => {
       const els = colVoz(v);
       if (!els.length) return [];
-      const antes = () => { const e = colVoz(v)[0]; if (e && !e.getClientRects().length && st.ver !== v) { st.ver = v; pintar(); } };
+      const antes = () => { const e = colVoz(v)[0]; if (e && !e.getClientRects().length && st.ver !== v) { st.ver = v; st.verSola = v === 'msg'; pintar(); } };
       const rotulo = () => document.querySelector('.textostep .col-' + v + ' > .label');
       const anuncio = { t: d.ref + ', ' + (v === 'msg' ? 'The Message' : 'NBLA') + '.', el: rotulo, antes: antes, ver: v };
       return [anuncio].concat(els.map((e, k) => ({ t: textoVoz(e), el: () => colVoz(v)[k] || null, antes: antes, ver: v })));
@@ -1716,7 +1728,7 @@
 
     return Object.assign({
       /* marco */
-      frameCls: 'frame ' + (isA ? 'a ' : 'b ') + dev, theme: theme, tema: isA ? tema : '',
+      frameCls: 'frame ' + (isA ? 'a ' : 'b ') + dev + (v.don ? cst.marco() : '') + (tuyo ? ' tuyo' : ''), frameTuyo: tuyo ? '--tuyo:' + tuyo : '', donMonta: (el) => cst.montar(el), donAviso: Boolean(cst) && cst.aviso(), theme: theme, tema: isA ? tema : '',
       v: v, L: L, lmo: lmo, m: m, go: go, nav: nav,
       ppEntry: leftMode === 'estudio', ppMode: leftMode !== 'estudio',
       wsCls: isList ? 'show-left' : 'show-main',
@@ -1929,7 +1941,7 @@
   function novedades(destinoCap, verVideo) {
     const modal = document.getElementById('novedades-modal');
     const txt = (sel, el) => ((el || modal) && (el || modal).querySelector(sel) ? (el || modal).querySelector(sel).textContent.replace(/\s+/g, ' ').trim() : '');
-    const items = modal ? Array.from(modal.querySelectorAll('.novedades-item')).map((it, i) => {
+    const items = modal ? Array.from(modal.querySelectorAll('.novedades-item')).map((it, i, todos) => {
       const t = txt('.novedades-item-title', it);
       const p = txt('.novedades-item-copy', it);
       // Cada aviso según su título: pregunta, estudio, video o soporte (los tres últimos con botón).
@@ -1939,7 +1951,7 @@
       if (/problemas con la app|soporte/i.test(t)) { pick = () => abrir(SOPORTE); wa = true; }
       else if (cap) { pick = destinoCap; btn = 'Estudiar ' + cap[1]; }
       else if (/cómo funciona/i.test(t + ' ' + p)) { pick = verVideo; btn = 'Ver cómo funciona'; }
-      return { t: t, p: p, n: String(i + 1).padStart(2, '0'), cc: CC[(i + 3) % 5], sz: i === 0 ? 'tall' : (i === 2 ? 'wide' : ''), na: 'n' + Math.min(i + 1, 4), pick: pick,
+      return { t: t, p: p, n: String(i + 1).padStart(2, '0'), cc: CC[(i + 3) % 5], sz: i === 0 ? 'tall' : (i === 2 || (i > 2 && i === todos.length - 1 && todos.length % 2 === 0) ? 'wide' : ''), na: 'n' + Math.min(i + 1, 4), pick: pick,
         preg: preg, card: !preg, btn: btn, wa: wa };
     }) : [];
     const dato = (n) => (modal && modal.getAttribute('data-' + n)) || '';
@@ -1990,7 +2002,9 @@
     if (expActual() === 'moderna') return 'hoy';
     if (!pref('stars_rd_video', '')) { setPref('stars_rd_video', hoyReal()); st.vidDesde = 'inicio'; return 'video'; }
     const vistas = g(() => novedadesRachaYaVistas(), true);
-    if (!vistas && pref('stars_rd_video', '') !== hoyReal() && sessionStorage.getItem('stars_rd_nov') !== '1') {
+    // Las Novedades con fecha de inicio (data-desde) no salen solas ni quedan vistas antes de ese día (31 dic 2026).
+    const desdeNov = g(() => document.getElementById('novedades-modal').getAttribute('data-desde'), '') || '';
+    if (!vistas && hoyReal() >= desdeNov && pref('stars_rd_video', '') !== hoyReal() && sessionStorage.getItem('stars_rd_nov') !== '1') {
       try { sessionStorage.setItem('stars_rd_nov', '1'); } catch (_) { /* nada */ }
       g(() => window.FB.setNovedadesRachaVista());
       return 'novedades';
@@ -2694,6 +2708,12 @@
         if (st.screen === 'landing') { abreDesde = Date.now(); abrirEstrella(2); }
         const falta = (QUIETO ? 300 : st.abre === 2 ? 3400 : 3150) - (Date.now() - abreDesde);
         cruza = setTimeout(() => {
+          // Bienvenida del 2027 (31 dic 2026): los colores tapan el cielo y el inicio queda listo debajo.
+          if (!alEntrar && window.BIENV27 && BIENV27.toca()) {
+            BIENV27.abrir(g(() => valores().hola, '').replace(/^Hola,? ?|\.$/g, ''));
+            cruza = setTimeout(() => { cruza = 0; st.abre = 0; ir(tocaElegir() ? 'elegir' : pantallaInicial()); }, QUIETO ? 60 : 1150);
+            return;
+          }
           cruza = 0; despedir(); st.abre = 0;
           ir(tocaElegir() ? 'elegir' : pantallaInicial());
           if (alEntrar) { const abrir = alEntrar; alEntrar = null; abrir(); }
