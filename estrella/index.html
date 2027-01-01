@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Una estrella para ti · STARS</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1B2145">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="STARS">
+<meta property="og:title" content="Una estrella para ti">
+<meta property="og:description" content="Alguien encendió una estrella para ti en STARS.">
+<meta property="og:url" content="https://starsmsgapp.netlify.app/estrella/">
+<meta property="og:image" content="https://starsmsgapp.netlify.app/icons/tarjeta-estrella-v1.jpg">
+<link rel="icon" href="/icons/favicon-32-v4.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Outfit:wght@600&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}html,body{height:100%}body{background:#1B2145;color:#F2EDE4;font:600 19px/1.25 Outfit,system-ui,sans-serif;overflow:hidden}
+main{position:relative;min-height:100%;height:100%;display:flex;flex-direction:column;padding:calc(22px + env(safe-area-inset-top,0px)) 24px calc(24px + env(safe-area-inset-bottom,0px));overflow:hidden auto}
+h1{font:800 clamp(44px,13.4vw,108px)/.98 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.045em;text-wrap:balance;position:relative;overflow-wrap:break-word}
+.cielo{flex:1 1 260px;min-height:220px;position:relative;margin:0 -24px 10px}.cielo svg{position:absolute;inset:0;width:100%;height:100%}
+.go{display:flex;align-items:center;justify-content:center;width:100%;max-width:560px;min-height:62px;margin-top:26px;border:0;border-radius:99px;background:var(--c);color:#1B2145;font:600 19px/1 Outfit,system-ui,sans-serif;cursor:pointer;text-decoration:none;flex:none;position:relative}
+.go:focus-visible{outline:3px solid currentColor;outline-offset:4px}.ver{background:var(--c);color:#1B2145}.ver .go{background:#1B2145;color:#F2EDE4}.ver h1+h1{font-size:clamp(36px,10.6vw,84px);margin:8px 0 18px}.ver p{position:relative;margin-bottom:6px}.ver .texto{margin-top:auto;position:relative}
+.fondo{position:absolute;width:min(96vw,720px);height:min(96vw,720px);right:-26%;top:-6%;transform:rotate(12deg);color:#F2EDE4;opacity:.36;overflow:visible}
+.gr{transform-box:fill-box;transform-origin:center;animation:nace 1.2s cubic-bezier(.2,.8,.2,1) both}@keyframes nace{from{transform:scale(0) rotate(-72deg)}}
+@media (min-width:700px){main{padding-left:64px;padding-right:64px}.cielo{margin:0 -64px 10px}}@media (max-height:520px){h1{font-size:44px}.cielo{min-height:130px}}
+@media (prefers-reduced-motion:reduce){.gr{animation:none}}
+</style>
+</head>
+<body>
+<script src="verdades.js?v=1"></script>
+<script>
+(function () {
+  'use strict';
+  var V = window.STARS_VERDADES, h = location.hash.slice(1).split('/'), de = function (t) { try { return V.nombre(decodeURIComponent(t || '')).trim(); } catch (_) { return ''; } };
+  var para = de(h[0]), quien = de(h[1]), v = V.lista[/^\d+$/.test(h[2] || '') ? Number(h[2]) : -1], c = V.colores[/^\d$/.test(h[3] || '') ? Number(h[3]) : 0] || V.colores[0];
+  if (!para || !v) { location.replace('/'); return; }
+  var P = '<path d="M-13-287C-52-243-100-160-100-95C-100-82-97-72-93-62C-88-118-62-152-38-192C-20-222-10-250-11-280Q-11-290-13-287Z"/><path d="M19-283C38-252 66-205 88-160C40-153 2-128-20-100C-40-75-44-52-51-32C-64-52-62-88-46-124C-28-162-2-188 9-222C15-243 15-262 17-280Q17-286 19-283Z"/>';
+  var E = '<symbol id="e" viewBox="-320 -332 640 640" overflow="visible"><g fill="currentColor" stroke="currentColor" stroke-width="17" stroke-linejoin="round">' + [0, 72, 144, 216, 288].map(function (a) { return '<g transform="rotate(' + a + ')">' + P + '</g>'; }).join('') + '</g></symbol>';
+  var esc = function (t) { return t.replace(/[&<>"]/g, function (x) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[x]; }); };
+  document.documentElement.style.setProperty('--c', c);
+  var m = document.createElement('main'); document.body.appendChild(m);
+  m.innerHTML = '<div class="cielo" aria-hidden="true"></div><h1>' + esc(para) + ', ' + (quien ? esc(quien) + ' encendió' : 'encendieron') + ' una estrella para ti.</h1><button class="go" type="button">Abrirla</button>';
+  function cielo() {
+    var k = m.querySelector('.cielo'); if (!k) return;
+    var W = k.clientWidth, A = k.clientHeight, r = Math.min(W * .36, A * .36, 210), s = 7, az = function () { s = s * 16807 % 2147483647; return s / 2147483647; }, Q = [], o = '', e = W > 700 ? 1.6 : 1;
+    for (var i = 0; i < 90; i += 1) for (var j = 0; j < 60; j += 1) { var q = [10, 6.5, 4.2][i % 3] * e, x = q + 8 + az() * (W - 2 * q - 16), y = q + az() * (A - 2 * q); if (Math.hypot(x - W / 2, y - A / 2) < r * 1.1 + q + 8 || Q.some(function (p) { return Math.hypot(p[0] - x, p[1] - y) < p[2] + q + 10 * e; })) continue; Q.push([x, y, q]); break; }
+    var u = function (x, y, q, a) { return '<use href="#e" x="' + (x - q * 1.067) + '" y="' + (y - q * 1.107) + '" width="' + q * 2.133 + '" height="' + q * 2.133 + '"' + (a || '') + '/>'; };
+    Q.forEach(function (p) { o += u(p[0], p[1], p[2]); });
+    k.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + A + '">' + E + o + u(W / 2, A / 2, r, ' class="gr" style="color:' + c + '"') + '</svg>';
+  }
+  cielo(); var t = 0; addEventListener('resize', function () { clearTimeout(t); t = setTimeout(cielo, 120); });
+  m.querySelector('.go').onclick = function () {
+    document.body.style.background = c; document.querySelector('meta[name=theme-color]').content = c; m.className = 'ver';
+    m.innerHTML = '<svg class="fondo" viewBox="-320 -332 640 640" aria-hidden="true">' + E + '<use href="#e" x="-320" y="-332" width="640" height="640"/></svg><div class="texto"><h1 tabindex="-1">' + esc(para) + ',</h1><h1>' + esc(V.tras(v[0])) + '</h1><p>' + v[1] + '</p>' + (quien ? '<p>De ' + esc(quien) + '</p>' : '') + '</div><a class="go" href="/">Conocer STARS</a>';
+    m.querySelector('h1').focus({ preventScroll: true });
+  };
+})();
+</script>
+</body>
+</html>

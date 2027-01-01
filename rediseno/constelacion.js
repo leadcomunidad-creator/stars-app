@@ -11,17 +11,18 @@
   const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
   const DIAS = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
   const COLORES = [['Turquesa', '#6CC0C4'], ['Verde', '#A3CC74'], ['Mostaza', '#E6B24C'], ['Lila', '#98A3E6'], ['Coral', '#FF7F57']];
-  const VALORES = [20000, 50000, 100000];
+  const VALORES = [20000, 50000, 100000], MINIMO = 20000; // mínimo: Juan, 1 ene 2027
   const PETALO = '<path d="M-13-287C-52-243-100-160-100-95C-100-82-97-72-93-62C-88-118-62-152-38-192C-20-222-10-250-11-280Q-11-290-13-287Z"/><path d="M19-283C38-252 66-205 88-160C40-153 2-128-20-100C-40-75-44-52-51-32C-64-52-62-88-46-124C-28-162-2-188 9-222C15-243 15-262 17-280Q17-286 19-283Z"/>';
   const ESTRELLA = '<symbol id="cst-e" viewBox="-320 -332 640 640" overflow="visible"><g fill="currentColor" stroke="currentColor" stroke-width="17" stroke-linejoin="round">' + [0, 72, 144, 216, 288].map((a) => '<g transform="rotate(' + a + ')">' + PETALO + '</g>').join('') + '</g></symbol>';
 
-  const H = { uid: '', huella: '', est: null, host: null, pintar: () => {}, config: () => {}, nombre: () => '', vista: '', firma: '', don: null, dia: null, mes: 0, sem: null };
+  const H = { uid: '', huella: '', est: null, host: null, pintar: () => {}, config: () => {}, nombre: () => '', vista: '', firma: '', don: null, dia: null, mes: 0, sem: null, im: null, re: null, no: null, n: 0 };
   const esc = (s) => String(s === undefined || s === null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const cop = (n) => '$' + Number(n).toLocaleString('es-CO').replace(/,/g, '.');
   const leer = (k, d) => { try { return JSON.parse(localStorage.getItem('stars_cst_' + k + '_' + H.uid)) || d; } catch (_) { return d; } };
   const guardar = (k, v) => { try { localStorage.setItem('stars_cst_' + k + '_' + H.uid, JSON.stringify(v)); } catch (_) { /* sin almacenamiento */ } };
   const hasta = () => (H.est && H.est.hasta ? new Date(H.est.hasta) : null);
-  const activa = () => Boolean(hasta() && hasta() > new Date());
+  // La cuenta de Juan entra siempre a la zona, sin donar (Juan, 1-ene). No se le pone fecha.
+  const activa = () => Boolean(window.ADMIN_MODE || (hasta() && hasta() > new Date()));
   const faltan = () => (hasta() ? (hasta() - Date.now()) / 864e5 : 0);
   const fechaTxt = () => { const h = hasta(); return h ? 'Hasta el ' + h.getDate() + ' de ' + MESES[h.getMonth()] : ''; };
   const mensual = () => Boolean(H.est && H.est.cada === 'Cada mes');
@@ -44,7 +45,7 @@
         const antes = JSON.stringify(H.est);
         H.est = { hasta: r.hasta, pendiente: r.pendiente, cada: r.cada, valor: r.valor };
         guardar('estado', H.est);
-        if (r.pendiente || activa()) { if (H.don && H.don.paso === 'enviado') H.don = null; }
+        if (r.pendiente || activa()) { if (H.don && H.don.paso === 'enviado' && H.vista !== 'donar') H.don = null; }
         if (antes !== JSON.stringify(H.est)) H.pintar();
       }
     } catch (_) { /* sin señal: queda lo último que se supo */ }
@@ -87,6 +88,8 @@
       const k = Math.min(caj[2] / 298, caj[3] / 210) * (ancho ? 1.1 : 1);
       DON_P.forEach((p) => P.push([caj[0] + (p[0] - 40) / 298 * caj[2], caj[1] + (p[1] - 52) / 210 * caj[3], p[2] * Math.min(k, 1.9)]));
       DON_L.forEach((l) => L.push([P[l[0]], P[l[1]]]));
+    } else if (tipo === 'noche') { // solo la estrella, en el centro (la muestra que le gustó a Juan)
+      const w = ancho ? W - 580 : W; grande = [w / 2, A / 2 + (ancho ? 0 : 14), Math.min(w * .37, A * .36)];
     } else {
       const v = CST[ancho ? 'd' : (W >= 600 ? 't' : (W / A > 1.08 ? 's' : 'm'))];
       const k = Math.min(W / v[0], A / v[1]), ox = W - v[0] * k, oy = (A - v[1] * k) / 2;
@@ -127,6 +130,7 @@
     if (!H.don) {
       const p = leer('datos', {}), v = (H.est && H.est.valor) || 50000;
       H.don = Object.assign({ paso: 'valor', cada: 'Cada mes', valor: v, otro: VALORES.indexOf(v) < 0, nombre: '', whatsapp: '', id: '' }, p);
+      if (H.don.paso === 'pagar' && !(H.don.valor >= MINIMO)) H.don.paso = 'datos';
     }
     return H.don;
   }
@@ -139,7 +143,7 @@
   const pDatos = () => { const d = donacion(); return cab('Donaciones') + '<form class="cst-hoja" data-f="datos" novalidate><h1>¿Quién enciende esta estrella?</h1><label>Nombre y apellido<input id="cst-n" autocomplete="name" maxlength="80" value="' + esc(d.nombre) + '"></label><label>WhatsApp<input id="cst-w" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" value="' + esc(d.whatsapp) + '"></label><p class="cst-et">Tu donación</p>' +
       '<div class="cst-seg" role="group" aria-label="Cada cuánto">' + ['Cada mes', 'Una vez'].map((c) => '<button type="button" data-a="cada" data-v="' + c + '" aria-pressed="' + (d.cada === c) + '">' + c + '</button>').join('') + '</div>' +
       '<div class="cst-ch" role="group" aria-label="Valor">' + VALORES.map((v) => '<button type="button" data-a="valor" data-v="' + v + '" aria-pressed="' + (!d.otro && d.valor === v) + '">' + cop(v) + '</button>').join('') +
-      (d.otro ? '<input id="cst-otro" inputmode="numeric" autocomplete="off" aria-label="Otro valor" placeholder="$" value="' + (d.valor ? cop(d.valor) : '') + '">' : '<button type="button" data-a="otro" aria-pressed="false">Otro valor</button>') + '</div>' +
+      (d.otro ? '<input id="cst-otro" inputmode="numeric" autocomplete="off" aria-label="Otro valor, desde ' + cop(MINIMO) + '" placeholder="Desde ' + cop(MINIMO) + '" value="' + (d.valor ? cop(d.valor) : '') + '">' : '<button type="button" data-a="otro" aria-pressed="false">Otro valor</button>') + '</div>' +
       '<p class="cst-mal" role="alert" hidden></p><button class="cst-go">Continuar</button></form>'; };
   const pPagar = () => {
     const d = donacion(), f = (t, n, b) => '<div class="cst-cu"><span><small>' + t + '</small><b>' + n + '</b></span>' + b + '</div>';
@@ -148,11 +152,32 @@
       f('Tarjeta y otros medios', 'En línea', '<a href="' + LINEA + '" target="_blank" rel="noopener noreferrer">Abrir</a>') + '</div>' +
       '<label class="cst-adj"><span id="cst-fn">Adjuntar comprobante</span><input id="cst-f" type="file" accept="image/jpeg,image/png,application/pdf"></label><p class="cst-mal" role="alert" hidden></p><button class="cst-go">Enviar</button></form>';
   };
-  const pEspera = () => cab('') + '<div class="cst-cielo" data-cielo="don"></div><div class="cst-fo" data-libre><h1>Tu estrella está por encenderse</h1><p class="cst-ze">Apenas confirmemos tu donación,<br>se abre tu zona.</p></div>';
-  const pCielo = () => cab('') + '<div class="cst-cielo" data-cielo="cst"></div><h1 class="cst-nom" data-libre><span>' + esc(H.nombre()) + '</span></h1><p class="cst-ha" data-libre>' + fechaTxt() + (faltan() <= 7 && !H.est.pendiente ? ' <button type="button" data-a="renovar">Renovar</button>' : '') + '</p>' +
-    '<div class="cst-nb"><div class="cst-dd">' + [['nuevo', 'Lo nuevo,<br>primero'], ['mes', 'Tu resumen<br>del mes'], ['colores', 'Tus<br>colores'], ['libros', '5% menos<br>en libros']].map((b) => '<button type="button" data-a="ver" data-v="' + b[0] + '">' + b[1] + '</button>').join('') + '</div></div>';
+  // 1 ene 2027 (Juan): quien ya donó le avisa a él por WhatsApp, con el mensaje escrito. Es el celular que recibe los avisos.
+  const AVISO_WA = '573173708570';
+  function avisarWa() {
+    const d = Object.assign({}, leer('datos', {}), H.est && H.est.valor ? { valor: H.est.valor, cada: H.est.cada } : {}), sigue = activa() && !window.ADMIN_MODE;
+    const t = 'Hola. ' + (sigue ? 'Renové mi estrella en La Constelación de STARS.' : 'Encendí una estrella en La Constelación de STARS. Quedo pendiente de mi activación.')
+      + (d.nombre || H.nombre() ? '\nSoy ' + (d.nombre || H.nombre()) + '.' : '') + (d.valor ? '\nMi donación: ' + cop(d.valor) + (d.cada ? ', ' + String(d.cada).toLowerCase() : '') + '.' : '');
+    return 'https://wa.me/' + AVISO_WA + '?text=' + encodeURIComponent(t);
+  }
+  const pEspera = () => { const s = activa(); return cab(s ? 'Constelación' : '') + '<div class="cst-cielo" data-cielo="don"></div><div class="cst-fo" data-libre><h1>' + (s ? 'Gracias por seguir encendiendo estrellas' : 'Tu estrella está por encenderse') + '</h1><p class="cst-ze">' + (s ? 'Ya recibimos tu comprobante.' : 'Avísanos y la encendemos.') + '</p><a class="cst-go cst-wa" href="' + esc(avisarWa()) + '" target="_blank" rel="noopener">Avisar por WhatsApp</a></div>'; };
+  // Lo que oye solo quien dona: a los demás se les invita, sin cerrarles la lectura.
+  function invitar(ir) {
+    const antes = document.activeElement, e = document.createElement('div'); e.className = 'cst-inv';
+    const espera = Boolean(H.est && H.est.pendiente);
+    e.innerHTML = '<div role="dialog" aria-modal="true" aria-labelledby="cst-inv-h"><svg viewBox="-320 -332 640 640" aria-hidden="true">' + ESTRELLA + '<use href="#cst-e" x="-320" y="-332" width="640" height="640"/></svg><h2 id="cst-inv-h">' + (espera ? 'Tu estrella está por encenderse. Con ella se enciende esta voz.' : 'Esta voz se enciende con tu estrella.') + '</h2><p>' + (espera ? 'Apenas la activemos, el capítulo te espera.' : 'Cada donación pone en voz un capítulo más, para que alguien lo escuche.') + '</p><button type="button" class="cst-go" data-i="si">' + (espera ? 'Ver mi estrella' : 'Encender mi estrella') + '</button><button type="button" class="cst-i2" data-i="no">Seguir leyendo</button></div>';
+    const fin = () => { document.removeEventListener('keydown', tec); e.remove(); if (antes && antes.focus) antes.focus(); };
+    const tec = (k) => { if (k.key === 'Escape') fin(); if (k.key === 'Tab') { const b = [...e.querySelectorAll('button')]; k.preventDefault(); b[document.activeElement === b[0] ? 1 : 0].focus(); } };
+    e.addEventListener('click', (k) => { const b = k.target.closest('[data-i]'); if (k.target === e || b) { fin(); if (b && b.dataset.i === 'si' && ir) ir(); } });
+    document.addEventListener('keydown', tec); document.body.appendChild(e); e.querySelector('button').focus();
+  }
+  const SIMBOLO = '<svg width="0" height="0" class="cst-sy" aria-hidden="true">' + ESTRELLA + '</svg>';
+  const icono = '<svg viewBox="-320 -332 640 640" aria-hidden="true"><use href="#cst-e" x="-320" y="-332" width="640" height="640"/></svg>';
+  const ZONA = [['cieloMes', 'Tu cielo', '#6CC0C4'], ['regalo', 'Regala una estrella', '#98A3E6'], ['dormir', 'Antes de dormir', '#E6B24C'], ['crear', 'Crea una imagen', '#FF7F57'], ['nuevo', 'Los próximos 7 días', ''], ['libros', '5% menos en libros', '']];
+  const pCielo = () => cab('') + '<div class="cst-cielo" data-cielo="cst"></div><h1 class="cst-nom" data-libre><span>' + esc(H.nombre()) + '</span></h1><div class="cst-ha" data-libre><span>' + fechaTxt() + '</span>' + (hasta() && faltan() <= 7 && !H.est.pendiente ? '<button type="button" data-a="renovar">Renovar</button>' : '') + '<button type="button" class="cst-co" data-a="ver" data-v="colores">' + icono + 'Tu color</button></div>' +
+    '<div class="cst-nb"><div class="cst-dd">' + ZONA.map((z) => '<button type="button" data-a="ver" data-v="' + z[0] + '"' + (z[2] ? ' style="--c:' + z[2] + '"' : ' class="li"') + '>' + z[1] + '</button>').join('') + '</div></div>';
 
-  /* Lo nuevo, primero: los Pasos Diarios de los siete días que vienen. Se leen aquí; no cuentan para la racha. */
+  /* Los próximos 7 días (antes «Lo nuevo, primero»; Juan, 1-ene: no se entendía): los Pasos Diarios de los siete días que vienen. Se leen aquí; no cuentan para la racha. */
   const clave = (f) => f.getFullYear() + '-' + String(f.getMonth() + 1).padStart(2, '0') + '-' + String(f.getDate()).padStart(2, '0');
   async function cargarSemana() {
     const dias = [], hoy = new Date(), sem = {};
@@ -166,40 +191,249 @@
   }
   const refDe = (d) => esc(String(d.versiculo || '').replace(/\s*\((NBLA|MSG)\)\s*$/i, '').replace(/^Salmos /, 'Salmo '));
   function pNuevo() {
-    if (!H.sem) { cargarSemana(); return cab('Constelación') + '<div class="cst-hoja"><h1>Lo nuevo, primero</h1></div>'; }
-    return cab('Constelación') + '<div class="cst-hoja"><h1>Lo nuevo, primero</h1><div class="cst-li">' + (H.sem.map((x, i) => '<button type="button" data-a="dia" data-v="' + i + '"><small>' + DIAS[x.f.getDay()] + ' ' + x.f.getDate() + ' de ' + MESES[x.f.getMonth()] + '</small><b>' + esc(x.d.titulo) + '</b><span>' + refDe(x.d) + '</span></button>').join('') || '<p class="cst-ze">Vuelve pronto.</p>') + '</div></div>';
+    if (!H.sem) { cargarSemana(); return cab('Constelación') + '<div class="cst-hoja"><h1>Los próximos 7 días</h1></div>'; }
+    return cab('Constelación') + '<div class="cst-hoja"><h1>Los próximos 7 días</h1><div class="cst-li">' + (H.sem.map((x, i) => '<button type="button" data-a="dia" data-v="' + i + '"><small>' + (x.f.getDate() === new Date(Date.now() + 864e5).getDate() ? 'Mañana' : DIAS[x.f.getDay()] + ' ' + x.f.getDate()) + '</small><b>' + esc(x.d.titulo) + '</b><span>' + refDe(x.d) + '</span></button>').join('') || '<p class="cst-ze">Vuelve pronto.</p>') + '</div></div>';
   }
   function pDia() {
     const x = H.sem[H.dia], d = x.d, ps = (t) => [].concat(t || []).join('\n').split(/\n+/).map((s) => s.trim()).filter(Boolean).map((s) => '<p>' + esc(s) + '</p>').join('');
     const nb = d.texto_ntv || {}, ms = d.texto_msg || {}, txt = (v) => (typeof v === 'string' ? v : v.texto || v.cuerpo || '');
     const parte = (t, c) => (c ? '<h2>' + t + '</h2>' + c : '');
-    return cab('Lo nuevo') + '<article class="cst-hoja cst-lee"><small>' + DIAS[x.f.getDay()] + ' ' + x.f.getDate() + ' de ' + MESES[x.f.getMonth()] + '</small><h1>' + esc(d.titulo) + '</h1><p class="cst-ze">' + refDe(d) + '</p>' +
+    return cab('Los próximos 7 días') + '<article class="cst-hoja cst-lee"><small>' + DIAS[x.f.getDay()] + ' ' + x.f.getDate() + ' de ' + MESES[x.f.getMonth()] + '</small><h1>' + esc(d.titulo) + '</h1><p class="cst-ze">' + refDe(d) + '</p>' +
       parte('Texto', (ps(txt(nb)) ? '<small>' + esc(nb.ref || 'NBLA') + '</small>' + ps(txt(nb)) : '') + (ps(txt(ms)) ? '<small>' + esc(ms.ref || 'The Message') + '</small>' + ps(txt(ms)) : '')) + parte('Análisis', ps(d.analisis)) + parte('Reflexión', ps(d.reflexion)) + parte('Sembrar', ps(d.sembrar)) + '</article>';
   }
-  /* Tu resumen del mes: cada día completo es una estrella encendida. */
-  function pMes() {
-    const hoy = new Date(), m = new Date(hoy.getFullYear(), hoy.getMonth() + H.mes, 1, 12), total = new Date(m.getFullYear(), m.getMonth() + 1, 0).getDate();
-    let n = 0, re = 0, si = 0, dd = '';
-    for (let i = 1; i <= total; i += 1) {
-      const k = clave(new Date(m.getFullYear(), m.getMonth(), i, 12)), ok = Boolean(isDayComplete(k));
-      if (ok) n += 1;
-      if (String(window.FB.getReflexion(k) || '').trim()) re += 1;
-      if (String(window.FB.getSembrar(k) || '').trim()) si += 1;
-      dd += '<span class="' + (ok ? 'si' : '') + '" role="img" aria-label="' + i + (ok ? ', completo' : '') + '"><svg viewBox="-320 -332 640 640"><use href="#cst-e" x="-320" y="-332" width="640" height="640"/></svg><i>' + i + '</i></span>';
-    }
-    const mes = MESES[m.getMonth()], c = (x, a, b) => '<div><b>' + x + '</b><span>' + (x === 1 ? a : b) + '</span></div>';
-    return cab('Constelación') + '<div class="cst-hoja"><svg width="0" height="0" class="cst-sy" aria-hidden="true">' + ESTRELLA + '</svg><div class="cst-mm"><button type="button" data-a="mes" data-v="-1" aria-label="Mes anterior">‹</button><h1>' + mes.charAt(0).toUpperCase() + mes.slice(1) + '</h1><button type="button" data-a="mes" data-v="1" aria-label="Mes siguiente"' + (H.mes >= 0 ? ' disabled' : '') + '>›</button></div><div class="cst-ds">' + dd + '</div><div class="cst-nn">' + c(n, 'día completo', 'días completos') + c(re, 'reflexión', 'reflexiones') + c(si, 'siembra', 'siembras') + '</div></div>';
+  /* ── Tu cielo (Juan, 1-ene): cada día completo enciende una estrella y entre todas forman un dibujo, uno por mes.
+     Se encienden en orden, sin huecos: si la persona faltó un día, el dibujo sigue entero. ── */
+  const FIG = [
+    [[46, 302, 85, 353, 135, 383, 195, 391, 255, 383, 305, 353, 344, 302, 195, 302, 46, 302], [195, 302, 195, 247, 195, 28, 55, 247, 195, 247, 335, 247, 195, 28], [92, 442, 160, 450, 230, 450, 298, 442]],   // barca
+    [[75, 430, 75, 190, 40, 190, 195, 50, 350, 190, 315, 190, 315, 430, 230, 430, 230, 310, 160, 310, 160, 430, 75, 430], [75, 190, 315, 190]],   // casa
+    [[95, 440, 195, 440, 295, 440], [195, 440, 195, 300, 110, 235, 60, 170, 90, 90, 195, 40, 300, 90, 330, 170, 280, 235, 195, 300], [195, 300, 195, 185, 110, 235], [195, 185, 280, 235]],   // árbol
+    [[70, 400, 320, 400, 320, 340, 70, 340, 70, 400], [70, 340, 45, 130, 130, 240, 195, 80, 260, 240, 345, 130, 320, 340]],   // corona
+    [[90, 420, 90, 110, 135, 55, 185, 75, 235, 100, 290, 65, 335, 130, 285, 420, 235, 420, 185, 420, 135, 420, 90, 420], [135, 55, 135, 420], [185, 75, 185, 420], [235, 100, 235, 420]],   // arpa
+    [[320, 240, 275, 165, 195, 135, 110, 165, 50, 240, 110, 315, 195, 345, 275, 315, 320, 240, 370, 170, 370, 310, 320, 240], [60, 420, 145, 432, 230, 420, 315, 432], [60, 60, 145, 48, 230, 60, 315, 48]],   // pez
+    [[195, 110, 160, 72, 195, 34, 230, 72, 195, 110, 195, 170, 195, 420, 120, 395, 70, 330, 60, 260, 25, 310], [105, 170, 195, 170, 285, 170], [195, 420, 270, 395, 320, 330, 330, 260, 365, 310], [230, 72, 300, 50, 350, 95]],   // ancla
+    [[120, 430, 195, 430, 270, 430], [195, 430, 195, 310, 195, 220, 195, 80], [45, 80, 60, 200, 115, 280, 195, 310, 275, 280, 330, 200, 345, 80], [120, 80, 130, 170, 195, 220, 260, 170, 270, 80]],   // candelabro
+    [[80, 70, 310, 70, 295, 180, 250, 250, 195, 270, 140, 250, 95, 180, 80, 70], [95, 180, 195, 165, 295, 180], [195, 270, 195, 430], [110, 430, 195, 430, 280, 430]],   // copa
+    [[150, 110, 240, 110, 290, 170, 290, 380, 100, 380, 100, 170, 150, 110, 150, 60, 195, 30, 240, 60, 240, 110], [100, 380, 75, 435, 315, 435, 290, 380], [195, 335, 160, 275, 195, 205, 230, 275, 195, 335]],   // lámpara
+    [[285, 240, 273, 285, 240, 318, 195, 330, 150, 318, 117, 285, 105, 240, 117, 195, 150, 162, 195, 150, 240, 162, 273, 195, 285, 240], [195, 105, 195, 35], [195, 375, 195, 445], [330, 240, 375, 240], [60, 240, 15, 240], [290, 145, 335, 100], [100, 145, 55, 100], [290, 335, 335, 380], [100, 335, 55, 380]],   // sol
+    [[195, 25, 225, 160, 345, 190, 225, 220, 195, 440, 165, 220, 45, 190, 165, 160, 195, 25], [165, 160, 95, 90], [225, 160, 295, 90], [165, 220, 95, 290], [225, 220, 295, 290]]   // estrella de Belén
+  ];
+  function figura(m, total) {
+    const ps = [], id = {}, lados = [], sg = [];
+    FIG[m].forEach((t) => { for (let i = 0; i < t.length; i += 2) { const k = t[i] + ',' + t[i + 1]; if (!(k in id)) id[k] = -1; if (i) sg.push({ a: [t[i - 2], t[i - 1]], b: [t[i], t[i + 1]], n: 0, l: lejos(t[i - 2], t[i - 1], t[i], t[i + 1]) }); } });
+    for (let f = total - Object.keys(id).length; f > 0; f -= 1) sg.reduce((x, y) => (y.l / (y.n + 1) > x.l / (x.n + 1) ? y : x)).n += 1;
+    const pon = (p) => { const k = p[0] + ',' + p[1]; if (!(id[k] >= 0)) { id[k] = ps.length; ps.push(p); } return id[k]; };
+    sg.forEach((s) => { let u = pon(s.a); for (let i = 1; i <= s.n + 1; i += 1) { const q = i / (s.n + 1), v = i > s.n ? pon(s.b) : pon([s.a[0] + (s.b[0] - s.a[0]) * q, s.a[1] + (s.b[1] - s.a[1]) * q]); lados.push([u, v]); u = v; } });
+    return { ps: ps, lados: lados };
   }
-  const pColores = () => cab('Constelación') + '<div class="cst-hoja"><h1>Tus colores</h1><div class="cst-cc">' + COLORES.map((c) => '<button type="button" data-a="color" data-v="' + c[1] + '" style="--c:' + c[1] + '" aria-pressed="' + ((color() || COLORES[0][1]) === c[1]) + '"><svg viewBox="-320 -332 640 640" aria-hidden="true">' + ESTRELLA + '<use href="#cst-e" x="-320" y="-332" width="640" height="640"/></svg>' + c[0] + '</button>').join('') + '</div></div>';
+  const mesDe = () => { const h = new Date(); return new Date(h.getFullYear(), h.getMonth() + H.mes, 1, 12); };
+  function completos(m) {
+    const r = [], n = new Date(m.getFullYear(), m.getMonth() + 1, 0).getDate();
+    for (let i = 1; i <= n; i += 1) { const k = clave(new Date(m.getFullYear(), m.getMonth(), i, 12)); if (isDayComplete(k)) r.push(k); }
+    return { k: r, n: n };
+  }
+  const fechaDe = (k) => new Date(k + 'T12:00:00');
+  const larga = (k) => { const f = fechaDe(k); return DIAS[f.getDay()] + ' ' + f.getDate() + ' de ' + MESES[f.getMonth()]; };
+  // Lo que se dibuja sale de aquí, en la pantalla y en la imagen que se descarga.
+  function trazar(W, A, tocable) {
+    const m = mesDe(), c = completos(m), F = figura(m.getMonth(), c.n), k = Math.min(W / 400, A / 490), ox = (W - 390 * k) / 2, oy = (A - 480 * k) / 2;
+    const P = F.ps.map((p, i) => [ox + p[0] * k, oy + p[1] * k, [13, 16, 12, 14][i % 4] * k]), n = c.k.length, az = azar(m.getMonth() + 21), Q = [];
+    [[9, 9], [6, 14], [4, 16]].forEach((g) => { const r = g[0] * k; for (let i = 0; i < Math.round(g[1] * Math.min(3, W * A / (390 * 480 * k * k))); i += 1) for (let j = 0; j < 90; j += 1) { const x = r + 4 + az() * (W - 2 * r - 8), y = r + 4 + az() * (A - 2 * r - 8); if (P.some((p) => lejos(x, y, p[0], p[1]) < r + 25 * k) || Q.some((p) => lejos(x, y, p[0], p[1]) < r + p[2] + 9 * k) || F.lados.some((l) => aLinea(x, y, P[l[0]], P[l[1]]) < r + 8 * k)) continue; Q.push([x, y, r]); break; } });
+    P.forEach((p, i) => { P.forEach((q, j) => { if (i !== j) p[2] = Math.min(p[2], lejos(p[0], p[1], q[0], q[1]) * .44); }); });
+    const ln = F.lados.filter((l) => l[0] < n && l[1] < n).map((l) => { const a = P[l[0]], b = P[l[1]], d = lejos(a[0], a[1], b[0], b[1]), s = Math.min(19 * k, d * .36), ux = (b[0] - a[0]) / d * s, uy = (b[1] - a[1]) / d * s; return [a[0] + ux, a[1] + uy, b[0] - ux, b[1] - uy]; });
+    return { k: k, P: P, n: n, Q: Q, ln: ln, c: c };
+  }
+  function pintarFigura(caja) {
+    const W = caja.clientWidth, A = caja.clientHeight, toca = caja.dataset.figura === 'toca';
+    if (!W || !A) return;
+    const t = trazar(W, A), f = (x) => x.toFixed(1);
+    caja.innerHTML = '<svg width="' + W + '" height="' + A + '" viewBox="0 0 ' + W + ' ' + A + '"' + (toca ? '' : ' aria-hidden="true"') + '>' + ESTRELLA + '<g stroke="currentColor" stroke-width="' + f(2.5 * t.k) + '">' + t.ln.map((l) => '<line x1="' + f(l[0]) + '" y1="' + f(l[1]) + '" x2="' + f(l[2]) + '" y2="' + f(l[3]) + '"/>').join('') + '</g>' + t.Q.map((p) => una(p[0], p[1], p[2])).join('') +
+      t.P.map((p, i) => (i >= t.n ? '<circle class="pt" cx="' + f(p[0]) + '" cy="' + f(p[1]) + '" r="' + f(3.5 * t.k) + '"/>' : toca ? '<g data-a="estrella" data-v="' + t.c.k[i] + '" role="button" tabindex="0" aria-label="' + larga(t.c.k[i]) + '"><circle cx="' + f(p[0]) + '" cy="' + f(p[1]) + '" r="' + f(23 * t.k) + '" fill="transparent"/>' + una(p[0], p[1], p[2]) + '</g>' : una(p[0], p[1], p[2]))).join('') + '</svg>';
+  }
+  const nomMes = (m) => { const s = MESES[m.getMonth()]; return s.charAt(0).toUpperCase() + s.slice(1); };
+  function pCieloMes() {
+    const m = mesDe(), n = completos(m).k.length;
+    return cab('Constelación') + '<div class="cst-fig" data-figura="toca"></div><div class="cst-pie"><div class="cst-mm"><button type="button" data-a="mes" data-v="-1" aria-label="Mes anterior">‹</button><h1>' + nomMes(m) + '</h1><button type="button" data-a="mes" data-v="1" aria-label="Mes siguiente"' + (H.mes >= 0 ? ' disabled' : '') + '>›</button></div><p class="cst-ze">' + (n ? n + (n === 1 ? ' estrella encendida' : ' estrellas encendidas') : 'Tu primera estrella te espera') + '</p>' + (n ? '<button type="button" class="cst-go" data-a="ver" data-v="micielo">Descargar mi cielo</button>' : '') + '</div>';
+  }
+  const pMiCielo = () => { const m = mesDe(); return cab('Tu cielo') + '<div class="cst-fig" data-figura="ver"></div><div class="cst-pie"><h1 class="cst-nom"><span>' + esc(H.nombre()) + '</span></h1><p class="cst-ze">' + nomMes(m) + ' de ' + m.getFullYear() + '</p><div class="cst-bs">' + botones() + '</div></div>'; };
+
+  /* ── las imágenes: la frase o el versículo del día, o la verdad para alguien. Todo sale de STARS: nadie redacta. ── */
+  const TONOS = ['#6CC0C4', '#A3CC74', '#E6B24C', '#98A3E6', '#FF7F57', '#1B2145'];
+  const tono = () => { const q = cual(); return q === 'verdad' ? H.im.c : q === 'micielo' ? TONOS[[2, 3, 1, 4, 0][mesDe().getMonth() % 5]] : ''; };
+  const tinta = (c) => (c === '#1B2145' ? '#F2EDE4' : '#1B2145');
+  const puedeEnviar = () => { try { return Boolean(navigator.canShare && navigator.canShare({ files: [new File(['x'], 'stars.png', { type: 'image/png' })] })); } catch (_) { return false; } };
+  const botones = () => '<button type="button" class="cst-go' + (puedeEnviar() ? ' li' : '') + '" data-a="bajar">Descargar</button>' + (puedeEnviar() ? '<button type="button" class="cst-go" data-a="mandar">Enviar</button>' : '');
+  const diasLeidos = {};
+  async function traerDia(k) {
+    if (diasLeidos[k]) return diasLeidos[k];
+    const s = semanaISOConAnio(fechaDe(k));
+    try { const r = await fetch('/devocionales/devocional' + s.year + 'semana' + String(s.week).padStart(2, '0') + '.json'); if (r.ok && /json/.test(r.headers.get('content-type') || '')) Object.assign(diasLeidos, (await r.json()).dias || {}); } catch (_) { /* sin señal */ }
+    return diasLeidos[k] || null;
+  }
+  const limpia = (t) => String(t || '').replace(/^\s*«/, '').replace(/»([.,]?)\s*$/, '$1').replace(/\s+/g, ' ').trim();
+  function contenido() {
+    const im = H.im, V = window.STARS_VERDADES;
+    if (im.de === 'regalo') { const v = V.lista[V.como[im.e][1][im.i]]; return { para: im.para + ',', t: V.tras(v[0]), r: v[1], d: 'De ' + V.nombre(H.nombre()) }; }
+    const d = im.d; if (!d) return null;
+    const v = d.texto_ntv && d.texto_ntv.cuerpo;
+    return im.v && v ? { t: limpia(v), r: refDe(d).replace(/&amp;/g, '&') + ' · NBLA', largo: true } : { t: limpia(d.frase), r: refDe(d).replace(/&amp;/g, '&') };
+  }
+  function abrirDia(de, k) {
+    const c = H.im && H.im.de === de ? H.im.c : TONOS[fechaDe(k).getDate() % 5], v = H.im && H.im.de === de ? H.im.v : 0;
+    H.im = { de: de, k: k, d: diasLeidos[k] || null, v: v, c: c }; H.vista = 'verdad'; H.n += 1; repinta();
+    if (!H.im.d) traerDia(k).then((d) => { if (H.im && H.im.k === k) { H.im.d = d; H.im.no = !d; H.n += 1; if (cual() === 'verdad') repinta(); } });
+  }
+  function pVerdad() {
+    const im = H.im, x = contenido(), hoy = clave(new Date());
+    const n = x ? x.t.length : 0, t = x && x.largo ? (n < 130 ? 1 : n < 240 ? 2 : n < 400 ? 3 : 4) : (n < 62 ? 0 : 1);
+    return cab(im.de === 'dia' ? 'Tu cielo' : im.de === 'regalo' ? 'Atrás' : 'Constelación') + '<svg class="cst-gr" viewBox="-320 -332 640 640" aria-hidden="true">' + ESTRELLA + '<use href="#cst-e" x="-320" y="-332" width="640" height="640"/></svg>' +
+      '<div class="cst-im">' + (im.de === 'crear' ? '<div class="cst-mm"><button type="button" data-a="otrodia" data-v="-1" aria-label="Día anterior">‹</button><b>' + (im.k === hoy ? 'Hoy' : larga(im.k)) + '</b><button type="button" data-a="otrodia" data-v="1" aria-label="Día siguiente"' + (im.k >= hoy ? ' disabled' : '') + '>›</button></div>' : im.de === 'dia' ? '<p class="cst-ze">' + larga(im.k) + '</p>' : '') +
+      (x ? (x.para ? '<h1 class="para">' + esc(x.para) + '</h1>' : '') + '<h1 class="z' + t + '">' + esc(x.t) + '</h1><p class="cst-ze">' + esc(x.r) + '</p>' + (x.d ? '<p class="cst-ze">' + esc(x.d) + '</p>' : '') : '<p class="cst-ze">' + (im.no ? 'No se pudo abrir. Revisa tu conexión.' : '') + '</p>') + '</div>' +
+      '<div class="cst-pie">' + (im.de === 'regalo' ? '<button type="button" class="cst-otra" data-a="otraverdad">Otra verdad</button>' : '<div class="cst-seg" role="group" aria-label="Qué lleva la imagen">' + ['Frase', 'Versículo'].map((s, i) => '<button type="button" data-a="modo" data-v="' + i + '" aria-pressed="' + (Number(im.v) === i) + '">' + s + '</button>').join('') + '</div>') +
+      '<div class="cst-to" role="group" aria-label="Color">' + TONOS.slice(0, im.de === 'regalo' ? 5 : 6).map((c, i) => '<button type="button" data-a="tono" data-v="' + c + '" style="--c:' + c + '" aria-pressed="' + (c === im.c) + '" aria-label="' + ['Turquesa', 'Verde', 'Mostaza', 'Lila', 'Coral', 'Azul noche'][i] + '"></button>').join('') + '</div>' +
+      '<div class="cst-bs">' + (im.de === 'regalo' ? '<button type="button" class="cst-go li" data-a="bajar">Descargar</button><a class="cst-go" target="_blank" rel="noopener" href="' + esc(enlace()) + '">Enviar por WhatsApp</a>' : botones()) + '</div></div>';
+  }
+  // El enlace lleva los nombres después del #: no llegan a ningún servidor.
+  function enlace() {
+    const im = H.im, V = window.STARS_VERDADES, u = 'https://starsmsgapp.netlify.app/estrella/#' + [encodeURIComponent(im.para), encodeURIComponent(V.nombre(H.nombre())), V.como[im.e][1][im.i], TONOS.indexOf(im.c)].join('/');
+    return 'https://wa.me/?text=' + encodeURIComponent(im.para + ', encendí una estrella para ti.\n' + u);
+  }
+  function lienzo() {
+    const q = cual(), c = tono(), ti = tinta(c), W = 1080, A = 1920, cv = document.createElement('canvas'), g = cv.getContext('2d'); cv.width = W; cv.height = A;
+    const B = '"Bricolage Grotesque",system-ui,sans-serif', O = 'Outfit,system-ui,sans-serif', pet = PETALO.match(/d="[^"]+"/g).map((d) => new Path2D(d.slice(3, -1)));
+    const est = (x, y, r, gi) => { g.save(); g.translate(x, y); g.rotate(gi || 0); g.scale(r / 300, r / 300); g.lineWidth = 17; g.lineJoin = 'round'; for (let i = 0; i < 5; i += 1) { pet.forEach((p) => { g.fill(p); g.stroke(p); }); g.rotate(Math.PI * .4); } g.restore(); };
+    const letra = (px, f, e) => { g.font = (f === O ? '600 ' : '800 ') + px + 'px ' + f; if ('letterSpacing' in g) g.letterSpacing = (px * (e || 0)).toFixed(1) + 'px'; };
+    const partir = (t, an) => { const l = []; let s = ''; t.split(' ').forEach((w) => { const z = s ? s + ' ' + w : w; if (s && g.measureText(z).width > an) { l.push(s); s = w; } else s = z; }); l.push(s); return l; };
+    g.fillStyle = c; g.fillRect(0, 0, W, A); g.fillStyle = g.strokeStyle = ti;
+    const sello = (y) => { est(122, y - 14, 36); letra(46, B, -.03); g.fillText('STARS', 176, y + 2); };
+    if (q === 'micielo') {
+      const t = trazar(960, 1150); g.translate(60, 190);
+      g.lineWidth = 2.5 * t.k; t.ln.forEach((l) => { g.beginPath(); g.moveTo(l[0], l[1]); g.lineTo(l[2], l[3]); g.stroke(); });
+      t.Q.forEach((p) => est(p[0], p[1], p[2])); t.P.forEach((p, i) => { if (i < t.n) est(p[0], p[1], p[2]); else { g.beginPath(); g.arc(p[0], p[1], 3.5 * t.k, 0, 7); g.fill(); } });
+      g.setTransform(1, 0, 0, 1, 0, 0); const m = mesDe(); let px = 210; letra(px, B, -.045); while (g.measureText(H.nombre()).width > 900 && px > 60) { px -= 4; letra(px, B, -.045); }
+      g.fillText(H.nombre(), 84, 1530); letra(50, O); g.fillText(nomMes(m) + ' de ' + m.getFullYear(), 90, 1612); sello(1740);
+      return cv;
+    }
+    const x = contenido(); g.save(); g.globalAlpha = 1; g.fillStyle = g.strokeStyle = mezcla(c); est(860, 380, 430, .2); g.restore();
+    const an = 912, alto = x.para ? 760 : 960; let px = x.largo ? 92 : 124, l;
+    for (;;) { letra(px, B, -.04); l = partir(x.t, an); if (l.length * px * 1.02 <= alto && l.every((s) => g.measureText(s).width <= an)) break; px -= 2; }
+    let y = 1500 - l.length * px * 1.02;
+    if (x.para) { let pp = 190; letra(pp, B, -.045); while (g.measureText(x.para).width > an) { pp -= 4; letra(pp, B, -.045); } g.fillText(x.para, 84, y - 56); letra(px, B, -.04); }
+    l.forEach((s, i) => g.fillText(s, 84, y + px * .8 + i * px * 1.02));
+    letra(44, O); g.fillText(x.r, 86, 1562); if (x.d) g.fillText(x.d, 86, 1626); sello(1760);
+    return cv;
+  }
+  // La estrella del fondo es un color plano, el mismo de la pantalla.
+  const mezcla = (c) => { const a = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)), k = c === '#1B2145' ? [108, 192, 196] : [242, 237, 228], f = c === '#1B2145' ? .22 : .36; return 'rgb(' + a.map((v, i) => Math.round(v + (k[i] - v) * f)).join(',') + ')'; };
+  let lista = null;
+  // La imagen se prepara al abrir la pantalla: en iPhone el menú solo sale si el toque es inmediato.
+  function preparar() {
+    const q = cual(); lista = null;
+    if (q !== 'micielo' && !(q === 'verdad' && contenido())) return;
+    const yo = lista = { b: null };
+    yo.p = Promise.all([document.fonts.load('800 60px "Bricolage Grotesque"'), document.fonts.load('600 40px Outfit')]).catch(() => {}).then(() => new Promise((ok, no) => lienzo().toBlob((b) => (b ? ok(yo.b = b) : no()), 'image/png'))); yo.p.catch(() => {});
+  }
+  function bajar(b) {
+    const u = URL.createObjectURL(b), a = document.createElement('a'); a.href = u; a.download = cual() === 'micielo' ? 'mi-cielo-stars.png' : 'stars.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000);
+  }
+  function entregar(bt, mandar) {
+    const ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1), tx = bt.textContent;
+    const ya = (b) => { if ((mandar || ios) && puedeEnviar()) { navigator.share({ files: [new File([b], 'stars.png', { type: 'image/png' })] }).catch(() => { /* cerró el menú */ }); return; } bajar(b); bt.textContent = 'Descargada'; setTimeout(() => { bt.textContent = tx; }, 2400); };
+    if (!lista) return;
+    if (lista.b) ya(lista.b); else lista.p.then(ya, () => { bt.textContent = 'No se pudo'; setTimeout(() => { bt.textContent = tx; }, 2400); });
+  }
+
+  /* ── Regala una estrella ── */
+  const regalo = () => H.re || (H.re = { para: '', e: -1 });
+  const pRegalo = () => { const r = regalo(); return cab('Constelación') + SIMBOLO + '<form class="cst-hoja" data-f="regalo" novalidate><h1>¿Para quién es esta estrella?</h1><label>Su nombre<input id="cst-p" autocomplete="off" autocapitalize="words" maxlength="18" value="' + esc(r.para) + '"></label><p class="cst-et">¿Cómo está?</p><div class="cst-es" role="group" aria-label="Cómo está">' + window.STARS_VERDADES.como.map((c, i) => '<button type="button" data-a="como" data-v="' + i + '" aria-pressed="' + (r.e === i) + '">' + c[0] + '</button>').join('') + '</div><p class="cst-mal" role="alert" hidden></p><button class="cst-go">Encender</button></form>'; };
+  function encender() {
+    const r = regalo(); r.para = r.para.trim();
+    if (r.para.length < 2) return mal('Escribe su nombre.');
+    if (r.e < 0) return mal('Escoge cómo está.');
+    H.im = { de: 'regalo', para: r.para, e: r.e, i: 0, c: TONOS[[0, 3, 2, 3, 4, 0, 2, 1][r.e]] }; H.vista = 'verdad'; H.n += 1; return repinta();
+  }
+
+  /* ── Antes de dormir: la Escritura y la oración de cierre de ese mismo día, con la voz de STARS, y silencio.
+     Todo va amarrado al fondo (un audio de cinco minutos que se repite), así sigue sonando con la pantalla apagada. ── */
+  const AUD = '/rediseno/audio/noche-', LAPSO = 300;
+  const noDia = () => clave(new Date(Date.now() - 4 * 36e5));   // después de medianoche sigue siendo la noche del mismo día
+  const huellaDe = (t) => { const b = new TextEncoder().encode(String(t || '').replace(/[«»“”]/g, '').replace(/\s+/g, ' ').trim()); let h = 0x811c9dc5; for (let i = 0; i < b.length; i += 1) { h ^= b[i]; h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0') + '-' + b.length.toString(16); };
+  let vocesIdx = null, guion = null;
+  async function prepararNoche() {
+    const k = noDia(); if (guion && guion.k === k && guion.d) return;
+    const d = await traerDia(k);
+    try { vocesIdx = vocesIdx || await (await fetch('/audio-voz/indice.json')).json(); } catch (_) { /* sin señal */ }
+    const voz = (t) => { const h = huellaDe(t), v = ['AlgiebaGratis', 'Algieba'].find((n) => vocesIdx && vocesIdx[n] && vocesIdx[n][h]); return v ? '/audio-voz/' + v + '/' + h + '.mp3' : ''; };
+    guion = { k: k, d: d, s: [] };
+    if (!d) return;
+    const e = voz(d.texto_ntv && d.texto_ntv.cuerpo), o = voz(d.oracion_cierre);
+    if (e) guion.s.push({ a: e, s: 5, c: refDe(d), t: limpia(d.frase) });
+    if (o) guion.s.push({ a: AUD + 'oremos.mp3', s: 14, c: 'Oración', t: 'Vamos a orar.' }, { a: o, s: 2, c: 'Oración', t: (String(d.oracion_cierre).match(/^[^.!?]+[.!?]/) || [''])[0] });
+  }
+  const pDormir = () => { prepararNoche(); const m = leer('noche', 10); return cab('Constelación') + '<div class="cst-cielo" data-cielo="noche"></div><div class="cst-fo" data-libre><h1>Buenas noches, ' + esc(H.nombre().split(' ')[0]) + '.</h1><div class="cst-ch tres" role="group" aria-label="Cuánto tiempo">' + [5, 10, 20].map((n) => '<button type="button" data-a="minutos" data-v="' + n + '" aria-pressed="' + (m === n) + '">' + n + ' min</button>').join('') + '</div><button type="button" class="cst-go" data-a="apagar">Apagar el día</button></div>'; };
+  const reloj = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+  function pNoche() {
+    const o = H.no;
+    if (!o || o.fin) return cab('Constelación') + SIMBOLO + '<div class="cst-fin">' + icono + '<h1>Descansa.<br>Él no se duerme.</h1></div>';
+    return cab('Antes de dormir') + '<div class="cst-cielo" data-cielo="noche"></div><div class="cst-fo" data-libre><p class="cst-ze">' + o.c + '</p><h1>' + esc(o.t) + '</h1><div class="cst-ba"><i style="width:' + (100 * va() / o.total) + '%"></i></div><p class="cst-re"><span>' + reloj(va()) + '</span><span>' + reloj(o.total) + '</span></p><button type="button" class="cst-pa' + (o.pausa ? ' toca' : '') + '" data-a="pausa" aria-label="' + (o.pausa ? 'Seguir' : 'Pausar') + '"><i></i><i></i></button></div>';
+  }
+  const va = () => (H.no ? Math.min(H.no.total, H.no.vueltas * LAPSO + H.no.m.currentTime) : 0);
+  const momento = (c, t) => { H.no.c = c; H.no.t = t; H.n += 1; if (cual() === 'noche') repinta(); };
+  function empezarNoche() {
+    pararNoche();
+    const o = H.no = { total: leer('noche', 10) * 60, vueltas: 0, m: new Audio(AUD + 'fondo.mp3'), v: new Audio(AUD + 'saludo.mp3'), i: -1, sig: 0, habla: true, pausa: false, c: '', t: 'Quédate un momento aquí, con Dios.' };
+    const sigue = () => { if (H.no !== o) return; o.habla = false; o.i += 1; const s = (guion && guion.s) || []; if (o.i < s.length) o.sig = va() + s[o.i].s; else { o.sig = Infinity; if (!o.adios) setTimeout(() => { if (H.no === o && !o.adios && !o.fin) momento('Silencio', 'Él está contigo.'); }, 3000); } };
+    const di = (a) => { o.habla = true; o.v.src = a; o.v.play().catch(() => { if (!o.pausa) sigue(); }); };
+    o.v.onended = () => { if (o.adios) o.habla = false; else sigue(); }; o.v.onerror = () => { if (o.adios) o.habla = false; else sigue(); };
+    const fin = () => { if (H.no !== o || o.fin) return; o.m.pause(); o.v.pause(); o.fin = true; H.n += 1; if (cual() === 'noche') repinta(); };
+    o.m.onended = () => { if (H.no !== o) return; o.vueltas += 1; if (o.vueltas * LAPSO >= o.total) fin(); else o.m.play().catch(() => {}); };
+    o.m.ontimeupdate = () => {
+      if (H.no !== o || o.fin || o.pausa) return;
+      const s = va(), b = H.host && H.host.querySelector('.cst-ba i'), r = H.host && H.host.querySelector('.cst-re span');
+      if (b) { b.style.width = 100 * s / o.total + '%'; r.textContent = reloj(s); }
+      if (!o.adios && !o.habla && s > o.total - 14) { o.adios = true; momento('', 'Descansa. Él no se duerme.'); di(AUD + 'descansa.mp3'); }
+      else if (!o.habla && !o.adios && s >= o.sig) { const x = guion.s[o.i]; momento(x.c, x.t); di(x.a); }
+    };
+    o.m.onerror = () => { if (H.no === o) { pararNoche(); H.vista = 'dormir'; repinta(); } };
+    o.m.play().catch(() => {}); o.v.play().catch(() => {});
+    if ('mediaSession' in navigator && window.MediaMetadata) { navigator.mediaSession.metadata = new MediaMetadata({ title: 'Antes de dormir', artist: 'STARS', artwork: [{ src: '/icons/icon-512-v4.png', sizes: '512x512', type: 'image/png' }] }); ['play', 'pause'].forEach((n) => navigator.mediaSession.setActionHandler(n, () => pausar(n === 'pause'))); }
+    H.vista = 'noche'; H.n += 1; repinta();
+  }
+  function pausar(si) {
+    const o = H.no; if (!o || o.fin) return;
+    o.pausa = si; if (si) { o.m.pause(); o.v.pause(); } else { o.m.play().catch(() => {}); if (o.habla) o.v.play().catch(() => {}); }
+    H.n += 1; if (cual() === 'noche') repinta();
+  }
+  function pararNoche() {
+    const o = H.no; if (!o) return;
+    H.no = null; o.m.onended = o.m.ontimeupdate = o.m.onerror = o.v.onended = o.v.onerror = null; o.m.pause(); o.v.pause();
+    if ('mediaSession' in navigator) { navigator.mediaSession.metadata = null; ['play', 'pause'].forEach((n) => navigator.mediaSession.setActionHandler(n, null)); }
+  }
+
+  function tocarZona(a, v, b) {
+    if (a === 'ver' && v === 'crear') { H.im = null; return abrirDia('crear', clave(new Date())); }
+    if (a === 'estrella') return abrirDia('dia', v);
+    if (a === 'otrodia') { const f = fechaDe(H.im.k); f.setDate(f.getDate() + Number(v)); if (clave(f) > clave(new Date()) || Date.now() - f > 31 * 864e5) return undefined; return abrirDia('crear', clave(f)); }
+    if (a === 'modo') { H.im.v = Number(v); H.n += 1; return repinta(); }
+    if (a === 'tono') { H.im.c = v; H.n += 1; return repinta(); }
+    if (a === 'otraverdad') { H.im.i = H.im.i ? 0 : 1; H.n += 1; return repinta(); }
+    if (a === 'bajar' || a === 'mandar') return entregar(b, a === 'mandar');
+    if (a === 'como') { regalo().e = Number(v); H.n += 1; return repinta(); }
+    if (a === 'minutos') { guardar('noche', Number(v)); H.n += 1; return repinta(); }
+    if (a === 'apagar') return empezarNoche();
+    if (a === 'pausa') return pausar(!H.no.pausa);
+    return false;
+  }
+
+  const pColores = () => cab('Constelación') + '<div class="cst-hoja"><h1>Tu color</h1><div class="cst-cc">' + COLORES.map((c) => '<button type="button" data-a="color" data-v="' + c[1] + '" style="--c:' + c[1] + '" aria-pressed="' + ((color() || COLORES[0][1]) === c[1]) + '"><svg viewBox="-320 -332 640 640" aria-hidden="true">' + ESTRELLA + '<use href="#cst-e" x="-320" y="-332" width="640" height="640"/></svg>' + c[0] + '</button>').join('') + '</div></div>';
   const pLibros = () => cab('Constelación') + '<div class="cst-hoja cst-lb"><strong>5%</strong><h1>menos en los libros de El Coffee</h1><p class="cst-ze">Muestra esta pantalla al pagar.</p><p class="cst-q"><b>' + esc(H.nombre()) + '</b><span>' + fechaTxt() + '</span></p></div>';
 
   function cual() {
-    if (activa() && H.vista !== 'donar') return ({ nuevo: H.dia === null ? 'nuevo' : 'dia', mes: 'mes', colores: 'colores', libros: 'libros' })[H.vista] || 'cielo';
+    if (activa() && H.vista !== 'donar') return ({ nuevo: H.dia === null ? 'nuevo' : 'dia', cieloMes: 'cieloMes', micielo: 'micielo', verdad: 'verdad', regalo: 'regalo', dormir: 'dormir', noche: 'noche', colores: 'colores', libros: 'libros' })[H.vista] || 'cielo';
     if (!activa() && ((H.est && H.est.pendiente) || (H.don && H.don.paso === 'enviado'))) return 'espera';
     return donacion().paso;
   }
   const oscura = () => activa() && H.vista !== 'donar';
-  const PANT = { valor: pValor, datos: pDatos, pagar: pPagar, espera: pEspera, enviado: pEspera, cielo: pCielo, nuevo: pNuevo, dia: pDia, mes: pMes, colores: pColores, libros: pLibros };
+  const PANT = { valor: pValor, datos: pDatos, pagar: pPagar, espera: pEspera, enviado: pEspera, cielo: pCielo, nuevo: pNuevo, dia: pDia, cieloMes: pCieloMes, micielo: pMiCielo, verdad: pVerdad, regalo: pRegalo, dormir: pDormir, noche: pNoche, colores: pColores, libros: pLibros };
 
   function llenarCielos() {
     if (!H.host) return;
@@ -208,17 +442,18 @@
       n.style.fontSize = ''; const s = n.firstChild, w = n.clientWidth;
       if (s.offsetWidth > w) n.style.fontSize = Math.floor(parseFloat(getComputedStyle(n).fontSize) * w / s.offsetWidth) + 'px';
     }
+    H.host.querySelectorAll('[data-figura]').forEach(pintarFigura);
     H.host.querySelectorAll('[data-cielo]').forEach((c) => cielo(c, c.getAttribute('data-cielo')));
   }
   function dibujar(forzar) {
     if (!H.host) return;
-    const q = cual(), f = [q, H.vista, H.dia, H.mes, color(), H.nombre(), JSON.stringify(H.est), H.sem ? H.sem.length : '', JSON.stringify(H.don && [H.don.cada, H.don.otro, H.don.otro ? 0 : H.don.valor])].join('|');
+    const q = cual(), f = [q, H.vista, H.dia, H.mes, color(), H.nombre(), JSON.stringify(H.est), H.sem ? H.sem.length : '', H.n, JSON.stringify(H.don && [H.don.cada, H.don.otro, H.don.otro ? 0 : H.don.valor])].join('|');
     if (!forzar && f === H.firma && H.host.firstChild) return;
     const otra = H.ultima !== q; H.firma = f; H.ultima = q;
-    H.host.className = 'cst v-' + q + (oscura() ? ' osc' : '');
+    H.host.className = 'cst v-' + q + (oscura() ? ' osc' : '') + (tono() ? ' tono t' + TONOS.indexOf(tono()) : '');
     H.host.style.setProperty('--e', color() || COLORES[0][1]);
     H.host.innerHTML = (q === 'cielo' && !leer('prendida', 0) ? (guardar('prendida', 1), H.host.classList.add('nace'), '') : '') + PANT[q]();
-    llenarCielos();
+    llenarCielos(); preparar();
     if (otra) { const c = H.host.closest('.content'); if (c) c.scrollTop = 0; }
   }
   let ancho = 0;
@@ -239,25 +474,28 @@
     if (a === 'donar') { d.paso = 'datos'; if (!d.nombre) d.nombre = String((window.FB && window.FB.perfil && (window.FB.perfil() || {}).nombre) || ''); return repinta(); }
     if (a === 'copiar') { const ok = () => { b.textContent = 'Copiado'; setTimeout(() => { b.textContent = 'Copiar'; }, 2200); }; navigator.clipboard.writeText(v).then(ok, () => { b.textContent = v; }); return; }
     if (a === 'renovar') { H.don = null; donacion().paso = 'valor'; H.vista = 'donar'; return repinta(); }
+    if (tocarZona(a, v, b) !== false) return;
     if (a === 'ver') { H.vista = v; H.dia = null; H.mes = 0; return repinta(); }
     if (a === 'dia') { H.dia = Number(v); return repinta(); }
     if (a === 'mes') { H.mes = Math.min(0, H.mes + Number(v)); return repinta(); }
     if (a === 'color') { guardar('color', v); return repinta(); }
     if (a === 'volver') {
       const q = cual();
-      if (q === 'dia') H.dia = null; else if (q === 'datos') d.paso = 'valor'; else if (q === 'pagar') d.paso = 'datos'; else H.vista = '';
+      if (q === 'dia') H.dia = null; else if (q === 'datos') d.paso = 'valor'; else if (q === 'pagar') d.paso = 'datos'; else if (q === 'enviado') { H.don = null; H.vista = ''; } else if (q === 'noche') { const f = H.no && H.no.fin; pararNoche(); H.vista = f ? '' : 'dormir'; } else if (q === 'micielo') H.vista = 'cieloMes'; else if (q === 'verdad') H.vista = H.im.de === 'dia' ? 'cieloMes' : H.im.de === 'regalo' ? 'regalo' : ''; else H.vista = '';
       return repinta();
     }
   }
   async function enviar(e) {
     e.preventDefault();
+    if (e.target.dataset.f === 'regalo') return encender();
     const d = donacion(), f = e.target.dataset.f, b = e.target.querySelector('.cst-go'), txt = b.textContent;
     mal('');
     if (f === 'datos') {
       d.nombre = document.getElementById('cst-n').value.trim(); d.whatsapp = document.getElementById('cst-w').value.trim();
       if (d.nombre.length < 3) return mal('Escribe tu nombre y apellido.');
       if (d.whatsapp.replace(/\D/g, '').length < 10) return mal('Escribe tu WhatsApp, con los 10 números.');
-      if (!(d.valor >= 1000)) return mal('Escribe el valor de tu donación.');
+      if (!d.valor) return mal('Escribe el valor de tu donación.');
+      if (d.valor < MINIMO) return mal('La donación mínima es de ' + cop(MINIMO) + '.');
     }
     const arch = f === 'pagar' ? document.getElementById('cst-f').files[0] : null;
     if (f === 'pagar' && !arch) return mal('Adjunta la foto o el PDF del comprobante.');
@@ -270,13 +508,14 @@
       if (arch) { cuerpo = new FormData(); Object.keys(campos).forEach((k) => cuerpo.set(k, campos[k])); cuerpo.set('archivo', arch); }
       const r = await (await fetch(API + (arch ? '' : '/inicio'), { method: 'POST', body: cuerpo })).json();
       if (!r.ok) { mal(r.message); }
-      else if (arch) { guardar('datos', { nombre: d.nombre, whatsapp: d.whatsapp }); d.paso = 'enviado'; H.vista = ''; H.est = Object.assign({}, H.est, { pendiente: true, cada: d.cada, valor: d.valor }); guardar('estado', H.est); H.don = activa() ? null : d; repinta(); preguntar(); return; }
+      else if (arch) { guardar('datos', { nombre: d.nombre, whatsapp: d.whatsapp }); d.paso = 'enviado'; H.vista = activa() ? 'donar' : ''; H.est = Object.assign({}, H.est, { pendiente: true, cada: d.cada, valor: d.valor }); guardar('estado', H.est); H.don = d; repinta(); preguntar(); return; }
       // Si el celular cierra la app mientras la persona está en la del banco, sigue donde iba.
       else { d.id = r.id; d.paso = 'pagar'; guardar('datos', { nombre: d.nombre, whatsapp: d.whatsapp, cada: d.cada, valor: d.valor, otro: d.otro, id: d.id, paso: 'pagar' }); repinta(); return; }
     } catch (_) { mal('No se pudo enviar. Revisa tu conexión e intenta de nuevo.'); }
     b.disabled = false; b.textContent = txt;
   }
   function escribir(e) {
+    if (e.target.id === 'cst-p') { const n = window.STARS_VERDADES.nombre(e.target.value); if (n !== e.target.value) e.target.value = n; regalo().para = n; mal(''); }
     if (e.target.id === 'cst-n') { donacion().nombre = e.target.value; mal(''); }
     if (e.target.id === 'cst-w') { donacion().whatsapp = e.target.value; mal(''); }
     if (e.target.id === 'cst-otro') { const n = Number(e.target.value.replace(/\D/g, '').slice(0, 9)); donacion().valor = n; e.target.value = n ? cop(n) : ''; mal(''); }
@@ -289,14 +528,14 @@
     if (!el) {
       el = document.createElement('div'); sitio.appendChild(el);
       H.host = el; H.firma = '';
-      el.addEventListener('click', tocar); el.addEventListener('submit', enviar); el.addEventListener('input', escribir); el.addEventListener('change', escribir);
+      el.addEventListener('click', tocar); el.addEventListener('submit', enviar); el.addEventListener('keydown', (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('g[data-a]')) { e.preventDefault(); tocar(e); } }); el.addEventListener('input', escribir); el.addEventListener('change', escribir);
       preguntar();
     }
     dibujar();
   }
   window.STARS_CST = {
-    montar: montar, cuenta: cuenta, activa: activa, preguntar: preguntar,
-    inicio: () => { if (H.vista !== 'donar' || activa()) H.vista = ''; H.dia = null; },
+    montar: montar, cuenta: cuenta, activa: activa, invitar: invitar, preguntar: preguntar, salir: () => { if (H.no) { pararNoche(); H.vista = 'dormir'; } },
+    inicio: () => { pararNoche(); if (H.vista !== 'donar' || activa()) H.vista = ''; H.dia = null; },
     conectar: (o) => Object.assign(H, o),
     marco: () => (oscura() ? ' en-cst' : ' en-don'),
     color: () => (activa() ? color() : ''),

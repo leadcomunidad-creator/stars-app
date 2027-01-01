@@ -493,16 +493,83 @@
       'Amén. Comparte la frase de hoy con alguien que la necesite. Hasta mañana.',
       'Amén. Si tienes un momento más, profundiza en el texto o lee el capítulo del día. Nos vemos mañana.',
       'Amén. Que tengas un buen día. Dios va contigo. Nos vemos mañana.',
-      'Amén. Guarda este día si quieres volver a él, y comparte la frase con alguien. Hasta mañana.']
+      'Amén. Guarda este día si quieres volver a él, y comparte la frase con alguien. Hasta mañana.'],
+    // 1 ene 2027 (Juan): Profundizar y el capítulo completo no arrancan ni terminan en seco.
+    pfInicio: [
+      'Qué bueno que te quedaste un poco más. Vamos a mirar de cerca el texto de hoy.',
+      'Te doy la bienvenida a este momento para profundizar. Volvamos juntos al texto de hoy.',
+      'Gracias por seguir aquí. Este texto tiene más para darte.',
+      'Ya leíste el texto. Ahora entremos un poco más en él.',
+      'Me alegra que quieras ver más. Miremos juntos lo que hay en estas palabras.',
+      'Hay textos que piden quedarse un rato. Hoy nos quedamos en este.',
+      'Sin prisa, volvamos a lo que leímos hoy.',
+      'Respira, ponte cómodo, y volvamos juntos al texto.'],
+    pfBreve: [
+      'Primero, entendamos de qué habla.',
+      'Empecemos por lo principal.',
+      'Miremos primero el cuadro completo.',
+      'Comencemos por entender lo que pasa aquí.',
+      'Antes de ir a los detalles, veamos el conjunto.'],
+    pfPalabra: [
+      'Ahora vayamos palabra por palabra.',
+      'Ahora leamos versículo por versículo.',
+      'Acerquémonos a algunas frases del texto.',
+      'Miremos de cerca cómo lo dice.',
+      'Hay palabras que vale la pena mirar despacio. Empecemos.',
+      'Ahora detengámonos en lo que dice cada parte.'],
+    pfSigue: [
+      'Sigamos con la siguiente frase.',
+      'Ahora mira esta otra parte.',
+      'El texto continúa así.',
+      'Hay otra frase que vale la pena mirar.',
+      'Sigamos leyendo.',
+      'Fíjate también en esto.',
+      'Vamos a la que sigue.'],
+    pfUltima: ['Y una última frase.', 'Terminemos con esta.', 'Por último, mira esta.', 'Nos queda una más.'],
+    pfCierre: [
+      'Qué bueno que te quedaste hasta aquí. Si quieres ver todo el panorama, te invito a leer el capítulo completo.',
+      'Gracias por sacar este tiempo. Que estas palabras te acompañen hoy. Cuando quieras seguir, te espera el capítulo completo.',
+      'Hasta aquí este texto. Si te quedaste con ganas de más, sigue con el capítulo completo.',
+      'Gracias por mirar el texto con calma. Dios sigue hablando contigo durante el día. El capítulo completo está aquí mismo, cuando quieras.',
+      'Me alegra que lo hayamos leído juntos. Te invito a dar un paso más y abrir el capítulo completo.',
+      'Guarda en tu corazón lo que Dios te mostró. Y si tienes un rato más, entra al capítulo completo.',
+      'Gracias por quedarte. Lo que leíste hoy hace parte de algo más grande: te invito a leer el capítulo completo.'],
+    capInicio: [
+      'Qué bueno que estás aquí. Te doy la bienvenida a la lectura completa del capítulo.',
+      'Llegaste a la parte más profunda de STARS. Ponte cómodo, que vamos a recorrer el capítulo completo.',
+      'Gracias por darte este tiempo. Hoy leemos el capítulo de principio a fin.',
+      'Te doy la bienvenida. Vamos a entrar en este capítulo despacio, parte por parte.',
+      'Qué alegría que quieras ir más profundo. Yo te acompaño en todo el capítulo.',
+      'Este es un rato para ti, con la Biblia abierta. Empecemos el capítulo completo.',
+      'Puedes escuchar mientras caminas, manejas o descansas. Vamos juntos por el capítulo completo.'],
+    capTexto: ['Comencemos por el texto.', 'Primero, escuchemos el capítulo.', 'Abramos la Biblia y leamos.', 'Empecemos por lo más importante: la Palabra.', 'Escucha el capítulo sin prisa.'],
+    capContexto: ['Ahora entendamos el contexto.', 'Ya lo leímos. Veamos ahora qué estaba pasando cuando se escribió.', 'Para entenderlo mejor, vayamos a su mundo.', 'Ahora miremos de dónde vienen estas palabras.', 'Pongamos el capítulo en su lugar y en su tiempo.'],
+    capRecorrido: ['Con eso en mente, recorramos el capítulo por partes.', 'Ahora caminemos por el capítulo, de una parte a la otra.', 'Veamos cómo avanza el capítulo.', 'Volvamos al texto y sigamos su recorrido.', 'Ahora miremos el camino que hace este capítulo.'],
+    capIdeas: ['Ahora quedémonos con las ideas más importantes.', 'Después del recorrido, hay unas ideas que vale la pena mirar.', '¿Qué nos quiere decir este capítulo? Veamos.', 'Vamos ahora al corazón del capítulo.', 'De todo lo que leímos, mira estas ideas.'],
+    capJoyas: ['Ahora busquemos las joyas del texto.', 'Hay palabras que brillan cuando uno se acerca. Mirémoslas.', 'Detengámonos en algunas frases.', 'Este capítulo guarda pequeños tesoros. Vamos a verlos.', 'Acerquémonos a las palabras.'],
+    capConexiones: ['Este capítulo no está solo. Veamos cómo se une con el resto de la Biblia.', 'Ahora abramos la mirada a toda la Biblia.', 'Esta historia se conecta con otras. Escucha.', 'Veamos en qué otros lugares de la Biblia aparece esto.', 'Ahora unamos este capítulo con la gran historia.'],
+    capJesus: ['Y llegamos a Jesús. Veamos dónde aparece en este capítulo.', 'Ahora miremos a Jesús en estas palabras.', 'Toda la Biblia nos lleva a Él. Busquemos a Jesús aquí.', 'Ahora, lo que más nos importa: Jesús en este capítulo.', '¿Dónde vemos a Jesús en este capítulo?'],
+    capEnsenar: ['Esto también es para compartir. Si tienes a quién enseñarle, aquí hay unas ideas.', 'Quizás quieras hablar de esto con alguien. Estas ideas te pueden servir.', 'Lo que recibimos también se comparte. Mira cómo podrías contarlo.', 'Ahora pensemos en cómo compartirlo con otros.', 'Si un día te toca enseñar este capítulo, puedes empezar por aquí.'],
+    capResponder: ['Ahora estas preguntas son para ti.', 'Hagamos una pausa. Responde con sinceridad, delante de Dios.', 'Llevemos todo esto a tu vida con unas preguntas.', 'Escucha estas preguntas sin prisa. Puedes pausar cuando quieras.', 'Ahora habla con Dios sobre esto.'],
+    capLlevar: ['Y para terminar, llévate esta frase.', 'Ya casi terminamos. Esta frase es para que te acompañe.', 'De todo el capítulo, quédate con esto.', 'Guarda esta frase para el resto del día.', 'Cerremos con una frase para llevar en el corazón.'],
+    capCierre: [
+      'Llegamos al final. Gracias por recorrer el capítulo completo. Dios va contigo.',
+      'Qué bueno que llegaste hasta aquí. Que lo que escuchaste siga vivo en ti durante el día.',
+      'Terminamos el capítulo. Gracias por este tiempo juntos. Vuelve cuando quieras, aquí te espera otro.',
+      'Hasta aquí el capítulo de hoy. Descansa en lo que Dios te dijo. Nos encontramos en el próximo.',
+      'Gracias por escuchar hasta el final. Ojalá tengas con quién conversar sobre esto. Nos vemos pronto.',
+      'Este fue el capítulo completo. Lo que Dios empezó a mostrarte no termina aquí. Él sigue contigo.']
   };
-  function enlace(grupo) {
+  const CAP_GRUPOS = ['capTexto', 'capContexto', 'capRecorrido', 'capIdeas', 'capJoyas', 'capConexiones', 'capJesus', 'capEnsenar', 'capResponder', 'capLlevar'];
+  // «salto»: corre la cuenta para que dos frases del mismo día no sean siempre la misma pareja.
+  function enlace(grupo, salto) {
     let l = ENLACES[grupo];
     // Quien apagó la música de Silencio no oye que «la música lo acompaña».
     if (grupo === 'silencio' && pref('stars_sil_mus', '1') === '0') l = l.filter((t) => !/música/.test(t));
-    const con = l.filter((t) => audioVoz('silencio', t));
+    const con = l.filter((t) => audioVoz(/^cap/.test(grupo) ? 'est|' : 'silencio', t));
     if (con.length) l = con;
     const p = String(getTodayKey()).split('-').map(Number);
-    const dia = Math.round(Date.UTC(p[0], p[1] - 1, p[2]) / 86400000);
+    const dia = Math.round(Date.UTC(p[0], p[1] - 1, p[2]) / 86400000) + (salto || 0);
     return { t: l[((dia % l.length) + l.length) % l.length], enlace: true };
   }
   // «Hola, Ana.» suena si ese nombre está grabado; si no, «Hola.».
@@ -632,8 +699,8 @@
     return h.toString(16).padStart(8, '0') + '-' + b.length.toString(16);
   }
   function audioVoz(clave, t) {
-    if (!/^(silencio|completo|texto|analisis|reflexion|siembra|pf\|)/.test(clave) || !vozIdx) return '';
-    const voz = vozDelDia();
+    if (!/^(silencio|completo|texto|analisis|reflexion|siembra|pf\||est\|)/.test(clave) || !vozIdx) return '';
+    const voz = /^est\|/.test(clave) ? 'AlgiebaGratis' : vozDelDia();
     const hay = (x) => { const h = huellaVoz(x); return vozIdx[voz] && vozIdx[voz][h] ? VOZ_DIR + voz + '/' + h + '.mp3' : ''; };
     // 24 dic 2026 (Juan): el nombre se escribe STARS, sin puntos. Lo grabado antes se reconoce por
     // la huella del texto con puntos: si no aparece, se busca con las formas anteriores.
@@ -662,7 +729,7 @@
     try { partes = p.h.txt(); } catch (e) { return; }
     partes = Array.isArray(partes) ? partes : [{ t: partes }];
     if (!partes.length) return;
-    vozListo[p.k] = partes.some((x) => !x.enlace && audioVoz(p.h.clave, x.t));  // 21-12: basta con una parte grabada; lo que falta se salta en silencio
+    vozListo[p.k] = partes[/^est\|/.test(p.h.clave) ? 'every' : 'some']((x) => (x.enlace && /^est\|/.test(p.h.clave)) || (!x.enlace && audioVoz(p.h.clave, x.t)));  // 21-12: basta con una parte grabada; lo que falta se salta en silencio
     if (vozListo[p.k]) pintar();
   }
   /* Partes para el lector tomadas de lo que se ve en pantalla (8 dic 2026): cada bloque visible
@@ -765,6 +832,11 @@
     if ((intento || 0) < 30) setTimeout(() => sonarPaso(id, (intento || 0) + 1), 120);
   }
   function corridoSigue(clave) {
+    if (/^est\|/.test(clave)) {
+      const c = st.capRef;
+      if (c) { const k = claveCap(c.libro, c.cap); g(() => setEstudioMaxSec(k, 9)); if (!g(() => isCapLeido(c.libro, c.cap), false)) g(() => marcarCapituloLeido(k)); g(() => marcarCapituloActual('')); aviso('★ ' + c.libro + ' ' + c.cap + ' escuchado'); }
+      return;
+    }
     const i = STEP_IDS.indexOf(clave);
     if (i === 0 && st.screen === 'silencio') {
       const t = st.timer;
@@ -1013,6 +1085,40 @@
       case 'closingQuote': return [{ h: c.reference || '', p: '«' + (c.quote || '') + '»' }].concat((c.reflection || []).map((p) => ({ h: '', p: p })));
       default: return [];
     }
+  }
+
+  /* El guion del capítulo sale de los datos, no de la pantalla: así cruza solo las diez partes. */
+  function guionCapitulo(ref, secs, textos, unir, refVoz) {
+    if (!ref || !secs || secs.length < 10) return [];
+    const ps = [], k = claveCap(ref.libro, ref.cap);
+    const nom = (ref.libro === 'Salmos' ? 'Salmo' : ref.libro) + ' ' + ref.cap + '.';
+    secs.forEach((sec, s) => {
+      const antes = () => { if (!s && st.ver !== 'nbla') { st.ver = 'nbla'; pintar(); } g(() => { if ((getEstudioMaxSec(k) || 0) < s) setEstudioMaxSec(k, s); }); if (st.station !== s) { st.station = s; pintar(); arriba(); } };
+      const el = (i) => () => (st.station === s && (s || st.ver === 'nbla') ? visiblesVoz('.es-c .es-it')[i] || null : null);
+      if (!s) { ps.push(Object.assign(enlace('capInicio'), { s: s, antes: antes }), { t: nom, s: s, antes: antes }); }
+      ps.push(Object.assign(enlace(CAP_GRUPOS[s], s), { s: s, antes: antes }));
+      if (sec.type === 'verseBlocks') {
+        // La Biblia se lee en la NBLA. Los versículos que son una sola oración van en el mismo audio, para que no se corte.
+        let t = '', ini = 0;
+        const vs = (textos && textos.nblaVerses) || [];
+        vs.forEach((v, i) => {
+          if (!t) ini = i;
+          t = (t + ' ' + String(textoVersiculo(v) || '').replace(/[«»“”]/g, '').replace(/\s+/g, ' ').trim()).trim();
+          if (/[.!?]$/.test(t) || t.length > 600 || i === vs.length - 1) { ps.push({ t: unir([t]), s: s, antes: antes, el: el(ini) }); t = ''; }
+        });
+        return;
+      }
+      itemsEstacion(sec, textos).forEach((it, i) => {
+        const h = String(it.h || ''), q = String(it.p || '').replace(/\*/g, '').replace(/\s+—\s+/g, sec.type === 'timeline' && it.cls === 'stop' ? '. ' : ', ');
+        let t;
+        if (sec.type === 'timeline') t = [h ? (/[–-]/.test(h) ? 'Versículos ' : 'Versículo ') + refVoz(h) : '', q];
+        else if (sec.type === 'closingQuote') t = [q];
+        else t = [h === 'Ancla' ? 'Para no olvidar' : refVoz(/[–-]/.test(h) ? h.replace(/^v\.\s*/, 'vv. ') : h).replace(/\s+—\s+/g, '. '), q];
+        ps.push({ t: unir(t).replace(/([.:?!]) ([a-záéíóúñ])/, (m, a, z) => (sec.type === 'lexicalCards' ? a + ' ' + z.toUpperCase() : m)), s: s, antes: antes, el: el(i) });
+      });
+    });
+    ps.push(Object.assign(enlace('capCierre'), { s: 9, antes: () => { if (st.station !== 9) { st.station = 9; pintar(); } } }));
+    return ps;
   }
 
   function avanzarEstacion(delta) {
@@ -1322,6 +1428,7 @@
     };
 
     return {
+      ref: ref, secs: secs, textos: datos && datos.textos,
       sigue: sigue, stSegs: segs, stLines: segs.map((x, i) => x + ' ' + CCx[i % 5]),
       canon: canon, canonB: canon,
       libroAb: { n: libroN, c: libroC, caps: capsDe(libroN, libroC, 'lector') }, libroGrupo: grupoAb ? grupoAb.nombre : '',
@@ -1446,6 +1553,7 @@
     // La Constelación (31 dic 2026): «Donaciones» para todos; al confirmarse la donación, la misma pestaña es «Constelación».
     const cst = !isA && st.sesion === 'juan' ? window.STARS_CST : null;
     if (cst) { cst.conectar({ pintar: pintar, config: () => ir('config'), nombre: () => (nombreVer.indexOf("@") > 0 ? nombreVer.split("@")[0] : nombreVer) }); g(() => cst.cuenta(window.FB && window.FB.uid && window.FB.uid())); }
+    if (cst && st.screen !== 'donaciones') g(() => cst.salir());
     go.donaciones = () => { cst.inicio(); ir('donaciones'); };
     go.donRenovar = () => { cst.avisoTocar(); ir('donaciones'); };
     go.pin = abrirDiario;
@@ -1670,14 +1778,16 @@
       oirTexto = () => {
         // 22 dic 2026 (Juan): la cita; «En pocas palabras» con todos sus párrafos; «Palabra por palabra»; y cada
         // tarjeta igual: «Versículo N», la frase grande y la explicación. Para al final.
-        const ps = partesDom('.pf-top .oirrow .h1, .pf-top .oirrow .mx-big, .pf-breve .pf-lead .label, .pf-breve .pf-lead p, .pf-breve .pf-p, .pf-k-b, .pf-lead-b, .mx-pf-rest p');
-        if (notasA.length) ps.push({ t: 'Palabra por palabra.', antes: () => { if ((st.pfNKey === key ? st.pfN || 0 : 0) !== 0) { st.pfN = 0; st.pfNKey = key; pintar(); } }, el: () => visiblesVoz('.pf-notas .vr2-nh .label, .pf-notas .vr2-nh .mx-h2')[0] || null });
+        const ps = [enlace('pfInicio')].concat(partesDom('.pf-top .oirrow .h1, .pf-top .oirrow .mx-big'), [enlace('pfBreve')], partesDom('.pf-breve .pf-lead p, .pf-breve .pf-p, .pf-lead-b, .mx-pf-rest p'));
+        if (notasA.length) ps.push({ t: enlace('pfPalabra').t, enlace: true, antes: () => { if ((st.pfNKey === key ? st.pfN || 0 : 0) !== 0) { st.pfN = 0; st.pfNKey = key; pintar(); } }, el: () => visiblesVoz('.pf-notas .vr2-nh .label, .pf-notas .vr2-nh .mx-h2')[0] || null });
         notasA.forEach((n, k) => {
           const irA = () => { if ((st.pfNKey === key ? st.pfN || 0 : 0) !== k) { st.pfN = k; st.pfNKey = key; pintar(); } };
           const ref = String(n.ref || '').replace(/^\(|\)$/g, '');
+          if (k) ps.push({ t: enlace(k === notasA.length - 1 ? 'pfUltima' : 'pfSigue', k).t, enlace: true, antes: irA });
           ps.push({ t: unir([].concat([/^\d/.test(ref) ? 'Versículo ' + ref : refVoz(ref), n.es || n.nbla])), antes: irA, el: () => visiblesVoz('.pf-notas .vr2-ne')[0] || null });
           ps.push({ t: unir([n.exp]), antes: irA, el: () => visiblesVoz('.pf-notas .vr2-nx, .pf-notas .mx-p')[0] || null });
         });
+        ps.push(enlace('pfCierre'));
         return ps;
       };
     } else if (mainId === 'lector' && pp.lect.t) {
@@ -1685,9 +1795,10 @@
       oirQue = 'el capítulo';
       oirTexto = () => partesDom('.lect-top .h1, .lect-top .mx-big, .read.lect-v > p, .lx > p');
     } else if (mainId === 'estaciones' && pp.cap.titulo) {
-      oirClave = 'est|' + pp.cap.titulo + '|' + pp.st.n + '|' + st.ver;
-      oirQue = 'la estación';
-      oirTexto = () => [{ t: unir([pp.cap.titulo]) }].concat(partesDom('.est-a .est-t, .est-a .est-lead, .est-a .bib > p, .est-a .grp-h, .est-a .grp-p, .es-c .es-t, .es-c .es-lead, .es-c .eh, .es-c .ep'));
+      // 1 ene 2027 (Juan): el capítulo completo, de corrido, con conexiones. Suena solo para quien dona; leerlo es de todos.
+      oirClave = 'est|' + pp.cap.titulo;
+      oirQue = 'el capítulo completo';
+      oirTexto = () => guionCapitulo(pp.ref, pp.secs, pp.textos, unir, refVoz);
     } else if (mainId === 'verRes' && pp.vr.listo) {
       // Lee lo que está en pantalla y en el mismo orden (8 dic 2026): la versión elegida, la frase,
       // la explicación, todas las «Frases para mirar de cerca» y «Para llevar».
@@ -1715,12 +1826,22 @@
     const claveActual = oirClave || (esLeer ? mainId : '');
     if (st.speak && st.speak !== claveActual) callarVoz();
     const oyendo = Boolean(oirClave) && st.speak === oirClave;
-    const oirGo = hablar(oirClave, oirTexto);
+    const oirGo0 = hablar(oirClave, oirTexto);
+    const esCap = oirClave.indexOf('est|') === 0;
+    const dona = Boolean(window.STARS_CST && window.STARS_CST.activa());
+    const oirGo = !esCap ? oirGo0 : Object.assign((desde) => {
+      if (!dona && typeof window.__vozCosecha !== 'function') { if (window.STARS_CST) window.STARS_CST.invitar(() => go.donaciones()); return; }
+      // ▶ empieza en la parte que la persona tiene abierta.
+      if (typeof desde !== 'number' && !oyendo && (st.station || 0) > 0) { const x = oirTexto().findIndex((p) => p.s === st.station); if (x > 0) { oirGo0(x); return; } }
+      oirGo0(desde);
+    }, { clave: oirClave, txt: oirTexto });
+    // Si la persona pasa a otra parte mientras suena, la voz la sigue.
+    if (esCap && lec && lec.on && lec.clave === oirClave && lec.cola[lec.i] && lec.cola[lec.i].pt.s !== st.station) { const yo = lec, a = st.station; setTimeout(() => { if (lec !== yo || st.station !== a) return; const x = yo.cola.findIndex((c) => c.pt.s === a); if (x >= 0 && yo.cola[yo.i].pt.s !== a) lecIr(x); }, 0); }
     const lecOkPaso = esLeer && vozCompleta(LEER[mainId][0], key);
     const lecOkOir = Boolean(oirClave) && vozCompleta(oirGo, key);
     lecFn = esLeer ? LEER[mainId][0] : (mainId === 'profundizar' || mainId === 'completo' ? oirGo : null);
     if (lecFn) lecFn.paso = mainId;
-    lecDisp = lecOkPaso ? LEER[mainId][0] : (lecOkOir ? oirGo : null);
+    lecDisp = lecOkPaso ? LEER[mainId][0] : (lecOkOir && (!esCap || dona) ? oirGo : null);
     const oir = {
       hay: lecOkOir, go: oirGo, on: oyendo ? 'on' : '',
       ico: oyendo ? '❚❚' : '▶', aria: oyendo ? 'Detener la lectura' : 'Escuchar ' + oirQue
