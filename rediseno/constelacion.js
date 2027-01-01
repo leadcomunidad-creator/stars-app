@@ -131,14 +131,16 @@
     return H.don;
   }
   function pValor() {
-    const d = donacion(), dentro = activa();
+    const dentro = activa();
     return cab(dentro ? 'Constelación' : '') + '<div class="cst-cielo" data-cielo="don"></div><div class="cst-fo" data-libre><h1>Sé parte de la<br>constelación</h1><p class="cst-ze">Dona y enciende tu estrella.<br>Se abre una zona solo para ti.</p>' +
+      '<button type="button" class="cst-go" data-a="donar">Donar</button></div>';
+  }
+  // La entrada va limpia; quién, cada cuánto y cuánto se escriben aquí, en una sola pantalla (Juan, 1-ene).
+  const pDatos = () => { const d = donacion(); return cab('Donaciones') + '<form class="cst-hoja" data-f="datos" novalidate><h1>¿Quién enciende esta estrella?</h1><label>Nombre y apellido<input id="cst-n" autocomplete="name" maxlength="80" value="' + esc(d.nombre) + '"></label><label>WhatsApp<input id="cst-w" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" value="' + esc(d.whatsapp) + '"></label><p class="cst-et">Tu donación</p>' +
       '<div class="cst-seg" role="group" aria-label="Cada cuánto">' + ['Cada mes', 'Una vez'].map((c) => '<button type="button" data-a="cada" data-v="' + c + '" aria-pressed="' + (d.cada === c) + '">' + c + '</button>').join('') + '</div>' +
       '<div class="cst-ch" role="group" aria-label="Valor">' + VALORES.map((v) => '<button type="button" data-a="valor" data-v="' + v + '" aria-pressed="' + (!d.otro && d.valor === v) + '">' + cop(v) + '</button>').join('') +
       (d.otro ? '<input id="cst-otro" inputmode="numeric" autocomplete="off" aria-label="Otro valor" placeholder="$" value="' + (d.valor ? cop(d.valor) : '') + '">' : '<button type="button" data-a="otro" aria-pressed="false">Otro valor</button>') + '</div>' +
-      '<p class="cst-mal" role="alert" hidden></p><button type="button" class="cst-go" data-a="donar">Donar</button></div>';
-  }
-  const pDatos = () => { const d = donacion(); return cab('Donaciones') + '<form class="cst-hoja" data-f="datos" novalidate><h1>¿Quién enciende esta estrella?</h1><label>Nombre y apellido<input id="cst-n" autocomplete="name" maxlength="80" value="' + esc(d.nombre) + '"></label><label>WhatsApp<input id="cst-w" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" value="' + esc(d.whatsapp) + '"></label><p class="cst-mal" role="alert" hidden></p><button class="cst-go">Continuar</button></form>'; };
+      '<p class="cst-mal" role="alert" hidden></p><button class="cst-go">Continuar</button></form>'; };
   const pPagar = () => {
     const d = donacion(), f = (t, n, b) => '<div class="cst-cu"><span><small>' + t + '</small><b>' + n + '</b></span>' + b + '</div>';
     return cab('Atrás') + '<form class="cst-hoja" data-f="pagar" novalidate><h1>Envía ' + cop(d.valor) + '</h1>' + (d.cada === 'Cada mes' ? '<p class="cst-ze">Cada mes te lo recordamos.</p>' : '') +
@@ -234,7 +236,7 @@
     if (a === 'cada') { d.cada = v; return repinta(); }
     if (a === 'valor') { d.valor = Number(v); d.otro = false; return repinta(); }
     if (a === 'otro') { d.otro = true; d.valor = 0; repinta(); const i = document.getElementById('cst-otro'); if (i) i.focus(); return; }
-    if (a === 'donar') { if (!(d.valor >= 1000)) return mal('Escribe el valor.'); d.paso = 'datos'; if (!d.nombre) d.nombre = String((window.FB && window.FB.perfil && (window.FB.perfil() || {}).nombre) || ''); return repinta(); }
+    if (a === 'donar') { d.paso = 'datos'; if (!d.nombre) d.nombre = String((window.FB && window.FB.perfil && (window.FB.perfil() || {}).nombre) || ''); return repinta(); }
     if (a === 'copiar') { const ok = () => { b.textContent = 'Copiado'; setTimeout(() => { b.textContent = 'Copiar'; }, 2200); }; navigator.clipboard.writeText(v).then(ok, () => { b.textContent = v; }); return; }
     if (a === 'renovar') { H.don = null; donacion().paso = 'valor'; H.vista = 'donar'; return repinta(); }
     if (a === 'ver') { H.vista = v; H.dia = null; H.mes = 0; return repinta(); }
@@ -255,6 +257,7 @@
       d.nombre = document.getElementById('cst-n').value.trim(); d.whatsapp = document.getElementById('cst-w').value.trim();
       if (d.nombre.length < 3) return mal('Escribe tu nombre y apellido.');
       if (d.whatsapp.replace(/\D/g, '').length < 10) return mal('Escribe tu WhatsApp, con los 10 números.');
+      if (!(d.valor >= 1000)) return mal('Escribe el valor de tu donación.');
     }
     const arch = f === 'pagar' ? document.getElementById('cst-f').files[0] : null;
     if (f === 'pagar' && !arch) return mal('Adjunta la foto o el PDF del comprobante.');
@@ -274,7 +277,8 @@
     b.disabled = false; b.textContent = txt;
   }
   function escribir(e) {
-    if (e.target.id === 'cst-n' || e.target.id === 'cst-w') mal('');
+    if (e.target.id === 'cst-n') { donacion().nombre = e.target.value; mal(''); }
+    if (e.target.id === 'cst-w') { donacion().whatsapp = e.target.value; mal(''); }
     if (e.target.id === 'cst-otro') { const n = Number(e.target.value.replace(/\D/g, '').slice(0, 9)); donacion().valor = n; e.target.value = n ? cop(n) : ''; mal(''); }
     if (e.target.id === 'cst-f') { const a = e.target.files[0]; document.getElementById('cst-fn').textContent = a ? a.name : 'Adjuntar comprobante'; mal(''); }
   }

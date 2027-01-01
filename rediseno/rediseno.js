@@ -7,7 +7,7 @@
   if (window.__STARS_REDISENO_MONTADO) return;
   window.__STARS_REDISENO_MONTADO = true;
 
-  const V = '71';
+  const V = '72';
   const BASE = '/rediseno/';
   const apagados = [];
 
