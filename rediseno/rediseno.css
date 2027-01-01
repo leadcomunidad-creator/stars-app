@@ -2129,9 +2129,9 @@
 @container app (min-width: 1000px){.rd-songs-t.narrow-only{display:none !important}}
 
 /* Video de lanzamiento a pantalla completa (primera vez y desde Ajustes) */
-.vid1{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px max(16px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:radial-gradient(circle at 50% 35%,#2a2214 0,#0d0b08 65%)}
-.vid1-v{display:block;height:calc(100% - 84px);max-height:calc(100% - 84px);max-width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;object-fit:contain}
-.vid1 .vid1-go{background:#c9a84c !important;color:#16110a !important;min-width:200px}
+.vid1{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px max(16px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:#1B2145}
+.vid1-v{display:block;height:calc(100% - 84px);max-height:calc(100% - 84px);max-width:100%;aspect-ratio:9/16;border-radius:18px;background:#1B2145;object-fit:contain}
+.vid1 .vid1-go{background:#6CC0C4 !important;color:#1B2145 !important;min-width:200px}
 /* —— Novedades: portada de la semana, avisos con botón y WhatsApp —— */
 .nv2{display:flex;flex-direction:column;gap:16px;max-width:560px;margin:0 auto;padding-top:44px;padding-bottom:32px}
 .nv2-back{align-self:flex-start;min-height:44px;text-align:left}

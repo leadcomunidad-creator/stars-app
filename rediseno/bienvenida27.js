@@ -14,7 +14,9 @@
     ['Miedo', 'Llego con miedo', 'Puedes tener miedo y correr hacia Dios al mismo tiempo.', 'del Salmo 91:1–2', T],
     ['Una herida', 'Llego con una herida', 'El que conoce cada estrella por su nombre también sabe dónde te duele.', 'del Salmo 147:3–5', M],
     ['Culpa', 'Llego con culpa', 'Dios ya sabe lo que escondes, y te está esperando para perdonarte.', 'del Salmo 32:1–5', C],
-    ['Otra cosa', 'Llego con algo que no está en la lista', 'Antes de que el día te pida algo, ya hay Alguien que quiere oírte.', 'del Salmo 5:3', K]
+    // «Otra cosa» dice lo que la persona ya escogió: si llegó bien o no tan bien (Juan, 1-ene).
+    ['Otra cosa', 'Empiezo el año muy bien', 'Antes de que el día te pida algo, ya hay Alguien que quiere oírte.', 'del Salmo 5:3', K],
+    ['Otra cosa', 'No estoy tan bien', 'Antes de que el día te pida algo, ya hay Alguien que quiere oírte.', 'del Salmo 5:3', K]
   ];
   var CIFRAS = [['2', 202], ['0', 405], ['2', 611], ['7', 804]];   // el 2027 de la marca de agua (Juan escogió la 2: de pie, sin línea de vida)
   var PETALO = '<path d="M-13-287C-52-243-100-160-100-95C-100-82-97-72-93-62C-88-118-62-152-38-192C-20-222-10-250-11-280Q-11-290-13-287Z"/><path d="M19-283C38-252 66-205 88-160C40-153 2-128-20-100C-40-75-44-52-51-32C-64-52-62-88-46-124C-28-162-2-188 9-222C15-243 15-262 17-280Q17-286 19-283Z"/>';   // el mismo dibujo de la estrella rellena de STARS
@@ -141,7 +143,7 @@
       d.innerHTML = '<div class="p" style="background:' + N + '"><div class="m preg">' + marca('papel') + '<h2 tabindex="-1">¿Cómo llegas a este año?</h2><div class="dos">'
         + '<button type="button" style="background:' + M + '">Llego bien</button><button type="button" style="background:' + L + ';animation-delay:90ms">No llego tan bien</button></div><button type="button" class="no">Ahora no</button></div></div>';
       var b = d.querySelectorAll('.dos button');
-      b[0].onclick = function () { opciones('Qué bueno.', [0, 1, 2, 3, 8]); }; b[1].onclick = function () { opciones('Puedes llegar así.', [4, 5, 6, 7, 8]); };
+      b[0].onclick = function () { opciones('Qué bueno.', [0, 1, 2, 3, 8]); }; b[1].onclick = function () { opciones('Puedes llegar así.', [4, 5, 6, 7, 9]); };
       d.querySelector('.no').onclick = fin; foco();
     }
     function opciones(saludo, cuales) {
