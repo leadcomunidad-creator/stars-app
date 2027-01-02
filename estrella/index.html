@@ -24,12 +24,15 @@ h1{font:800 clamp(44px,13.4vw,108px)/.98 "Bricolage Grotesque",system-ui,sans-se
 .go:focus-visible{outline:3px solid currentColor;outline-offset:4px}.ver{background:var(--c);color:#1B2145}.ver .go{background:#1B2145;color:#F2EDE4}.ver h1+h1{font-size:clamp(36px,10.6vw,84px);margin:8px 0 18px}.ver p{position:relative;margin-bottom:6px}.ver .texto{margin-top:auto;position:relative}
 .fondo{position:absolute;width:min(96vw,720px);height:min(96vw,720px);right:-26%;top:-6%;transform:rotate(12deg);color:#F2EDE4;opacity:.36;overflow:visible}
 .gr{transform-box:fill-box;transform-origin:center;animation:nace 1.2s cubic-bezier(.2,.8,.2,1) both}@keyframes nace{from{transform:scale(0) rotate(-72deg)}}
+
+.bs{display:flex;gap:12px;margin-top:26px;max-width:640px;position:relative;flex:none}.bs .go{margin:0;flex:1;font-size:18px;white-space:nowrap}.ver .li{background:none;color:#1B2145;border:2px solid #1B2145}
+@media (max-width:350px){.bs{gap:8px}.bs .go{font-size:16px}}
 @media (min-width:700px){main{padding-left:64px;padding-right:64px}.cielo{margin:0 -64px 10px}}@media (max-height:520px){h1{font-size:44px}.cielo{min-height:130px}}
 @media (prefers-reduced-motion:reduce){.gr{animation:none}}
 </style>
 </head>
 <body>
-<script src="verdades.js?v=1"></script>
+<script src="verdades.js?v=2"></script>
 <script>
 (function () {
   'use strict';
@@ -51,9 +54,40 @@ h1{font:800 clamp(44px,13.4vw,108px)/.98 "Bricolage Grotesque",system-ui,sans-se
     k.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + A + '">' + E + o + u(W / 2, A / 2, r, ' class="gr" style="color:' + c + '"') + '</svg>';
   }
   cielo(); var t = 0; addEventListener('resize', function () { clearTimeout(t); t = setTimeout(cielo, 120); });
+  // La misma imagen que puede descargar quien la regala (2 ene 2027, Juan: quien la recibe también la guarda).
+  function imagen() {
+    var W = 1080, A = 1920, an = 912, N = '#1B2145', cv = document.createElement('canvas'), g = cv.getContext('2d'); cv.width = W; cv.height = A;
+    var B = '"Bricolage Grotesque",system-ui,sans-serif', pet = P.match(/d="[^"]+"/g).map(function (d) { return new Path2D(d.slice(3, -1)); });
+    var est = function (x, y, r, gi) { g.save(); g.translate(x, y); g.rotate(gi || 0); g.scale(r / 300, r / 300); g.lineWidth = 17; g.lineJoin = 'round'; for (var i = 0; i < 5; i += 1) { pet.forEach(function (p) { g.fill(p); g.stroke(p); }); g.rotate(Math.PI * .4); } g.restore(); };
+    var letra = function (px, f, e) { g.font = (e ? '800 ' : '600 ') + px + 'px ' + f; if ('letterSpacing' in g) g.letterSpacing = (px * (e || 0)).toFixed(1) + 'px'; };
+    var partir = function (t) { var l = [], s = ''; t.split(' ').forEach(function (w) { var z = s ? s + ' ' + w : w; if (s && g.measureText(z).width > an) { l.push(s); s = w; } else s = z; }); l.push(s); return l; };
+    var claro = [1, 3, 5].map(function (i, n) { var a = parseInt(c.slice(i, i + 2), 16); return Math.round(a + ([242, 237, 228][n] - a) * .36); });
+    g.fillStyle = c; g.fillRect(0, 0, W, A); g.fillStyle = g.strokeStyle = 'rgb(' + claro.join(',') + ')'; est(860, 380, 430, .2); g.fillStyle = g.strokeStyle = N;
+    var px = 124, l, t = V.tras(v[0]);
+    for (;;) { letra(px, B, -.04); l = partir(t); if (l.length * px * 1.02 <= 760 && l.every(function (s) { return g.measureText(s).width <= an; })) break; px -= 2; }
+    var y = 1500 - l.length * px * 1.02, pp = 190; letra(pp, B, -.045); while (g.measureText(para + ',').width > an) { pp -= 4; letra(pp, B, -.045); }
+    g.fillText(para + ',', 84, y - 56); letra(px, B, -.04); l.forEach(function (s, i) { g.fillText(s, 84, y + px * .8 + i * px * 1.02); });
+    letra(44, 'Outfit,system-ui,sans-serif'); g.fillText(v[1], 86, 1562); if (quien) g.fillText('De ' + quien, 86, 1626);
+    est(122, 1746, 36); letra(46, B, -.03); g.fillText('STARS', 176, 1762);
+    return new Promise(function (ok, no) { cv.toBlob(function (b) { if (b) ok(b); else no(); }, 'image/png'); });
+  }
+  // Se prepara al abrir la estrella: en iPhone el menú para guardar solo sale si el toque es inmediato.
+  var lista = null, foto = null;
+  function preparar() { lista = Promise.all([document.fonts.load('800 60px "Bricolage Grotesque"'), document.fonts.load('600 40px Outfit')]).catch(function () {}).then(imagen).then(function (b) { foto = b; return b; }); lista.catch(function () {}); }
+  function guardar(bt) {
+    var di = function (t) { bt.textContent = t; setTimeout(function () { bt.textContent = 'Descargar'; }, 2400); };
+    var ya = function (b) {
+      var ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+      if (ios && navigator.canShare) { var f = new File([b], 'una-estrella-para-ti.png', { type: 'image/png' }); if (navigator.canShare({ files: [f] })) { navigator.share({ files: [f] }).catch(function () { /* cerró el menú */ }); return; } }
+      var u = URL.createObjectURL(b), a = document.createElement('a'); a.href = u; a.download = 'una-estrella-para-ti.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 60000); di('Descargada');
+    };
+    if (foto) ya(foto); else lista.then(ya, function () { di('No se pudo'); preparar(); });
+  }
   m.querySelector('.go').onclick = function () {
+    preparar();
     document.body.style.background = c; document.querySelector('meta[name=theme-color]').content = c; m.className = 'ver';
-    m.innerHTML = '<svg class="fondo" viewBox="-320 -332 640 640" aria-hidden="true">' + E + '<use href="#e" x="-320" y="-332" width="640" height="640"/></svg><div class="texto"><h1 tabindex="-1">' + esc(para) + ',</h1><h1>' + esc(V.tras(v[0])) + '</h1><p>' + v[1] + '</p>' + (quien ? '<p>De ' + esc(quien) + '</p>' : '') + '</div><a class="go" href="/">Conocer STARS</a>';
+    m.innerHTML = '<svg class="fondo" viewBox="-320 -332 640 640" aria-hidden="true">' + E + '<use href="#e" x="-320" y="-332" width="640" height="640"/></svg><div class="texto"><h1 tabindex="-1">' + esc(para) + ',</h1><h1>' + esc(V.tras(v[0])) + '</h1><p>' + v[1] + '</p>' + (quien ? '<p>De ' + esc(quien) + '</p>' : '') + '</div><div class="bs"><button class="go" type="button">Descargar</button><a class="go li" href="/">Conocer STARS</a></div>';
+    m.querySelector('.bs button').onclick = function () { guardar(this); };
     m.querySelector('h1').focus({ preventScroll: true });
   };
 })();

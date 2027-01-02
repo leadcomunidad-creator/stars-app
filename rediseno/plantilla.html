@@ -128,7 +128,8 @@
   <div class="hoyb only-b">
    <div><div class="hola27"><b>{{ hola }}</b> <span>{{ fechaLarga }}</span></div><h1 class="h1" style="margin-top: 6px">{{ saludo }}</h1>
    <sc-if value="{{ novAviso }}" hint-placeholder-val="{{ false }}"><button class="nov27" onClick="{{ go.novedades }}"><b>Novedades de esta semana</b><span aria-hidden="true">›</span></button></sc-if>
-   <sc-if value="{{ donAviso }}"><button class="nov27" onClick="{{ go.donRenovar }}"><b>Renueva tu estrella</b><span aria-hidden="true">›</span></button></sc-if></div>
+   <sc-if value="{{ donAviso }}"><button class="nov27" onClick="{{ go.donRenovar }}"><b>Renueva tu estrella</b><span aria-hidden="true">›</span></button></sc-if>
+   <sc-if value="{{ bono.aviso }}"><button class="nov27" onClick="{{ bono.ir }}"><b>{{ bono.aviso }}</b><span aria-hidden="true">›</span></button></sc-if></div>
    <section class="todaycard">
     <span class="mk"><span class="{{ markCls }}" style="width: 92px; height: 92px"><img class="base" src="{{ star }}" alt=""><img class="lit" src="{{ star }}" alt=""></span></span>
     <div class="label">Paso diario · {{ d.temporada }}</div><div class="ttl">{{ d.titulo }}</div><div class="ref">{{ d.ref }}</div>
@@ -494,6 +495,7 @@
   <sc-for list="{{ cal }}" as="r" hint-placeholder-count="5"><div class="g {{ r.cls }}"><sc-for list="{{ r.days }}" as="c" hint-placeholder-count="7"><span class="d {{ c.cls }}" onClick="{{ c.pick }}">{{ c.n }}</span></sc-for></div></sc-for>
   <div class="mlg"><span><i class="done"></i>Completado</span><span><i class="wk"></i>Semana completa</span><span><i class="mo"></i>Mes completo</span><span><i class="rest">✓</i>Restaurado</span><span><i class="can">+</i>Se puede restaurar</span></div>
  </section>
+ <sc-if value="{{ bono.hay }}"><button class="bx wide c-texto" onClick="{{ bono.ir }}"><span class="tx"><span class="k">Tu Biblia impresa</span><strong>{{ bono.t }}</strong></span><span class="bx-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button></sc-if>
  <p class="mx-note">Ganas una estrella por cada semana o mes completo. Sirve para recuperar ayer o anteayer, después de completar sus cinco pasos.</p>
  <button class="bx wide c-texto" onClick="{{ go.guardados }}"><span class="tx"><span class="k">Para volver a estudiar</span><strong>Ver días guardados</strong></span><span class="bx-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button>
 </div>
@@ -550,6 +552,7 @@
 </div>
 </sc-if>
 
+<sc-if value="{{ m.bono }}" hint-placeholder-val="{{ false }}"><section class="bono-sitio" data-rd-html="1" ref="{{ bono.monta }}"></section></sc-if>
 <sc-if value="{{ m.rifa }}" hint-placeholder-val="{{ false }}">
 <div class="only-a">
 <div class="wrap stack" style="padding-top: 70px; padding-bottom: 32px; text-align: center; align-items: center">

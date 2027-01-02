@@ -128,7 +128,7 @@
   function verMenu() {
     const op = (v, d) => '<button class="adm-op" style="--c:' + VISTAS[v].c + '" data-ir="' + v + '"><strong>' + VISTAS[v].t + '</strong><span>' + d + '</span></button>';
     return '<div class="adm-m">' + op('fecha', 'Abrir la app como se ve otro día.') + op('racha', 'Devolverle uno o varios días a una persona.') +
-      op('rifas', 'Quién completó la racha, avisos y sorteo.') + op('estrellas', 'Revisar saldos y devolver las que faltan.') + '</div>';
+      op('estrellas', 'Revisar saldos y devolver las que faltan.') + '</div>';
   }
 
   function verFecha() {
