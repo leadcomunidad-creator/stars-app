@@ -76,7 +76,7 @@
   function pintar() {
     if (pendiente) return;
     pendiente = true;
-    setTimeout(() => { pendiente = false; render(valores()); revisarVozPend(); pintarLector(); montarMusica(); devoParaLanding(); if (vozEl) marcarVoz(false); botonFlotante(); }, 0);
+    setTimeout(() => { pendiente = false; render(valores()); revisarVozPend(); pintarLector(); montarMusica(); pintarHistoria(); devoParaLanding(); if (vozEl) marcarVoz(false); botonFlotante(); }, 0);
   }
   // La landing muestra el Paso Diario de hoy en el teléfono: sin sesión también se carga el devocional.
   let landingDevo = false;
@@ -1795,7 +1795,7 @@
       oirQue = 'el capítulo';
       oirTexto = () => partesDom('.lect-top .h1, .lect-top .mx-big, .read.lect-v > p, .lx > p');
     } else if (mainId === 'estaciones' && pp.cap.titulo) {
-      // 1 ene 2027 (Juan): el capítulo completo, de corrido, con conexiones. Suena solo para quien dona; leerlo es de todos.
+      // 1 ene 2027 (Juan): el capítulo completo, de corrido, con conexiones. Leerlo y escucharlo es de todos.
       oirClave = 'est|' + pp.cap.titulo;
       oirQue = 'el capítulo completo';
       oirTexto = () => guionCapitulo(pp.ref, pp.secs, pp.textos, unir, refVoz);
@@ -1828,9 +1828,8 @@
     const oyendo = Boolean(oirClave) && st.speak === oirClave;
     const oirGo0 = hablar(oirClave, oirTexto);
     const esCap = oirClave.indexOf('est|') === 0;
-    const dona = Boolean(window.STARS_CST && window.STARS_CST.activa());
+    // La voz del capítulo es de todos (Juan, 2 ene 2027): ya no se limita a quien dona.
     const oirGo = !esCap ? oirGo0 : Object.assign((desde) => {
-      if (!dona && typeof window.__vozCosecha !== 'function') { if (window.STARS_CST) window.STARS_CST.invitar(() => go.donaciones()); return; }
       // ▶ empieza en la parte que la persona tiene abierta.
       if (typeof desde !== 'number' && !oyendo && (st.station || 0) > 0) { const x = oirTexto().findIndex((p) => p.s === st.station); if (x > 0) { oirGo0(x); return; } }
       oirGo0(desde);
@@ -1841,7 +1840,7 @@
     const lecOkOir = Boolean(oirClave) && vozCompleta(oirGo, key);
     lecFn = esLeer ? LEER[mainId][0] : (mainId === 'profundizar' || mainId === 'completo' ? oirGo : null);
     if (lecFn) lecFn.paso = mainId;
-    lecDisp = lecOkPaso ? LEER[mainId][0] : (lecOkOir && (!esCap || dona) ? oirGo : null);
+    lecDisp = lecOkPaso ? LEER[mainId][0] : (lecOkOir ? oirGo : null);
     const oir = {
       hay: lecOkOir, go: oirGo, on: oyendo ? 'on' : '',
       ico: oyendo ? '❚❚' : '▶', aria: oyendo ? 'Detener la lectura' : 'Escuchar ' + oirQue
@@ -1898,11 +1897,11 @@
       timerTxt: Math.floor(restante / 60) + ':' + String(restante % 60).padStart(2, '0'),
       timerSub: (hechos[0] || st.timer.done) ? 'Silencio completo' : (timerActivo ? 'Respira y ora' : 'Toca para iniciar'),
       notas: notas, nota5: notas.length ? notas[notas.length - 1].exp : '',
-      fraseC: CC[diaN % 5], profC: CC[(diaN + 2) % 5],
-      fraseIG: () => tocarFrase('imagen', key, () => (isA ? descargarFraseA('9:16', fv, d, logoA) : descargarFraseA('9:16', estiloFrase2027(diaN % 5), d, PAPEL))),
+      fraseC: CC[diaN % 5], fraseK: (frasePant = d, diaN + '|' + key), profC: CC[(diaN + 2) % 5],
+      fraseIG: () => tocarFrase('imagen', key, () => (isA ? descargarFraseA('9:16', fv, d, logoA) : descargarFraseA('9:16', fraseDelDia(diaN, d), d, PAPEL))),
       fraseFeed: () => tocarFrase('feed', key, () => (isA ? descargarFraseA('3:4', fv, d, logoA) : descargarFraseA('3:4', estiloFrase2027(diaN % 5), d, PAPEL))),
       fraseHisT: listaFrase('imagen', key) ? 'Guardar' : 'Historia', fraseFeedT: listaFrase('feed', key) ? 'Guardar' : 'Feed', fraseVidC: st.video ? st.video.txt : (listaFrase('video', key) ? 'Guardar' : 'Video'),
-      fraseVideo: () => tocarFrase('video', key, () => (isA ? videoFraseA(fv, d, logoA) : videoFraseA(videoDelDia(estiloFrase2027(diaN % 5), key, d), d, PAPEL))),
+      fraseVideo: () => tocarFrase('video', key, () => (isA ? videoFraseA(fv, d, logoA) : videoFraseA(fraseDelDia(diaN, d), d, PAPEL))),
       fraseImgTxt: listaFrase('imagen', key) ? 'Guardar imagen' : 'Descargar imagen', fraseIgTxt: listaFrase('imagen', key) ? 'Guardar imagen' : 'Descargar para Instagram',
       fraseIgB: listaFrase('imagen', key) ? 'Guardar imagen' : 'Para Instagram', fraseImgSub: listaFrase('imagen', key) ? 'Lista: toca para guardarla' : 'Historia 9:16',
       fraseVidT: listaFrase('video', key) ? 'Guardar video' : 'Descargar video', fraseVidB: listaFrase('video', key) ? 'Guardar video' : 'Video',
@@ -2314,14 +2313,25 @@
     }
     return { atc: true, W: W, H: H, e: e, d: d, formato: formato, lineas: lineas, size: size };
   }
-  // El video alterna por día los tres diseños que aprobó Juan: comillas, Estrella y Cielo.
-  function videoDelDia(e, key, d) {
-    const n = Math.round(Date.parse(key + 'T12:00:00Z') / 864e5) % 3;
-    if (n && window.STARS_CST && window.STARS_CST.videoCuadro) e.video = { f: n - 1, c: e.bg, frase: limpiarFrase(d.frase), ref: d.ref || '' };
+  // Video e historia: siete diseños, uno por color y por día (Juan, 2 ene 2027). El feed sigue con las comillas.
+  // Lunes lila, comillas · martes turquesa, Estrella · miércoles mostaza, Órbitas · jueves coral, Cometa · viernes verde, Eco · sábado azul noche, Cielo · domingo crema, Cinco colores.
+  const DIA_FRASE = [null, [0, '#6CC0C4'], [2, '#E6B24C'], [3, '#FF7F57'], [4, '#A3CC74'], [1, '#1B2145'], [5, '#F2EDE4']];
+  function fraseDelDia(n, d) {
+    const e = estiloFrase2027(n % 5), x = DIA_FRASE[n];
+    if (x && window.STARS_CST && window.STARS_CST.videoCuadro) { e.bg = x[1]; e.dia = { f: x[0], c: x[1], frase: limpiarFrase(d.frase), ref: d.ref || '' }; }
     return e;
   }
+  // La tarjeta de la pantalla muestra la misma historia que se descarga.
+  function pintarHistoria() {
+    const h = document.querySelector('#rd-root [data-historia]'); if (!h) return;
+    const k = h.dataset.historia, d = frasePant; if (!d || h.dataset.lista === k) return;
+    const e = fraseDelDia(Number(k.split('|')[0]), d); let cv = h.querySelector('canvas');
+    if (!e.dia) { if (cv) cv.remove(); return; }
+    document.fonts.load('800 90px "Bricolage Grotesque"', d.frase).catch(() => 0).then(() => { if (!h.isConnected || h.dataset.historia !== k) return; if (!cv) { cv = document.createElement('canvas'); cv.width = 1080; cv.height = 1920; cv.setAttribute('aria-hidden', 'true'); if (e.dia.f === 1 || e.dia.f === 5) cv.className = 'bd'; h.appendChild(cv); } window.STARS_CST.videoCuadro(cv.getContext('2d'), e.dia); h.dataset.lista = k; });
+  }
+  let frasePant = null;
   function dibujarFraseAtc(cx, P, t) {
-    if (t !== undefined && P.e.video) { window.STARS_CST.videoCuadro(cx, P.e.video, t, VIDEO_SEG); return; }
+    if (P.e.dia) { window.STARS_CST.videoCuadro(cx, P.e.dia, t, VIDEO_SEG); return; }
     const { W, H, e, lineas, size } = P;
     const fijo = t === undefined;
     const ver = (ini, dur) => (fijo ? 1 : suave((t - ini) / dur));
