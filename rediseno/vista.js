@@ -1515,7 +1515,7 @@
 
     const go = {};
     ['hoy', 'completo', 'profundizar', 'frase', 'racha', 'guardados', 'novedades', 'rifa', 'estudio', 'trackerFull',
-      'lector', 'intro', 'estaciones', 'verRes', 'musica', 'config', 'pin', 'diario', 'splash', 'elegir', 'libro'].forEach((k) => { go[k] = set({ screen: k }); });
+      'lector', 'intro', 'estaciones', 'verRes', 'musica', 'config', 'pin', 'diario', 'splash', 'elegir', 'libro', 'bono'].forEach((k) => { go[k] = set({ screen: k }); });
     PP_IDS.forEach((k) => { go[k] = set({ screen: k, lastMode: k }); });
     go.metodo = () => ir('metodo', { lastMode: 'metodo', qL: '' });
     go.capitulo = () => ir('capitulo', { lastMode: 'capitulo', qC: '' });
@@ -1552,7 +1552,7 @@
     go.video = () => ir('video', { vidDesde: st.screen });
     // La Constelación (31 dic 2026): «Donaciones» para todos; al confirmarse la donación, la misma pestaña es «Constelación».
     const cst = !isA && st.sesion === 'juan' ? window.STARS_CST : null;
-    if (cst) { cst.conectar({ pintar: pintar, config: () => ir('config'), nombre: () => (nombreVer.indexOf("@") > 0 ? nombreVer.split("@")[0] : nombreVer) }); g(() => cst.cuenta(window.FB && window.FB.uid && window.FB.uid())); }
+    if (cst) { cst.conectar({ pintar: pintar, leer: (l, c) => abrirLector(l, c), config: () => ir('config'), nombre: () => (nombreVer.indexOf("@") > 0 ? nombreVer.split("@")[0] : nombreVer) }); g(() => cst.cuenta(window.FB && window.FB.uid && window.FB.uid())); }
     if (cst && st.screen !== 'donaciones') g(() => cst.salir());
     go.donaciones = () => { cst.inicio(); ir('donaciones'); };
     go.donRenovar = () => { cst.avisoTocar(); ir('donaciones'); };
@@ -1567,7 +1567,7 @@
     v.splashA = isA && v.splash;
     v.inApp = !v.landing && !v.splash && !v.elegir && !v.video;
     const isList = LIST_IDS.indexOf(screen) >= 0;
-    v.showBot = isList;
+    v.showBot = v.inApp; // 2 ene 2027 (Juan): la barra inferior nunca se oculta
 
     const sec = PROF_ALL.indexOf(screen) >= 0 ? 'profundo' : (screen === 'musica' ? 'musica' : 'diario');
     let mainId = screen;
@@ -1579,8 +1579,8 @@
     const lmo = {}; PP_IDS.forEach((k) => { lmo[k] = leftMode === k; });
     const m = { step: STEP_IDS.indexOf(mainId) >= 0, musicaMain: mainId === 'musicaMain', hoyMain: mainId === 'hoyMain' };
     ['silencio', 'texto', 'analisis', 'reflexion', 'siembra', 'completo', 'profundizar', 'frase', 'racha', 'guardados', 'novedades', 'rifa',
-      'trackerFull', 'lector', 'intro', 'estaciones', 'pin', 'diario', 'config', 'verRes', 'libro', 'metodoVacio'].forEach((k) => { m[k] = mainId === k; });
-    const diaIds = ['hoy', 'completo', 'profundizar', 'frase', 'racha', 'guardados', 'novedades', 'rifa', 'pin', 'diario', 'config'].concat(STEP_IDS);
+      'trackerFull', 'lector', 'intro', 'estaciones', 'pin', 'diario', 'config', 'verRes', 'libro', 'metodoVacio', 'bono'].forEach((k) => { m[k] = mainId === k; });
+    const diaIds = ['hoy', 'completo', 'profundizar', 'frase', 'racha', 'guardados', 'novedades', 'rifa', 'pin', 'diario', 'config', 'bono'].concat(STEP_IDS);
     const nav = { diario: diaIds.indexOf(screen) >= 0 ? 'on' : '', profundo: PROF_ALL.indexOf(screen) >= 0 ? 'on' : '', musica: screen === 'musica' ? 'on' : '',
       don: screen === 'donaciones' ? 'on' : '', hayDon: Boolean(cst), donN: cst && cst.activa() ? 'Constelación' : 'Donaciones', cuatro: cst ? 'cuatro' : '' };
     v.don = Boolean(cst) && screen === 'donaciones';
@@ -1849,7 +1849,7 @@
 
     return Object.assign({
       /* marco */
-      frameCls: 'frame ' + (isA ? 'a ' : 'b ') + dev + (v.don ? cst.marco() : '') + (tuyo ? ' tuyo' : ''), frameTuyo: tuyo ? '--tuyo:' + tuyo : '', donMonta: (el) => cst.montar(el), donAviso: Boolean(cst) && cst.aviso(), theme: theme, tema: isA ? tema : '',
+      frameCls: 'frame ' + (isA ? 'a ' : 'b ') + dev + (v.don ? cst.marco() : '') + (tuyo ? ' tuyo' : ''), frameTuyo: tuyo ? '--tuyo:' + tuyo : '', donMonta: (el) => cst.montar(el), donAviso: Boolean(cst) && cst.aviso(), bono: bonoDe(st.sesion === 'juan' ? nombreVer : '', go), theme: theme, tema: isA ? tema : '',
       v: v, L: L, lmo: lmo, m: m, go: go, nav: nav,
       ppEntry: leftMode === 'estudio', ppMode: leftMode !== 'estudio',
       wsCls: isList ? 'show-left' : 'show-main',
@@ -1902,7 +1902,7 @@
       fraseIG: () => tocarFrase('imagen', key, () => (isA ? descargarFraseA('9:16', fv, d, logoA) : descargarFraseA('9:16', estiloFrase2027(diaN % 5), d, PAPEL))),
       fraseFeed: () => tocarFrase('feed', key, () => (isA ? descargarFraseA('3:4', fv, d, logoA) : descargarFraseA('3:4', estiloFrase2027(diaN % 5), d, PAPEL))),
       fraseHisT: listaFrase('imagen', key) ? 'Guardar' : 'Historia', fraseFeedT: listaFrase('feed', key) ? 'Guardar' : 'Feed', fraseVidC: st.video ? st.video.txt : (listaFrase('video', key) ? 'Guardar' : 'Video'),
-      fraseVideo: () => tocarFrase('video', key, () => (isA ? videoFraseA(fv, d, logoA) : videoFraseA(estiloFrase2027(diaN % 5), d, PAPEL))),
+      fraseVideo: () => tocarFrase('video', key, () => (isA ? videoFraseA(fv, d, logoA) : videoFraseA(videoDelDia(estiloFrase2027(diaN % 5), key, d), d, PAPEL))),
       fraseImgTxt: listaFrase('imagen', key) ? 'Guardar imagen' : 'Descargar imagen', fraseIgTxt: listaFrase('imagen', key) ? 'Guardar imagen' : 'Descargar para Instagram',
       fraseIgB: listaFrase('imagen', key) ? 'Guardar imagen' : 'Para Instagram', fraseImgSub: listaFrase('imagen', key) ? 'Lista: toca para guardarla' : 'Historia 9:16',
       fraseVidT: listaFrase('video', key) ? 'Guardar video' : 'Descargar video', fraseVidB: listaFrase('video', key) ? 'Guardar video' : 'Video',
@@ -2079,6 +2079,13 @@
     return { t: txt('.novedades-title'), intro: txt('.novedades-intro'), items: items,
       portada: dato('portada'), hayPortada: Boolean(dato('portada')), fechas: dato('fechas'), serie: dato('serie'),
       soporte: () => abrir(SOPORTE) };
+  }
+
+  // El bono de la Biblia impresa (rediseno/bono.js)
+  function bonoDe(nombre, go) {
+    const B = window.STARS_BONO; if (!B || !nombre) return { hay: false, aviso: '' };
+    B.conectar({ nombre: nombre.indexOf('@') > 0 ? nombre.split('@')[0] : nombre, salir: () => ir('racha') }); if (st.screen !== 'bono') B.dejar();
+    return { hay: true, aviso: g(() => B.aviso(), ''), t: g(() => B.corto(), ''), monta: (el) => B.montar(el), ir: () => { g(() => B.visto()); go.bono(); } };
   }
 
   /* ── Aviso de rifa (lo escribe el servidor en la cuenta) ── */
@@ -2285,7 +2292,7 @@
   const LETRA_ATC = '"Bricolage Grotesque", system-ui, sans-serif';
   const espaciar = (cx, px) => { if ('letterSpacing' in cx) cx.letterSpacing = px + 'px'; };
   async function prepararFraseAtc(frase, W, H, formato, e, d) {
-    try { await Promise.all([document.fonts.load('700 90px "Bricolage Grotesque"', frase), document.fonts.load('600 38px "Bricolage Grotesque"')]); } catch (_) { /* letra de respaldo */ }
+    try { await Promise.all([document.fonts.load('700 90px "Bricolage Grotesque"', frase), document.fonts.load('600 38px "Bricolage Grotesque"'), document.fonts.load('800 90px "Bricolage Grotesque"', frase)]); } catch (_) { /* letra de respaldo */ }
     const medir = document.createElement('canvas').getContext('2d');
     const zona = formato === '9:16' ? 980 : (formato === '3:4' ? 700 : 460);
     let size = formato === '1:1' ? 84 : 112;
@@ -2307,7 +2314,14 @@
     }
     return { atc: true, W: W, H: H, e: e, d: d, formato: formato, lineas: lineas, size: size };
   }
+  // El video alterna por día los tres diseños que aprobó Juan: comillas, Estrella y Cielo.
+  function videoDelDia(e, key, d) {
+    const n = Math.round(Date.parse(key + 'T12:00:00Z') / 864e5) % 3;
+    if (n && window.STARS_CST && window.STARS_CST.videoCuadro) e.video = { f: n - 1, c: e.bg, frase: limpiarFrase(d.frase), ref: d.ref || '' };
+    return e;
+  }
   function dibujarFraseAtc(cx, P, t) {
+    if (t !== undefined && P.e.video) { window.STARS_CST.videoCuadro(cx, P.e.video, t, VIDEO_SEG); return; }
     const { W, H, e, lineas, size } = P;
     const fijo = t === undefined;
     const ver = (ini, dur) => (fijo ? 1 : suave((t - ini) / dur));

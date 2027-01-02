@@ -3186,6 +3186,9 @@ body.admin-mode.admin-bar-visible .tracker-full-header{
       }
       return racha;
     },
+    // Bono de la Biblia impresa (2 ene 2027): nivel ganado, usado y desde cuándo cuenta.
+    getBono: () => fbGet('bono_biblia', null),
+    setBono: (b) => { _userData.bono_biblia = b; fbSet({bono_biblia: b}); },
     uid: () => _uid,
     datos: () => _userData,
     getIdToken: async () => auth.currentUser ? auth.currentUser.getIdToken() : '',

@@ -7,7 +7,7 @@
   if (window.__STARS_REDISENO_MONTADO) return;
   window.__STARS_REDISENO_MONTADO = true;
 
-  const V = '73';
+  const V = '74';
   const BASE = '/rediseno/';
   const apagados = [];
 
@@ -123,6 +123,8 @@
       fetch(BASE + 'plantilla.html?v=' + V, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error('plantilla'); return r.text(); }),
       cargarScript('cuenta27.js').then(() => cargarScript('motor.js')).then(() => cargarScript('vista.js')),
       cargarScript('../estrella/verdades.js').catch(() => {}),
+      cargarScript('juego.js').catch(() => {}),
+      cargarScript('bono.js').catch(() => {}),
       cargarScript('constelacion.js').catch(() => {}),   // si no carga, la app abre sin esa pestaña
       cargarScript('bienvenida27.js').catch(() => {})   // si no carga, la app abre como siempre
     ]);
