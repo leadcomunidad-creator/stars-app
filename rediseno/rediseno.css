@@ -906,6 +906,7 @@
 @container (min-width: 700px){.rf .mx-big{font-size:60px;line-height:62px}}
 .rf .mk{width:130px;height:130px;right:-24px;top:-20px;opacity:.5}
 .mx-story .sq{font-family:Georgia,serif}
+.mx-story>canvas{position:absolute;inset:0;width:100%;height:100%}.mx-story>.bd{box-sizing:border-box;border:2px solid var(--line-strong);border-radius:30px}
 @container (max-width: 420px){.mx-story .ft{font-size:28px;line-height:32px}}
 .mx-cal{width:100%;max-width:520px}
 .mx-cal .d{max-height:none}

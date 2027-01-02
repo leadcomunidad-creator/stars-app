@@ -26,16 +26,25 @@
   const palabra = () => { const t = J.p < 3 ? PAL.slice(0, 5) : J.p < 6 ? PAL.slice(5, 9) : PAL.slice(9); return t[(dia() + J.p) % t.length]; };
   function nueva() {
     const y = Math.floor(ny / 2), x = Math.floor(nx / 2);
-    J = { c: [[x, y], [x - 1, y], [x - 2, y]], d: [1, 0], cola: [], p: 0, l: 0, n: 0, f: null, t: 0, est: 'inicio', crece: 0 };
-    poner();
+    J = { c: [[x, y], [x - 1, y], [x - 2, y]], d: [1, 0], cola: [], p: 0, l: 0, n: 0, f: null, t: 0, est: 'inicio', crece: 0, ap: [] };
+    apagar(3); poner();
   }
-  function poner() { for (let i = 0; i < 400; i += 1) { const f = [azar(nx), azar(ny)]; if (!J.c.some((q) => q[0] === f[0] && q[1] === f[1])) { J.f = f; J.fc = COL[J.n % 5]; return; } } }
-  const ritmo = () => Math.max(95, 190 - J.n * 2.2);
+  function poner() { for (let i = 0; i < 400; i += 1) { const f = [azar(nx), azar(ny)]; if (!J.c.concat(J.ap).some((q) => q[0] === f[0] && q[1] === f[1])) { J.f = f; J.fc = COL[J.n % 5]; return; } } }
+  // Se puede perder (Juan, 2 ene 2027): chocan el borde, las estrellas apagadas y la propia cola; cada palabra trae más apagadas y cada estrella, más velocidad.
+  function apagar(n) {
+    const h = J.c[0];
+    for (let i = 0; i < 600 && n && J.ap.length < 14; i += 1) {
+      const f = [1 + azar(nx - 2), 1 + azar(ny - 2)];
+      if (Math.abs(f[0] - h[0]) + Math.abs(f[1] - h[1]) < 4 || f[1] === h[1] && J.est === 'inicio' || J.c.some((q) => q[0] === f[0] && q[1] === f[1]) || (J.f && J.f[0] === f[0] && J.f[1] === f[1]) || J.ap.some((q) => Math.max(Math.abs(q[0] - f[0]), Math.abs(q[1] - f[1])) < 2)) continue;
+      J.ap.push(f); n -= 1;
+    }
+  }
+  const ritmo = () => Math.max(85, 185 - J.n * 4);
   function paso() {
     if (J.cola.length) J.d = J.cola.shift();
-    const h = [(J.c[0][0] + J.d[0] + nx) % nx, (J.c[0][1] + J.d[1] + ny) % ny], come = h[0] === J.f[0] && h[1] === J.f[1];
+    const h = [J.c[0][0] + J.d[0], J.c[0][1] + J.d[1]], come = h[0] === J.f[0] && h[1] === J.f[1];
     J.antes = J.c.map((q) => q.slice());
-    if (J.c.slice(0, come ? undefined : -1).some((q) => q[0] === h[0] && q[1] === h[1])) { J.est = 'fin'; J.marca = J.n > O.record(); if (J.marca) O.marca(J.n); return pinta(); }
+    if (h[0] < 0 || h[1] < 0 || h[0] >= nx || h[1] >= ny || J.ap.concat(J.c.slice(0, come ? undefined : -1)).some((q) => q[0] === h[0] && q[1] === h[1])) { J.est = 'fin'; J.antes = null; J.marca = J.n > O.record(); if (J.marca) O.marca(J.n); return pinta(); }
     J.c.unshift(h); if (!come) J.c.pop();
     if (come) { J.n += 1; J.l += 1; if (J.l >= palabra()[0].length) J.est = 'palabra'; else poner(); pinta(); }
     return undefined;
@@ -56,13 +65,14 @@
     const pos = J.c.map((c, i) => { const a = J.antes && J.antes[i]; return a && Math.abs(a[0] - c[0]) + Math.abs(a[1] - c[1]) === 1 ? [(a[0] + (c[0] - a[0]) * q + .5) * cel, (a[1] + (c[1] - a[1]) * q + .5) * cel] : [(c[0] + .5) * cel, (c[1] + .5) * cel]; });
     cx.lineWidth = Math.max(2, cel * .08); cx.strokeStyle = CREMA;
     for (let i = 1; i < pos.length; i += 1) { const a = pos[i - 1], b = pos[i]; if (Math.hypot(a[0] - b[0], a[1] - b[1]) < cel * 1.6) { cx.beginPath(); cx.moveTo(a[0], a[1]); cx.lineTo(b[0], b[1]); cx.stroke(); } }
+    J.ap.forEach((p, i) => estrella((p[0] + .5) * cel, (p[1] + .5) * cel, cel * .5, i, '#3D4468'));
     if (J.est !== 'palabra') estrella((J.f[0] + .5) * cel, (J.f[1] + .5) * cel, cel * (.62 + .06 * Math.sin(t * 4)), t * .6, J.fc);
     for (let i = pos.length - 1; i >= 0; i -= 1) { const r = i ? cel * .36 : cel * .58; cx.fillStyle = '#1B2145'; cx.beginPath(); cx.arc(pos[i][0], pos[i][1], r * 1.04, 0, 7); cx.fill(); estrella(pos[i][0], pos[i][1], r, i ? i * .7 : t * 1.4, i ? COL[(i - 1) % 5] : CREMA); }
   }
   function ciclo(ms) {
     if (!cv || !cv.isConnected) { cuadro = 0; if (J && J.est === 'va') J.est = 'pausa'; return; }
     if (J.est === 'va') { J.t += Math.min(60, ms - (J.ms || ms)); while (J.est === 'va' && J.t >= ritmo()) { J.t -= ritmo(); paso(); } }
-    J.ms = ms; dibujar(J.est === 'va' ? J.t / ritmo() : 1);
+    J.ms = ms; dibujar(J.est === 'va' ? Math.max(0, J.t / ritmo()) : 1);
     cuadro = requestAnimationFrame(ciclo);
   }
   function pinta() {
@@ -75,14 +85,14 @@
     p.innerHTML = J.est === 'inicio' ? '<h1>Alcanza las estrellas y descubre la palabra</h1>' + b('jugar', 'Jugar') :
       J.est === 'pausa' ? '<h1>En pausa</h1>' + b('jugar', 'Seguir') :
       lleno ? '<h1>' + w[1] + '</h1><p>' + w[2] + '</p><div>' + b('sigue', 'Otra palabra') + b('leer', 'Leer ' + w[2].split(':')[0], 1) + '</div>' :
-      J.est === 'fin' ? '<h1>' + J.n + (J.n === 1 ? ' estrella' : ' estrellas') + '</h1><p>' + (J.marca ? '¡Tu mejor constelación!' : 'Tu mejor: ' + O.record()) + '</p>' + b('otra', 'Jugar otra vez') : '';
+      J.est === 'fin' ? '<h1>' + J.n + (J.n === 1 ? ' estrella' : ' estrellas') + '</h1><p>' + (w[0].length - J.l === 1 ? 'Te faltó 1 letra. ' : 'Te faltaron ' + (w[0].length - J.l) + ' letras. ') + (J.marca ? '¡Tu mejor constelación!' : 'Tu mejor: ' + O.record()) + '</p>' + b('otra', 'Jugar otra vez') : '';
   }
   function toque(a) {
     if (a === 'jugar') J.est = 'va';
-    if (a === 'sigue') { J.p += 1; J.l = 0; J.est = 'va'; poner(); }
+    if (a === 'sigue') { J.p += 1; J.l = 0; J.est = 'va'; apagar(2); poner(); }
     if (a === 'otra') { nueva(); J.est = 'va'; }
-    if (a === 'leer') { const w = palabra(); J.p += 1; J.l = 0; J.est = 'pausa'; poner(); O.leer(w[3], w[4]); return; }
-    J.t = 0; J.ms = 0; pinta();
+    if (a === 'leer') { const w = palabra(); J.p += 1; J.l = 0; J.est = 'pausa'; apagar(2); poner(); O.leer(w[3], w[4]); return; }
+    J.t = -700; J.ms = 0; J.antes = null; pinta(); // un respiro antes de arrancar
   }
   function medir() {
     const t = caja.querySelector('.jg-t'), W = t.clientWidth, A = t.clientHeight; if (!W || !A) return;

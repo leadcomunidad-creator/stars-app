@@ -161,16 +161,6 @@
     return 'https://wa.me/' + AVISO_WA + '?text=' + encodeURIComponent(t);
   }
   const pEspera = () => { const s = activa(); return cab(s ? 'Constelación' : '') + '<div class="cst-cielo" data-cielo="don"></div><div class="cst-fo" data-libre><h1>' + (s ? 'Gracias por seguir encendiendo estrellas' : 'Tu estrella está por encenderse') + '</h1><p class="cst-ze">' + (s ? 'Ya recibimos tu comprobante.' : 'Avísanos y la encendemos.') + '</p><a class="cst-go cst-wa" href="' + esc(avisarWa()) + '" target="_blank" rel="noopener">Avisar por WhatsApp</a></div>'; };
-  // Lo que oye solo quien dona: a los demás se les invita, sin cerrarles la lectura.
-  function invitar(ir) {
-    const antes = document.activeElement, e = document.createElement('div'); e.className = 'cst-inv';
-    const espera = Boolean(H.est && H.est.pendiente);
-    e.innerHTML = '<div role="dialog" aria-modal="true" aria-labelledby="cst-inv-h"><svg viewBox="-320 -332 640 640" aria-hidden="true">' + ESTRELLA + '<use href="#cst-e" x="-320" y="-332" width="640" height="640"/></svg><h2 id="cst-inv-h">' + (espera ? 'Tu estrella está por encenderse. Con ella se enciende esta voz.' : 'Esta voz se enciende con tu estrella.') + '</h2><p>' + (espera ? 'Apenas la activemos, el capítulo te espera.' : 'Cada donación pone en voz un capítulo más, para que alguien lo escuche.') + '</p><button type="button" class="cst-go" data-i="si">' + (espera ? 'Ver mi estrella' : 'Encender mi estrella') + '</button><button type="button" class="cst-i2" data-i="no">Seguir leyendo</button></div>';
-    const fin = () => { document.removeEventListener('keydown', tec); e.remove(); if (antes && antes.focus) antes.focus(); };
-    const tec = (k) => { if (k.key === 'Escape') fin(); if (k.key === 'Tab') { const b = [...e.querySelectorAll('button')]; k.preventDefault(); b[document.activeElement === b[0] ? 1 : 0].focus(); } };
-    e.addEventListener('click', (k) => { const b = k.target.closest('[data-i]'); if (k.target === e || b) { fin(); if (b && b.dataset.i === 'si' && ir) ir(); } });
-    document.addEventListener('keydown', tec); document.body.appendChild(e); e.querySelector('button').focus();
-  }
   const SIMBOLO = '<svg width="0" height="0" class="cst-sy" aria-hidden="true">' + ESTRELLA + '</svg>';
   const icono = '<svg viewBox="-320 -332 640 640" aria-hidden="true"><use href="#cst-e" x="-320" y="-332" width="640" height="640"/></svg>';
   const ZONA = [['cieloMes', 'Tu cielo', '#6CC0C4'], ['regalo', 'Regala una estrella', '#98A3E6'], ['dormir', 'Antes de dormir', '#E6B24C'], ['crear', 'Crea una imagen', '#FF7F57'], ['juego', 'Culebrita de estrellas', '#A3CC74'], ['nuevo', 'Los próximos 7 días', ''], ['libros', '5% menos en libros', '']];
@@ -278,7 +268,7 @@
     return im.v && v ? { t: limpia(v), r: refDe(d).replace(/&amp;/g, '&') + ' · NBLA', largo: true } : { t: limpia(d.frase), r: refDe(d).replace(/&amp;/g, '&') };
   }
   function abrirDia(de, k) {
-    const c = H.im && H.im.de === de ? H.im.c : TONOS[fechaDe(k).getDate() % 5], v = H.im && H.im.de === de ? H.im.v : 0, fo = H.im && H.im.de === de ? H.im.f : 0;
+    const v = H.im && H.im.de === de ? H.im.v : 0, es = estilo(), c = es[0], fo = es[1];
     H.im = { de: de, k: k, d: diasLeidos[k] || null, v: v, c: c, f: fo }; H.vista = 'verdad'; H.n += 1; repinta();
     if (!H.im.d) traerDia(k).then((d) => { if (H.im && H.im.k === k) { H.im.d = d; H.im.no = !d; H.n += 1; if (cual() === 'hacer') repinta(); } });
   }
@@ -290,9 +280,11 @@
       (x ? (x.para ? '<h1 class="para">' + esc(x.para) + '</h1>' : '') + '<h1 class="z' + t + '">' + esc(x.t) + '</h1><p class="cst-ze">' + esc(x.r) + '</p>' + (x.d ? '<p class="cst-ze">' + esc(x.d) + '</p>' : '') : '<p class="cst-ze">' + (im.no ? 'No se pudo abrir. Revisa tu conexión.' : '') + '</p>') + '</div>' +
       '<div class="cst-pie">' + (im.de === 'regalo' ? '<button type="button" class="cst-otra" data-a="otraverdad">Otra verdad</button>' : '<div class="cst-seg" role="group" aria-label="Qué lleva la imagen">' + ['Frase', 'Versículo'].map((s, i) => '<button type="button" data-a="modo" data-v="' + i + '" aria-pressed="' + (Number(im.v) === i) + '">' + s + '</button>').join('') + '</div>') +
       '<div class="cst-to" role="group" aria-label="Color">' + TONOS.slice(0, im.de === 'regalo' ? 5 : 6).map((c, i) => '<button type="button" data-a="tono" data-v="' + c + '" style="--c:' + c + '" aria-pressed="' + (c === im.c) + '" aria-label="' + ['Turquesa', 'Verde', 'Mostaza', 'Lila', 'Coral', 'Azul noche'][i] + '"></button>').join('') + '</div>' +
-      '<div class="cst-bs">' + (im.de === 'regalo' ? '<button type="button" class="cst-go li" data-a="bajar">Descargar</button><a class="cst-go" target="_blank" rel="noopener" href="' + esc(enlace()) + '">Enviar por WhatsApp</a>' : botones()) + '</div></div>';
+      '<div class="cst-bs">' + (im.de === 'regalo' ? '<button type="button" class="cst-go li" data-a="bajar">Descargar</button><a class="cst-go" target="_blank" rel="noopener" data-a="wa" href="' + esc(enlace()) + '">' + (delTel() ? 'Enviar' : 'Enviar por WhatsApp') + '</a>' : botones()) + '</div></div>';
   }
   // El enlace lleva los nombres después del #: no llegan a ningún servidor.
+  const delTel = () => Boolean(navigator.share) && /Android|iP(hone|ad|od)/.test(navigator.userAgent);
+  const mensaje = () => decodeURIComponent(enlace().split('?text=')[1]);
   function enlace() {
     const im = H.im, V = window.STARS_VERDADES, u = 'https://starsmsgapp.netlify.app/estrella/#' + [encodeURIComponent(im.para), encodeURIComponent(V.nombre(H.nombre())), V.como[im.e][1][im.i], TONOS.indexOf(im.c)].join('/');
     return 'https://wa.me/?text=' + encodeURIComponent(im.para + ', encendí una estrella para ti.\n' + u);
@@ -325,26 +317,62 @@
   // La estrella del fondo es un color plano, el mismo de la pantalla.
   const mezcla = (c) => { const a = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)), k = c === '#1B2145' ? [108, 192, 196] : [242, 237, 228], f = c === '#1B2145' ? .22 : .36; return 'rgb(' + a.map((v, i) => Math.round(v + (k[i] - v) * f)).join(',') + ')'; };
   /* ── Crea una imagen (2 ene 2027, Juan: más días, más fondos). Lo que se ve es la imagen que se descarga. ── */
-  const FONDOS = ['Estrella', 'Cielo']; // los dos que escogió Juan (2 ene 2027)
+  // El estilo lo escoge la app al azar, no la persona (Juan, 2 ene 2027): Estrella o Cielo, en uno de los seis colores, sin repetir el anterior.
+  let usado = -1;
+  function estilo() { let n; do n = Math.floor(Math.random() * 12); while (n === usado || (usado >= 0 && n % 6 === usado % 6)); usado = n; return [TONOS[n % 6], Math.floor(n / 6)]; }
   function cieloQ() { const az = azar(7), Q = []; for (let i = 0; i < 54; i += 1) for (let j = 0; j < 60; j += 1) { const r = i < 3 ? [120, 84, 62][i] : [34, 22, 13][i % 3], x = r + 40 + az() * (1000 - 2 * r), y = r + 60 + az() * (620 - 2 * r); if (Q.some((p) => lejos(x, y, p[0], p[1]) < r + p[2] + 20)) continue; Q.push([x, y, r]); break; } return Q; }
-  /* Los mismos dos diseños, en movimiento, para el video del Paso Diario (Juan, 2 ene 2027).
-     P = { f, c, frase, ref }; t = segundos. Colores planos, sin desenfoques. */
+  /* Los diseños del video y de la historia del Paso Diario: uno por color (Juan, 2 ene 2027). Las comillas viven en vista.js.
+     P = { f, c, frase, ref }; t = segundos; sin t, la imagen quieta de la historia. Colores planos, sin desenfoques.
+     f: 0 Estrella · 1 Cielo · 2 Órbitas · 3 Cometa · 4 Eco · 5 Cinco colores */
   const PET2 = () => PETALO.match(/d="[^"]+"/g).map((d) => new Path2D(d.slice(3, -1)));
   const paso = (x) => { const v = Math.max(0, Math.min(1, x)); return v * v * (3 - 2 * v); };
-  function videoCuadro(g, P, t, dura) {
-    const W = 1080, A = 1920, ti = tinta(P.c), suave = mezcla(P.c), B = '"Bricolage Grotesque",system-ui,sans-serif';
-    const pet = P.pet || (P.pet = PET2()), Q = P.f === 1 ? (P.Q || (P.Q = cieloQ())) : null;
-    const est = (x, y, r, gi) => { if (r <= .5) return; g.save(); g.translate(x, y); g.rotate(gi); g.scale(r / 300, r / 300); g.lineWidth = 17; g.lineJoin = 'round'; for (let i = 0; i < 5; i += 1) { pet.forEach((p) => { g.fill(p); g.stroke(p); }); g.rotate(Math.PI * .4); } g.restore(); };
+  const CINCO = ['#98A3E6', '#6CC0C4', '#E6B24C', '#FF7F57', '#A3CC74'];
+  // Dónde va la frase en cada diseño: ancho, alto máximo, letra más grande y borde de arriba (o de abajo).
+  const CAJA = [{ an: 912, al: 800, px: 124, ab: 1480 }, { an: 912, al: 720, px: 124, ab: 1480 }, { an: 730, al: 560, px: 104, me: 905 }, { an: 912, al: 640, px: 120, ar: 250 }, { an: 912, al: 640, px: 120, ar: 250 }, { an: 912, al: 640, px: 120, ar: 250 }];
+  function videoCuadro(g, P, seg, dura) {
+    const W = 1080, A = 1920, fijo = seg === undefined, t = fijo ? 14 : seg, ti = tinta(P.c), suave = P.c === '#F2EDE4' ? 'rgb(214,209,206)' : mezcla(P.c), B = '"Bricolage Grotesque",system-ui,sans-serif', K = CAJA[P.f], cen = P.f === 2;
+    const pet = P.pet || (P.pet = PET2());
+    const pinta = (c) => { g.fillStyle = g.strokeStyle = c; };
+    const petalo = (x, y, r, gi) => { if (r <= .5) return; g.save(); g.translate(x, y); g.rotate(gi); g.scale(r / 300, r / 300); g.lineWidth = 17; g.lineJoin = 'round'; pet.forEach((p) => { g.fill(p); g.stroke(p); }); g.restore(); };
+    const est = (x, y, r, gi) => { for (let i = 0; i < 5; i += 1) petalo(x, y, r, gi + i * Math.PI * .4); };
     const letra = (px, e, pe) => { g.font = (pe || 800) + ' ' + px + 'px ' + B; if ('letterSpacing' in g) g.letterSpacing = (px * (e || 0)).toFixed(1) + 'px'; };
-    g.globalAlpha = 1; g.textAlign = 'left'; g.textBaseline = 'alphabetic'; g.fillStyle = P.c; g.fillRect(0, 0, W, A);
-    if (Q) Q.forEach((p, i) => { const a = paso((t - .2 - (i * 7 % Q.length) * .05) / .6); g.fillStyle = g.strokeStyle = i % 3 === 0 ? ti : suave; est(p[0], p[1], p[2] * a * (1 + .07 * Math.sin(t * 1.6 + i * 2.1)), i + t * (i % 2 ? .12 : -.12)); });
-    else { const a = paso((t - .1) / 1.6); g.fillStyle = g.strokeStyle = suave; est(860, 380, 430 * a, (a - 1) * 2.4 + t * .16); }
-    if (!P.l) { let px = 124; for (;;) { letra(px, -.04); const l = []; let s = ''; P.frase.split(/\s+/).forEach((w) => { const z = s ? s + ' ' + w : w; if (s && g.measureText(z).width > 912) { l.push(s); s = w; } else s = z; }); l.push(s); if ((l.length * px * 1.02 <= (Q ? 720 : 800) && l.every((x) => g.measureText(x).width <= 912)) || px <= 44) { P.l = l; P.px = px; break; } px -= 2; } }
-    g.fillStyle = g.strokeStyle = ti; letra(P.px, -.04); let k = 0; const y = 1480 - P.l.length * P.px * 1.02;
-    P.l.forEach((l, i) => { let h = ''; l.split(' ').forEach((w) => { const a = paso((t - 1.5 - k * .2) / .5); if (a > 0) { g.globalAlpha = a; g.fillText(w, 84 + g.measureText(h).width, y + P.px * .8 + i * P.px * 1.02 + (1 - a) * 46); } h += w + ' '; k += 1; }); });
-    const fin = 1.5 + k * .2 + .4; g.globalAlpha = paso((t - fin) / .6); letra(42, 0, 600); g.fillText(P.ref, 86, 1548);
-    g.globalAlpha = paso((t - fin - .4) / .6); est(122, 1686, 36, 0); letra(46, -.03); g.fillText('STARS', 176, 1702); letra(34, 0, 600); g.textAlign = 'right'; g.fillText('@starsapp.co', 996, 1700); g.textAlign = 'left';
-    g.globalAlpha = 1; g.fillStyle = suave; g.fillRect(84, 1790, 912, 6); g.fillStyle = ti; g.fillRect(84, 1790, 912 * Math.min(1, t / dura), 6);
+    g.globalAlpha = 1; g.textAlign = 'left'; g.textBaseline = 'alphabetic'; pinta(P.c); g.fillRect(0, 0, W, A);
+    if (P.f === 0) { const a = paso((t - .1) / 1.6); pinta(suave); est(860, 380, 430 * a, (a - 1) * 2.4 + t * .16); }
+    if (P.f === 1) { const Q = P.Q || (P.Q = cieloQ()); Q.forEach((p, i) => { const a = paso((t - .2 - (i * 7 % Q.length) * .05) / .6); pinta(i % 3 === 0 ? ti : suave); est(p[0], p[1], p[2] * a * (1 + .07 * Math.sin(t * 1.6 + i * 2.1)), i + t * (i % 2 ? .12 : -.12)); }); }
+    if (P.f === 2) {
+      // Un disco con la frase adentro y estrellas que giran a su alrededor.
+      const X = 540, Y = 905, a = paso((t - .1) / 1); pinta(suave); g.beginPath(); g.arc(X, Y, 470 * a, 0, 7); g.fill();
+      [[590, .07, [[-2.3, 62], [1.15, 34]]], [735, -.05, [[-1.05, 74], [1.95, 88]]], [890, .035, [[-2, 38], [-1.3, 54], [1.3, 64]]]].forEach((o, n) => {
+        const b = paso((t - .5 - n * .3) / .9); pinta(ti); g.lineWidth = 4; g.beginPath(); g.arc(X, Y, o[0], -1.57, -1.57 + 6.284 * b); g.stroke();
+        o[2].forEach((s) => { const z = s[0] + (t - 14) * o[1], x = X + Math.cos(z) * o[0], y = Y + Math.sin(z) * o[0], r = s[1] * paso((t - 1 - n * .3) / .6); pinta(P.c); g.beginPath(); g.arc(x, y, r * 1.28, 0, 7); g.fill(); pinta(ti); est(x, y, r, t * .5 + s[0]); });
+      });
+    }
+    if (P.f === 5) for (let i = 0; i < 5; i += 1) { const a = paso((t - .2 - i * .22) / .7); pinta(CINCO[i]); petalo(540, 1650, 590 * a, i * Math.PI * .4 + (1 - a) * -1.1 + t * .05); }
+    if (P.f === 3) {
+      // Cometa: la cabeza abajo y la cola abierta que se curva hacia arriba.
+      const a = paso((t - .1) / 1.7), X = 1180 - 850 * a, Y = 1020 + 470 * a, s = Math.sin(t * 1.1) * 14;
+      [[-205, 905, 230, suave], [-118, 1010, 205, ti], [0, 1135, 205, suave], [118, 1275, 205, ti], [205, 1430, 230, suave]].forEach((c, i) => {
+        // hoja que nace en la cabeza y termina en punta
+        const n = .62, ox = c[0] * n, oy = c[0] * .78, w = 34, fx = X + 1150, fy = Y + (c[1] - 1490) * 1.12 + s * (i - 2) * .5, mx = X + 480, my = Y + 60 + c[0] * 1.25 + (c[1] - 1490) * .25;
+        pinta(c[3]); g.beginPath(); g.moveTo(X + ox - w * .6, Y + oy - w); g.quadraticCurveTo(mx, my - w, fx, fy); g.quadraticCurveTo(mx, my + w, X + ox + w * .6, Y + oy + w); g.closePath(); g.fill();
+      });
+      pinta(P.c); g.beginPath(); g.arc(X, Y, 262, 0, 7); g.fill(); pinta(ti); est(X, Y, 245, -a * 4 - t * .2);
+    }
+    if (P.f === 4) {
+      // La estrella entera y su eco.
+      for (let i = 5; i > 0; i -= 1) { const a = paso((t - .5 - i * .16) / .8); if (a <= 0) continue; const w = (i * 96) * a; pinta(i % 2 ? P.c : suave); g.save(); g.translate(540, 1500); g.scale(.72, .72); g.rotate(.2 + Math.sin(t * .5) * .05); g.lineJoin = 'round'; g.lineWidth = 17 + w * 2 / .72 * (1 + .02 * Math.sin(t * 1.5 + i)); for (let k = 0; k < 5; k += 1) { pet.forEach((p) => { g.fill(p); g.stroke(p); }); g.rotate(Math.PI * .4); } g.restore(); }
+      const a = paso((t - .1) / .9); pinta(ti); est(540, 1500, 216 * a, .2 + Math.sin(t * .5) * .05);
+    }
+    if (!P.l) { let px = K.px; for (;;) { letra(px, -.04); const l = []; let s = ''; P.frase.split(/\s+/).forEach((w) => { const z = s ? s + ' ' + w : w; if (s && g.measureText(z).width > K.an) { l.push(s); s = w; } else s = z; }); l.push(s); if ((l.length * px * 1.02 <= K.al && l.every((x) => g.measureText(x).width <= K.an)) || px <= 40) { P.l = l; P.px = px; break; } px -= 2; } }
+    pinta(ti); letra(P.px, -.04); let k = 0; const alto = P.l.length * P.px * 1.02, y = K.ar || (K.me ? K.me - alto / 2 - 20 : K.ab - alto), x0 = (W - K.an) / 2;
+    P.l.forEach((l, i) => { let h = ''; const x = cen ? 540 - g.measureText(l).width / 2 : x0; l.split(' ').forEach((w) => { const a = paso((t - 1.5 - k * .2) / .5); if (a > 0) { g.globalAlpha = a; g.fillText(w, x + g.measureText(h).width, y + P.px * .8 + i * P.px * 1.02 + (1 - a) * 46); } h += w + ' '; k += 1; }); });
+    const fin = 1.5 + k * .2 + .4, yr = K.ab ? 1548 : y + alto + 66; g.globalAlpha = paso((t - fin) / .6); letra(42, 0, 600); if (cen) g.textAlign = 'center'; g.fillText(P.ref, cen ? 540 : x0 + 2, yr); g.textAlign = 'left';
+    // La firma
+    g.globalAlpha = paso((t - fin - .4) / .6);
+    if (K.ab) { est(122, 1686, 36, 0); letra(46, -.03); g.fillText('STARS', 176, 1702); letra(34, 0, 600); g.textAlign = 'right'; g.fillText('@starsapp.co', 996, 1700); }
+    else { letra(34, 0, 600); g.textAlign = cen ? 'center' : 'left'; g.fillText('STARS · @starsapp.co', cen ? 540 : x0 + 2, yr + 58); }
+    g.textAlign = 'left'; g.globalAlpha = 1;
+    if (!fijo && P.f < 2) { pinta(ti); g.globalAlpha = .25; g.fillRect(84, 1790, 912, 6); g.globalAlpha = 1; g.fillRect(84, 1790, 912 * Math.min(1, t / dura), 6); }
     if ('letterSpacing' in g) g.letterSpacing = '0px';
   }
   function fondo(g, im, c, est) {
@@ -358,14 +386,12 @@
     const im = H.im, hoy = clave(new Date());
     return cab(im.de === 'dia' ? 'Tu cielo' : 'Constelación') + '<div class="cst-hz"><div class="cst-pv" data-previa></div><div class="cst-pie">' +
       '<div class="cst-pa2"><button type="button" class="cst-go" data-a="frases">' + (im.k === hoy ? 'Frase de hoy' : (fechaDe(im.k).getDate() + ' de ' + MESES[fechaDe(im.k).getMonth()])) + ' · Cambiar</button><button type="button" class="cst-go li" data-a="modo" data-v="' + (im.v ? 0 : 1) + '" aria-pressed="' + Boolean(im.v) + '">Versículo</button></div>' +
-      '<div class="cst-dc"><div class="cst-fd" role="group" aria-label="Diseño">' + FONDOS.map((n, i) => '<button type="button" data-a="fondo" data-v="' + i + '" aria-pressed="' + ((im.f || 0) === i) + '" aria-label="' + n + '"></button>').join('') + '</div>' +
-      '<div class="cst-to" role="group" aria-label="Color">' + TONOS.map((c, i) => '<button type="button" data-a="tono" data-v="' + c + '" style="--c:' + c + '" aria-pressed="' + (c === im.c) + '" aria-label="' + ['Turquesa', 'Verde', 'Mostaza', 'Lila', 'Coral', 'Azul noche'][i] + '"></button>').join('') + '</div>' +
-      '</div><div class="cst-bs">' + botones() + '</div></div></div>';
+      '<div class="cst-bs">' + botones() + '</div></div></div>';
   }
   function pintarPrevia(s) {
     const im = H.im; if (!im) return;
     if (!contenido()) { s.innerHTML = im.no ? '<p class="cst-ze">No se pudo abrir. Revisa tu conexión.</p>' : ''; return; }
-    const ya = () => { if (H.im !== im || !s.isConnected) return; s.replaceChildren(lienzo(.6)); s.parentNode.querySelectorAll('[data-a=fondo]').forEach((b, i) => b.replaceChildren(lienzo(.16, i))); };
+    const ya = () => { if (H.im !== im || !s.isConnected) return; s.replaceChildren(lienzo(.6)); };
     Promise.all([document.fonts.load('800 60px "Bricolage Grotesque"'), document.fonts.load('600 40px Outfit')]).then(ya, ya);
   }
   // Las frases de todos los Pasos Diarios ya publicados, de la más nueva a la más vieja.
@@ -466,18 +492,19 @@
     if ('mediaSession' in navigator) { navigator.mediaSession.metadata = null; ['play', 'pause'].forEach((n) => navigator.mediaSession.setActionHandler(n, null)); }
   }
 
-  function tocarZona(a, v, b) {
+  function tocarZona(a, v, b, ev) {
     if (a === 'ver' && v === 'crear') { H.im = null; return abrirDia('crear', clave(new Date())); }
     if (a === 'estrella') return abrirDia('dia', v);
-    if (a === 'fondo') { H.im.f = Number(v); H.n += 1; return repinta(); }
     if (a === 'frases') { H.vista = 'frases'; return repinta(); }
     if (a === 'masfrases') { b.textContent = 'Un momento…'; masFrases(); return undefined; }
     if (a === 'frase') return abrirDia(H.im.de, v);
     if (a === 'otrodia') { const f = fechaDe(H.im.k); f.setDate(f.getDate() + Number(v)); if (clave(f) > clave(new Date()) || Date.now() - f > 31 * 864e5) return undefined; return abrirDia('crear', clave(f)); }
-    if (a === 'modo') { H.im.v = Number(v); H.n += 1; return repinta(); }
+    if (a === 'modo') { const es = estilo(); H.im.v = Number(v); H.im.c = es[0]; H.im.f = es[1]; H.n += 1; return repinta(); }
     if (a === 'tono') { H.im.c = v; H.n += 1; return repinta(); }
     if (a === 'grupo') { const r = regalo(); r.g = Number(v); r.e = -1; H.n += 1; return repinta(); }
     if (a === 'otraverdad') { H.im.i = (H.im.i + 1) % window.STARS_VERDADES.como[H.im.e][1].length; H.n += 1; return repinta(); }
+    // El menú de compartir del teléfono entrega el mensaje directo a WhatsApp: el enlace sin número se quedaba cargando en «Enviar a…» (Juan, 2 ene 2027).
+    if (a === 'wa') { if (ev && delTel()) { ev.preventDefault(); navigator.share({ text: mensaje() }).catch((e) => { if (!e || e.name !== 'AbortError') location.href = enlace(); }); } return true; }
     if (a === 'bajar' || a === 'mandar') return entregar(b, a === 'mandar');
     if (a === 'como') { regalo().e = Number(v); H.n += 1; return repinta(); }
     if (a === 'minutos') { guardar('noche', Number(v)); H.n += 1; return repinta(); }
@@ -538,7 +565,7 @@
     if (a === 'donar') { d.paso = 'datos'; if (!d.nombre) d.nombre = String((window.FB && window.FB.perfil && (window.FB.perfil() || {}).nombre) || ''); return repinta(); }
     if (a === 'copiar') { const ok = () => { b.textContent = 'Copiado'; setTimeout(() => { b.textContent = 'Copiar'; }, 2200); }; navigator.clipboard.writeText(v).then(ok, () => { b.textContent = v; }); return; }
     if (a === 'renovar') { H.don = null; donacion().paso = 'valor'; H.vista = 'donar'; return repinta(); }
-    if (tocarZona(a, v, b) !== false) return;
+    if (tocarZona(a, v, b, e) !== false) return;
     if (a === 'ver') { if (v === 'regalo') H.re = null; if (v !== 'micielo') H.mes = 0; H.vista = v; H.dia = null; return repinta(); }
     if (a === 'dia') { H.dia = Number(v); return repinta(); }
     if (a === 'mes') { H.mes = Math.min(0, H.mes + Number(v)); return repinta(); }
@@ -599,7 +626,7 @@
   }
   window.STARS_CST = {
     videoCuadro: videoCuadro,
-    montar: montar, cuenta: cuenta, activa: activa, invitar: invitar, preguntar: preguntar, salir: () => { if (H.no) { pararNoche(); H.vista = 'dormir'; } },
+    montar: montar, cuenta: cuenta, activa: activa, preguntar: preguntar, salir: () => { if (H.no) { pararNoche(); H.vista = 'dormir'; } },
     inicio: () => { pararNoche(); if (H.vista !== 'donar' || activa()) H.vista = ''; H.dia = null; },
     conectar: (o) => Object.assign(H, o),
     marco: () => (oscura() ? ' en-cst' : ' en-don'),

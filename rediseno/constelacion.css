@@ -106,12 +106,6 @@
 .v-verdad .cst-pie{max-width:none;display:flex;align-items:center;gap:22px}.v-verdad .cst-pie .cst-seg{width:270px;margin:0;flex:none}.v-verdad .cst-to{width:320px;flex:none;margin:0}.v-verdad .cst-bs{flex:1}.v-verdad .cst-otra{flex:none}.cst .cst-to button{width:46px;height:46px}.cst-im{padding:120px 0 34px}}
 @media (min-width:1000px) and (max-height:900px){.cst .cst-im h1{font-size:68px}.cst .cst-im .z1{font-size:58px}.cst .cst-im .z2{font-size:44px}.cst .cst-im .z3{font-size:33px}.cst .cst-im .z4{font-size:26px}.cst .cst-im .para{font-size:92px}.cst-im{padding-top:70px}.cst .cst-dd button{min-height:72px}.v-regalo .cst-hoja{padding-top:0}.v-regalo .cst-hoja>h1{font-size:54px}.cst .cst-fin h1{font-size:86px}.cst-fin{padding-top:8vh}.v-noche .cst-fo h1,.v-dormir .cst-fo h1{font-size:54px;min-height:0}.cst .cst-es button{min-height:66px}}
 .cst a.cst-go{text-decoration:none;display:flex;align-items:center;justify-content:center;margin-top:20px}
-.cst-inv{position:fixed;inset:0;z-index:9000;display:flex;align-items:flex-end;justify-content:center;background:rgba(27,33,69,.72);font:500 17px/1.35 Outfit,system-ui,sans-serif;color:#1B2145}
-.cst-inv>div{width:100%;max-width:560px;max-height:100%;overflow:auto;background:#FFA70B;border-radius:34px 34px 0 0;padding:30px 24px calc(18px + env(safe-area-inset-bottom,0px))}
-.cst-inv svg{width:74px;height:74px;display:block;color:#1B2145;margin:0 0 18px -4px}.cst-inv h2{margin:0;font:800 clamp(34px,10vw,48px)/.98 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.045em;text-wrap:balance}
-.cst-inv p{margin:14px 0 22px;font-size:18px;max-width:30em}.cst-inv button{display:block;width:100%;min-height:58px;border:0;border-radius:99px;font:600 18px/1 Outfit,system-ui,sans-serif;cursor:pointer;background:#1B2145;color:#F2EDE4}.cst-inv .cst-i2{background:none;color:#1B2145;min-height:52px;margin-top:4px}
-.cst-inv button:focus-visible{outline:3px solid #1B2145;outline-offset:3px}
-@media (min-width:700px){.cst-inv{align-items:center}.cst-inv>div{border-radius:34px;padding:40px 40px 26px}}
 
 /* 2 ene 2027 (Juan): «Regala una estrella» empieza con dos opciones */
 .cst-dos{display:grid;gap:14px;margin-top:6px}.cst .cst-dos button{min-height:132px;padding:22px 24px;border-radius:26px;background:var(--e);color:var(--n);font:800 30px/1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.035em;text-align:left;text-wrap:balance}.cst .cst-dos button+button{background:#F2EDE4}
